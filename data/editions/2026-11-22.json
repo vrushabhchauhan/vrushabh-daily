@@ -1,0 +1,708 @@
+{
+ "schemaVersion": 1,
+ "date": "2026-11-22",
+ "generatedAt": "2026-11-22T02:10:54.625167+00:00",
+ "timezone": "Asia/Kolkata",
+ "windowHours": 48,
+ "primaryWindowHours": 24,
+ "summaryMode": "original-articles",
+ "localLimit": 1,
+ "stories": [
+  {
+   "id": "82d79003537885226b31",
+   "title": "FBI reportedly investigating apparent hack of its criminal database",
+   "deck": "The FBI is reportedly investigating a breach of the National Crime Information Center, the database police across the country rely on, while a separate hack of a farm payment system has also been reported.",
+   "summary": [
+    "The FBI is investigating an apparent breach of its National Crime Information Center, known as the NCIC, according to US media reports cited by the BBC. CNN and the Associated Press, as relayed by TechCrunch, reported the incident, and the BBC said its reporting rested on two people briefed on the matter. The FBI did not respond to the BBC's request for comment, and the scope of the breach is not yet clear.",
+    "The NCIC is the system that federal, state and local law enforcement use to share information on warrants, background checks and missing persons. A former FBI official told CNN the worry is not only whether hackers obtained sensitive information, but whether they could tamper with the accuracy of the records officers depend on. That concern is the official's view, not an established finding.",
+    "President Donald Trump addressed the reports on Saturday in a Fox News interview, saying he had just heard about it and that it was not good. He also suggested the breach might lead to useful discoveries, and in remarks reported by The Verge he pointed to voter fraud and the Russia investigations. Those suggestions are his own claims, and none of the outlets offered evidence for them.",
+    "The reported intrusion follows other incidents. In September the FBI said it was investigating a breach claimed by the group ShinyHunters, which asserted it had taken data on all bureau staff, around 38,000 people. The Verge also noted a reported hack of the Department of Homeland Security in October involving 40,000 employee records.",
+    "Separately, NBC reported that the US Department of Agriculture's farm payment system was hit by a cyberattack, and employees were told on Thursday. The USDA has not commented publicly. Citing Reuters, The Verge said former officials warned the compromised system could be a backdoor to more sensitive data, such as food safety information.",
+    "The reports also arrive after a week of outages affecting banking, air traffic control and other sectors. Officials have said those were not caused by cyberattacks, though lawmakers are scrutinising them. Cyber director Sean Cairncross left the White House this week."
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cvze7de86pk3o",
+   "section": "technology",
+   "scope": "technology",
+   "source": "BBC News",
+   "publishedAt": "2026-11-22T00:10:44+00:00",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/cvze7de86pk3o"
+    },
+    {
+     "source": "TechCrunch",
+     "group": "techcrunch",
+     "url": "https://techcrunch.com/2026/11/21/trump-says-reported-fbi-database-hack-is-not-good/"
+    },
+    {
+     "source": "The Verge",
+     "group": "the-verge",
+     "url": "https://www.theverge.com/tech/1039543/fbi-usda-hacked"
+    }
+   ]
+  },
+  {
+   "id": "f6f5282ad9e3c36becf8",
+   "title": "Signal restricts mobile screenshots as it confronts 'existential threat' of AI surveillance",
+   "deck": "Signal is blocking screenshots by default in its phone apps, saying AI agents built into operating systems threaten the privacy it promises users.",
+   "summary": [
+    "Signal announced on Friday that it is restricting screenshots inside its secure messaging app, according to TechCrunch. The change covers both the Android and iOS versions, and it follows a similar block that Signal already applies by default to its Windows app.",
+    "Signal president Meredith Whittaker called the trend a threat to the company's very existence. In her statement, as reported by TechCrunch, she argued that Windows, Android, macOS and iOS are adding AI agents that can scan what appears on a user's screen, which undermines Signal's ability to guarantee privacy on its own terms. She said that once such data is captured, it may be stored in a local database or sent to a remote server used by the operating system's AI agent, beyond Signal's control, and that this endangers everyone in a conversation, not just the person using the phone.",
+    "The restriction is not absolute. Users can switch the setting off if they want to take screenshots, but Whittaker said doing so would break Signal's privacy guarantees. She also acknowledged that the step is incomplete, because it does not address other, subtler ways AI agents might reach application data.",
+    "The reporting does not say when the update will reach all users, nor does it describe how the block works on each platform. The arguments about operating-system AI agents are Signal's own view of the risk, and the report does not include responses from the companies that make those systems."
+   ],
+   "url": "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/",
+   "section": "technology",
+   "scope": "technology",
+   "source": "TechCrunch",
+   "publishedAt": "2026-11-21T21:37:10+00:00",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "TechCrunch",
+     "group": "techcrunch",
+     "url": "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/"
+    }
+   ]
+  },
+  {
+   "id": "ec8e761e0eb8542f51ee",
+   "title": "The UN fails to agree on rules regulating ‘killer robots’",
+   "deck": "Diplomats in Geneva ended a week of talks on autonomous weapons by agreeing only to start discussing options, short of the binding rules campaigners wanted.",
+   "summary": [
+    "United Nations diplomats meeting in Geneva this week failed to agree on rules for autonomous weapons, often called killer robots, according to The Verge. After what it described as a largely fruitless week of negotiations, representatives agreed only to start discussing options.",
+    "The Verge, citing NPR, said the International Committee of the Red Cross had called before the talks for legally binding rules to be drafted within a year. The UN secretary-general and Pope Leo backed that call. The outcome was a compromise giving countries two years to propose regulations. Negotiations over which rules to adopt and how to enforce them will probably run well beyond that, The Verge wrote, and room was left for some of the eventual rules to be optional.",
+    "Humanitarian groups and some governments argue the matter is urgent, because semi-autonomous weapons and drones have been responsible for a significant number of civilian deaths in conflicts including Ukraine, Gaza and Sudan, according to The Verge.",
+    "NPR, as quoted by The Verge, named Russia, Israel and the United States as the main obstacles. On the first day Russia delayed proceedings by objecting to the meeting's agenda. The United States then proposed a five-year window to discuss nonbinding, optional guidelines.",
+    "The account here comes from The Verge's summary of NPR's reporting. It does not include comment from the governments named, nor does it set out the specific positions of the other countries in the room."
+   ],
+   "url": "https://www.theverge.com/tech/1039554/un-regulations-killer-robots",
+   "section": "technology",
+   "scope": "technology",
+   "source": "The Verge",
+   "publishedAt": "2026-11-21T20:03:37+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Verge",
+     "group": "the-verge",
+     "url": "https://www.theverge.com/tech/1039554/un-regulations-killer-robots"
+    }
+   ]
+  },
+  {
+   "id": "06ba43120c6e046cfad0",
+   "title": "Startup sues Apple in India over tap-to-share contacts feature",
+   "deck": "A California startup says Apple's NameDrop contact-sharing feature infringes its Indian patent and wants about $162 million plus a block on imports.",
+   "summary": [
+    "Apple is being sued in India by a US startup that alleges the NameDrop feature on iPhones infringes its patented technology, according to TechCrunch, which reviewed court documents. NameDrop lets people share contact details by bringing two devices close together.",
+    "The plaintiff is GG Technologies, based in Santa Monica, which makes the StayTouch app. It is seeking 15 billion rupees, about $162 million, in damages and an injunction. The company told TechCrunch it wants to restrict use of NameDrop, and its filing asks the court to stop Apple selling or importing iPhones and Apple Watches that come with the feature in India. Those are the company's allegations; Apple's response was not included in the report.",
+    "The case was filed in the Bombay High Court in October, after mediation that began in April failed in September. The startup says its Indian patent covers technology that helps phones swap contact details with nearby devices without manual pairing. It launched StayTouch in 2019, applied for the Indian patent in 2021 and was granted it in July 2024. Apple introduced NameDrop with iOS 17 in 2023, and Apple Watch support followed with watchOS 10.1. No hearing has been listed yet.",
+    "GG Technologies has also pursued Apple in the United States. It sued there in April over related patent claims, and the US International Trade Commission opened an investigation in August after the startup's complaint. The company is seeking an order that could block imports of infringing Apple devices and restrict their sale."
+   ],
+   "url": "https://techcrunch.com/2026/11/20/startup-sues-apple-in-india-over-tap-to-share-contacts-feature/",
+   "section": "technology",
+   "scope": "technology",
+   "source": "TechCrunch",
+   "publishedAt": "2026-11-21T04:00:00+00:00",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "TechCrunch",
+     "group": "techcrunch",
+     "url": "https://techcrunch.com/2026/11/20/startup-sues-apple-in-india-over-tap-to-share-contacts-feature/"
+    }
+   ]
+  },
+  {
+   "id": "c1e00ad16951742a4e7f",
+   "title": "IndusInd Bank terminates former CEO Kathpalia, invokes malus & clawback provisions",
+   "deck": "IndusInd Bank has dismissed its former chief executive Sumant Kathpalia and will try to recover pay going back to his 2020 appointment.",
+   "summary": [
+    "IndusInd Bank has terminated the employment of former managing director and chief executive Sumant Kathpalia with immediate effect, according to the Indian Express. The bank also decided to apply malus and clawback provisions retrospectively from March 24, 2020, when he was first appointed to the role. Malus cancels or reduces deferred pay that has not yet been paid, while clawback recovers compensation already paid out.",
+    "The board, chaired by Arijit Basu, took the decision on November 20 after receiving a report dated November 18 from an inquiry officer, a former Bombay High Court judge. The Indian Express said the move marks a significant turn in proceedings that followed accounting discrepancies and heavy losses in the bank's derivatives portfolio. The report does not describe the inquiry's findings.",
+    "Kathpalia had resigned effective April 29, 2025, but the board told him he would remain an employee until further notice. Disciplinary proceedings followed, and he was suspended from June 18, 2025.",
+    "The background, as the newspaper recounts it, began on March 10, 2025, when the bank disclosed discrepancies in its derivatives portfolio with a potential hit of about 2.35 percent to net worth as of December 2024. Shares fell 27 percent the next day, and losses were put at nearly Rs 2,000 crore. Deputy CEO Arun Khurana also resigned.",
+    "In May 2025 the market regulator SEBI barred Kathpalia, Khurana and three other senior officials from the securities market over alleged insider trading, and ordered Rs 19.78 crore impounded. Those are allegations in an interim order. The bank posted a Rs 2,329 crore loss for the March 2025 quarter, its first quarterly loss in 19 years. Rajiv Anand is now chief executive."
+   ],
+   "url": "https://indianexpress.com/article/business/indusind-bank-sumant-kathpalia-termination-clawback-10972940/",
+   "section": "business",
+   "scope": "business",
+   "source": "Indian Express",
+   "publishedAt": "2026-11-21T13:47:34+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Indian Express",
+     "group": "indian-express",
+     "url": "https://indianexpress.com/article/business/indusind-bank-sumant-kathpalia-termination-clawback-10972940/"
+    }
+   ]
+  },
+  {
+   "id": "5779f8513c12ea5c17f4",
+   "title": "India's maize exports to Vietnam surge 341 times on record domestic supplies",
+   "deck": "India's maize shipments to Vietnam have jumped sharply, but falling prices mean earnings have not kept pace, NDTV reports.",
+   "summary": [
+    "India sent far more maize to Vietnam this year, but the money it earned grew much more slowly than the tonnage. NDTV, citing Vietnamese government data, reports that volumes through October 2026 were 341 times those of the same period a year earlier, while the value of the shipments rose 59-fold.",
+    "The gap reflects price. According to the Vietnamese figures cited by NDTV, Indian maize that fetched about $1,447 a tonne a year earlier sold at roughly $250 a tonne this year, a fall of around 83 per cent.",
+    "NDTV links the export push to a glut at home. It cites an August 2026 report from the US Department of Agriculture saying record supplies and weak prices were steering Indian maize to neighbouring and South Asian markets. The USDA estimated May spot prices were about 14 per cent below a year earlier and nearly 19 per cent under the government's minimum support price. It projected stocks of 7.5 million tonnes, up from 2.9 million, and supplies of about 58 million tonnes against demand near 48 million.",
+    "Ethanol demand has also shifted, according to a Lok Sabha reply quoted by NDTV. Maize used for ethanol rose from 8.3 lakh tonnes in 2022-23 to 131.1 lakh tonnes in 2024-25, then fell to 67.9 lakh tonnes in 2025-26 as surplus rice from the Food Corporation of India took a bigger role. NDTV says lower prices limit the gains."
+   ],
+   "url": "https://www.ndtv.com/india-news/indias-maize-exports-to-vietnam-surge-341-times-on-record-domestic-supplies-12360009",
+   "section": "business",
+   "scope": "business",
+   "source": "NDTV",
+   "publishedAt": "2026-11-21T18:22:48+00:00",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "NDTV",
+     "group": "ndtv",
+     "url": "https://www.ndtv.com/india-news/indias-maize-exports-to-vietnam-surge-341-times-on-record-domestic-supplies-12360009"
+    }
+   ]
+  },
+  {
+   "id": "a38df21653b3885fa4f7",
+   "title": "Gokul hikes buffalo milk price by Rs 6, cow milk by Rs 4 per litre; farmers say increase inadequate",
+   "deck": "Kolhapur's Gokul Milk Union has raised selling prices and farmer payments, but some producers say the increase falls short, the Economic Times reports.",
+   "summary": [
+    "Gokul Milk Union in Kolhapur, Maharashtra, will charge Rs 6 more per litre for buffalo milk and Rs 4 more for cow milk, the Economic Times reports, citing the news agency PTI. Chairman Rajesh Patil announced the increase on Saturday, saying it takes effect immediately and was approved unanimously by all 25 directors because of drought and the strain on farmers.",
+    "The union is also paying producers more. Patil said procurement rates go up by Rs 3 per litre for buffalo milk and Rs 2 for cow milk, a move he called historic. The new rates apply from November 21 for about 131 days, until March, and the board will review the position every month. Patil said milk availability is likely to fall significantly across Maharashtra, including Kolhapur district, and the union would decide accordingly.",
+    "Some producers disagree. The report says they claim the procurement increase does not cover rising feed and fodder costs. One farmer, who was not named, said cattle feed bags cost Rs 2,100 to Rs 2,200 and a dairy farm needs three to four a day. He also claimed farmers receive Rs 63 per litre while the milk sells at Rs 78, and alleged the rise mainly benefits the union. These are the farmer's claims, and the report carries no response from the union to them.",
+    "The report notes that Patil, backed by the ruling Mahayuti, won the chairmanship in November by 16 votes to 13."
+   ],
+   "url": "https://economictimes.indiatimes.com/industry/cons-products/food/gokul-hikes-buffalo-milk-price-by-rs-6-cow-milk-by-rs-4-per-litre-farmers-say-increase-inadequate/articleshow/136059491.cms",
+   "section": "business",
+   "scope": "business",
+   "source": "Economic Times",
+   "publishedAt": "2026-11-21T16:52:47+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Economic Times",
+     "group": "times-group",
+     "url": "https://economictimes.indiatimes.com/industry/cons-products/food/gokul-hikes-buffalo-milk-price-by-rs-6-cow-milk-by-rs-4-per-litre-farmers-say-increase-inadequate/articleshow/136059491.cms"
+    }
+   ]
+  },
+  {
+   "id": "96b707a5757289c19f7a",
+   "title": "Yuzvendra Chahal joins BJP, gets role in party's OBC Morcha committee",
+   "deck": "Cricketer Yuzvendra Chahal has joined the BJP and been named to a post in its OBC Morcha, according to NDTV, The Hindu and the Times of India.",
+   "summary": [
+    "Former India leg-spinner Yuzvendra Chahal joined the Bharatiya Janata Party on Saturday, November 21, and was named a special invitee to the national executive committee of its Other Backward Classes (OBC) Morcha. NDTV, The Hindu and the Times of India all report the appointment, which came as part of a wider list of Morcha appointments.",
+    "The Hindu, in a report credited to the news agency ANI, says BJP national president Nitin Nabin announced the appointments with immediate effect, and that the party's official communication named seven national vice presidents, three general secretaries and seven national secretaries. NDTV says the party also named 37 national executive members. Gajendra Yadav, Pramod Madhwaraj and Lalit Chandrakar are the general secretaries.",
+    "In a social media post carried by NDTV and the Times of India, Chahal thanked Prime Minister Narendra Modi, Home Minister Amit Shah, Nabin and OBC Morcha president Amarpal Maurya for giving him a place in the party. NDTV reports he had met Maurya earlier. The Times of India quotes Maurya congratulating the new office-bearers.",
+    "NDTV also gives background: Chahal was born in 1990, was the first Indian bowler to take 400 T20 wickets, has played for several IPL teams including Punjab Kings, and represents Haryana in domestic cricket. None of the three reports say whether he will keep playing."
+   ],
+   "url": "https://www.ndtv.com/india-news/yuzvendra-chahal-joins-bjp-gets-role-in-partys-obc-morcha-committee-12359712",
+   "section": "world",
+   "scope": "india",
+   "source": "NDTV",
+   "publishedAt": "2026-11-22T01:07:05+00:00",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "NDTV",
+     "group": "ndtv",
+     "url": "https://www.ndtv.com/india-news/yuzvendra-chahal-joins-bjp-gets-role-in-partys-obc-morcha-committee-12359712"
+    },
+    {
+     "source": "The Hindu",
+     "group": "the-hindu",
+     "url": "https://www.thehindu.com/news/national/bjp-appoints-yuzvendra-chahal-as-special-invitee-to-obc-morcha-executive-committee/article71729445.ece"
+    },
+    {
+     "source": "Times of India",
+     "group": "times-group",
+     "url": "https://timesofindia.indiatimes.com/india/cricketer-yuzvendra-chahal-joins-bjp-gets-role-in-obc-morcha-executive-committee/articleshow/136059077.cms"
+    }
+   ]
+  },
+  {
+   "id": "615ead7b430f39bc078a",
+   "title": "China backed Pakistan during Operation Sindoor to curb India's rise, says US panel",
+   "deck": "A US congressional advisory commission says China's support for Pakistan during Operation Sindoor was part of an effort to hold India back, as reported by NDTV and the Times of India.",
+   "summary": [
+    "A US commission has assessed that China backed Pakistan during last year's Operation Sindoor in order to constrain India's rise. The view comes from the US-China Economic and Security Review Commission's 2026 annual report to Congress, and NDTV and the Times of India both report on it. The two outlets appear to be separate write-ups of the same report, not independent confirmation of its claims.",
+    "The Times of India describes the commission as an independent government agency created by Congress in 2000 to examine the security and economic effects of US-China ties. It says the commission claims Chinese backing complicated Indian planning and tied down military resources. NDTV says the report calls India one of the few powers outside US alliances with the scale to compete with China, and says China is working to suppress that rise.",
+    "On economics, both outlets say the report accuses Beijing of restricting industrial inputs, equipment, technology and expertise to India. The Times of India adds that the report says some Indian firms were required to certify that Chinese goods would not be re-exported to the US.",
+    "NDTV reports that the commission recommends deeper US-India coordination on maritime awareness, including intelligence sharing and joint monitoring of Chinese naval activity. These are the commission's assessments and recommendations, and neither outlet reports a response from the Indian or Chinese governments."
+   ],
+   "url": "https://www.ndtv.com/world-news/china-backed-pakistan-during-operation-sindoor-to-curb-indias-rise-us-panel-12359123",
+   "section": "world",
+   "scope": "india",
+   "source": "NDTV",
+   "publishedAt": "2026-11-21T21:41:39+00:00",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "NDTV",
+     "group": "ndtv",
+     "url": "https://www.ndtv.com/world-news/china-backed-pakistan-during-operation-sindoor-to-curb-indias-rise-us-panel-12359123"
+    },
+    {
+     "source": "Times of India",
+     "group": "times-group",
+     "url": "https://timesofindia.indiatimes.com/india/chinas-support-to-pakistan-during-operation-sindoor-impacted-indian-planning-us-panel/articleshow/136062948.cms"
+    }
+   ]
+  },
+  {
+   "id": "b1c764aedcbaea9152a4",
+   "title": "India, China commanders meet again to try and calm Arunachal frontier",
+   "deck": "India and China have held a second round of corps commander talks on the Arunachal Pradesh frontier, The Indian Express reports.",
+   "summary": [
+    "Indian and Chinese military commanders have concluded a second round of corps commander-level talks aimed at easing tension on the frontier in Arunachal Pradesh before winter sets in, The Indian Express reports, saying it learnt of the closely guarded meetings. It cites no named source for the account.",
+    "According to the paper, the talks began right after Diwali, on November 8, and ran nearly 10 days with a short break. Lt General Girish Kalia, who commands the Army's III Corps, held talks with his Chinese counterpart and other officers, and a Ministry of External Affairs official attended. The talks were described as cordial. The aim was to set rules of engagement, avoid friction between troops, keep communication lines open and lower tensions, as both sides have massed troops in the area. The paper says it is unclear whether the agreed measures will be put in place before severe winter makes logistics difficult.",
+    "The first round was held on September 6-7 at the Wacha-Damai border meeting point after reports of tension in the Taksing area. In October, outgoing ITBP chief Shatrujeet Kapur said troops had faced off at several places in Arunachal. The Indian Express quotes the MEA as saying the border situation is disturbed when Chinese forces depart from established patrolling patterns. Chief Minister Pema Khandu said transgressions happen because China does not recognise the McMahon Line, but called the situation quite normal now."
+   ],
+   "url": "https://indianexpress.com/article/india/india-china-commanders-meet-again-to-try-and-calm-arunachal-frontier-10973140/",
+   "section": "world",
+   "scope": "india",
+   "source": "Indian Express",
+   "publishedAt": "2026-11-21T23:00:50+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Indian Express",
+     "group": "indian-express",
+     "url": "https://indianexpress.com/article/india/india-china-commanders-meet-again-to-try-and-calm-arunachal-frontier-10973140/"
+    }
+   ]
+  },
+  {
+   "id": "2bb1818c1c31e8d2ee35",
+   "title": "16 dead, 600 in hospital in Manipur toxic liquor tragedy; 6 arrested",
+   "deck": "Manipur's suspected toxic liquor outbreak has now killed 16 people, with about 600 in hospital and six arrests made.",
+   "summary": [
+    "This updates the previous edition's report, which put the toll at 11 dead and around 180 hospitalised. NDTV, quoting a senior official, reported on Saturday that 16 people have died in Chandel district and roughly 600 remain in hospital, 12 of them in intensive care.",
+    "Excise Commissioner Hungyo Worshang told a press conference that six people have been arrested by Kakching Police and that police and the excise department have registered 48 cases since November 17. Authorities have seized 2,419 litres of illicit country liquor, including 1,967 litres on Saturday. Preliminary investigation points to supply links involving liquor procured from Andro and Sugnu, and that network is being examined.",
+    "Worshang said the exact cause of the deaths, and whether the liquor contained a toxic substance, depends on medical findings and laboratory tests. Samples have gone to a forensic lab. The state has formed a high-level inquiry committee, due to report within a month, to look at the source and composition of the liquor and any administrative or enforcement lapses. Chief Minister Yumnam Khemchand Singh visited two hospitals and promised action. A statewide advisory urges people to avoid locally brewed or doubtful liquor and to seek medical help if symptoms appear.",
+    "Politically, The Hindu reported that Leader of the Opposition Rahul Gandhi called the deaths the result of the BJP government's negligence and demanded strict action and fair compensation. That is his criticism, not an inquiry finding."
+   ],
+   "url": "https://www.ndtv.com/india-news/16-dead-600-in-hospital-in-manipur-toxic-liquor-tragedy-6-arrested-12359406",
+   "section": "world",
+   "scope": "india",
+   "source": "NDTV",
+   "publishedAt": "2026-11-21T14:53:18+00:00",
+   "older": false,
+   "updated": true,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "NDTV",
+     "group": "ndtv",
+     "url": "https://www.ndtv.com/india-news/16-dead-600-in-hospital-in-manipur-toxic-liquor-tragedy-6-arrested-12359406"
+    },
+    {
+     "source": "The Hindu",
+     "group": "the-hindu",
+     "url": "https://www.thehindu.com/news/national/manipur/manipur-hooch-deaths-rahul-gandhi-blames-negligence-of-bjp-government/article71728842.ece"
+    }
+   ]
+  },
+  {
+   "id": "639123c468d4d2b3f868",
+   "title": "Ladakh records 70% turnout in first panchayat polls since Union Territory formation",
+   "deck": "Ladakh's first panchayat and municipal polls since becoming a Union Territory drew 70.03% and 52.4% turnout, though activists dispute the picture.",
+   "summary": [
+    "Ladakh recorded 70.03% turnout in panchayat elections and 52.4% in municipal council polls on Saturday, The Hindu reported. They were the region's first local body elections since it became a Union Territory in 2019.",
+    "The administration called the turnout overwhelming. Lieutenant-Governor Vinai Kumar Saxena described it as a historic day and said polling of 73.6% for panch and 70.03% for sarpanch compared with 67.8% in the 2018 panchayat elections. The panchayat polls covered 192 halqas, with 55 sarpanches and 1,186 panches elected unopposed. The municipal contest covered 38 wards in Leh and Kargil, with four Kargil wards filled unopposed. Officials said helicopters flew polling teams to three remote stations in Zanskar.",
+    "The Leh Apex Body, a civil society group in talks with the Union Home Ministry, voiced unhappiness with the process. Co-chairman Tsering Dorjey Lakrook claimed the projected participation was not accurate because 25 to 30 percent of locals live outside Ladakh, that use of 2018 rolls excluded young voters, and that voters may be deleted. These are claims, not verified findings.",
+    "Activist Sonam Wangchuk claimed several villages boycotted the vote and called the exercise not inclusive. He urged postponing the December 4 hill council elections, arguing they could derail talks with the Centre on statehood and the Sixth Schedule. The administration's figures and these objections were reported side by side and have not been reconciled."
+   ],
+   "url": "https://www.thehindu.com/news/national/ladakh/ladakh-municipal-and-panchayat-elections/article71727478.ece",
+   "section": "world",
+   "scope": "india",
+   "source": "The Hindu",
+   "publishedAt": "2026-11-21T17:46:59+00:00",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Hindu",
+     "group": "the-hindu",
+     "url": "https://www.thehindu.com/news/national/ladakh/ladakh-municipal-and-panchayat-elections/article71727478.ece"
+    },
+    {
+     "source": "Times of India",
+     "group": "times-group",
+     "url": "https://timesofindia.indiatimes.com/india/ladakh-records-70-voting-in-panchayat-polls-52-in-municpal-elections/articleshow/136061630.cms"
+    }
+   ]
+  },
+  {
+   "id": "822b29605bf57bc5eb53",
+   "title": "PM Modi inaugurates bridge named after Nitish Kumar in Bihar's Vaishali",
+   "deck": "The six-lane Ganga bridge linking Vaishali and Patna, named Nitish Setu, was opened by the Prime Minister on Saturday.",
+   "summary": [
+    "Prime Minister Narendra Modi on Saturday inaugurated a bridge over the Ganga in Bihar's Vaishali district that carries the name of former chief minister Nitish Kumar, NDTV reported, citing a syndicated feed.",
+    "After the opening, Modi walked on the bridge for a few minutes with Governor Syed Ata Hasnain, Chief Minister Samrat Choudhary, Union Minister Chirag Paswan and Deputy Chief Minister Vijay Kumar Choudhary. He also waved a gamcha at the crowd.",
+    "The six-lane structure, called Nitish Setu, links Bidupur block in Vaishali with Kachchi Dargah on the outskirts of Patna. It was conceived and nearly completed while Kumar was chief minister. Costing around Rs 4,280 crore, the project connects Kachhi Dargah on National Highway 22 with Bidupur on NH-322 and has a 9.76 km main bridge plus 10 km of approach roads, according to officials.",
+    "Officials said the corridor should attract investment and could grow into a tourism and logistics hub. They also expect it to ease congestion on the more than 40-year-old Mahatma Gandhi Setu between Patna and Hajipur, shorten travel between north and south Bihar, and improve access to healthcare and education for people in Raghopur Diara. They added that it should help move farm produce and industrial goods. These benefits are official expectations rather than results already observed."
+   ],
+   "url": "https://www.ndtv.com/india-news/pm-modi-inaugurates-bridge-named-after-nitish-kumar-in-bihars-vaishali-12360068",
+   "section": "world",
+   "scope": "india",
+   "source": "NDTV",
+   "publishedAt": "2026-11-21T18:57:34+00:00",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "NDTV",
+     "group": "ndtv",
+     "url": "https://www.ndtv.com/india-news/pm-modi-inaugurates-bridge-named-after-nitish-kumar-in-bihars-vaishali-12360068"
+    }
+   ]
+  },
+  {
+   "id": "f6fc1dbe4ebee0d863d4",
+   "title": "Zelensky says Crimean Bridge strikes 'fair response' as he meets UK's Streeting",
+   "deck": "Ukraine's president told the BBC that strikes on the Crimean Bridge answered 109 Russian attacks on Ukrainian bridges.",
+   "summary": [
+    "Volodymyr Zelensky defended Ukraine's repeated attacks on the bridge linking Russia to occupied Crimea, telling the BBC in Kyiv that they were a fair response to 109 separate Russian attacks on bridges in Ukraine. He rejected Vladimir Putin's claim that the bridge is used only for civilian purposes, pointing to online images of Russian military hardware crossing it.",
+    "According to the BBC, Ukrainian missile and drone strikes this week destroyed the central road section, collapsing part of it and one support arch into the sea and ending road use. Zelensky said the heavy Russian attacks that followed show Putin wants a reason to escalate. The BBC reported that a seven-year-old boy and a 20-year-old medic were killed in strikes on Kryvyi Rih, with 58 injured there according to local officials.",
+    "Zelensky spoke before meeting UK Defence Secretary Wes Streeting, who said he came to show Europe is united behind Ukraine. Streeting called Russian missiles hitting Poland on Friday an outrageous provocation and said the timing seemed more than a coincidence. European leaders meeting in Berlin on Thursday said they were ready for talks with Moscow on ending the war.",
+    "Separately, Finland said it detected a drone strike on a Russian merchant vessel in the eastern Gulf of Finland and that the ship was damaged. Russia had not commented publicly, the BBC said."
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c6wy0qj7w5zqo",
+   "section": "world",
+   "scope": "world",
+   "source": "BBC News",
+   "publishedAt": "2026-11-21T13:17:38+00:00",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/c6wy0qj7w5zqo"
+    }
+   ]
+  },
+  {
+   "id": "8b7bc02a677fcabd4c26",
+   "title": "Fight over fossil fuels leaves COP31 climate talks in deadlock",
+   "deck": "Talks at the COP31 climate summit in Turkey were suspended overnight with no deal, after a dispute over fossil fuels and adaptation money.",
+   "summary": [
+    "Negotiations at COP31 in Antalya, Turkey, have stalled and were suspended for the night after running more than a day over time, the BBC reported. Delegations due to fly home Sunday are rebooking for Monday, a sign that agreement is not close.",
+    "One sticking point is the draft deal's lack of any reference to reducing demand for fossil fuels, which the EU, Pacific island nations and several ministers oppose after producers led by Saudi Arabia pushed for its removal. Panama's environment minister said a text without fossil fuels was not acceptable. A second dispute concerns the Africa Group's push for more adaptation finance, which the EU has said it would not support. An earlier $120bn by 2035 figure has been dropped from the text.",
+    "EU climate commissioner Wopke Hoekstra said the bloc would accept no deal if it did not get what is needed on climate action. The UK's Miatta Fahnbulleh said talks remain productive. Australia's Chris Bowen, leading negotiations, argued the summit should focus on implementation. One reported proposal would leave fossil fuels out in return for petro-states pledging 35% electricity in energy use by 2035.",
+    "If consensus fails, talks could be suspended and resumed next year, which has happened once before. The draft Antalya Accords could for the first time acknowledge that the 1.5C goal has been missed. Observer Mohamed Adow called it the worst COP ever, which is his opinion."
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c6ly5w40eg07o",
+   "section": "world",
+   "scope": "world",
+   "source": "BBC News",
+   "publishedAt": "2026-11-21T22:19:43+00:00",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/c6ly5w40eg07o"
+    }
+   ]
+  },
+  {
+   "id": "0afef7db4686ed935b98",
+   "title": "Russia-bound ship attacked in Gulf of Finland",
+   "deck": "Finland's defence forces say Ukraine was likely behind a drone strike that set a Russian cargo ship ablaze in the Gulf of Finland.",
+   "summary": [
+    "A Russian cargo vessel heading for the Baltic exclave of Kaliningrad was hit by a drone attack in the eastern Gulf of Finland on Saturday morning, according to Russian and Finnish authorities, the BBC reported. The ship, the Sparta II, caught fire and drifted into Finnish waters.",
+    "Finland's defence forces said Ukraine was likely responsible. Kyiv had not commented when the BBC published. Finnish Prime Minister Petteri Orpo said the war was spilling over into Finland's immediate vicinity, but added that Ukraine has the right to fight back. Kaliningrad's governor, Alexei Besprozvannykh, said preliminary information pointed to two drones and that regional supplies faced no threat.",
+    "The coast guard said it was alerted at about 08:50 local time, with the vessel roughly 50km west of Suursaari island. Finland's defence ministry also said a Russian helicopter was suspected of entering Finnish airspace.",
+    "Accounts of the crew differed. The Kaliningrad governor said they told a Russian rescue vessel they did not need evacuating, while the Finnish Border Guard later said they had been moved to another Russian vessel heading home. Finnish officials reported no environmental damage and no danger to shipping or people.",
+    "The Sparta II is run by a Russian company that says it was set up under the defence ministry. The US sanctioned it in 2022 and Ukraine did so earlier this year. Finland's Border Guard leads the investigation."
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cj752ddve27ko",
+   "section": "world",
+   "scope": "world",
+   "source": "BBC News",
+   "publishedAt": "2026-11-21T19:20:22+00:00",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/cj752ddve27ko"
+    }
+   ]
+  },
+  {
+   "id": "272d3b21cae55db040f2",
+   "title": "Man convicted of starting Palisades fire in Los Angeles",
+   "deck": "A Los Angeles jury has found Jonathan Rinderknecht guilty of starting the January 2025 blaze that killed 12 people and destroyed more than 6,800 buildings.",
+   "summary": [
+    "A federal jury in Los Angeles has convicted 30-year-old Jonathan Rinderknecht of starting the Palisades fire, one of the most destructive wildfires in California history, the BBC reported. The blaze swept through Pacific Palisades and parts of Malibu in January 2025, killing 12 people and destroying more than 6,800 buildings.",
+    "He was found guilty on two federal charges. One covered starting the original brush fire on 1 January, which prosecutors said smouldered undetected in root systems before flaring up six days later. The other concerned the damage once it reignited. He faces five to 20 years in prison on each count and is due to be sentenced on 17 March. The verdict follows a mistrial declared nearly five months ago after jurors deadlocked.",
+    "Prosecutors said Rinderknecht, a former ride-share delivery driver, was driven by anger, revenge and loneliness, and alleged he targeted an affluent area. Their evidence included iPhone location data, security camera footage and witness testimony. His lawyer, Steve Haney, argued there was too little physical evidence.",
+    "US Attorney Bill Essayli said the verdict delivers a measure of justice for bereaved families. Mayor Karen Bass said many residents are still struggling to rebuild. The Palisades fire was one of several in the region that month, which together killed 31 people."
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c64gn0gy8rj3o",
+   "section": "world",
+   "scope": "world",
+   "source": "BBC News",
+   "publishedAt": "2026-11-21T04:34:00+00:00",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/c64gn0gy8rj3o"
+    }
+   ]
+  },
+  {
+   "id": "8c60efd561d5bb0c323d",
+   "title": "Antonelli and Russell set for Mercedes talks over Las Vegas GP qualifying mix-up",
+   "deck": "Mercedes drivers George Russell and Kimi Antonelli will discuss their qualifying plan privately after traffic wrecked the team's strategy in Las Vegas.",
+   "summary": [
+    "George Russell and Kimi Antonelli plan to talk through the fallout from Friday night's Las Vegas Grand Prix qualifying away from the cameras, Autosport reported. The two Mercedes drivers were confused over team orders and track position.",
+    "Traffic shaped the session because drivers did not want to lead on the low-downforce street circuit, where a tow is worth a lot. Antonelli had taken a five-place grid penalty for a new engine, so the plan was for him to give Russell a slipstream. It unravelled when the Mercedes pair were caught in a pack with Alpine and Racing Bulls cars before the final lap, at times three abreast. Antonelli backed off at Turn 5 and Russell reluctantly went first.",
+    "Antonelli still set the fastest time, 1m33.893s, with Russell 0.331s behind in third, though Antonelli only just beat the flag to start his last lap. Because of the penalty, Max Verstappen takes pole with Russell alongside him on the front row. Autosport said Mercedes boss Toto Wolff expressed disbelief that Antonelli had been quickest, and that Russell's request to leave the pits second was not met.",
+    "Russell said it is still important to start high with a penalty, called the situation high risk, and said the pair would take it offline. Antonelli said Turn 5 was fully on him, that he almost missed the flag, and that it ultimately worked out."
+   ],
+   "url": "https://www.autosport.com/f1/news/kimi-antonelli-and-george-russell-set-for-mercedes-talks-over-las-vegas-gp-qualifying-woes/10876456/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "section": "formula-one",
+   "scope": "formula-one",
+   "source": "Autosport",
+   "publishedAt": "2026-11-21T11:05:19+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Autosport",
+     "group": "motorsport-network",
+     "url": "https://www.autosport.com/f1/news/kimi-antonelli-and-george-russell-set-for-mercedes-talks-over-las-vegas-gp-qualifying-woes/10876456/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
+    }
+   ]
+  },
+  {
+   "id": "347fdd3a789d49d967f5",
+   "title": "Verstappen reveals mysterious Red Bull F1 car issue that cannot be fixed in Las Vegas",
+   "deck": "Max Verstappen will start the Las Vegas Grand Prix from pole but says an unexplained fault in his Red Bull cannot be fixed this weekend.",
+   "summary": [
+    "Max Verstappen takes pole for Formula 1's Las Vegas Grand Prix because of Kimi Antonelli's grid penalty, but he is not fully content with his Red Bull, Autosport reported. Verstappen said he has had odd issues with the car since the Brazilian race weekend, and they continued in Las Vegas.",
+    "Asked at the press conference to elaborate, he gave a flat no. Speaking later to Dutch media, he said it is not a balance problem, that something is simply wrong with the car, and that the team knows where it comes from but cannot solve it now. Autosport's headline suggests the fix may not come this year, though Verstappen did not say so in the quotes it carried.",
+    "He said the fault is unlike the car degradation he complained about at Monza and others, where the car worsened during a session. This one is more fundamental and mostly concerns the feel through the steering wheel. He said it appears in every type of corner and makes it harder to attack them as aggressively as he could after Red Bull's Baku upgrade.",
+    "Verstappen said team-mate Isack Hadjar does not have the problem, that it is not dangerous but unpleasant, and that the car had worked well for a long time. He said Red Bull has made good progress with its power unit on energy-poor circuits and that set-up changes helped qualifying."
+   ],
+   "url": "https://www.autosport.com/f1/news/verstappen-reveals-mysterious-red-bull-f1-car-issue-that-cannot-be-fixed-in-las-vegas/10876404/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "section": "formula-one",
+   "scope": "formula-one",
+   "source": "Autosport",
+   "publishedAt": "2026-11-21T08:52:06+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Autosport",
+     "group": "motorsport-network",
+     "url": "https://www.autosport.com/f1/news/verstappen-reveals-mysterious-red-bull-f1-car-issue-that-cannot-be-fixed-in-las-vegas/10876404/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
+    }
+   ]
+  },
+  {
+   "id": "19f94289f517f4e67d28",
+   "title": "FIDE slams Carlsen over “lack of respect,” refers him to Ethics Panel for Total Chess forfeits",
+   "deck": "Chess's governing body says Magnus Carlsen's forfeits at the Budapest Total Chess pilot showed a lack of respect, and it is sending his case to an ethics commission.",
+   "summary": [
+    "FIDE has criticised Magnus Carlsen for forfeiting games at the Total Chess World Championship Tour Pilot 2026 in Budapest and referred the matter to its Ethics and Disciplinary Commission, the Indian Express reported. The federation issued the statement after the event ended on Saturday.",
+    "FIDE said several players, Carlsen among them, forfeited games in matches already mathematically decided, which breached the rule that all scheduled games be played but did not change results. It singled out Carlsen's three forfeits across two days against Vladislav Artemiev while that match was undecided. Per the paper, he skipped both Rapid games on day one and the Fast Classic game on day two of their 17th-place match, then won the Armageddon tiebreaker.",
+    "FIDE called this unprecedented at the top level, said it undermined fair play, and argued that given his stature it risks damaging competitions' reputation and shows a lack of respect for opponents, spectators and partners. It asked the commission to assess possible breaches of its ethics code. The statement is FIDE's position, and the outcome of any review is not yet known.",
+    "FIDE also said the officiating fell short of basic standards, and referred the arbiters to its Arbiters' Commission. Alireza Firouzja won the event ahead of Anish Giri and Fabiano Caruana. As a test before the Tour's first full season in 2027, FIDE says it will work with Total Chess to tighten rules on forfeits."
+   ],
+   "url": "https://indianexpress.com/article/sports/chess/fide-refers-magnus-carlsen-ethics-panel-budapest-forfeits-10973094/",
+   "section": "sport",
+   "scope": "sport",
+   "source": "Indian Express",
+   "publishedAt": "2026-11-21T17:21:10+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Indian Express",
+     "group": "indian-express",
+     "url": "https://indianexpress.com/article/sports/chess/fide-refers-magnus-carlsen-ethics-panel-budapest-forfeits-10973094/"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Indian Express",
+   "section": "world",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "NDTV",
+   "section": "world",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "The Hindu",
+   "section": "world",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "Times of India",
+   "section": "world",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "BBC News",
+   "section": "world",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "The Guardian",
+   "section": "world",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "TechCrunch",
+   "section": "technology",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "The Verge",
+   "section": "technology",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "BBC News",
+   "section": "technology",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "Indian Express",
+   "section": "business",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "BBC News",
+   "section": "business",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "Economic Times",
+   "section": "business",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "BBC Sport",
+   "section": "formula-one",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "Autosport",
+   "section": "formula-one",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "BBC Sport",
+   "section": "sport",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "Indian Express",
+   "section": "sport",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "Gadgets 360",
+   "section": "deals",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "Indian Express",
+   "section": "local",
+   "status": "ok",
+   "count": 0
+  }
+ ]
+}
