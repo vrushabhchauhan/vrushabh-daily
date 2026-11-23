@@ -1,0 +1,749 @@
+{
+ "schemaVersion": 1,
+ "date": "2026-11-23",
+ "generatedAt": "2026-11-23T02:12:23.967726+00:00",
+ "timezone": "Asia/Kolkata",
+ "windowHours": 48,
+ "primaryWindowHours": 24,
+ "summaryMode": "original-articles",
+ "localLimit": 1,
+ "stories": [
+  {
+   "id": "2a56997e3b55295e7a30",
+   "title": "San Francisco rides the AI boom while workers weigh the risk of a crash",
+   "deck": "AI has revived San Francisco's economy, but residents and economists are asking how badly a sharp fall in AI investment would hurt the city.",
+   "summary": [
+    "San Francisco is at the centre of the artificial intelligence boom, and the BBC reports that the benefits are spreading beyond tech. A local dog-walking owner says her business is growing because AI start-ups have signed up for an office service. OpenAI and Anthropic are based in the city, and Anthropic listed on Nasdaq last week. Rents and house prices are rising.",
+    "Reported worries about a downturn are growing. The International Monetary Fund warned last month that an AI share crash is possible, and a scandal around Nvidia's former boss has dented some AI stocks. Nvidia, though, said this week that quarterly profit doubled to $65bn. Two anonymous AI workers told the BBC a correction is possible. One is sure it will come; the other says colleagues fear AI's risk to humanity more.",
+    "One study cited in the report found 60% of US AI venture funding from 2023 to 2025 went to San Francisco firms, so the city is exposed. Even so, AI companies employ relatively few people there, and the city is still about 35,000 jobs below its pre-pandemic peak, according to a Berkeley economist.",
+    "Experts quoted disagree on the damage. The Berkeley economist said a slump would be very painful, mainly through lost service jobs and weaker property. The city's chief economist expects only a hiccup, since tourism and healthcare are also growing. Both say the city can do little beyond diversifying and keeping financial reserves."
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cqe9k09j9jv4o",
+   "section": "technology",
+   "scope": "technology",
+   "source": "BBC News",
+   "publishedAt": "2026-11-23T00:08:00+00:00",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/cqe9k09j9jv4o"
+    }
+   ]
+  },
+  {
+   "id": "9afcf3940f2d316c4948",
+   "title": "Congress youth wing protests at Meta offices over restricted Instagram accounts",
+   "deck": "Members of India's main opposition party's youth wing clashed with police and entered Meta's offices, demanding that leaders' accounts be restored.",
+   "summary": [
+    "Members of the Indian Youth Congress, the youth wing of India's main opposition party, protested outside Meta offices in Delhi, Mumbai, Hyderabad and Gurugram on Friday. Footage released by the group showed protesters entering the building that houses Meta's Hyderabad office, knocking over plants and clashing with police.",
+    "The group wants Meta to restore the Instagram accounts of party leaders. It said on X on Saturday it would storm offices across the country unless that happens. Two accounts were restored after the protests, but the group's social media chief, Manu Jain, told Reuters that thousands of accounts belonging to journalists, creators and influencers critical of the government are still restricted. The party also accuses Meta of favouring the ruling BJP, a claim Meta has not been reported answering.",
+    "Meta declined to comment on the protests. It has said it restricts content in India to follow local law. Prime Minister Narendra Modi's government says it orders takedowns only when content breaks the law or threatens public safety or national security. In February it cut the deadline for removing unlawful content from 36 hours to three. Meta's own disclosures show it restricted more than 5.4 million posts or accounts in India in the first half of 2026.",
+    "Political reaction was sharp. A BJP spokesperson accused Congress of vandalising a private company's office, and an opposition politician from Telangana said the damage hurt Hyderabad's reputation with businesses."
+   ],
+   "url": "https://www.theverge.com/tech/1039732/protesters-storm-meta-offices-in-india",
+   "section": "technology",
+   "scope": "technology",
+   "source": "The Verge",
+   "publishedAt": "2026-11-22T15:15:07+00:00",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Verge",
+     "group": "the-verge",
+     "url": "https://www.theverge.com/tech/1039732/protesters-storm-meta-offices-in-india"
+    },
+    {
+     "source": "The Guardian",
+     "group": "guardian",
+     "url": "https://www.theguardian.com/world/2026/nov/22/india-congress-meta-protests-police-hyderabad"
+    }
+   ]
+  },
+  {
+   "id": "7d27fffa3906bd9ac7f9",
+   "title": "Officials and Microsoft warn more major tech outages are coming",
+   "deck": "This is an update to earlier coverage of the recent outages: a US intelligence chief and Microsoft's president now say more disruptions should be expected.",
+   "summary": [
+    "This is an update to earlier coverage of the recent run of technology outages. Over roughly the past week, the US saw a nationwide Federal Aviation Administration ground stop, an Outlook outage lasting several days that halted work at whole companies, and a banking outage at JPMorgan Chase. The Verge says the consensus now is that more are on the way.",
+    "Director of National Intelligence Jay Clayton told CNN that Americans should expect heavy spending on upgrading systems and on cybersecurity. He said any major step change in technology, including in computing power and applications, will bring bumps in the road.",
+    "Microsoft President Brad Smith struck a more ominous note on CBS's Face the Nation. He said people must be ready for the coming months because the work will not finish in a couple of weeks, and that the world's information infrastructure is effectively being upgraded now.",
+    "The Verge reports that last week's outages were believed to be caused by cyberattacks. Smith said AI has made flaws easier to find, which defenders can use to patch code and bad actors can use to break in. Recent attacks have also hit the US Department of Agriculture, JPMorgan and supermarkets, the report says. Whether future outages come from AI-assisted hackers or human error during rushed patching, the article says more are almost certain. The earlier-flagged Delta outage in Atlanta was not covered in the pages read."
+   ],
+   "url": "https://www.theverge.com/tech/1039851/major-tech-outages",
+   "section": "technology",
+   "scope": "technology",
+   "source": "The Verge",
+   "publishedAt": "2026-11-22T22:48:02+00:00",
+   "older": false,
+   "updated": true,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Verge",
+     "group": "the-verge",
+     "url": "https://www.theverge.com/tech/1039851/major-tech-outages"
+    }
+   ]
+  },
+  {
+   "id": "883b69d3f986860bffa5",
+   "title": "OpenAI's chief scientist proposes perplexity as a measure for AI speed limits",
+   "deck": "Jakub Pachocki argues a technical metric could give AI companies a shared yardstick for agreeing limits on how fast models advance.",
+   "summary": [
+    "OpenAI chief scientist Jakub Pachocki has published a blog post arguing that a measure called perplexity could serve as the basis for limiting AI development, according to TechCrunch. Perplexity measures how well a model predicts the next token on average, and lower scores mean better predictions.",
+    "The idea lands in a debate about slowing AI. A former OpenAI and Anthropic researcher said in September that the companies were gambling with lives, and Anthropic's IPO filing acknowledged possible catastrophic or existential risks. Anthropic chief executive Dario Amodei then outlined a plan to pace the frontier, calling for common safety standards and limits on the rate of unchecked progress. TechCrunch says OpenAI's Sam Altman and Elon Musk seemed to endorse it. Altman called Pachocki's post the most important thing OpenAI has published in a while.",
+    "Pachocki's case is that benchmarks of downstream capabilities go out of date quickly, while perplexity has stayed informative. He says GPT-4 scored about 0.91 and could reason step by step, which led to modern reasoning models. With scores now below 0.8, he writes, capabilities in areas such as cybersecurity and mathematics have emerged.",
+    "He proposes perplexity as a shared benchmark for general intelligence. Companies could then commit not to pass a set threshold until the ability to understand and monitor AI behaviour reaches a concrete milestone. The post is a proposal, and the article does not report any company agreeing to it."
+   ],
+   "url": "https://techcrunch.com/2026/11/22/openais-chief-scientist-has-thoughts-on-how-to-limit-ai-development/",
+   "section": "technology",
+   "scope": "technology",
+   "source": "TechCrunch",
+   "publishedAt": "2026-11-22T21:14:07+00:00",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "TechCrunch",
+     "group": "techcrunch",
+     "url": "https://techcrunch.com/2026/11/22/openais-chief-scientist-has-thoughts-on-how-to-limit-ai-development/"
+    }
+   ]
+  },
+  {
+   "id": "28c764e2cf8a36efd027",
+   "title": "Binding of Isaac developer removes AI-generated music after backlash",
+   "deck": "Players review-bombed the game on Steam after songs in a GTA-themed section were traced to an AI music service, and the studio has now removed them.",
+   "summary": [
+    "Players have spent several days review-bombing The Binding of Isaac: Repentance Plus on Steam after finding that part of the game used AI-generated music, The Verge reports. A Reddit user found audio files in a Grand Theft Auto parody section that carried metadata from the AI music service Suno, pointing to tracks on that site.",
+    "Creator Edmund McMillen apologised on X. He wrote that he woke up to a mess and had no idea the daily run featured generated music, adding that he was looking into how it happened and getting it removed. That is his account, and the article does not independently verify it.",
+    "Within hours, publisher Nicalis said on X that a new build had removed the generated music files. The update also fixed a bug involving two in-game items and was already live on PC, with console versions submitted to Microsoft, Nintendo and Sony.",
+    "The episode is complicated by Valve's rules, which require developers to disclose how and when they use generative AI, and Nicalis does not appear to have mentioned the music anywhere. Steam reviews have not recovered, and the game is still rated overwhelmingly negative. On X, many users seem willing to give McMillen the benefit of the doubt, the report says, partly because he has publicly criticised AI in game development as uninspired and bland. A linked IGN report could not be retrieved."
+   ],
+   "url": "https://www.theverge.com/games/1039770/binding-of-isaac-ai-music",
+   "section": "technology",
+   "scope": "technology",
+   "source": "The Verge",
+   "publishedAt": "2026-11-22T17:25:20+00:00",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Verge",
+     "group": "the-verge",
+     "url": "https://www.theverge.com/games/1039770/binding-of-isaac-ai-music"
+    }
+   ]
+  },
+  {
+   "id": "24faf5073416046b9532",
+   "title": "APL Apollo to buy Tata Steel's tubes business and Tata Steel Colors for Rs 28,000 crore",
+   "deck": "Tata Steel's board has approved selling two units to APL Apollo Tubes, with completion expected by March 2028 after regulatory and shareholder approvals.",
+   "summary": [
+    "Tata Steel has agreed to sell two businesses to APL Apollo Tubes for a combined Rs 28,000 crore, according to filings by both companies. Their boards cleared the deals at meetings on Sunday.",
+    "The larger part is the sale of all shares in Tata Steel Colors, formerly Tata BlueScope Steel, for Rs 16,300 crore. Tata Steel holds half of the company directly and the rest through a wholly owned subsidiary. After completion, Tata Steel Colors would become a fully owned subsidiary of APL Apollo. Reports say the company makes colour-coated steel products and building solutions, with turnover of about Rs 4,680 crore in 2025-26 and profit after tax of about Rs 85 crore.",
+    "The second deal transfers Tata Steel's steel tubes and pipes business for up to Rs 11,700 crore in cash. It covers tube plants at Jamshedpur, Hosur, Khopoli and Sahibabad, plus some cold rolling and surface-coated facilities. It is structured as a slump sale, meaning the business moves as one unit without separate prices for individual assets.",
+    "APL Apollo's filing says the purchases bring similar businesses under one roof and give it more scale, wider distribution and stronger market reach.",
+    "Both transactions still need approval from the Competition Commission of India and from APL Apollo's shareholders, who will vote on a special resolution. The long-stop date for completing each agreement is 31 March 2028. The companies say neither deal is a related-party transaction."
+   ],
+   "url": "https://indianexpress.com/article/business/companies/apl-apollo-two-tata-steel-businesses-acquisition-10974047/",
+   "section": "business",
+   "scope": "business",
+   "source": "Indian Express",
+   "publishedAt": "2026-11-22T17:57:00+00:00",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Indian Express",
+     "group": "indian-express",
+     "url": "https://indianexpress.com/article/business/companies/apl-apollo-two-tata-steel-businesses-acquisition-10974047/"
+    },
+    {
+     "source": "Economic Times",
+     "group": "times-group",
+     "url": "https://economictimes.indiatimes.com/industry/indl-goods/svs/steel/tata-steel-to-sell-tubes-pipes-business-and-tata-steel-colors-to-apl-apollo-for-rs-28000-crore/articleshow/136078094.cms"
+    }
+   ]
+  },
+  {
+   "id": "82cedaf9ad0ef3cf7234",
+   "title": "EPFO 3.0 likely in February with tech overhaul and provident fund cover for gig workers",
+   "deck": "The retirement fund body is planning a technology rebuild that would let gig and informal workers contribute through their Universal Account Number, according to unnamed sources.",
+   "summary": [
+    "The Employees' Provident Fund Organisation is planning to launch EPFO 3.0 in February, aiming to extend social security to formal and informal workers alike, The Indian Express reported. The account relies on two unnamed people aware of the matter, and the plan has not been publicly confirmed.",
+    "One source said work on the technology has started and that the platform is being designed to hold data for 200 crore workers over 50 years while moving the organisation to paperless operations. Planned features include linking one account number to several employers and platforms, so a worker can see total contributions with an employer-wise split. Outside parties such as NGOs, donors and CSR funds could also contribute, up to a configurable limit. A core banking system would let members resolve issues at any regional office.",
+    "The report ties the changes to the Code on Social Security, which brings gig and platform workers into the net for the first time and asks aggregators to contribute 1 to 2 per cent of annual turnover. The organisation expects about 2.5 crore gig and construction workers to be covered over five years. It now has nearly 8 crore active members and a corpus of nearly Rs 32 lakh crore.",
+    "Sources also said a UPI facility, letting members withdraw PF money through the BHIM app, is expected by the end of December. Last week the organisation approved a systematic withdrawal plan allowing periodic payouts after retirement."
+   ],
+   "url": "https://indianexpress.com/article/business/epfo-3-0-february-tech-revamp-plans-pf-net-gig-workers-10974019/",
+   "section": "business",
+   "scope": "business",
+   "source": "Indian Express",
+   "publishedAt": "2026-11-22T15:34:00+00:00",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Indian Express",
+     "group": "indian-express",
+     "url": "https://indianexpress.com/article/business/epfo-3-0-february-tech-revamp-plans-pf-net-gig-workers-10974019/"
+    }
+   ]
+  },
+  {
+   "id": "5b43d8a34a6284917387",
+   "title": "Pilots' body asks DGCA for urgent financial and safety assessment of SpiceJet",
+   "deck": "This updates earlier coverage of the aviation regulator's show-cause notice to SpiceJet: a pilots' federation has now written to the civil aviation minister.",
+   "summary": [
+    "This is an update to earlier coverage of the aviation regulator's show-cause notice to SpiceJet. On Sunday, the Federation of Indian Pilots wrote to Civil Aviation Minister K Rammohan Naidu, asking the regulator to urgently assess the airline's finances and safety.",
+    "The federation, whose president is Captain CS Randhawa, argues that delayed or unpaid salaries can cause stress and fatigue and so may affect flight safety. It wants the regulator to check the airline's real cash and working capital, unpaid wages of pilots, engineers and cabin crew, its safety management system, fatigue-risk management and whether it can keep approved crew numbers within duty-time limits. These are the federation's views and requests, not findings by the regulator.",
+    "The group also seeks a yearly financial health and safety-risk check for every scheduled airline, with quarterly monitoring for those in distress. It says staff worried about their jobs may hesitate to report safety concerns.",
+    "The regulator issued its show-cause notice on 17 November over rising cancellations, disruptions linked to delayed payments and certain violations, and gave the airline seven days to reply. Times of India reported that the airline has gone months without paying staff and operates only a handful of flights. On 18 November its board approved raising up to Rs 5,500 crore, with no investors named. Domestic market share fell to 0.6 per cent in September from 1.2 per cent in August."
+   ],
+   "url": "https://timesofindia.indiatimes.com/india/now-pilots-body-raise-safety-concerns-for-spicejet-seek-urgent-assessment-of-airline-by-dgca/articleshow/136079229.cms",
+   "section": "business",
+   "scope": "business",
+   "source": "Times of India",
+   "publishedAt": "2026-11-22T16:45:35+00:00",
+   "older": false,
+   "updated": true,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Times of India",
+     "group": "times-group",
+     "url": "https://timesofindia.indiatimes.com/india/now-pilots-body-raise-safety-concerns-for-spicejet-seek-urgent-assessment-of-airline-by-dgca/articleshow/136079229.cms"
+    },
+    {
+     "source": "Economic Times",
+     "group": "times-group",
+     "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/pilots-body-seeks-urgent-financial-safety-audit-of-crisis-hit-spicejet/articleshow/136077872.cms"
+    }
+   ]
+  },
+  {
+   "id": "ba3fa448c6f3345a0c5f",
+   "title": "Food regulator sanctions prosecution of Bisleri International over unsafe water sample",
+   "deck": "FSSAI says a packaged drinking water sample failed bromate limits and a referral lab later flagged hydrocarbons; no company response was reported.",
+   "summary": [
+    "India's food regulator, the Food Safety and Standards Authority of India, said on Sunday that it has sanctioned prosecution of Bisleri International Pvt Ltd over a packaged drinking water sample it declared unsafe. The announcement came in a social media post.",
+    "According to the regulator, a sample of packaged drinking water, other than mineral water, was collected from the company's premises. It said the sample failed the prescribed limits for bromate and was declared unsafe under the Food Safety and Standards Act, 2006. The post did not say where the sample was collected, Indian Express noted.",
+    "The regulator said the company appealed, and the sample was then sent to a referral food laboratory. That laboratory also called it unsafe, citing the detection of polynuclear aromatic hydrocarbons. The regulator said these findings establish violations relating to unsafe food and that it therefore approved prosecution. These are the regulator's statements, and the reports reviewed carried no response from Bisleri.",
+    "The same announcement covered other firms. Prosecution was also sanctioned against Vasant Masala, Tit-Bit Foods India, Mimansa Industries and Asha Confectionery. Licences of Urmi Lifesciences LLP and Gaur Ayurvedic Store were suspended, and Asha Confectionery was ordered to recall pre-packed chocolate-filled cookies found unsafe. Reports add that the regulator has stepped up enforcement this year against food businesses, e-commerce firms, and makers of energy drinks and alcoholic beverages."
+   ],
+   "url": "https://www.thehindu.com/news/national/fssai-orders-prosecution-against-bisleri-international-for-unsafe-packaged-drinking-water/article71732196.ece",
+   "section": "world",
+   "scope": "india",
+   "source": "The Hindu",
+   "publishedAt": "2026-11-23T01:20:38+00:00",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Hindu",
+     "group": "the-hindu",
+     "url": "https://www.thehindu.com/news/national/fssai-orders-prosecution-against-bisleri-international-for-unsafe-packaged-drinking-water/article71732196.ece"
+    },
+    {
+     "source": "Indian Express",
+     "group": "indian-express",
+     "url": "https://indianexpress.com/article/india/bisleri-water-unsafe-fssai-prosecution-packaged-sample-10974022/"
+    },
+    {
+     "source": "NDTV",
+     "group": "ndtv",
+     "url": "https://www.ndtv.com/india-news/bisleri-under-scanner-after-carcinogenic-substances-found-in-water-sample-12362945"
+    },
+    {
+     "source": "Times of India",
+     "group": "times-group",
+     "url": "https://timesofindia.indiatimes.com/india/regulator-sanctions-prosecution-of-bisleri-4-other-firms/articleshow/136083476.cms"
+    }
+   ]
+  },
+  {
+   "id": "a9b6d3dd2f1168f47b07",
+   "title": "Parliament session stays open as delimitation bill talks remain deadlocked",
+   "deck": "The government is keeping the Monsoon Session alive while it searches for a two-thirds majority, and the opposition's four conditions remain unmet.",
+   "summary": [
+    "Parliament's Monsoon Session last sat 100 days ago, a record gap, and has still not been prorogued, NDTV reported. Sources say that keeps options open: an unprorogued session can be recalled at under a week's notice, while a fresh summons needs two weeks. Government sources say there will be no special sitting on 25 to 27 November. The session is instead expected to resume in the second week of December for about a dozen sittings, with the delimitation bills planned for the first three days.",
+    "The bills are constitutional amendments, needing roughly 360 votes in the Lok Sabha by floor managers' estimate. NDTV's sources say the ruling alliance counts 319 sure votes. Adding eight MPs of the NCP (Sharadchandra Pawar) would make 327, and the DMK's 22 would make 350, still short. The government's bill would raise Lok Sabha seats from 543 to 850.",
+    "Congress, the DMK and the Aam Aadmi Party have four demands: 543 seats, no change in any state's share, the 2023 women's reservation law applied within the existing House, and a 25-year constitutional freeze. The government accuses the opposition of blocking women's reservation. The opposition accuses the government of gerrymandering.",
+    "Separately, Shiv Sena (UBT) leader Sanjay Raut claimed at a conference on Sunday that the BJP is offering Rs 150 crore per MP to back the bill. This is an unverified allegation by an opposition leader, and the report reviewed carried no BJP response."
+   ],
+   "url": "https://www.ndtv.com/india-news/parliaments-monsoon-session-on-hold-delimitation-hangs-between-governments-3-day-plan-congress-4-demands-12362809",
+   "section": "world",
+   "scope": "india",
+   "source": "NDTV",
+   "publishedAt": "2026-11-22T17:59:24+00:00",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "NDTV",
+     "group": "ndtv",
+     "url": "https://www.ndtv.com/india-news/parliaments-monsoon-session-on-hold-delimitation-hangs-between-governments-3-day-plan-congress-4-demands-12362809"
+    },
+    {
+     "source": "The Hindu",
+     "group": "the-hindu",
+     "url": "https://www.thehindu.com/news/national/raut-alleges-bjp-offers-funds-to-secure-support-for-delimitation-bill/article71732151.ece"
+    }
+   ]
+  },
+  {
+   "id": "847fa9bbbb833a2deb68",
+   "title": "Nepal PM Balendra Shah to meet Modi as India and Nepal line up energy and infrastructure deals",
+   "deck": "This updates earlier coverage of Shah's arrival: the first in-person Modi-Shah meeting is due on Monday, with agreements on energy, railways and technology expected.",
+   "summary": [
+    "This is an update to our earlier report on Nepal Prime Minister Balendra Shah's arrival in Delhi. Shah landed on Sunday for his first official visit to India, and his first bilateral trip abroad since taking office in March. He is due to hold talks with Prime Minister Narendra Modi at Hyderabad House on Monday, their first meeting in person.",
+    "External Affairs Minister S Jaishankar called on Shah on Sunday evening and said India cherishes its special friendship with Nepal. Government sources told Indian newspapers that the leaders are expected to give political direction to relations for the coming years. They are also expected to open some finished projects by video link and join foundation-stone events for new ones.",
+    "Sources say the agreements are likely to cover energy, hydropower, railways, connectivity, climate and disaster resilience, and technology. Talks are also reported on a Raxaul-Kathmandu rail link, and a passenger train between Ayodhya and Janakpur. Nepal is reportedly seeking an aid package of up to 2 billion dollars after this year's floods, and wants air corridors through Indian airspace to help its new Bhairahawa airport.",
+    "These details come from unnamed officials and had not been confirmed as signed deals at the time of the reports. Shah is also to meet President Droupadi Murmu before flying home."
+   ],
+   "url": "https://timesofindia.indiatimes.com/india/india-nepal-set-to-ink-pacts-on-energy-infra-tech-on-balen-shahs-1st-visit/articleshow/136083404.cms",
+   "section": "world",
+   "scope": "india",
+   "source": "Times of India",
+   "publishedAt": "2026-11-22T20:44:31+00:00",
+   "older": false,
+   "updated": true,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Times of India",
+     "group": "times-group",
+     "url": "https://timesofindia.indiatimes.com/india/india-nepal-set-to-ink-pacts-on-energy-infra-tech-on-balen-shahs-1st-visit/articleshow/136083404.cms"
+    },
+    {
+     "source": "The Hindu",
+     "group": "the-hindu",
+     "url": "https://www.thehindu.com/news/national/nepal-pm-balendra-shah-arrives-in-delhi-for-first-official-visit-to-india/article71731829.ece"
+    },
+    {
+     "source": "Indian Express",
+     "group": "indian-express",
+     "url": "https://indianexpress.com/article/india/balendra-shah-narendra-modi-india-nepal-talks-10974169/"
+    }
+   ]
+  },
+  {
+   "id": "08b9df2c744610678428",
+   "title": "Rahul Gandhi's Israel remark draws criticism from allies; he says it was misrepresented",
+   "deck": "The Congress leader's comments at a Chicago event on ties with Israel and the war in Gaza have been criticised by left-wing allies and defended by party colleague Shashi Tharoor.",
+   "summary": [
+    "Congress MP Rahul Gandhi is facing criticism from some opposition allies over comments on India's relationship with Israel, made during an interaction at the University of Chicago. According to reports, he said India has a good relationship with Israel, buys weapons from it for strategic reasons, and that foreign policy should rest on what is good for India. In the same answer he called the 7 October Hamas attacks horrible and also condemned Israel's actions in Gaza, saying one wrong cannot justify another.",
+    "Critics from the left objected. Kerala's former chief minister Pinarayi Vijayan of the CPI(M) said the remarks exposed what he called glaring hypocrisy on Palestine. Dipankar Bhattacharya of the CPI(ML)-Liberation said India cannot have an independent foreign policy while advocating strong strategic ties with Israel. Tushar Gandhi, a great-grandson of Mahatma Gandhi, also criticised him.",
+    "On Sunday Tushar Gandhi thanked Rahul Gandhi for a response he described as a clarification. By Tushar's account, Rahul told him that Israel's actions in Gaza were wrong and that his words had been misrepresented, and that the video of the event would settle any doubt. This is Tushar's account; Rahul has not been quoted directly.",
+    "Within Congress, senior leader Shashi Tharoor wrote on X that Rahul has nothing to apologise for. NDTV noted that the remarks differ in tone from earlier statements by Sonia Gandhi and Priyanka Gandhi, though not a formal policy change."
+   ],
+   "url": "https://timesofindia.indiatimes.com/india/rahul-clarifies-after-allies-criticise-remark-on-hamas-and-israel/articleshow/136083458.cms",
+   "section": "world",
+   "scope": "india",
+   "source": "Times of India",
+   "publishedAt": "2026-11-22T21:08:15+00:00",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Times of India",
+     "group": "times-group",
+     "url": "https://timesofindia.indiatimes.com/india/rahul-clarifies-after-allies-criticise-remark-on-hamas-and-israel/articleshow/136083458.cms"
+    },
+    {
+     "source": "NDTV",
+     "group": "ndtv",
+     "url": "https://www.ndtv.com/india-news/rahul-gandhi-gaza-palestine-israel-on-indias-ties-with-israel-a-divergence-between-rahul-gandhi-and-his-allies-12362553"
+    }
+   ]
+  },
+  {
+   "id": "5a536dc8ad71aff4b558",
+   "title": "COP31 ends in Antalya without a main climate deal after fossil fuel row",
+   "deck": "This updates the 22 November deadlock report: the longest UN climate conference on record closed with no headline agreement, though some smaller decisions were adopted.",
+   "summary": [
+    "This is an update to our earlier report on the deadlock at the COP31 climate talks. The conference in Antalya, Turkey, ended on Sunday without a main political agreement. Talks were due to finish on Friday and ran into Sunday, making them the longest UN climate conference to date. A main deal last collapsed like this in 2009.",
+    "The final draft did not mention fossil fuels directly, apart from an indirect nod to the 2023 COP28 call to transition away from them. The European Union, Pacific island states and others rejected it. Poorer countries also objected that it set no concrete figures for adaptation finance. UN Secretary General Antonio Guterres said he was deeply disappointed and blamed powerful fossil fuel interests, a view that is his own.",
+    "India's Environment Minister Bhupender Yadav said the absence of a cover decision does not pause climate action. He said India engaged constructively but had reservations on some elements of the rejected text, and that it remains committed to dialogue.",
+    "Some smaller decisions did pass, including progress on a just transition mechanism. The COP31 president said more than 80 countries backed Turkey's goal of raising electricity's share of global energy use to 35 percent by 2035. UN climate chief Simon Stiell said he would seek advice on reforming the consensus process before COP32 in Ethiopia in November 2027."
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cqwy06zrd26lo",
+   "section": "world",
+   "scope": "world",
+   "source": "BBC News",
+   "publishedAt": "2026-11-23T00:50:35+00:00",
+   "older": false,
+   "updated": true,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/cqwy06zrd26lo"
+    },
+    {
+     "source": "Times of India",
+     "group": "times-group",
+     "url": "https://timesofindia.indiatimes.com/india/cop31-ends-without-climate-pact-as-countries-fail-to-reach-consensus-over-fossil-fuel-omission-and-empty-finance-promises/articleshow/136079511.cms"
+    },
+    {
+     "source": "Indian Express",
+     "group": "indian-express",
+     "url": "https://indianexpress.com/article/india/cop31-antaralya-summit-fails-fossil-fuel-deal-10974180/"
+    }
+   ]
+  },
+  {
+   "id": "0a72272c8d43a3ceda33",
+   "title": "Russian warship sinks at Benghazi port in suspected Ukrainian sea-drone attack",
+   "deck": "No one has claimed the strike on the corvette Merkury in Libya, and Ukraine's role is suspected rather than confirmed.",
+   "summary": [
+    "A Russian navy corvette, the Merkury, sank at the Libyan port of Benghazi in the early hours of Sunday after what is suspected to be a Ukrainian sea-drone attack. The ship had stopped to refuel and take on supplies while returning to Russia. No one has claimed responsibility, and there was no immediate reaction from Russian authorities.",
+    "Officials from Libya's eastern government told the Associated Press that several drones were launched. At least four were intercepted and destroyed, while two struck the warship and set off a large explosion. Satellite images later showed the vessel had sunk. Hours afterwards, a Russia-linked cargo ship named the Ascalon, reportedly carrying military supplies, was hit by a sea drone off Benghazi. Libyan naval forces rescued its crew, and the health ministry said some had minor injuries.",
+    "Naval analyst H I Sutton judged that sea drones were probably used. If Ukraine's role is confirmed, the Guardian noted, it would be among its most successful naval strikes of the war and a risky widening of the fighting to the Mediterranean.",
+    "The UN mission in Libya expressed serious concern and called for an independent, transparent investigation. The eastern Libyan authority condemned the attack as a breach of sovereignty and said it would pursue legal and diplomatic steps against anyone found responsible."
+   ],
+   "url": "https://www.theguardian.com/world/2026/nov/22/blast-russian-ship-suspected-drone-attack-benghazi-libya",
+   "section": "world",
+   "scope": "world",
+   "source": "The Guardian",
+   "publishedAt": "2026-11-22T21:33:44+00:00",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Guardian",
+     "group": "guardian",
+     "url": "https://www.theguardian.com/world/2026/nov/22/blast-russian-ship-suspected-drone-attack-benghazi-libya"
+    },
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/cr894gjz0j0yo"
+    }
+   ]
+  },
+  {
+   "id": "26411d0952097b7bd9dd",
+   "title": "South Korea's education minister resigns over exam cheating scandal",
+   "deck": "Choi Kyo-jin quit after last-minute anti-cheating measures caused confusion during the national college entrance exam.",
+   "summary": [
+    "South Korea's Education Minister Choi Kyo-jin has resigned over the fallout from a cheating scandal around the national college entrance exam, known as the Suneung. He said he took full responsibility for the confusion caused by emergency steps to stop cheating with artificial intelligence. President Lee Jae Myung accepted the resignation.",
+    "Yonhap quoted Choi as saying he could not escape criticism that the government had failed to prepare in advance. The scandal began a week earlier, when the top scorer in April's tax accountancy exam admitted cheating. The 34-year-old, Han Won-seok, said in a video message that he photographed the questions with a tiny camera, sent them to an AI tool and checked answers on his phone. He had got only one of 160 questions wrong, which had prompted speculation.",
+    "Officials then rushed in new controls before Thursday's exam, which about 500,000 students sat. For the first time, the national disaster alert system was used to catch cheats, with three alerts sent on exam day that sounded on phones even in silent mode. Candidates had to cover buttons that could hide cameras, and eyewear was inspected. Some students said they worried their glasses would be mistaken for smart glasses.",
+    "The education ministry said 111 candidates were found with unauthorised smart devices this year. President Lee has been calling for an overhaul of the exam system, which strongly shapes careers for millions of South Koreans."
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cw3dgk29d37no",
+   "section": "world",
+   "scope": "world",
+   "source": "BBC News",
+   "publishedAt": "2026-11-22T09:20:45+00:00",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/cw3dgk29d37no"
+    },
+    {
+     "source": "The Guardian",
+     "group": "guardian",
+     "url": "https://www.theguardian.com/world/2026/nov/22/south-korea-education-minister-resigns-after-ai-cheating-scandal-engulfs-university-exams"
+    }
+   ]
+  },
+  {
+   "id": "42e3f1bf8fef0edce822",
+   "title": "Democrats secure biggest House majority since 1992",
+   "deck": "Chuck Hubbard's recount win over Virginia Foxx in North Carolina lifts the Democratic House tally to at least 258 seats.",
+   "summary": [
+    "Democrats have won their largest majority in the US House of Representatives in more than three decades. The milestone came when Democrat Chuck Hubbard was declared the winner in North Carolina's 5th District, unseating Republican Virginia Foxx by 330 votes with 99 percent of ballots counted.",
+    "The race was called on Sunday after a recount, which state law allows when the margin is under one percent. Foxx has held the seat since 2005. Democrats now have at least 258 seats against at least 173 for Republicans, with four contests unresolved. Neither party has reached that total since 1992, when Democrats also won 258 seats in the year Bill Clinton took the presidency. Democrats also won the Senate.",
+    "Hubbard, a former journalist, lost to Foxx by nine points in their previous contest. He said he had spoken to Foxx, who conceded graciously, and told the BBC that voters wanted change. He said he would work with colleagues to hold President Donald Trump accountable. Foxx said she was grateful to her supporters even though she fell a few votes short.",
+    "Undecided races remain in Tennessee and Minnesota, where Democrats lead by under 300 and under 500 votes respectively,and two Louisiana seats head to a December runoff. Trump and Vice President JD Vance have suggested inflation linked to the war in Iran probably hurt Republicans. Democrats can now investigate the administration and influence nominations, but Trump's veto limits them."
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c6vg29g7dlyno",
+   "section": "world",
+   "scope": "world",
+   "source": "BBC News",
+   "publishedAt": "2026-11-23T01:23:43+00:00",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/c6vg29g7dlyno"
+    }
+   ]
+  },
+  {
+   "id": "c8b48ed8754b13b4489d",
+   "title": "Verstappen wins chaotic Las Vegas Grand Prix as Ferraris collide",
+   "deck": "A race of constant lead changes ended with Max Verstappen first, George Russell in the wall and Ferrari's drivers penalised again.",
+   "summary": [
+    "Max Verstappen won a wild Las Vegas Grand Prix on Sunday, a race BBC Sport counted at 34 lead changes. Starting from pole, he traded the lead repeatedly with the Mercedes pair of George Russell and Kimi Antonelli, often reclaiming it at the last corner,while debating energy-deployment strategy with his team. Lando Norris and Oscar Piastri completed the podium for McLaren.",
+    "The finish turned late. Two laps from the end Russell locked up trying to pass Antonelli and hit the barrier, dropping to ninth. Antonelli then lifted off the throttle, which left him without battery power, and both McLarens passed him into the final lap. Norris called it perhaps the most chaotic race in Formula 1 history.",
+    "Ferrari had a second messy afternoon. Lewis Hamilton took a 10-second penalty for passing Norris off the track, then Charles Leclerc earned the same penalty for a collision that spun Hamilton around. Hamilton finished seventh and Leclerc tenth.",
+    "Team principal Fred Vasseur called the clash unacceptable and a lack of respect for the team, saying it echoed his message after Mexico. He said drivers must respect each other and take fewer risks, and that he would speak to Leclerc again on Monday. Leclerc, he said, had apologised. Formula 1 now heads to the Qatar Grand Prix from 27 to 29 November."
+   ],
+   "url": "https://www.bbc.co.uk/sport/formula1/articles/cqx2ex25pvn9o",
+   "section": "formula-one",
+   "scope": "formula-one",
+   "source": "BBC Sport",
+   "publishedAt": "2026-11-22T09:49:00+00:00",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC Sport",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/sport/formula1/articles/cqx2ex25pvn9o"
+    },
+    {
+     "source": "Autosport",
+     "group": "motorsport-network",
+     "url": "https://www.autosport.com/f1/news/f1-las-vegas-gp-report/10876677/"
+    },
+    {
+     "source": "Indian Express",
+     "group": "indian-express",
+     "url": "https://www.autosport.com/f1/news/vasseur-furious-with-unprofessional-ferrari-clash-and-demands-fresh-talks-after-las-vegas-gp/10876847/"
+    }
+   ]
+  },
+  {
+   "id": "90424ab062300e29673a",
+   "title": "F1 plans two-team supply cap for 2030 V8 engines",
+   "deck": "A detail left out of the public announcement would limit each manufacturer to two teams, putting two Mercedes customers in doubt.",
+   "summary": [
+    "Formula 1 is planning to restrict each engine manufacturer to supplying two teams from 2030, Autosport reports. The limit sits in the FIA's wider 2030 framework but was not part of the public announcement made in Las Vegas, where the FIA said manufacturers backed bringing the new engine rules forward. Those rules include 2.1-litre turbocharged V8s, a maximum of 200 kilowatts of electric power and sustainable fuel.",
+    "The two-team limit counts each manufacturer's own works team, leaving just one slot for an outside customer. Autosport says one aim is to reduce the political weight of the biggest suppliers, Mercedes and Ferrari. Ferrari's position is largely solved because Cadillac will build its own engines from 2030.",
+    "The problem lies with Mercedes, which now supplies McLaren, Williams and Alpine alongside its works team. Two of those three would need another supplier if the FIA World Motor Sport Council approves the plan in Shanghai next month. Autosport understands McLaren and Williams both expect to stay. McLaren chief Zak Brown said he had no intention of running anything but a Mercedes in the back of the car.",
+    "The FIA's white-label engine idea is reportedly dead, though it could oblige a manufacturer to supply a third team if needed. The power unit cost cap would start at $190m in 2030 and fall to $160m by 2034."
+   ],
+   "url": "https://www.autosport.com/f1/news/f1-set-to-reduce-customer-teams-as-key-2030-details-emerge/10877058/",
+   "section": "formula-one",
+   "scope": "formula-one",
+   "source": "Autosport",
+   "publishedAt": "2026-11-22T20:32:00+00:00",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Autosport",
+     "group": "motorsport-network",
+     "url": "https://www.autosport.com/f1/news/f1-set-to-reduce-customer-teams-as-key-2030-details-emerge/10877058/"
+    }
+   ]
+  },
+  {
+   "id": "0de5244660ed9fc9e3b3",
+   "title": "Alcaraz beats Zverev to win first ATP Finals title",
+   "deck": "Carlos Alcaraz won 6-2, 7-6 (9-7) in Turin despite a hamstring problem, completing a rare career set of major prizes.",
+   "summary": [
+    "Carlos Alcaraz won his first ATP Finals title on Sunday, beating world number one Alexander Zverev 6-2, 7-6 (9-7) in Turin. The Spaniard played through a hamstring niggle and had already needed a hard semi-final against Ben Shelton, his third match in three days.",
+    "Alcaraz took control early. Zverev double-faulted in the opening game and was broken three times in the first set, having not dropped serve all week. Indian Express described the German as visibly weighed down by pressure and by criticism of his ranking,.",
+    "The second set was tighter. Zverev broke back to level, then led the tiebreak 6-3. Alcaraz saved three set points and finished it with a backhand down the line.",
+    "Alcaraz said it had been an amazing week and that he could not have ended it better, adding that he had chased the trophy for a long time. He explained that the CCC tattooed on his arm stands for head, heart and courage, a message to his grandparents.",
+    "The win makes the seven-time Grand Slam champion the fourth man after Andre Agassi, Roger Federer and Novak Djokovic to hold the career Grand Slam and the ATP Finals title. At 23 years and six months, he is the youngest to do so. Indian Express opined that Zverev will find it hard to stay on top in 2027."
+   ],
+   "url": "https://indianexpress.com/article/sports/tennis/alcaraz-beats-zverev-first-time-atp-finals-champ-2026-season-finish-10974222/",
+   "section": "sport",
+   "scope": "sport",
+   "source": "Indian Express",
+   "publishedAt": "2026-11-22T23:51:00+00:00",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Indian Express",
+     "group": "indian-express",
+     "url": "https://indianexpress.com/article/sports/tennis/alcaraz-beats-zverev-first-time-atp-finals-champ-2026-season-finish-10974222/"
+    }
+   ]
+  },
+  {
+   "id": "0c720a1b71e757f9d7bb",
+   "title": "Gukesh and Sindarov set for World Chess Championship in a Geneva library",
+   "deck": "The youngest title match in history opens on 24 November in a book-lined hall at Fondation Martin Bodmer.",
+   "summary": [
+    "D Gukesh and Javokhir Sindarov are ready for the World Chess Championship in Geneva, with the opening ceremony held on Sunday and Game 1 due on 24 November at 7:30 pm IST. Both players are 20, making this the youngest championship match ever.",
+    "The games will be played at Fondation Martin Bodmer, a library on a hill in Cologny overlooking Lake Geneva. The hall is lined with leather-bound works by authors such as Jane Austen, Goethe, Dickens, Kant and Victor Hugo. There is no soundproof glass booth. Only a few people will be inside, mostly watching from a gallery above. Sindarov said it would be his first game with no other boards nearby.",
+    "Asked for one word on his rival, Sindarov said Gukesh is relaxed, while Gukesh called Sindarov energetic. Gukesh said he checked the chairs, lighting and floor to be sure he could sit comfortably for four to five hours a day,.",
+    "Sindarov is the higher-rated player and leads their classical record 2-0, while Gukesh has the experience of winning the title at 18. The match has 14 classical games, with a rest day after every three. The first to 7.5 points wins. A 7-7 tie after 14 games on 11 December would go to tiebreaks on 12 December. The prize fund is 2.5 million dollars."
+   ],
+   "url": "https://indianexpress.com/article/sports/chess/gukesh-sindarov-fondation-martin-bodmer-geneva-world-championship-10974076/",
+   "section": "sport",
+   "scope": "sport",
+   "source": "Indian Express",
+   "publishedAt": "2026-11-22T17:51:00+00:00",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Indian Express",
+     "group": "indian-express",
+     "url": "https://indianexpress.com/article/sports/chess/gukesh-sindarov-fondation-martin-bodmer-geneva-world-championship-10974076/"
+    },
+    {
+     "source": "Indian Express",
+     "group": "indian-express",
+     "url": "https://indianexpress.com/article/sports/chess/gukesh-sindarov-world-chess-championship-2026-schedule-ist-10973100/"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Indian Express",
+   "section": "world",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "NDTV",
+   "section": "world",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "The Hindu",
+   "section": "world",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "Times of India",
+   "section": "world",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "BBC News",
+   "section": "world",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "The Guardian",
+   "section": "world",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "TechCrunch",
+   "section": "technology",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "The Verge",
+   "section": "technology",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "BBC News",
+   "section": "technology",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "Indian Express",
+   "section": "business",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "BBC News",
+   "section": "business",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "Economic Times",
+   "section": "business",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "BBC Sport",
+   "section": "formula-one",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "Autosport",
+   "section": "formula-one",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "BBC Sport",
+   "section": "sport",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "Indian Express",
+   "section": "sport",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "Gadgets 360",
+   "section": "deals",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "Indian Express",
+   "section": "local",
+   "status": "ok",
+   "count": 0
+  }
+ ]
+}
