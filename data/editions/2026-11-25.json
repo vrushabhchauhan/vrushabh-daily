@@ -1,0 +1,835 @@
+{
+ "schemaVersion": 1,
+ "date": "2026-11-25",
+ "generatedAt": "2026-11-25T02:11:39.145642+00:00",
+ "timezone": "Asia/Kolkata",
+ "windowHours": 48,
+ "primaryWindowHours": 24,
+ "summaryMode": "original-articles",
+ "localLimit": 1,
+ "stories": [
+  {
+   "id": "555529a69b5d605cd299",
+   "title": "Nvidia's Huang apologises to staff and disputes claim that Trump secured his return",
+   "deck": "At his first all-hands since being reinstated, Jensen Huang reportedly admitted code-of-conduct breaches and denied politics decided his return, while Trump's own account differs.",
+   "summary": [
+    "Nvidia chief executive Jensen Huang apologised to employees on Tuesday at his first all-hands meeting since the board reinstated him on Monday, according to reports from Bloomberg, The New York Times, CNBC, The Wall Street Journal and Wired. No recording was published, so the quotes below come from those accounts and a post by journalist Marisa Kabas.",
+    "Huang reportedly said he had made \"terrible mistakes\", admitted breaking Nvidia's code of conduct and said he was in therapy. Wired quoted him saying a breach did not mean an employee was walked out the door. He had resigned on 12 November after reports of affairs, including one with an alleged Chinese spy, and with two Nvidia employees.",
+    "The meeting also touched on a disputed question, namely who brought him back. Trump has publicly said he spoke directly with Nvidia's directors and worked with Vice President JD Vance, and the White House said he was \"totally involved\". These are claims by Trump's side, though Politico and the BBC also reported Trump's statement. Huang was reported to have called suggestions that Trump got him rehired \"completely untrue\" and to have said politics played no part. He said the board weighed the whole situation and was assured he was not a national security risk. According to the Journal, he also thanked the administration for quick access to intelligence that helped the board judge the risk as low. Those two accounts are not easy to reconcile, and no independent evidence settling it has been reported.",
+    "Scrutiny continues. Attorney General Todd Blanche, speaking on Tuesday, said he had no reason to call Nvidia anything but a \"good corporate citizen\" but would not say whether Huang had been investigated. Nvidia shares rose more than 31 percent on Monday and closed down nearly 6 percent on Tuesday, the BBC reported. Huang is due to appear before the Senate Banking Committee next week, with closed House hearings to follow, TechCrunch reported."
+   ],
+   "url": "https://www.theverge.com/tech/1041571/jensen-huang-all-hands-nvidia-apology",
+   "section": "technology",
+   "scope": "technology",
+   "source": "The Verge",
+   "sourceGroup": "the-verge",
+   "publishedAt": "2026-11-24T20:02:03+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Verge",
+     "group": "the-verge",
+     "url": "https://www.theverge.com/tech/1041571/jensen-huang-all-hands-nvidia-apology"
+    },
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/crpdw1qx7jgxo"
+    },
+    {
+     "source": "TechCrunch",
+     "group": "techcrunch",
+     "url": "https://techcrunch.com/2026/11/24/in-all-hands-meeting-jensen-huang-thanks-white-house-and-says-hes-in-therapy/"
+    }
+   ]
+  },
+  {
+   "id": "93741d05d81014d64b7b",
+   "title": "US jury convicts Huawei of trade-secret theft and bank fraud but clears it of racketeering",
+   "deck": "A New York federal jury found the Chinese telecoms group guilty on 10 of 12 counts; Huawei said it would appeal. Sentencing is set for September 2027.",
+   "summary": [
+    "A federal jury in Brooklyn, New York, found Huawei and subsidiaries guilty on Tuesday, 24 November, of 10 of 12 criminal counts, ending a trial that lasted about two months. Convictions included conspiracy to steal trade secrets, bank fraud, wire fraud, money laundering and violating US sanctions, according to the BBC and The Verge, which cited the Justice Department.",
+    "The jury cleared Huawei of the most serious charge, a racketeering conspiracy, which would have required finding that it operated as a criminal enterprise. Jurors also acquitted it of obstruction of justice, The Verge reported. Prosecutors had accused the company of lying to banks about its Iran business and taking source code and technology from rivals, among them T-Mobile, Cisco and Motorola.",
+    "Officials and the company described the outcome differently. Assistant Attorney General Tysen Duva said Huawei built its empire on fraud, theft and deception. Huawei said the racketeering acquittal confirmed the allegations lacked a factual basis, and a spokesperson told NBC News the remaining charges were without legal or factual merit. Defence lawyer Brian Heberlig told the BBC the company had mixed emotions and expected to appeal.",
+    "The case dates to charges first announced in 2019, after the arrest in Canada of Huawei executive Meng Wanzhou. Her own indictment was later dismissed under a deferred prosecution agreement. Sentencing is scheduled for 14 September 2027, when the company may face fines, forfeiture and restitution, the Justice Department said."
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cmy49ngydqzpo",
+   "section": "technology",
+   "scope": "technology",
+   "source": "BBC News",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-11-25T01:11:57+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/cmy49ngydqzpo"
+    },
+    {
+     "source": "The Verge",
+     "group": "the-verge",
+     "url": "https://www.theverge.com/tech/1041820/huawei-guilty-trade-secrets-trial"
+    }
+   ]
+  },
+  {
+   "id": "352ca41f41cfcf5a0a29",
+   "title": "Amazon's reported $7.5bn Decart deal targets software gap with Nvidia in AI chips",
+   "deck": "Amazon agreed on Monday to take Decart's AI-optimisation technology and team, aiming to get more from its Trainium chips; TechCrunch read the deal as a bid to narrow Nvidia's software edge.",
+   "summary": [
+    "Amazon agreed on Monday, 23 November, to acquire the technology and team of Israeli startup Decart, with Bloomberg reporting a price of about $7.5 billion. TechCrunch, in an analysis published on Tuesday, argued the purchase was less about Decart's earlier work on world models and more about software that helps AI models run efficiently on chips other than Nvidia's.",
+    "The key asset is the Decart Optimization Stack. Amazon said in its announcement that it had worked with Decart since 2025 to tune its Trainium chips. Co-founders Dean Leitersdorf, Orian Leitersdorf and Moshe Shalev are joining Amazon. The goal, according to TechCrunch, is to extract more performance from Trainium and possibly offer Trainium-based data centres, which Anthropic already uses, to more customers.",
+    "Other buyers were reported to have looked at Decart. Bloomberg said Anthropic walked away from a roughly $6 billion deal in September, and Nvidia, which invested in Decart's $300 million round at a $4 billion valuation, was rumoured as a suitor.",
+    "The comparison and conclusions below are TechCrunch's and the investors' opinions, not established fact. TechCrunch likened the move to Nvidia's $6.9 billion purchase of Mellanox and to Amazon's own 2015 Annapurna Labs deal. Sequoia partner Dean Meyer, whose firm backed Decart, wrote on X that the deal would be seen as strategically important. TechCrunch cautioned that Amazon still had far to go before it could dent Nvidia's near-monopoly on AI chips."
+   ],
+   "url": "https://techcrunch.com/2026/11/24/amazons-decart-acquisition-is-a-bet-on-using-software-to-narrow-the-gap-with-nvidia-in-the-ai-chip-race/",
+   "section": "business",
+   "scope": "business",
+   "source": "TechCrunch",
+   "sourceGroup": "techcrunch",
+   "publishedAt": "2026-11-24T15:51:07+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "analysis",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "TechCrunch",
+     "group": "techcrunch",
+     "url": "https://techcrunch.com/2026/11/24/amazons-decart-acquisition-is-a-bet-on-using-software-to-narrow-the-gap-with-nvidia-in-the-ai-chip-race/"
+    }
+   ]
+  },
+  {
+   "id": "b260aefcebf2b187e437",
+   "title": "US financial crimes bureau FinCEN investigates 'cybersecurity incident'",
+   "deck": "The Treasury unit took some systems offline after unauthorised access to part of its network; its scope and source remain unknown, and a separate spy-agency breach was reported the same day.",
+   "summary": [
+    "The Financial Crimes Enforcement Network, known as FinCEN, said on Tuesday, 24 November, that it was investigating a cybersecurity incident that gave an unauthorised party access to a limited subset of its systems. FinCEN is part of the US Treasury Department. According to The Verge, the bureau gave no details of the scope or source of the intrusion and took some systems offline as a precaution.",
+    "FinCEN works to protect the financial system from illegal activity such as money laundering and terrorism financing. It holds financial transaction data and shares it with law enforcement, and it houses the suspicious activity reports that financial institutions file under the Bank Secrecy Act. That makes any breach of its systems sensitive.",
+    "In its alert, FinCEN said banks could still file suspicious activity reports online, though some services might not be immediately available. Filers needing to expedite a report could call the Financial Institutions Hotline, which the bureau said was not affected by the disruption.",
+    "The disclosure followed, by a few hours, a report in The New York Times that the CIA and the Office of the Director of National Intelligence had found a breach of an open-source intelligence system that exposed unclassified information. The Verge said it was unclear whether the two incidents were linked. The bureau had not given an update when The Verge published."
+   ],
+   "url": "https://www.theverge.com/policy/1041957/fincen-treasury-cybersecurity-incident",
+   "section": "technology",
+   "scope": "technology",
+   "source": "The Verge",
+   "sourceGroup": "the-verge",
+   "publishedAt": "2026-11-25T01:00:00+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Verge",
+     "group": "the-verge",
+     "url": "https://www.theverge.com/policy/1041957/fincen-treasury-cybersecurity-incident"
+    }
+   ]
+  },
+  {
+   "id": "a18f6caa7fc18d5b78fd",
+   "title": "Walmart lets shoppers buy Black Friday deals through Meta's Muse AI agent",
+   "deck": "Announced on Tuesday, the tie-up lets Muse find products, compare prices and fill a Walmart cart, with spending limits and approval controls for users.",
+   "summary": [
+    "Walmart said on Tuesday, 24 November, that customers could shop its Black Friday deals through Muse, the AI agent from Meta. According to TechCrunch, shoppers can tell Muse what they want, and the assistant will find products, compare options and track down deals without the user browsing Walmart's website.",
+    "To start, a user opens the Muse app, signs in to a Walmart account and returns to the assistant. Muse sends each request to Walmart, which returns relevant products and helps assemble a cart. Walmart said it built in privacy protections: Muse does not see a customer's Walmart purchase history or other personal information, and shoppers can set spending limits, require approval before a purchase, review orders the agent placed and delete the agent's profile.",
+    "The service runs on Walmart's Agent Gateway, which lets outside AI assistants connect to its online store. Walmart launched the gateway in October and plans to open it to more developers and AI platforms, so Muse could become one of several assistants able to shop there. Instacart recently joined Muse as well.",
+    "TechCrunch contrasted Walmart's approach with Amazon's. Amazon has taken steps to stop third-party AI agents from buying on behalf of customers, including blocking Meta's agent in September, while Walmart is welcoming them. Walmart has also added features to its own assistant, Sparky, such as turning handwritten lists into carts and showing item locations on a store map."
+   ],
+   "url": "https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/",
+   "section": "technology",
+   "scope": "technology",
+   "source": "TechCrunch",
+   "sourceGroup": "techcrunch",
+   "publishedAt": "2026-11-24T21:32:38+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "TechCrunch",
+     "group": "techcrunch",
+     "url": "https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/"
+    }
+   ]
+  },
+  {
+   "id": "f3af03e7a1837a0a9c0a",
+   "title": "First privately built PSLV rocket likely to launch in early 2027, ISRO chief says",
+   "deck": "ISRO chairman V Narayanan targeted the first quarter of next year for PSLV-N1, built by an L&T-HAL consortium, after delays; the Indian Express reported ISRO is waiting on its own PSLV flight.",
+   "summary": [
+    "ISRO chairman V Narayanan said on Tuesday, 24 November, that the first privately built Polar Satellite Launch Vehicle, PSLV-N1, was being readied for a maiden launch in the first quarter of next year. He spoke on the sidelines of the India International Space Conference in Delhi, according to the Times of India.",
+    "The rocket is being made by a consortium of Hindustan Aeronautics and Larsen & Toubro. ISRO's commercial arm, NSIL, signed a Rs 860 crore contract in September 2022 for five PSLVs. The Indian Express reported that the first vehicle was meant to be built within two years, with others every six months, so the schedule has long slipped. It said the rocket was to carry the earth observation satellite EOS-10, and that the launch was now likely in early 2027.",
+    "The Indian Express cited an L&T executive, A T Ramchandani, attributing delays to coordination with the payload and launch windows. It also cited unnamed sources saying ISRO was cautious after two PSLV failures, on 18 May 2025 and 12 January 2026, and would probably clear the private rocket only after its own PSLV flew successfully. Those sources said component suppliers had been changed on the failure committee's advice.",
+    "Narayanan also said the Gaganyaan human spaceflight programme was not late, describing it as in its final phase, with the rocket ready and the orbital module still in work."
+   ],
+   "url": "https://timesofindia.indiatimes.com/india/1st-privately-built-pslv-set-for-launch-early-next-year-isro-chief/articleshow/136143686.cms",
+   "section": "technology",
+   "scope": "technology",
+   "source": "Times of India",
+   "sourceGroup": "times-group",
+   "publishedAt": "2026-11-24T22:41:29+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Times of India",
+     "group": "times-group",
+     "url": "https://timesofindia.indiatimes.com/india/1st-privately-built-pslv-set-for-launch-early-next-year-isro-chief/articleshow/136143686.cms"
+    },
+    {
+     "source": "Indian Express",
+     "group": "indian-express",
+     "url": "https://indianexpress.com/article/india/maiden-flight-privately-built-pslv-n1-delayed-next-year-10976350/"
+    }
+   ]
+  },
+  {
+   "id": "5019af051aa2473a4584",
+   "title": "Foxconn's Indian unit faces insolvency petition over unpaid vendor dues",
+   "deck": "A dormitory landlord is seeking about 1.43 billion rupees from Foxconn's Bengaluru unit, and Bloomberg reported at least four other vendors were also waiting for payment.",
+   "summary": [
+    "Foxconn's Indian unit faced an insolvency petition from a vendor over unpaid dues, Bloomberg reported, in a story carried by the Economic Times on Wednesday, 25 November. About half a dozen vendors in India had experienced payment delays, according to people familiar with the matter who asked not to be named.",
+    "The petitioner, BCD Emprasa LLP, leased dormitory housing for employees at Foxconn's Bengaluru facility. In a 12 August filing to the National Company Law Tribunal's Chennai bench, seen by Bloomberg, it said it had not been paid rent and utilities. It sought about 1.43 billion rupees (roughly $15.3 million), plus interest, service charges and damages, from Foxconn Hon Hai Technology India Mega Development Pvt.",
+    "Under an April 2024 agreement, according to the filing, Foxconn leased 700 residential units for female staff, with rent payable regardless of occupancy and a lock-in until July 2026. BCD said Foxconn defaulted on an invoice due in May 2025 and refused to appoint an arbitrator. BCD said the defaults caused grave financial prejudice.",
+    "At least four other vendors, several of them first-time construction contractors on the Bengaluru site, had waited from several months to over a year for payment, the sources said. They said departures of non-Indian staff slowed payments. Bloomberg noted that such filings are a common recovery tool in India and rarely lead to bankruptcy, and that the dispute was not expected to derail Foxconn's India plans."
+   ],
+   "url": "https://economictimes.indiatimes.com/industry/cons-products/electronics/foxconn-faces-india-insolvency-lawsuit-over-unpaid-vendor-dues-apple-iphone-tata-electronics/articleshow/136145065.cms",
+   "section": "business",
+   "scope": "business",
+   "source": "Economic Times",
+   "sourceGroup": "times-group",
+   "publishedAt": "2026-11-25T01:00:25+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Economic Times",
+     "group": "times-group",
+     "url": "https://economictimes.indiatimes.com/industry/cons-products/electronics/foxconn-faces-india-insolvency-lawsuit-over-unpaid-vendor-dues-apple-iphone-tata-electronics/articleshow/136145065.cms"
+    }
+   ]
+  },
+  {
+   "id": "780443208f48f7c58035",
+   "title": "EU sets temporary import quotas on hybrid cars, aimed mainly at China",
+   "deck": "The European Commission will cap tariff-free hybrid imports for 200 days from 1 December, with quotas also applying to the UK, Japan, Turkey and South Korea.",
+   "summary": [
+    "The European Union will limit tariff-free imports of hybrid cars for 200 days starting on 1 December, the European Commission announced, according to the Guardian. The measure is a temporary safeguard allowed under World Trade Organization rules and will apply while the bloc investigates imports of plug-in and battery hybrids.",
+    "China is the main target. The Guardian reported that Chinese hybrid exports to the EU had risen after an October agreement with Beijing. The Commission set a first-year quota of 350,000 Chinese vehicles, which works out at about 191,000 over the 200 days. The paper said that is roughly half the number of Chinese hybrids expected to arrive in the next 12 months.",
+    "The caps also cover other exporters. First-year quotas were set at 310,000 for Japan, 230,000 for Turkey, 105,000 for South Korea and 190,000 for the UK, which exported 166,000 hybrids to the EU last year.",
+    "Reactions were mixed. China's commerce ministry said it hoped the EU would respect the consensus both sides had reached and reserved the right to protect its industries. At a WTO meeting last week, South Korea questioned whether the investigation was fair and transparent, while Japan, the UK, Switzerland and Turkey stressed due process. Separately, the UK is still contesting a 10% EU tariff on its electric vehicle exports due on 1 January."
+   ],
+   "url": "https://www.theguardian.com/business/2026/nov/24/eu-cap-chinese-hybrid-ev-imports-tariff-uk",
+   "section": "business",
+   "scope": "business",
+   "source": "The Guardian",
+   "sourceGroup": "guardian",
+   "publishedAt": "2026-11-24T10:59:40+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Guardian",
+     "group": "guardian",
+     "url": "https://www.theguardian.com/business/2026/nov/24/eu-cap-chinese-hybrid-ev-imports-tariff-uk"
+    }
+   ]
+  },
+  {
+   "id": "918d6cc88b8ade04fcdf",
+   "title": "India asks customs to release seized bulk Scotch as UK trade deal duty dispute continues",
+   "deck": "The commerce ministry wants shipments freed while it seeks a technical fix for how bulk and bottled whisky are classified under the India-UK trade agreement.",
+   "summary": [
+    "India's commerce ministry has asked the Directorate of Revenue Intelligence to release confiscated shipments of bulk Scotch, after due process, while the government looks for a technical solution to a tariff dispute under the India-UK trade deal, a senior official told the Indian Express on Monday. The agreement took effect on 15 July, and shipments have been seized at Indian ports since then.",
+    "The argument is about which customs code applies. According to the Indian Express, bottled Scotch under code 220830 gets a duty cut from 150% to 75% and eventually 40%, while bulk whisky under 220890 falls only from 150% to 110%. Commerce Secretary Rajesh Agarwal said negotiators had understood Scotch to be imported only under the first code, but court rulings from 1991 and 2004 had let importers bring bulk spirit in under the second.",
+    "The Indian Express also reported that customs began moving some bulk cargoes to code 210690, a category added in May that carries 150% duty and is absent from the trade deal. The think tank Global Trade Research Institute estimated the combined charge at 162.5% of import value. The Economic Times said bottled Scotch still receives the deal rate.",
+    "Agarwal said India was not retreating from its commitments and wanted a fix without amending the agreement or defying the courts. The UK has formally asked for a resolution."
+   ],
+   "url": "https://indianexpress.com/article/business/india-uk-trade-deal-scotch-whisky-tariff-10975849/",
+   "section": "business",
+   "scope": "business",
+   "source": "Indian Express",
+   "sourceGroup": "indian-express",
+   "publishedAt": "2026-11-24T03:15:30+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Indian Express",
+     "group": "indian-express",
+     "url": "https://indianexpress.com/article/business/india-uk-trade-deal-scotch-whisky-tariff-10975849/"
+    },
+    {
+     "source": "Economic Times",
+     "group": "times-group",
+     "url": "https://economictimes.indiatimes.com/industry/cons-products/liquor/india-and-uk-implement-trade-agreement-resolving-scotch-whisky-import-duties-under-ceta/articleshow/136126634.cms"
+    }
+   ]
+  },
+  {
+   "id": "872ffb5995747f0582fc",
+   "title": "Cockroach Janta Party leader stopped at Delhi airport over passport notice",
+   "deck": "Saurav Das says the government blocked his flight to London; a senior official told The Hindu the stop followed an unanswered passport notice.",
+   "summary": [
+    "Saurav Das, a co-convener of the Cockroach Janta Party, was stopped from boarding a flight from Delhi to London late on Monday, 23 November. Das said on X that the Modi government had blocked him from travelling to deliver lectures, including one at Oxford. This is his account of events, and he described the move as the act of a cowardly government.",
+    "The government has issued no statement. A senior official told The Hindu that the Regional Passport Office in Chennai emailed Das a show-cause notice at 7.30 pm on Monday, about five hours before his 1 am flight. According to the paper, the notice said his 2019 passport application listed an incorrect place of birth and gave him seven days to explain, failing which the passport could be impounded. The official said Aadhaar, birth certificate and passport details differed and that Das had not responded.",
+    "Das said he saw the email only after being stopped. He asked how a citizen could be halted on an undisclosed input, noted that he had travelled abroad twice since 2019, and said the action was linked to his role in the movement. The notice followed a 30 September Madras High Court order on a petition seeking an inquiry into his nationality.",
+    "The Guardian, citing Agence France-Presse, separately reported that Das was due at the Oxford Union on 1 December. It said the group, launched in May, has drawn millions of followers online."
+   ],
+   "url": "https://indianexpress.com/article/india/cjp-saurav-das-stopped-delhi-airport-oxford-lecture-10975536/",
+   "section": "world",
+   "scope": "india",
+   "source": "Indian Express",
+   "sourceGroup": "indian-express",
+   "publishedAt": "2026-11-23T18:31:32+00:00",
+   "timestampType": "published",
+   "older": true,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Indian Express",
+     "group": "indian-express",
+     "url": "https://indianexpress.com/article/india/cjp-saurav-das-stopped-delhi-airport-oxford-lecture-10975536/"
+    },
+    {
+     "source": "The Hindu",
+     "group": "the-hindu",
+     "url": "https://www.thehindu.com/news/national/cjp-saurav-das-stopped-delhi-airport-passport-november-24-2026/article71737903.ece"
+    },
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/cm5y1ezx2gqyo"
+    },
+    {
+     "source": "The Guardian",
+     "group": "guardian",
+     "url": "https://www.theguardian.com/world/2026/nov/24/leader-india-coackroach-movement-says-stopped-from-boarding-flight-to-uk"
+    }
+   ]
+  },
+  {
+   "id": "b84edb2ca5fd279a31f8",
+   "title": "BJP and Akali Dal renew alliance for 2027 Punjab election, with Akalis as senior partner",
+   "deck": "Amit Shah announced the revived partnership on Tuesday. The Congress and AAP attacked it as opportunistic, while analysts say it makes the race more competitive.",
+   "summary": [
+    "The Bharatiya Janata Party and the Shiromani Akali Dal renewed their alliance on Tuesday, 24 November, ahead of Punjab's assembly election due in early 2027, the Times of India reported. Union Home Minister Amit Shah announced it alongside Akali Dal president Sukhbir Singh Badal and BJP president Nitin Nabin. The Akalis had left the National Democratic Alliance over the farm laws, which were later withdrawn.",
+    "Shah described the Akalis as the senior partner, and the paper said Badal is the obvious chief ministerial face though none was named. Badal claimed the alliance would win 100 of the 117 seats, which is his claim rather than a forecast. The Times said the BJP is expected to contest more than the 23 seats it took in earlier pacts. The Hindu wrote that the pairing makes both parties serious contenders in what now looks like a four-cornered contest.",
+    "Rivals objected. Congress leader Sachin Pilot called it a desperate, compromised alliance and asked whether the parties had apologised over the farm laws. According to NDTV, Chief Minister Bhagwant Mann of the Aam Aadmi Party mocked the line-up on stage and questioned its drugs message, and his colleague Manish Sisodia accused the two parties of betraying farmers. These are political charges, reported by both outlets.",
+    "The BJP's Raghav Chadha told reporters the alliance answered a demand from Punjab's people. Prime Minister Narendra Modi is due at a rally in Moga on 8 December."
+   ],
+   "url": "https://timesofindia.indiatimes.com/india/6-years-after-split-akalis-bjp-tie-up-for-punjab-assembly-polls/articleshow/136142279.cms",
+   "section": "world",
+   "scope": "india",
+   "source": "Times of India",
+   "sourceGroup": "times-group",
+   "publishedAt": "2026-11-24T22:16:24+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Times of India",
+     "group": "times-group",
+     "url": "https://timesofindia.indiatimes.com/india/6-years-after-split-akalis-bjp-tie-up-for-punjab-assembly-polls/articleshow/136142279.cms"
+    },
+    {
+     "source": "The Hindu",
+     "group": "the-hindu",
+     "url": "https://www.thehindu.com/news/punjab-polls-sad-bjp-reunification-puts-both-parties-back-in-the-reckoning/article71738231.ece"
+    },
+    {
+     "source": "NDTV",
+     "group": "ndtv",
+     "url": "https://www.ndtv.com/india-news/old-videos-sarcasm-farm-law-reminder-congress-aap-slam-akali-bjp-alliance-12371363"
+    }
+   ]
+  },
+  {
+   "id": "ca5166963edb1da42fa5",
+   "title": "Samajwadi Party offers Congress 26 seats in Uttar Pradesh after 130-seat request",
+   "deck": "Party sources say the offer rests on 2022 results and mostly covers seats where the BJP is strong; Congress leaders reacted sharply.",
+   "summary": [
+    "The Samajwadi Party responded on Tuesday, 24 November, to a Congress request for 130 seats in next year's Uttar Pradesh election by offering 26, NDTV reported, citing party sources. The Congress had presented its list at a Delhi meeting on Monday, reportedly scaling back from an earlier demand of 180. The SP said it needed to consult Akhilesh Yadav and replied at a second meeting.",
+    "According to NDTV, the offer draws on 2022 results. Only two of the 26 seats, Rampur Khas and Pharenda, were won by Congress then. In most of the rest the party finished third or lower, and in some it got fewer than 500 votes. Sources said the BJP is strong in these seats and that the SP did not field a candidate in 10 of them. SP leader Ram Gopal Yadav called most of them weak seats.",
+    "Congress leader Imran Masood asked whether the party was begging the SP for seats, NDTV said, adding that the Congress was taking a wait-and-watch approach. Akhilesh Yadav wrote on X that a start had been made and the process would continue.",
+    "The Hindu reported that Yadav also asked the Congress to mark all seats it considers winnable, said the SP would suggest others, and preferred the term seat adjustment to seat sharing. The same day, the SP named five candidates, including Nahid Hasan for Kairana."
+   ],
+   "url": "https://www.ndtv.com/india-news/start-made-akhilesh-yadav-as-sp-says-26-seats-to-congress-demand-for-130-12372053",
+   "section": "world",
+   "scope": "india",
+   "source": "NDTV",
+   "sourceGroup": "ndtv",
+   "publishedAt": "2026-11-24T16:34:21+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "NDTV",
+     "group": "ndtv",
+     "url": "https://www.ndtv.com/india-news/start-made-akhilesh-yadav-as-sp-says-26-seats-to-congress-demand-for-130-12372053"
+    },
+    {
+     "source": "The Hindu",
+     "group": "the-hindu",
+     "url": "https://www.thehindu.com/news/national/sp-declares-candidates-for-five-seats-in-up-assembly-polls/article71739967.ece"
+    },
+    {
+     "source": "Times of India",
+     "group": "times-group",
+     "url": "https://timesofindia.indiatimes.com/india/hold-serious-discussions-with-us-akhileshs-public-message-to-congress-on-up-seat-sharing/articleshow/136137206.cms"
+    }
+   ]
+  },
+  {
+   "id": "9bfc4a6564a484e12472",
+   "title": "Tamil Nadu lights Madurai festival lamp at traditional spot, not hilltop pillar court allowed",
+   "deck": "The state left the contested pillar at Thirupparankundram unlit on Tuesday, despite a one-time Supreme Court permission, raising contempt questions.",
+   "summary": [
+    "Tamil Nadu lit the Karthigai Deepam on Tuesday, 24 November, at its customary place near the Uchi Pillaiyar temple on Thirupparankundram hill in Madurai, and left a stone pillar higher up unlit, the Indian Express and NDTV reported. On 20 November the Supreme Court had allowed a one-time lighting at that pillar by a small temple-authorised team. The order did not decide ownership or any permanent right to worship there.",
+    "Earlier that day, the Madurai bench of the Madras High Court heard the matter urgently. The state's counsel and the District Collector, whom the Supreme Court named nodal officer, assured it the order would be followed. The court reminded the Collector that he was answerable only to the Supreme Court. Neither the ruling TVK nor the temple department had explained the decision by Tuesday night, NDTV said. The temple said it was following age-old custom. Law Minister CTR Nirmal Kumar announced the lighting.",
+    "The Indian Express said Chief Minister C Joseph Vijay depends on allies, including the Congress, VCK, IUML and the Left, who opposed a second lamp. His party has 108 of 228 seats. BJP leader Tamilisai Soundararajan said the minister had lost the moral right to remain in office, while Congress president Manickam Tagore said those seeking politics had been disappointed. Police detained or stopped BJP leaders on their way. The state has filed a review petition, which was not heard on Tuesday."
+   ],
+   "url": "https://indianexpress.com/article/india/tamil-nadu-supreme-court-contempt-risk-lamp-lit-pillar-madurai-hill-10977227/",
+   "section": "world",
+   "scope": "india",
+   "source": "Indian Express",
+   "sourceGroup": "indian-express",
+   "publishedAt": "2026-11-25T00:05:53+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Indian Express",
+     "group": "indian-express",
+     "url": "https://indianexpress.com/article/india/tamil-nadu-supreme-court-contempt-risk-lamp-lit-pillar-madurai-hill-10977227/"
+    },
+    {
+     "source": "NDTV",
+     "group": "ndtv",
+     "url": "https://www.ndtv.com/india-news/deepam-lit-away-from-approved-spot-as-vijay-government-defies-supreme-court-order-12371767"
+    },
+    {
+     "source": "The Hindu",
+     "group": "the-hindu",
+     "url": "https://www.thehindu.com/news/cities/Madurai/karthigai-deepam-lit-only-at-traditional-spot-atop-thirupparankundram-hills/article71738876.ece"
+    }
+   ]
+  },
+  {
+   "id": "4c058dff22f1d21ce75e",
+   "title": "Rahul Gandhi says Rajiv Gandhi's security was withdrawn deliberately so he would be killed",
+   "deck": "In a video chat with Sonia Gandhi and Priyanka Gandhi Vadra, Rahul Gandhi made the claim, which the reports did not support with evidence.",
+   "summary": [
+    "Rahul Gandhi, Lok Sabha Leader of the Opposition, said in a video released on Tuesday, 24 November, that the withdrawal of his father Rajiv Gandhi's security cover was no accident. \"It was done on purpose so that he got killed,\" he said, according to the Indian Express and The Hindu. This is a political claim by Gandhi. Neither report cited evidence for it or any response from the government or other parties.",
+    "The video was a conversation with his mother, Sonia Gandhi, and sister Priyanka Gandhi Vadra about Sonia Gandhi's memoir, Belonging: A Journey of Love. Both outlets draw on the same video, so they are one source for the remarks.",
+    "The Hindu reported the documented background. The V.P. Singh government withdrew Rajiv Gandhi's Special Protection Group cover in February 1990, after he stopped being Prime Minister, and left his security outside Delhi to state governments. An LTTE suicide bomber killed him at Sriperumbudur in Tamil Nadu on 21 May 1991, when the state was under President's Rule.",
+    "In the video, Sonia Gandhi recalled a Bihar tour during which stones were thrown at an open jeep. She said Rahul had warned her that he would soon be returning for his father's funeral unless security improved. Rahul called the Bihar trip the final straw and said he had argued with his father about it."
+   ],
+   "url": "https://indianexpress.com/article/india/rahul-gandhi-rajiv-assassination-spg-security-cover-10977256/",
+   "section": "world",
+   "scope": "india",
+   "source": "Indian Express",
+   "sourceGroup": "indian-express",
+   "publishedAt": "2026-11-24T23:50:48+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Indian Express",
+     "group": "indian-express",
+     "url": "https://indianexpress.com/article/india/rahul-gandhi-rajiv-assassination-spg-security-cover-10977256/"
+    },
+    {
+     "source": "The Hindu",
+     "group": "the-hindu",
+     "url": "https://www.thehindu.com/news/national/rajiv-gandhis-security-cover-was-removed-deliberately-to-facilitate-his-killing-rahul/article71738346.ece"
+    },
+    {
+     "source": "Times of India",
+     "group": "times-group",
+     "url": "https://timesofindia.indiatimes.com/india/rajiv-gandhis-security-withdrawn-to-get-him-killed-rahul-gandhi/articleshow/136142310.cms"
+    }
+   ]
+  },
+  {
+   "id": "8baf0c8a65bad7415e7e",
+   "title": "China opens investigation into Shanghai party chief Chen Jining",
+   "deck": "State media said on Tuesday that Chen, a Politburo member, is suspected of serious violations. Beijing has given no details of the allegations.",
+   "summary": [
+    "China's state news agency Xinhua announced on Tuesday 24 November that the anti-corruption authorities had opened an investigation into Chen Jining, the Communist Party chief of Shanghai and a member of the 24-seat Politburo. The Guardian, carrying a Reuters report on Wednesday, said he is the fourth Politburo member to be investigated since 2025.",
+    "According to Xinhua, the party's discipline watchdog is looking into \"suspected severe violations of discipline and laws\". The Guardian noted that this is a standard phrase usually taken to mean corruption. No specific allegation has been made public, and nothing has been proven. The Guardian said such announcements for officials of his rank generally signal an eventual fall, which is its reading, not an official statement.",
+    "The Guardian described Chen, 62, as an environmental scientist who became president of Tsinghua University, then environment minister in 2015 and mayor of Beijing. He joined the Politburo in 2022 and was sent to run Shanghai. He last appeared in public last week.",
+    "Analysts quoted by the Guardian were surprised. Joseph Torigian of American University said the case showed how little outsiders understand elite Chinese politics, and Jean Christopher Mittelstaedt of the University of Zurich said it signalled no let-up in the anti-corruption drive and that Chen had been a candidate to watch for the top leadership body next year. Shanghai's official newspaper reported on Wednesday that the city's senior leaders pledged loyalty to Beijing after the announcement."
+   ],
+   "url": "https://www.theguardian.com/world/2026/nov/25/china-investigates-politburo-chen-jining-xi-jinping-purge",
+   "section": "world",
+   "scope": "world",
+   "source": "The Guardian",
+   "sourceGroup": "guardian",
+   "publishedAt": "2026-11-25T01:31:46+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Guardian",
+     "group": "guardian",
+     "url": "https://www.theguardian.com/world/2026/nov/25/china-investigates-politburo-chen-jining-xi-jinping-purge"
+    }
+   ]
+  },
+  {
+   "id": "4b7fad258a938ce7c4be",
+   "title": "Update: Ukraine confirms naval drone attack that sank Russian corvette off Libya",
+   "deck": "Kyiv said it used seven naval drones against two Russian ships at Benghazi on Sunday. Libya's UN-backed government and the UN mission criticised the strikes, and Russia called them an escalation.",
+   "summary": [
+    "This is an update to our 23 November report that a Russian warship sank at Benghazi. On Monday, Ukraine confirmed it was behind the strikes on two Russian vessels in Libya's eastern port on Sunday 22 November, one of which, the corvette Merkury, sank.",
+    "The Guardian reported that Ukraine's security service, the SBU, said seven domestically made naval drones were launched from a mothership. President Volodymyr Zelenskyy called the operation \"exemplary\" and released video filmed from an approaching drone. He said the second vessel hit, the dry cargo ship MV Angara, was being used by Russia to carry weapons. The Institute for the Study of War said the Merkury had stopped to refuel and resupply under a cooperation agreement.",
+    "Libya's UN-recognised government in Tripoli condemned the attack and said it rejected any foreign military operations in its territory or waters. The UN mission in Libya expressed serious concern and called for an immediate, independent and transparent investigation. The BBC reported that Russia described the attack as a dangerous escalation.",
+    "Analysis from the BBC and the Guardian reflected opinion rather than established fact. Security correspondent Frank Gardner wrote that the strike raised the stakes and showed the war was spreading beyond Ukraine's borders. Jalel Harchaoui of the Royal United Services Institute called the operation exceptionally brazen and provocative and said it was unclear how Russia, and the Haftar family that controls eastern Libya, would respond."
+   ],
+   "url": "https://www.theguardian.com/world/2026/nov/23/ukraine-naval-drones-strike-russian-warship-libya",
+   "section": "world",
+   "scope": "world",
+   "source": "The Guardian",
+   "sourceGroup": "guardian",
+   "publishedAt": "2026-11-23T11:42:51+00:00",
+   "timestampType": "published",
+   "older": true,
+   "updated": true,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Guardian",
+     "group": "guardian",
+     "url": "https://www.theguardian.com/world/2026/nov/23/ukraine-naval-drones-strike-russian-warship-libya"
+    },
+    {
+     "source": "The Guardian",
+     "group": "guardian",
+     "url": "https://www.theguardian.com/world/live/2026/nov/24/russia-ukraine-poland-drone-patriots-latest-news-updates"
+    },
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/cm894p88jzxpo"
+    }
+   ]
+  },
+  {
+   "id": "5af89a3172013934b558",
+   "title": "Colton Herta turns down Cadillac reserve role after missing 2027 F1 seat",
+   "deck": "Cadillac kept Valtteri Bottas alongside Sergio Perez for 2027, leaving the American without a race seat, according to Autosport. He has reportedly declined the reserve job for now.",
+   "summary": [
+    "Colton Herta will not drive for Cadillac in Formula 1 next season after the team chose to keep Valtteri Bottas alongside Sergio Perez, according to an Autosport analysis published on Tuesday 24 November. The piece called it a choice for continuity after a troubled first year.",
+    "Herta, 26, left his IndyCar seat at Andretti Global, Cadillac's sister team under owner TWG, to chase an F1 place. Autosport said he raced in Formula 2 with Hitech, did private testing and practice sessions, and reached the 40 superlicence points he needed after a test in Brazil. Around then, the report said, chief executive Dan Towriss and team principal Marcin Budkowski moved towards keeping Bottas and making Herta reserve.",
+    "Autosport understood that Herta has turned down the reserve role for now and has also chosen not to finish his F2 season, missing the final rounds in Qatar and Abu Dhabi. Towriss said in Las Vegas that the team had offered a reserve position, that the seat was open for 2028 and that talks were continuing. He said Herta was disappointed.",
+    "The article's author, Filip Cleeren, argued that 2028 is a make-or-break year. He wrote that Herta must either accept the reserve job for one more attempt at F1 or return to IndyCar, which introduces a new car that year. That assessment is the writer's opinion, not a statement from Herta or Cadillac."
+   ],
+   "url": "https://www.autosport.com/f1/news/whats-next-for-herta-after-f1-2027-snub/10877533/",
+   "section": "formula-one",
+   "scope": "formula-one",
+   "source": "Autosport",
+   "sourceGroup": "motorsport-network",
+   "publishedAt": "2026-11-24T17:59:55+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Autosport",
+     "group": "motorsport-network",
+     "url": "https://www.autosport.com/f1/news/whats-next-for-herta-after-f1-2027-snub/10877533/"
+    }
+   ]
+  },
+  {
+   "id": "a891acc5543222bc9b7c",
+   "title": "Q&A: Is the Hamilton and Leclerc partnership at Ferrari sustainable?",
+   "deck": "After a collision in Las Vegas, the BBC's F1 correspondent Andrew Benson gave his views on Ferrari's drivers, Russell and Verstappen, the chaotic race and the 2030 engines.",
+   "summary": [
+    "This is an analysis piece. Unless stated, the judgments below are the opinions of the BBC's F1 correspondent, Andrew Benson, answering reader questions after the Las Vegas Grand Prix. The factual background is that Max Verstappen won, ahead of the McLarens of Lando Norris and Oscar Piastri, and that Charles Leclerc received a 10-second penalty for colliding with Ferrari team-mate Lewis Hamilton.",
+    "Asked whether the Ferrari pairing can last, Benson wrote that the rivalry is a source of repeated trouble, citing disputes in Zandvoort, Singapore, Monza and Mexico. Team principal Frederic Vasseur called the situation \"unacceptable\", according to the BBC. Benson's view was that it is not yet an existential problem but could become one if Ferrari have a title-winning car in 2027, and that both drivers must accept occasionally sacrificing themselves for the team.",
+    "On Verstappen and George Russell, Benson said Russell appeared to believe his criticism of Verstappen's driving, and stewards had warned Verstappen in final practice. He doubted that the comments change how Verstappen races.",
+    "Explaining the frantic Las Vegas race, Benson attributed it to track and technical factors: long straights, energy-starved engines, the tow, overtake mode and cold, smooth tarmac that kept tyre wear low. Finally, he argued the 2030 engines, with sustainable fuel, could be more relevant to road cars, not less, partly because manufacturers pushed back against a plan for no hybrid element."
+   ],
+   "url": "https://www.bbc.co.uk/sport/formula1/articles/cw30gq2633ljo",
+   "section": "formula-one",
+   "scope": "formula-one",
+   "source": "BBC Sport",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-11-24T08:10:15+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "analysis",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC Sport",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/sport/formula1/articles/cw30gq2633ljo"
+    }
+   ]
+  },
+  {
+   "id": "28501c5458995f194bde",
+   "title": "Vaibhav Sooryavanshi hits 204 off 53 balls in List A record innings",
+   "deck": "The 15-year-old struck 28 sixes for India A against the UAE at the Rising Stars Asia Cup in Doha on Tuesday, setting records for the fastest century, 150 and double century in List A cricket.",
+   "summary": [
+    "Vaibhav Sooryavanshi, aged 15, scored 204 from 53 balls for India A against the United Arab Emirates in Doha on Tuesday 24 November, in the Rising Stars Asia Cup. According to the BBC and the Indian Express, he broke several List A records, the category covering senior one-day matches.",
+    "India A were chasing 250 and reached it in 14.2 overs. Sooryavanshi opened the batting and reached a half-century in 16 balls, then a hundred in 28 balls, which the BBC said beat the previous best of 29 balls set by Jake Fraser-McGurk in 2023. He reached 150 in 40 balls, improving his own earlier mark of 59, and 200 in 52 balls. The BBC said the previous fastest double century took 103 balls, by Chad Bowes in 2024.",
+    "His innings included 28 sixes and seven fours, the most sixes in a senior men's innings, according to the BBC. The Indian Express listed the previous best as 23, by D'Arcy Short in 2018. He was caught at long-off with his side five runs from victory. The BBC noted that the UAE team included several internationals but was not its first-choice side.",
+    "Sooryavanshi, from Bihar, already holds the List A record for the fastest fifty, 11 balls against Sri Lanka A in June. The BBC said he made his India T20 international debut in July but has not yet played a one-day international."
+   ],
+   "url": "https://indianexpress.com/article/sports/cricket/vaibhav-sooryavanshi-fastest-200-list-a-world-record-52-balls-27-sixes-india-vs-uae-asia-cup-10976672/",
+   "section": "sport",
+   "scope": "sport",
+   "source": "Indian Express",
+   "sourceGroup": "indian-express",
+   "publishedAt": "2026-11-24T11:40:44+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Indian Express",
+     "group": "indian-express",
+     "url": "https://indianexpress.com/article/sports/cricket/vaibhav-sooryavanshi-fastest-200-list-a-world-record-52-balls-27-sixes-india-vs-uae-asia-cup-10976672/"
+    },
+    {
+     "source": "BBC Sport",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/sport/cricket/articles/c6y9709xx4qwo"
+    }
+   ]
+  },
+  {
+   "id": "d146b0e0de9fac7de999",
+   "title": "Gukesh draws with Sindarov in first game of World Chess Championship",
+   "deck": "The defending champion held the challenger with the black pieces in Geneva on Tuesday. The match, between two 20-year-olds, is level at 0.5-0.5 before Game 2 on Wednesday.",
+   "summary": [
+    "India's D Gukesh drew Game 1 of the 2026 World Chess Championship against Uzbekistan's Javokhir Sindarov in Geneva on Tuesday 24 November, according to the Indian Express. Gukesh, the defending champion, had the black pieces. The match is level at 0.5-0.5.",
+    "The newspaper said it is the youngest world championship match in history, as both players are 20. Sindarov is the higher-rated player. Gukesh surprised him by steering the game into the Berlin Defence, an opening the Indian rarely plays. Sindarov moved quickly in the early stages, which forced Gukesh to think deeply, and then paused for more than 22 minutes on move 14.",
+    "Gukesh fell into serious time trouble before the move-40 time control, the Indian Express reported. He defended accurately in a queenless endgame and neutralised White's initiative. The game ended by threefold repetition. Sindarov first claimed the draw one move too early, and the arbiter gave Gukesh an extra minute on the clock before the challenger made a valid claim on the next cycle.",
+    "The newspaper contrasted the result with 2024, when Gukesh lost Game 1 to Ding Liren, and called the draw an encouraging start. That comparison and the encouragement are the paper's assessment. Gukesh will have the white pieces in Game 2 on Wednesday."
+   ],
+   "url": "https://indianexpress.com/article/sports/chess/gukesh-holds-sindarov-to-draw-world-championship-game-1-10977055/",
+   "section": "sport",
+   "scope": "sport",
+   "source": "Indian Express",
+   "sourceGroup": "indian-express",
+   "publishedAt": "2026-11-24T17:55:23+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Indian Express",
+     "group": "indian-express",
+     "url": "https://indianexpress.com/article/sports/chess/gukesh-holds-sindarov-to-draw-world-championship-game-1-10977055/"
+    },
+    {
+     "source": "The Guardian",
+     "group": "guardian",
+     "url": "https://www.theguardian.com/sport/live/2026/nov/24/chess-world-championship-gukesh-sindarov-game-1-updates"
+    }
+   ]
+  },
+  {
+   "id": "411964e286edd27cba07",
+   "title": "Court of Arbitration for Sport reinstates Senegal as Afcon 2025 winners",
+   "deck": "Ten months after the final, CAS overturned a Caf decision that had awarded the title to Morocco. Senegal's 1-0 extra-time win in Rabat stands.",
+   "summary": [
+    "The Court of Arbitration for Sport ruled on Tuesday 24 November that Senegal are the winners of the 2025 Africa Cup of Nations, setting aside a decision by the Confederation of African Football's appeals board. The BBC and the Indian Express said the verdict was unanimous.",
+    "The final was played in Rabat on 18 January. Late in the second half, Senegal players left the pitch with their coach, Pape Thiaw, in protest after a penalty was awarded to Morocco. They returned, Brahim Diaz's penalty was saved by Edouard Mendy, and Pape Gueye scored in extra time for a 1-0 win. In March a Caf appeals board ruled that Senegal had forfeited and awarded Morocco a 3-0 win. Senegal's federation appealed, and a hearing was held in Lausanne on 8 October.",
+    "In its statement, CAS said the referee's decision to resume the match fell within his sole authority and that the rules on withdrawal in the tournament regulations did not apply, because the match was never abandoned. It said the referee decided under extreme tension but that this did not make the decision arbitrary. Secretary General Matthieu Reeb said the walk-off was not followed by abandonment.",
+    "Senegal's federation posted that the team were \"again and always champions of Africa\". Caf and Morocco's federation had not commented when the BBC reported. Caf president Patrice Motsepe has said the body will respect the CAS ruling."
+   ],
+   "url": "https://www.bbc.co.uk/sport/football/articles/crn80y2l1404o",
+   "section": "sport",
+   "scope": "sport",
+   "source": "BBC Sport",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-11-24T17:16:09+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC Sport",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/sport/football/articles/crn80y2l1404o"
+    },
+    {
+     "source": "Indian Express",
+     "group": "indian-express",
+     "url": "https://indianexpress.com/article/sports/football/senegal-africa-cup-of-nations-champion-cas-morocco-controversy-10976972/"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Indian Express",
+   "section": "world",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "NDTV",
+   "section": "world",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "The Hindu",
+   "section": "world",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "Times of India",
+   "section": "world",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "BBC News",
+   "section": "world",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "The Guardian",
+   "section": "world",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "TechCrunch",
+   "section": "technology",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "The Verge",
+   "section": "technology",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "BBC News",
+   "section": "technology",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "Indian Express",
+   "section": "business",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "BBC News",
+   "section": "business",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "Economic Times",
+   "section": "business",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "BBC Sport",
+   "section": "formula-one",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "Autosport",
+   "section": "formula-one",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "BBC Sport",
+   "section": "sport",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "Indian Express",
+   "section": "sport",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "Gadgets 360",
+   "section": "deals",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "Indian Express",
+   "section": "local",
+   "status": "ok",
+   "count": 0
+  }
+ ]
+}
