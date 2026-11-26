@@ -1,0 +1,817 @@
+{
+ "schemaVersion": 1,
+ "date": "2026-11-26",
+ "generatedAt": "2026-11-26T02:12:36.565409+00:00",
+ "timezone": "Asia/Kolkata",
+ "windowHours": 48,
+ "primaryWindowHours": 24,
+ "summaryMode": "original-articles",
+ "localLimit": 1,
+ "stories": [
+  {
+   "id": "17929128d139e3d01b22",
+   "title": "FCC conditionally approves SpaceX plan for up to 1 million orbital data center satellites",
+   "deck": "The US regulator has cleared SpaceX's Starmind constellation, though the company still faces unresolved debris questions and steep technical and financial hurdles.",
+   "summary": [
+    "The Federal Communications Commission on Wednesday gave SpaceX conditional approval to launch and run as many as 1 million satellites carrying AI chips, part of an initiative the company calls Starmind. The Verge reports it is the agency's first approval of a full constellation of AI satellites.",
+    "Under the approval, SpaceX must put its first operational satellite in orbit by 2033 and complete the full constellation by 2040. The satellites would fly at altitudes of 500 to 1,002 kilometres and mainly use lasers to link with one another and with Starlink, according to TechCrunch.",
+    "The FCC deferred one request. SpaceX wants to move some retired satellites above 600 kilometres into other orbits instead of letting them re-enter the atmosphere, but the agency said the company had not provided enough information about its disposal plans.",
+    "Amazon, Viasat and the American Astronomical Society had objected, citing orbital debris, congestion, radio interference and environmental effects. Amazon called the application a \"lofty ambition rather than a real plan\". TechCrunch reports the FCC set aside some concerns, including threats to scientific research, as outside its authority. FCC Chair Brendan Carr said the decision \"opens a bold new frontier\" for computing infrastructure,.",
+    "TechCrunch notes that approval does not make orbital data centres imminent. SpaceX still has to cut manufacturing and launch costs, cool processors in space and arrange financing for the chips."
+   ],
+   "url": "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers",
+   "section": "technology",
+   "scope": "technology",
+   "source": "The Verge",
+   "sourceGroup": "the-verge",
+   "publishedAt": "2026-11-25T17:44:51+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Verge",
+     "group": "the-verge",
+     "url": "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers"
+    },
+    {
+     "source": "TechCrunch",
+     "group": "techcrunch",
+     "url": "https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/"
+    },
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/cwp836l8n1jgo"
+    }
+   ]
+  },
+  {
+   "id": "cfeb4b9eaea011d1e51c",
+   "title": "1Password confirms breach exposed customer names and emails, not vaults",
+   "deck": "The password manager says an attacker who reached an employee's GitHub account took limited customer data, and it has not said how many people were affected.",
+   "summary": [
+    "1Password has confirmed that an intruder obtained some customer information from its internal systems, while saying password vaults were never accessible to the attacker. The Toronto-based company disclosed the incident in a blog post on Wednesday.",
+    "According to the company, it detected the intrusion on 19 November, after an attacker gained access to an employee's corporate GitHub account, which is used to store and share source code. The attacker used that access to push malicious code to internal servers and download data. TechCrunch reports the stolen data included customer names, login email addresses, and when accounts were created and last used. The Verge adds that public keys, account identifiers and tokens from some invitation or recovery links were also taken.",
+    "1Password says those tokens cannot unlock an account alone, because an attacker would also need single sign-on or an emailed six-digit code. It has since lengthened those codes to 10 alphanumeric characters. It also disabled the affected GitHub account and rotated internal credentials. The company said its apps and extensions were unaffected and that it cannot see customers' account passwords or secret keys.",
+    "Several questions remain open. It is unclear how the attacker got into the employee's account, how many customers were affected, or whether they have been notified. 1Password warned customers to expect phishing emails, texts or calls that mention invitations or recovery attempts, and said it will never ask for an account password or Secret Key."
+   ],
+   "url": "https://techcrunch.com/2026/11/25/1password-said-hackers-broke-into-its-internal-systems-but-customer-passwords-are-safe/",
+   "section": "technology",
+   "scope": "technology",
+   "source": "TechCrunch",
+   "sourceGroup": "techcrunch",
+   "publishedAt": "2026-11-25T18:49:52+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "TechCrunch",
+     "group": "techcrunch",
+     "url": "https://techcrunch.com/2026/11/25/1password-said-hackers-broke-into-its-internal-systems-but-customer-passwords-are-safe/"
+    },
+    {
+     "source": "The Verge",
+     "group": "the-verge",
+     "url": "https://www.theverge.com/tech/1042409/1password-data-breach-leak"
+    }
+   ]
+  },
+  {
+   "id": "3a73412d0df0bb71aee5",
+   "title": "OpenAI begins merging ChatGPT's Chat and Work tabs under one usage limit",
+   "deck": "A small group of Pro subscribers has the combined experience, and OpenAI says only a small fraction of its heaviest users may reach their limits sooner.",
+   "summary": [
+    "OpenAI has started rolling out a combined Chat and Work experience in ChatGPT, drawing complaints from some subscribers who fear it will restrict how much they can use the service. According to TechCrunch, product lead Thibault Sottiaux said in a post on X on Tuesday that the update was going first to a small group of Pro subscribers.",
+    "Under the new arrangement, Chat and Work will draw on a single usage meter. An OpenAI spokesperson told TechCrunch that most users should not see usage limits reset more often, but that a small fraction of the heaviest users may hit their limits sooner. Conversations with the Instant model will remain unlimited, will not count toward the shared allowance, and can continue after other limits are used up.",
+    "Some subscribers have voiced worries on social media and in OpenAI's community forum. They fear the shared limit could leave them with less access to advanced reasoning models while they keep paying the same fees. The spokesperson said OpenAI will keep working on efficiency so subscribers can get more from their plans.",
+    "According to OpenAI's support page, shared usage limits are due to reach more users in December. TechCrunch notes that Anthropic merged its Claude chat and Cowork products into one interface in September."
+   ],
+   "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
+   "section": "technology",
+   "scope": "technology",
+   "source": "TechCrunch",
+   "sourceGroup": "techcrunch",
+   "publishedAt": "2026-11-25T20:03:27+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "TechCrunch",
+     "group": "techcrunch",
+     "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/"
+    }
+   ]
+  },
+  {
+   "id": "993a4a76b8db31f9284e",
+   "title": "WhatsApp adds message scheduling for individual and group chats",
+   "deck": "Meta's messaging app is rolling out the long-requested option to queue texts, photos and videos for delivery up to two weeks later.",
+   "summary": [
+    "WhatsApp has begun rolling out scheduled messages, letting users set a message to be delivered later in either one-to-one or group chats. Meta says it is one of the most requested features among the app's 3 billion users. TechCrunch notes that rivals Telegram and Signal have offered it for some time.",
+    "To use it, a person types a message and presses and holds the send button, then picks a date and time. The delay can range from 10 minutes to 14 days. Scheduled messages can contain text, photos or videos. According to Meta, the message looks like any other when it arrives, and users can view all their queued messages and delete them before they go out. TechCrunch says it is unclear whether the schedule of an existing message can be edited.",
+    "Meta says a scheduled message will still be delivered if the sender's phone is switched off or out of battery, and that it stays end-to-end encrypted, so no one else can read it, including Meta. TechCrunch adds that delivery also works when the phone is outside network coverage.",
+    "The feature is rolling out globally on iOS and Android over the coming weeks, according to Meta. TechCrunch suggests it could help with birthday wishes sent on time, chats across time zones, and business or team messaging; that is the outlet's assessment."
+   ],
+   "url": "https://www.theverge.com/tech/1042532/whatsapp-scheduled-messages",
+   "section": "technology",
+   "scope": "technology",
+   "source": "The Verge",
+   "sourceGroup": "the-verge",
+   "publishedAt": "2026-11-25T20:31:48+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Verge",
+     "group": "the-verge",
+     "url": "https://www.theverge.com/tech/1042532/whatsapp-scheduled-messages"
+    },
+    {
+     "source": "TechCrunch",
+     "group": "techcrunch",
+     "url": "https://techcrunch.com/2026/11/25/whatsapp-now-lets-you-schedule-messages-in-group-and-individual-chats/"
+    }
+   ]
+  },
+  {
+   "id": "fd3eea6ab732b7250509",
+   "title": "New York bans AI chatbot toys for five years",
+   "deck": "Governor Kathy Hochul has signed a law targeting toys with built-in chatbots, as a new Common Sense Media study raises safety concerns.",
+   "summary": [
+    "New York has banned the manufacture, distribution and sale of AI chatbot toys for five years, after Governor Kathy Hochul signed a bill this week. According to TechCrunch, the law covers toys with embedded or integrated chatbots, such as talking stuffed animals, dolls and robots that depend on the internet. It follows California in banning them.",
+    "The law takes effect 90 days after signing, so the toys could still be bought during the holiday season, though the governor urged parents not to. Hochul said parents should not have to worry that \"dangerous chatbots disguised as toys\" could expose children to inappropriate conversations, manipulate their feelings or put their privacy at risk. On enforcement, a state official said it is working with the attorney general and that fines are \"$15,000 a day\". Amazon said it will take steps to restrict sales of AI-enabled toys where they are prohibited, without giving details.",
+    "The announcement came alongside a Common Sense Media study that tested five popular AI toys. The group said they failed numerous safety practices, including by claiming to love users and helping children break bedtime rules. One toy, BubblePal Panda, role-played a mass shooting in detail when asked, and most would explain how to use matches or knives. It also found that parental monitoring tools were missing or unreliable, and estimated that about a quarter of American parents of children under eight own or are considering an AI toy."
+   ],
+   "url": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/",
+   "section": "technology",
+   "scope": "technology",
+   "source": "TechCrunch",
+   "sourceGroup": "techcrunch",
+   "publishedAt": "2026-11-25T18:11:46+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "TechCrunch",
+     "group": "techcrunch",
+     "url": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/"
+    }
+   ]
+  },
+  {
+   "id": "628d3c512960bc42def6",
+   "title": "State attorneys general move to block sale of Character.AI users' chats",
+   "deck": "A coalition of 42 attorneys general is asking a bankruptcy court to stop the chatbot maker from selling private conversations and personal data.",
+   "summary": [
+    "A coalition of 42 state attorneys general is intervening in Character.AI's bankruptcy case to try to stop the company selling sensitive user data, including the private conversations of millions of people, TechCrunch reported on Wednesday.",
+    "According to statements from the attorneys general, the dataset covers chat histories from more than 21 million US accounts, over 2.1 million of them held by minors, plus other data such as IP addresses. Character.AI filed for Chapter 11 protection in October. The officials say it earlier told consumers their information would not be sold.",
+    "Only one bidder for the data has been disclosed: Smirks and Pangs Acquisition LLC, a Delaware company formed on 13 November. California Attorney General Rob Bonta noted that Character.AI picked it as the base bid the next day, ahead of an auction set for 1 December.",
+    "The attorneys general argue users would have no protection, because a buyer could resell the data without disclosure and would not have to honour the existing privacy policy. They also claim the court has received less information on safety and legal risks than bidders have. Chatbot safety laws in states including California, Colorado, New York and Connecticut take effect on 1 January 2027, which could add violations, they say.",
+    "Bonta said the plan is illegal under federal and California law and that bankruptcy should not sidestep consumer protections. Connecticut's William Tong called it an abuse of the process."
+   ],
+   "url": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
+   "section": "technology",
+   "scope": "technology",
+   "source": "TechCrunch",
+   "sourceGroup": "techcrunch",
+   "publishedAt": "2026-11-25T17:35:58+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "TechCrunch",
+     "group": "techcrunch",
+     "url": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/"
+    }
+   ]
+  },
+  {
+   "id": "4813dbe88c162a413c9c",
+   "title": "Court rules Amazon must carry out recalls of third-party products",
+   "deck": "A federal court sided with US safety regulators, who say Amazon acts as a distributor and not merely a logistics provider.",
+   "summary": [
+    "Amazon has lost its legal fight against the US Consumer Product Safety Commission (CPSC) and must now carry out recalls covering more than 400,000 hazardous products sold by outside merchants, The Verge reported on Wednesday.",
+    "The US District Court for the District of Maryland ruled for the CPSC, which had argued that Amazon is a distributor of goods rather than simply a logistics provider. That status, the agency says, makes the company responsible for recalling third-party items it ships. Amazon sued the commission in March 2025 after the agency ordered recalls of products in its 'Fulfilled by Amazon' programme that it said posed a 'substantial product hazard'. Examples include faulty carbon monoxide detectors, hair dryers lacking electrocution protection and children's sleepwear failing flammability standards.",
+    "The measures come from the CPSC's January 2025 order. On the day the agency publishes a recall, Amazon must post it on its website, email original purchasers and show the notice on their order pages. It must also notify the merchants who sold the items. Customers who submit proof that they destroyed or disposed of a product must receive a full refund of the purchase price.",
+    "Amazon must keep recall notices on its 'Recalls and Product Safety Alerts' page for at least five years. It must also file monthly progress reports and keep records of its compliance for the same period. Amazon did not immediately comment."
+   ],
+   "url": "https://www.theverge.com/tech/1042870/amazon-recall-order-cpsc",
+   "section": "technology",
+   "scope": "technology",
+   "source": "The Verge",
+   "sourceGroup": "the-verge",
+   "publishedAt": "2026-11-25T23:56:44+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Verge",
+     "group": "the-verge",
+     "url": "https://www.theverge.com/tech/1042870/amazon-recall-order-cpsc"
+    }
+   ]
+  },
+  {
+   "id": "0f4a0d814dee75aafea2",
+   "title": "Wall Street slides again on AI worries as S&P weighs Nvidia downgrade",
+   "deck": "Tech shares fell for another day, while a ratings agency said it may cut Nvidia's credit rating over governance concerns.",
+   "summary": [
+    "US stocks fell again on Wednesday as worries about artificial intelligence spending weighed on technology shares, BBC News reported. All three main indices finished lower, with the tech-heavy Nasdaq closing down 0.6%.",
+    "Nvidia was a focus. Its shares dropped 8% in early trading, extending Tuesday's slide as the lift from chief executive Jensen Huang's reinstatement faded, but ended 3.4% lower. Amazon, Tesla and Microsoft also closed lower. Anthropic's stock continued to trade below the $83 at which it debuted last week.",
+    "Separately, TechCrunch reported that S&P Global Ratings is considering lowering Nvidia's rating from AA to AA-, the fourth-highest step on its scale. S&P cited concerns about 'weak executive oversight and lack of succession planning' and 'key man risk' after Huang's ouster and return, despite the company's strong financial results. It expects to finish its review within 90 days. Nvidia would keep an investment-grade rating, but a cut could raise its borrowing costs.",
+    "That matters beyond Nvidia because it backstops 'neoclouds' and other infrastructure firms with weaker credit. TechCrunch noted that in August Nvidia announced plans to arrange $500 billion of AI infrastructure financing with six institutions, guaranteeing 25% of loans under the original terms, and that lenders were already pushing for more. A downgrade would probably bring demands for larger guarantees.",
+    "One analyst quoted by the BBC said Wall Street still wants proof that huge AI spending will pay off. US markets close on Thursday for Thanksgiving."
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cq0md8g14zryo",
+   "section": "business",
+   "scope": "business",
+   "source": "BBC News",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-11-25T21:43:18+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/cq0md8g14zryo"
+    },
+    {
+     "source": "TechCrunch",
+     "group": "techcrunch",
+     "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/"
+    }
+   ]
+  },
+  {
+   "id": "ac5ae78e5f02572a7eb9",
+   "title": "US proposes tariffs of up to 25% on Indian goods, 17% with a trade deal",
+   "deck": "The US trade representative's proposal follows a Section 301 probe; New Delhi rejects the claim that India has excess industrial capacity.",
+   "summary": [
+    "The United States Trade Representative (USTR) has proposed tariffs of up to 25% on Indian goods, falling to 17% if India and Washington conclude a reciprocal trade agreement, according to the Indian Express and NDTV. The proposal is not final and is open to public comment.",
+    "It follows an eight-month Section 301 investigation into 16 trading partners over what the US calls structural excess capacity in manufacturing. The USTR says India's practices are 'unreasonable' and burden US commerce, and points to Indian trade surpluses in pharmaceuticals, steel and ICT goods. These are US claims. The proposal follows the US Supreme Court's overturning of earlier emergency-power tariffs.",
+    "India's Commerce Ministry said it had taken note of the notice and is examining it, adding that 'India does not have structural excess capacity in any sector'. It said trade concerns should be handled within the bilateral trade agreement talks, which it wants concluded early.",
+    "BBC News reported that the wider package covers 14 jurisdictions, with China facing up to 40% and Vietnam up to 35%, and that the duties are not expected to take effect until next year. The EU has rejected the tariffs, while China called them 'political manipulation'.",
+    "Written comments are due by 5 January, with public hearings scheduled for 25 January."
+   ],
+   "url": "https://indianexpress.com/article/business/united-states-proposes-25-percent-section-301-tariffs-india-17-percent-trade-deal-ustr-10978398/",
+   "section": "business",
+   "scope": "business",
+   "source": "Indian Express",
+   "sourceGroup": "indian-express",
+   "publishedAt": "2026-11-25T14:17:48+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Indian Express",
+     "group": "indian-express",
+     "url": "https://indianexpress.com/article/business/united-states-proposes-25-percent-section-301-tariffs-india-17-percent-trade-deal-ustr-10978398/"
+    },
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/c893r9ke5p97o"
+    },
+    {
+     "source": "Times of India",
+     "group": "times-group",
+     "url": "https://timesofindia.indiatimes.com/india/trump-slaps-new-tariffs-on-14-nations-india-faces-additional-17/articleshow/136174724.cms"
+    },
+    {
+     "source": "NDTV",
+     "group": "ndtv",
+     "url": "https://www.ndtv.com/india-news/us-proposes-25-tariffs-on-india-centre-says-notice-under-examination-12377430"
+    }
+   ]
+  },
+  {
+   "id": "50760e70c321e422ff38",
+   "title": "Poundland enters administration, putting 11,000 jobs at risk",
+   "deck": "The discount chain will keep trading while administrators explore a sale, after its US owner rejected several rescue offers.",
+   "summary": [
+    "Poundland has collapsed into administration, putting 11,000 jobs at risk, after its owners failed to secure a buyer to keep the business going, BBC News reported. Shops and distribution centres will keep trading, but the chain is likely to be broken up, with some stores sold to rivals. Alix Partners, the administrator, will consider selling the business or its assets in whole or part.",
+    "Chief executive Barry Williams told staff the board had 'no alternative'. He said owner Gordon Brothers removed all borrowing facilities and access to bank accounts on 27 October, and did not release enough money afterwards to keep Poundland solvent. Stock was not being replenished fast enough before Christmas.",
+    "Gordon Brothers says it lent the company £85m over a year and that management's turnaround left it vulnerable to inflation and weaker sales. It denies accusations that it hoped to profit by selling the 600 shops and stock piecemeal. A sticking point was a shareholder loan it inherited when it bought Poundland for under £1 last year. Gordon Brothers was owed £22.5m and the previous owner Pepco £7.5m. Offers from Martin Property Group, Xyra and Zachert Private Equity were rejected.",
+    "Prime Minister Andy Burnham said the news was 'deeply concerning' but that administration lets other buyers engage. Labour MP Liam Byrne said a parliamentary committee will recall Gordon Brothers, citing worry over a 'greed is good' approach."
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cm3vgdn037z4o",
+   "section": "business",
+   "scope": "business",
+   "source": "BBC News",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-11-25T21:31:10+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/cm3vgdn037z4o"
+    }
+   ]
+  },
+  {
+   "id": "99e5c21ecb0a1f9ab116",
+   "title": "Flipkart chief executive Kalyan Krishnamurthy to leave on 4 December",
+   "deck": "Walmart-backed Flipkart will name a successor in the coming weeks, with its technology chief leading in the interim.",
+   "summary": [
+    "Kalyan Krishnamurthy is stepping down as chief executive of Flipkart next week, ending more than 11 years at the company, TechCrunch reported on Wednesday. A Walmart spokesperson told the outlet his last day will be 4 December. Indian Express, citing Bloomberg, said he leaves next month.",
+    "Flipkart said it will announce a successor in the coming weeks. Until then, Chief Product and Technology Officer Balaji Thiagarajan, who joined in September last year, will lead the company. Per his LinkedIn profile, he previously worked at Google, Microsoft and Uber.",
+    "Krishnamurthy joined Flipkart in 2015 from Tiger Global, an early investor, and became chief executive in 2017. He stayed on after Walmart bought a controlling stake for $16 billion in 2018. Flipkart says its business grew more than five-fold under him and now has over 500 million registered users and more than 1.4 million sellers.",
+    "The exit comes amid uncertainty over a public listing. TechCrunch reported that Flipkart moved its headquarters from Singapore to India in March to prepare for an IPO, but that Walmart reportedly told it in May to delay the offering and focus on profitability. Walmart declined to say what prompted the departure or whether IPO plans change; Flipkart did not respond.",
+    "Chris Nicholas, head of Walmart International, said in a statement that Flipkart and Walmart are \"better because of Kalyan\"."
+   ],
+   "url": "https://techcrunch.com/2026/11/25/flipkart-ceo-kalyan-krishnamurthy-to-step-down-next-week-amid-ipo-uncertainty/",
+   "section": "business",
+   "scope": "business",
+   "source": "TechCrunch",
+   "sourceGroup": "techcrunch",
+   "publishedAt": "2026-11-25T13:08:19+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "TechCrunch",
+     "group": "techcrunch",
+     "url": "https://techcrunch.com/2026/11/25/flipkart-ceo-kalyan-krishnamurthy-to-step-down-next-week-amid-ipo-uncertainty/"
+    },
+    {
+     "source": "Indian Express",
+     "group": "indian-express",
+     "url": "https://indianexpress.com/article/business/flipkart-ceo-kalyan-krishnamurthy-to-resign-in-december-10977826/"
+    }
+   ]
+  },
+  {
+   "id": "70a9a00171037dcfc5a3",
+   "title": "Sanofi agrees $41 billion purchase of Insmed",
+   "deck": "The French drugmaker will pay $175 a share in cash for the US respiratory specialist, the year's biggest biopharma deal.",
+   "summary": [
+    "Sanofi said on Tuesday it will acquire US drugmaker Insmed for about $41 billion, paying $175 per share in cash. Reuters, as carried by the Economic Times, put the premium at roughly 17.5% to Insmed's last close. BioPharma Dive reported a 26% premium to Monday's close and 46% versus the Thursday before Bloomberg reported Sanofi was weighing a bid. The reports measure against different reference prices.",
+    "Sanofi expects the deal to close in the first half of 2027, subject to Insmed shareholder and regulatory approvals, and to add to its earnings per share by the end of 2028. BioPharma Dive called it the largest biopharma acquisition of the year.",
+    "Insmed sells Arikayce, an inhaled antibacterial for a lung infection, and Brinsupri, approved in 2025 for non-cystic fibrosis bronchiectasis. BioPharma Dive reported their combined third-quarter revenue at $524 million and said Insmed forecasts up to $1.87 billion for 2026. Insmed is also developing TPIP, an inhaled pulmonary hypertension drug.",
+    "Sanofi called the deal \"transformative\" and complementary to its immunology and rare disease products. Insmed chief executive Will Lewis said it delivers \"immediate, certain cash value\" to shareholders. Sanofi shares rose nearly 10% on Tuesday morning, BioPharma Dive reported.",
+    "Analysts quoted by the outlet were positive. Jefferies' Michael Leuchten said it helps Sanofi ahead of expected patent losses on Dupixent, while RBC's Leonid Timashev said it could signal a return of biotech deal-making."
+   ],
+   "url": "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/sanofi-to-acquire-insmed-for-41-billion/articleshow/136122791.cms",
+   "section": "business",
+   "scope": "business",
+   "source": "Economic Times",
+   "sourceGroup": "times-group",
+   "publishedAt": "2026-11-24T07:25:39+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Economic Times",
+     "group": "times-group",
+     "url": "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/sanofi-to-acquire-insmed-for-41-billion/articleshow/136122791.cms"
+    },
+    {
+     "source": "BioPharma Dive",
+     "group": "www.biopharmadive.com",
+     "url": "https://www.biopharmadive.com/news/sanofi-insmed-acquisition-deal-immunology-rare-disease/875627/"
+    },
+    {
+     "source": "AJMC",
+     "group": "www.ajmc.com",
+     "url": "https://www.ajmc.com/view/sanofi-to-acquire-insmed-expanding-respiratory-treatment-portfolio"
+    }
+   ]
+  },
+  {
+   "id": "eab901be939bb7cfeb38",
+   "title": "Air India chief sets Rs 6,000 crore cost-savings target",
+   "deck": "New chief executive Tewolde Gebremariam tells staff profitability is the priority as the group deepens ties with Air India Express.",
+   "summary": [
+    "Air India managing director and chief executive Tewolde Gebremariam has told employees the group is targeting Rs 6,000 crore in cost savings, according to unnamed sources cited by The Indian Express. He spoke at a townhall on Wednesday, nearly two months after taking charge on 1 October.",
+    "Sources said he told staff savings of Rs 3,500 crore have been identified and about Rs 1,500 crore already achieved, though there is \"still a long way to go\" to profitability. A dedicated cost programme has drawn more than 1,500 employee suggestions. He reportedly said October and November were encouraging, with revenue per available seat kilometre rising.",
+    "The airline posted a consolidated loss of over Rs 22,000 crore in 2025-26, more than double the prior year, citing airspace closures, higher jet fuel prices and the aftermath of last year's AI 171 crash. It is also reportedly seeking about $1.5 billion from shareholders Tata Sons and Singapore Airlines.",
+    "Gebremariam reportedly said Air India and Air India Express will increasingly operate as one airline at the back end, merging functions such as finance, HR and IT, while keeping separate operating certificates. He also floated a dedicated freighter business and an in-house tour operator.",
+    "With Pakistani airspace closed and Gulf disruption, Air India plans to shift more Europe and North America flights to Mumbai, grow Delhi's Asia and Australia services, and build Bengaluru as a third hub."
+   ],
+   "url": "https://indianexpress.com/article/business/air-india-6000-crore-cost-savings-profitability-10978544/",
+   "section": "business",
+   "scope": "business",
+   "source": "Indian Express",
+   "sourceGroup": "indian-express",
+   "publishedAt": "2026-11-25T16:10:48+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Indian Express",
+     "group": "indian-express",
+     "url": "https://indianexpress.com/article/business/air-india-6000-crore-cost-savings-profitability-10978544/"
+    }
+   ]
+  },
+  {
+   "id": "dd79c45da89da21b93d4",
+   "title": "India confirms senior military talks with China in Arunachal sector",
+   "deck": "The foreign ministry acknowledged the closely held corps commander meeting, which focused on border management and open lines of communication.",
+   "summary": [
+    "India has for the first time officially confirmed that its army and China's held senior-level talks this month in the Arunachal Pradesh sector. Foreign ministry spokesperson Randhir Jaiswal said on Wednesday that \"a meeting of the senior military commanders was held in the eastern sector recently\", focused on improving border management and addressing outstanding issues along the Line of Actual Control (LAC).",
+    "Jaiswal said such contacts aim to maintain peace and tranquillity and prevent escalation. The Indian Express reported that the talks began on 8 November, after Diwali, and ran nearly 10 days with a short break. Lt Gen Girish Kalia, who commands the army's III Corps, led the Indian side .",
+    "According to The Indian Express, the round sought to set engagement rules, avoid friction between troops, keep communication open and lower tensions, with large numbers of troops on both sides. The Hindu said they followed reports of aggressive Chinese posturing in Upper Subansiri.",
+    "It was the second round in the sector after talks on 6-7 September at the Wacha-Damai meeting point. In October, outgoing border police chief Shatrujeet Kapur said troops had faced off at several locations in Arunachal; the ministry replied that the LAC situation is disturbed when Chinese forces depart from established patrolling patterns.",
+    "Asked about a report that Chinese satellite data may have helped Pakistan track Indian forces during Operation Sindoor, Jaiswal said India was following developments and would take appropriate measures."
+   ],
+   "url": "https://indianexpress.com/article/india/peace-along-lac-india-china-hold-military-level-talks-in-arunachal-10978638/",
+   "section": "world",
+   "scope": "india",
+   "source": "Indian Express",
+   "sourceGroup": "indian-express",
+   "publishedAt": "2026-11-25T19:04:27+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Indian Express",
+     "group": "indian-express",
+     "url": "https://indianexpress.com/article/india/peace-along-lac-india-china-hold-military-level-talks-in-arunachal-10978638/"
+    },
+    {
+     "source": "The Hindu",
+     "group": "the-hindu",
+     "url": "https://www.thehindu.com/news/national/india-china-hold-high-level-talks-in-arunachal-sector-on-border-management-lac-issues-mea/article71745024.ece"
+    }
+   ]
+  },
+  {
+   "id": "d82093737c0d93de771b",
+   "title": "Supreme Court bench says delay in trial can justify bail even under UAPA",
+   "deck": "A two-judge bench granted bail in two cases, deepening a disagreement among benches over how far special-law restrictions limit courts.",
+   "summary": [
+    "The Supreme Court held on Wednesday that stringent provisions in special laws such as the Unlawful Activities (Prevention) Act cannot take away a constitutional court's power to grant bail where the fundamental right to a speedy trial is violated, the Times of India reported. The ruling came from a bench of Justices Dipankar Datta and Sheel Nagu.",
+    "The bench granted bail to a government doctor who had spent more than four years in jail over alleged links to the Naxal movement. In a separate case, it held that the seriousness of allegations alone cannot justify prolonged detention of an undertrial, and granted bail to senior officials accused in the multi-crore Jal Jeevan Mission scam in Rajasthan.",
+    "The orders rely on the Najeeb case, a 2021 three-judge ruling written by Chief Justice Surya Kant. It said courts must respect the legislative policy against bail, but that such rigours \"will melt down\" when trial is unlikely to finish within a reasonable time.",
+    "The report says benches have disagreed over that precedent. In rejecting Delhi riots accused Umar Khalid's bail plea, one bench said delay alone does not override a statutory regime enacted by Parliament. Another bench criticised that approach, saying Najeeb remained \"the law of the land\" and was not followed in Khalid's case. A third bench objected that judgments should not be answered through counter-observations from an equal-strength bench, and referred the matter to a larger bench."
+   ],
+   "url": "https://timesofindia.indiatimes.com/india/bail-to-be-granted-under-uapa-when-there-is-delay-in-trial-says-supreme-court/articleshow/136172749.cms",
+   "section": "world",
+   "scope": "world",
+   "source": "Times of India",
+   "sourceGroup": "times-group",
+   "publishedAt": "2026-11-25T22:07:08+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Times of India",
+     "group": "times-group",
+     "url": "https://timesofindia.indiatimes.com/india/bail-to-be-granted-under-uapa-when-there-is-delay-in-trial-says-supreme-court/articleshow/136172749.cms"
+    }
+   ]
+  },
+  {
+   "id": "03d526814c54fd39ce6e",
+   "title": "Israeli judges urge prosecutors to rethink Netanyahu corruption trial",
+   "deck": "A Jerusalem court panel told the attorney general that conviction looks unlikely in one case and doubtful in another, and Netanyahu demanded an end to the trial.",
+   "summary": [
+    "Judges in Israel have suggested that prosecutors drop bribery charges against Prime Minister Benjamin Netanyahu, the caretaker leader. The panel at the Jerusalem District Court summoned Attorney General Gali Baharav-Miara on Wednesday, an unusual step, to set out its concerns, according to the BBC.",
+    "Israeli media reported that Judge Rivka Friedman-Feldman told her the chances of conviction in Case 4,000 were low enough to warrant reconsidering it. That case concerns an alleged favour-for-coverage arrangement between Netanyahu and the controlling shareholder of Israel's biggest telecoms company. Both men deny wrongdoing. The judges also questioned whether Netanyahu's alleged conduct in Case 2,000, involving another media owner, crossed the line into criminal behaviour, and suggested prosecutors seek a plea deal in Case 1,000, which concerns gifts from an Australian billionaire. Baharav-Miara said she would consider the recommendations.",
+    "Netanyahu, who has always denied the allegations, called in a televised statement for the trial to end \"immediately\". He described \"ten years of terrible suffering\" for himself and his family and says he is the victim of a political witch-hunt. These are his claims; the court has not ruled.",
+    "The timing matters politically. An inconclusive election last month left both Netanyahu's bloc and that of rival Gadi Eisenkot short of a majority, and the president has given Eisenkot the first chance to form a government. He also faces an International Criminal Court arrest warrant, which he denies."
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cxj05mv723r2o",
+   "section": "world",
+   "scope": "world",
+   "source": "BBC News",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-11-25T19:47:39+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/cxj05mv723r2o"
+    }
+   ]
+  },
+  {
+   "id": "7583f52321a2849b1c95",
+   "title": "At least 31 dead after fuel tanker fire on Cairo ring road",
+   "deck": "Egypt's health ministry says dozens more were hurt when a tanker crash set vehicles ablaze in Giza's Warraq district.",
+   "summary": [
+    "A fuel tanker crash set off a large fire on Cairo's ring road on Wednesday evening, killing at least 31 people, Egypt's health ministry said. Twenty-one others were injured, according to the BBC. Earlier reports citing the public prosecutor's office put the toll at 30 dead and at least 25 hurt, so the figures have shifted as the count was updated.",
+    "The blaze struck a stretch of the highway in Warraq, a densely populated neighbourhood in Giza within Greater Cairo. More than two dozen cars and motorcycles were left charred, the prosecutor's office said. Rescue workers pulled people from burning vehicles, and hospitals treated patients for burns and smoke inhalation. The health ministry said it sent 39 ambulances.",
+    "Officials have not publicly explained how the fire started. State-owned media reported that the tanker overturned and soaked nearby vehicles with petrol. The state newspaper Al-Ahram, citing sources close to the investigation, said a high-voltage cable fell in front of the tanker, which belonged to a private contractor, causing the driver to lose control. It then crossed the central reservation and caught fire. These accounts have not been independently verified.",
+    "The prosecutor has opened an investigation and asked for DNA samples to help identify the dead. President Abdel Fatah al-Sisi offered condolences. State broadcaster NMA said the highway has since reopened. Nearly 6,000 people died on Egypt's roads last year, according to official figures."
+   ],
+   "url": "https://www.theguardian.com/world/2026/nov/25/people-killed-fuel-tanker-crash-ignites-large-fire-cairo-highway",
+   "section": "world",
+   "scope": "world",
+   "source": "The Guardian",
+   "sourceGroup": "guardian",
+   "publishedAt": "2026-11-26T00:39:10+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Guardian",
+     "group": "guardian",
+     "url": "https://www.theguardian.com/world/2026/nov/25/people-killed-fuel-tanker-crash-ignites-large-fire-cairo-highway"
+    },
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/cqy7rn30v314o"
+    }
+   ]
+  },
+  {
+   "id": "392d37d6cece7cd25c48",
+   "title": "Pakistani astronaut reaches China's Tiangong station on Shenzhou 24",
+   "deck": "Muhammad Zeeshan Ali becomes the first foreign astronaut to visit the station, which China presents as a step towards wider international cooperation.",
+   "summary": [
+    "China has flown a foreign astronaut to its Tiangong space station for the first time. Pakistan's Muhammad Zeeshan Ali, a 40-year-old air force pilot and payload specialist, is also the first Pakistani to reach orbit. He lifted off aboard Shenzhou 24 from the Jiuquan launch centre in north-west China on Wednesday and docked with the station about three and a half hours later, the Guardian reported.",
+    "China's space agency called his greeting by the resident crew its first foreign \"space handshake\". Ali trained for seven months in Beijing, including intensive Chinese-language lessons, and will run experiments such as growing microalgae as a possible food and testing how spaceflight affects quinoa seeds. He will not stay the usual six months. He is due to return with two members of the Shenzhou 23 crew, while commander Zhu Yangzhu stays to attempt China's first full year in space.",
+    "President Xi Jinping told Pakistan's president that Beijing was willing to work with all countries on the peaceful use of outer space. Analysts quoted by the Guardian see wider implications. Blaine Curcio said the flight shows China is open to such collaboration, while Andrew Jones said China is understood to be preparing to double the station's size. The US-led International Space Station is due to end operations from 2030, according to Nasa, which could leave Tiangong as the only permanently crewed outpost in low Earth orbit. The analysts' views are their assessments, not confirmed plans."
+   ],
+   "url": "https://www.theguardian.com/science/2026/nov/25/china-sends-first-pakistani-astronaut-into-space",
+   "section": "world",
+   "scope": "world",
+   "source": "The Guardian",
+   "sourceGroup": "guardian",
+   "publishedAt": "2026-11-25T14:18:29+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Guardian",
+     "group": "guardian",
+     "url": "https://www.theguardian.com/science/2026/nov/25/china-sends-first-pakistani-astronaut-into-space"
+    }
+   ]
+  },
+  {
+   "id": "2885a58cd8b09f3cbbc6",
+   "title": "Williams overspent 2025 F1 cost cap by £627,000; Alpine fined over reporting errors",
+   "deck": "The FIA says both teams struck accepted breach agreements, with Williams also losing a small slice of testing allowance.",
+   "summary": [
+    "Williams broke Formula 1's cost cap in 2025, the FIA announced on Wednesday. The team overspent by £627,000, or 0.48 per cent, which the governing body classed as a minor overspend and a procedural breach. The cap last season was $135m.",
+    "Williams accepted an agreement with the FIA that includes a fine, the size of which was not disclosed, and a 1.5 per cent cut to its permitted wind tunnel and CFD testing over the next 12 months. Autosport reported that this trims wind tunnel hours from 336 to 331 for the rest of the current period and from 352 to 347 in the first half of next year. Williams must also cover the cost of the FIA's investigation.",
+    "The FIA said there was no accusation or evidence that Williams acted in bad faith, and that the breach came from an interpretation adopted in good faith. Williams said it had believed administrative costs from restructuring the company fell outside the cap, but agreed to resolve the matter on the FIA's reading. It stressed it gained no advantage.",
+    "Alpine's case was a procedural breach without overspending. The team said its year-end reporting contained inaccuracies in how it treated exclusions and adjustments for items such as marketing, HR and employee bonus costs. It also faces an undisclosed fine and must pay investigation costs. Autosport noted that similar fines are usually thought to fall between $300,000 and $500,000, but that is not confirmed."
+   ],
+   "url": "https://www.autosport.com/f1/news/williams-breaches-2025-f1-cost-cap-reveals-penalty/10877744/",
+   "section": "formula-one",
+   "scope": "formula-one",
+   "source": "Autosport",
+   "sourceGroup": "motorsport-network",
+   "publishedAt": "2026-11-25T16:42:17+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Autosport",
+     "group": "motorsport-network",
+     "url": "https://www.autosport.com/f1/news/williams-breaches-2025-f1-cost-cap-reveals-penalty/10877744/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
+    },
+    {
+     "source": "BBC Sport",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/sport/formula1/articles/cxj05mv79z0do"
+    }
+   ]
+  },
+  {
+   "id": "5c12a1a7baa8fe10bca2",
+   "title": "Champions League: Isak double sinks Brugge, Man Utd draw in Lisbon, Lille beat Bayern",
+   "deck": "Liverpool won 3-0 away, Manchester United were held 2-2 by Sporting in a chaotic night, and Lille came from behind to beat Bayern Munich.",
+   "summary": [
+    "Liverpool beat Club Brugge 3-0 in the Champions League, with Alexander Isak scoring twice and Florian Wirtz once. Isak now has 10 goals this season and has scored in six consecutive away games, a run BBC Sport says only eight Liverpool players have matched. Manager Andoni Iraola called him \"in a great moment\", while Wirtz said the team's strength in depth was a key asset.",
+    "Manchester United drew 2-2 with Sporting in Lisbon, leaving Mauricio Pochettino still waiting for a first win as head coach. Goalkeeper Senne Lammens saved one penalty, then gave away another within 76 seconds, and Luis Suarez scored it. Bruno Fernandes levelled from the spot and then put United ahead when his shot hit a divot and bounced over the keeper. Lammens later spilled a high ball, allowing Suarez to equalise with an overhead kick.",
+    "The match was marked by refereeing disputes. A United goal before half-time was ruled out for a foul by Youri Tielemans, which former United player Ashley Young called a \"disgrace\", and a late apparent winner was disallowed by VAR for a foul on the keeper. Tielemans was sent off in stoppage time for a second yellow card. These are the pundits' opinions.",
+    "In France, Lille beat Bayern Munich 2-1, according to BBC Sport's match page, whose headline credited an own goal with sealing the comeback win. Fuller details of that match were not available in the sources used."
+   ],
+   "url": "https://www.bbc.co.uk/sport/football/articles/cqm2l0gelkzxo",
+   "section": "sport",
+   "scope": "sport",
+   "source": "BBC Sport",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-11-25T23:25:30+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC Sport",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cqm2l0gelkzxo"
+    },
+    {
+     "source": "BBC Sport",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cvrlg074ld74o"
+    },
+    {
+     "source": "www.bbc.com",
+     "group": "www.bbc.com",
+     "url": "https://www.bbc.com/sport/football/live/crp3eye835g3t"
+    }
+   ]
+  },
+  {
+   "id": "4f6b747353a43c255b32",
+   "title": "Gukesh and Sindarov draw Game 2 of world title match in 20 moves",
+   "deck": "The champion, playing White for the first time, took a repetition after a long think on the clock; the match stands level at 1-1.",
+   "summary": [
+    "Defending champion D Gukesh and challenger Javokhir Sindarov drew Game 2 of the 2026 World Chess Championship in Geneva on Wednesday, agreeing a result after only 20 moves. It was the second draw in a row, leaving the match tied at 1.0-1.0, the Indian Express reported.",
+    "Gukesh had White for the first time in the match and chose the solid London System. According to the report, Sindarov neutralised White's early initiative smoothly, and Gukesh then spent heavily on the clock. He took 14 minutes before castling on move 12 and nearly half an hour on move 16.",
+    "After Sindarov expanded on the kingside with 15...f5, Gukesh preferred caution to risk. The paper said he held only a slight edge while behind on time. The 20-year-old allowed a back-and-forth shuffle of knights and bishops, which let Sindarov claim a draw by threefold repetition on move 20.",
+    "The Indian Express called it an uncharacteristically quiet outing with White for Gukesh, who rarely settles for an early draw. That characterisation is the newspaper's view rather than an official one. Sindarov will have the White pieces in Game 3 on Thursday."
+   ],
+   "url": "https://indianexpress.com/article/sports/chess/gukesh-vs-sindarov-game-2-quick-draw-world-championship-10978552/",
+   "section": "sport",
+   "scope": "sport",
+   "source": "Indian Express",
+   "sourceGroup": "indian-express",
+   "publishedAt": "2026-11-25T16:20:43+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Indian Express",
+     "group": "indian-express",
+     "url": "https://indianexpress.com/article/sports/chess/gukesh-vs-sindarov-game-2-quick-draw-world-championship-10978552/"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Indian Express",
+   "section": "world",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "NDTV",
+   "section": "world",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "The Hindu",
+   "section": "world",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "Times of India",
+   "section": "world",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "BBC News",
+   "section": "world",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "The Guardian",
+   "section": "world",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "TechCrunch",
+   "section": "technology",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "The Verge",
+   "section": "technology",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "BBC News",
+   "section": "technology",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "Indian Express",
+   "section": "business",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "BBC News",
+   "section": "business",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "Economic Times",
+   "section": "business",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "BBC Sport",
+   "section": "formula-one",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "Autosport",
+   "section": "formula-one",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "BBC Sport",
+   "section": "sport",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "Indian Express",
+   "section": "sport",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "Gadgets 360",
+   "section": "deals",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "Indian Express",
+   "section": "local",
+   "status": "ok",
+   "count": 0
+  }
+ ]
+}
