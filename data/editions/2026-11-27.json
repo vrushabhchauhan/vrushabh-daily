@@ -1,0 +1,485 @@
+{
+ "schemaVersion": 1,
+ "date": "2026-11-27",
+ "generatedAt": "2026-11-27T02:12:00+00:00",
+ "timezone": "Asia/Kolkata",
+ "windowHours": 48,
+ "primaryWindowHours": 24,
+ "summaryMode": "original-articles",
+ "localLimit": 1,
+ "stories": [
+  {
+   "id": "33b3d08d99aeb285e8be",
+   "title": "Nvidia pauses server shipments to four Southeast Asian countries",
+   "deck": "The chipmaker has reportedly told manufacturing partners to hold back deliveries while it checks that regional customers meet US export rules.",
+   "summary": [
+    "Nvidia has told its manufacturing partners to stop shipping servers to Malaysia, Singapore, Thailand and Indonesia, according to a report from the Wall Street Journal that TechCrunch relays. The pause has no announced end date. The report names Dell and Super Micro among the partners affected. Nvidia has not been quoted in that account, and the detail comes from the newspaper's sourcing rather than from a company statement.",
+    "The reported reason is compliance. The pause gives Nvidia time to check whether partners and customers in the region satisfy American export requirements. It follows a tightening of Washington's effort to keep advanced AI chips away from China.",
+    "The background is a loophole. Chinese companies had been renting access to Nvidia chips remotely, running workloads in data centres located in these Southeast Asian countries rather than buying the hardware for use at home. TechCrunch notes that the US Commerce Department closed that route earlier this month.",
+    "The Institute for Progress, a research group, estimates that such remote data centres supply about 24 per cent of China's AI computing power. If that figure is right, a lasting halt on shipments could matter well beyond the four countries named.",
+    "Readers should treat the details as reported, not confirmed: the length of the pause and the exact scope of the checks are not yet public."
+   ],
+   "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
+   "section": "technology",
+   "scope": "technology",
+   "source": "TechCrunch",
+   "sourceGroup": "techcrunch",
+   "publishedAt": "2026-11-26T20:03:54+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "TechCrunch",
+     "group": "techcrunch",
+     "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/"
+    }
+   ]
+  },
+  {
+   "id": "6017eb39d3e996ca3092",
+   "title": "Rockstar staff vote against recognising a union ahead of Grand Theft Auto VI",
+   "deck": "Workers at the studio rejected the IWGB recognition agreement by 75 per cent, while the union says organising will continue.",
+   "summary": [
+    "Workers at Rockstar Games have voted against a union recognition agreement with the Independent Workers' Union of Great Britain, the IWGB. Voting ran from 12 to 26 November. The Verge reports that 75 per cent of votes were cast against the agreement and 25 per cent in favour, so the studio, which is preparing the release of Grand Theft Auto VI, will not be unionised under this process.",
+    "The result lands against a dispute that is still unresolved. The union says Rockstar fired 31 IWGB members last year and calls that union busting. That claim has gone to a UK employment tribunal, and no judgment has been issued. The tribunal's eventual finding is separate from the vote and could still shape how the company's labour relations are viewed.",
+    "The two sides read the outcome differently. The IWGB told The Verge that workers will keep organising and that hundreds of their coworkers voted in favour. Jennifer Kolbe, Rockstar's head of publishing, told Bloomberg News that she is proud of the team, its culture and the launch of the game, and that the result reflects strong support for continuing direct relationships between the company and its staff.",
+    "Those statements are positions, not findings. The vote counts are as reported by The Verge, and no turnout figure was given in the account we reviewed."
+   ],
+   "url": "https://www.theverge.com/games/1043169/rockstar-games-union-vote-iwgb",
+   "section": "technology",
+   "scope": "technology",
+   "source": "The Verge",
+   "sourceGroup": "the-verge",
+   "publishedAt": "2026-11-26T15:55:24+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Verge",
+     "group": "the-verge",
+     "url": "https://www.theverge.com/games/1043169/rockstar-games-union-vote-iwgb"
+    }
+   ]
+  },
+  {
+   "id": "046ea33a313a0f1b1e38",
+   "title": "Judge blocks FCC from reviewing ABC's broadcast licences early",
+   "deck": "A federal court found Disney's network is likely to succeed on its claim that the regulator acted in retaliation for ABC's speech.",
+   "summary": [
+    "A US district judge has barred the Federal Communications Commission from carrying out an early review of ABC's broadcast licences. Judge Loren AliKhan issued a preliminary injunction on Wednesday, and she also refused the FCC's attempt to have ABC's First Amendment lawsuit dismissed, The Verge reports.",
+    "Disney, ABC's parent, was not due to renew the licences until 2028. The FCC had ordered the network to file for renewal early, saying the step was part of an investigation into Disney's diversity, equity and inclusion policies. The Verge notes the order came a day after President Donald Trump demanded that ABC fire late-night host Jimmy Kimmel over a skit about Melania Trump. Disney and ABC sued in August, arguing that the agency was punishing the network for its speech by threatening its licences.",
+    "The judge wrote that the plaintiffs are likely to succeed on their retaliation claim and that intervention is in the public interest. She added: \"No one doubts that the Commission may enforce the law in the manner it sees fit. But in doing so, Defendants may not retaliate against or punish Plaintiffs and other broadcast license holders for disfavored speech.\"",
+    "An injunction at this stage is not a final ruling. It pauses the FCC's review while the case continues, and the commission may still appeal. The Verge's account does not include a response from the FCC."
+   ],
+   "url": "https://www.theverge.com/policy/1043116/fcc-disney-abc-broadcast-licenses-review-early-judge-block",
+   "section": "technology",
+   "scope": "technology",
+   "source": "The Verge",
+   "sourceGroup": "the-verge",
+   "publishedAt": "2026-11-26T16:38:00+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Verge",
+     "group": "the-verge",
+     "url": "https://www.theverge.com/policy/1043116/fcc-disney-abc-broadcast-licenses-review-early-judge-block"
+    }
+   ]
+  },
+  {
+   "id": "ad78321ace8680254f26",
+   "title": "Google will publish many Android developers' phone numbers and addresses",
+   "deck": "The change responds to EU rules, and small developers worry about privacy, since Google shows the details worldwide.",
+   "summary": [
+    "Independent Android developers are raising privacy concerns after Google announced that many of them must make a phone number and address public on their Play Store listings. The Verge reports that the change is meant to satisfy European Union rules under the Digital Services Act.",
+    "Developers have until 1 February 2027 to declare whether they count as traders under UK and European law. Google says the definition broadly covers anyone earning revenue from apps, especially regular or high-volume revenue. Hobbyists, non-commercial developers and those who do not publish in the UK or Europe are exempt. Anyone who declares as a trader will have contact details shown publicly from 1 March, and Google says they will be visible worldwide.",
+    "Google does not accept PO boxes for the address on a developer's payment profile. One independent developer told The Elec that they were considering renting an office just to comply. The Verge's update says developers can use a registered agent service to supply a business address.",
+    "Apple faces the same regulations but handles them differently. It shows developer addresses only in the relevant European countries and accepts a PO box if the developer supplies a bill or receipt linking it to a regular address. The Verge asked Google why it bars PO boxes and shares details globally; the account we reviewed carries no answer."
+   ],
+   "url": "https://www.theverge.com/tech/1043228/android-play-store-google-developer-address-eu",
+   "section": "technology",
+   "scope": "technology",
+   "source": "The Verge",
+   "sourceGroup": "the-verge",
+   "publishedAt": "2026-11-26T17:06:24+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Verge",
+     "group": "the-verge",
+     "url": "https://www.theverge.com/tech/1043228/android-play-store-google-developer-address-eu"
+    }
+   ]
+  },
+  {
+   "id": "969298e6b06f5406bd09",
+   "title": "X adds parental controls for teenage accounts",
+   "deck": "Accounts for 13-to-17-year-olds default to a protected mode, and parents get limits but cannot read private messages.",
+   "summary": [
+    "X has introduced parental controls for teenagers, TechCrunch reports, roughly two decades after the service launched. Accounts held by 13-to-17-year-olds now default to what X calls protected mode, which blocks sensitive content and targeted ads. Teens can see which restrictions apply to their account.",
+    "Parents and guardians can see a weekly summary of time spent, set daily limits, require approval for new followers, filter words and manage direct-message settings. There are firm limits on what they can see. They cannot read private messages, view search or viewing history, or post as their teenager.",
+    "Michael O'Herlihy, X's head of safety, wrote that parents want practical tools while teens deserve room to grow and ownership of their accounts.",
+    "The launch follows months of criticism over X's AI chatbot producing sexualised images of children, child sexual abuse material, misinformation and the platform's rules on adult content. TechCrunch also cites a 2024 study finding that nearly a third of Gen Alpha children use an X account, although the service requires users to be at least 13. Whether the controls will reach younger users who join without accurate age details is not addressed in the account we reviewed."
+   ],
+   "url": "https://techcrunch.com/2026/11/26/x-finally-gets-parental-controls-after-20-years/",
+   "section": "technology",
+   "scope": "technology",
+   "source": "TechCrunch",
+   "sourceGroup": "techcrunch",
+   "publishedAt": "2026-11-26T19:31:50+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "TechCrunch",
+     "group": "techcrunch",
+     "url": "https://techcrunch.com/2026/11/26/x-finally-gets-parental-controls-after-20-years/"
+    }
+   ]
+  },
+  {
+   "id": "52319a0c7082c3954f07",
+   "title": "Tata Trusts take the chairman's casting vote to the Bombay High Court",
+   "deck": "Two trusts want the court to stop Tata Sons using a casting vote at its 30 November board meeting and to declare N Chandrasekaran's reappointment invalid.",
+   "summary": [
+    "Sir Dorabji Tata Trust and R D Tata Trust have gone to the Bombay High Court to block the Tata Sons chairman from using a casting vote when the board meets on 30 November, the Times of India and The Indian Express report. They also ask the court to declare invalid the 17 September resolution that reappointed N Chandrasekaran as chairman. His present term ends on 20 February 2027.",
+    "The reappointment was carried with a casting vote. The trusts' two nominee directors split: Noel Tata voted against and Venu Srinivasan for. Independent director Harish Manwani chaired that item and cast the deciding vote. The trusts argue that under Article 121 of the articles of association both nominees must back such a decision, and that a casting vote cannot cure a one-one split. They also seek Rs 65 crore in damages, Rs 50 crore for one trust and Rs 15 crore for the other. Tata Sons holds that Article 118 covers only new chairmen and that Article 121 gives the chairman a casting vote when the trusts' nominees differ.",
+    "The decision to sue was not unanimous. In the Sir Dorabji trust it passed 3-2, with Noel Tata, Neville Tata and Bhaskar Bhat in favour. Srinivasan and Vijay Singh opposed it and then approached the Charity Commissioner of Maharashtra.",
+    "The case was first mentioned before Justice Arif Doctor, who recused himself, and is due before Justice Abhay Ahuja on Friday. These are the trusts' arguments and a Tata group source's description, not findings. The two papers also differ on the trusts' combined stake in Tata Sons, so we leave that figure out."
+   ],
+   "url": "https://indianexpress.com/article/business/tata-battle-moves-to-court-tata-trusts-to-challenge-chandra-reappointment-via-casting-vote-n-chandrasekaran-10979140/",
+   "section": "business",
+   "scope": "business",
+   "source": "The Indian Express",
+   "sourceGroup": "indian-express",
+   "publishedAt": "2026-11-26T05:39:09+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Indian Express",
+     "group": "indian-express",
+     "url": "https://indianexpress.com/article/business/tata-battle-moves-to-court-tata-trusts-to-challenge-chandra-reappointment-via-casting-vote-n-chandrasekaran-10979140/"
+    },
+    {
+     "source": "Times of India",
+     "group": "times-group",
+     "url": "https://timesofindia.indiatimes.com/india/trusts-move-hc-to-block-chairs-casting-vote-at-tata-sons-meet/articleshow/136206446.cms"
+    }
+   ]
+  },
+  {
+   "id": "a6643b5706d084aa187c",
+   "title": "India's net FDI turns sharply negative in September, worst in at least 15 years",
+   "deck": "Net outflows of $4.95 billion reflect weak gross inflows, record repatriation and a jump in Indian companies' overseas investment.",
+   "summary": [
+    "India recorded net foreign direct investment outflows of $4.95 billion in September, the worst monthly figure in the Reserve Bank of India's series, which begins in March 2011, The Indian Express reports. The previous worst was a $2.69 billion outflow in July 2024.",
+    "Three things drove the result. Gross inflows fell to $5.91 billion, down 18 per cent from a year earlier and 47 per cent from August. Repatriations, which include profits, dividends and asset sales by foreign companies, hit a record $6.45 billion. And Indian firms' own direct investment abroad rose to $4.41 billion, more than double August's level. The RBI's monthly bulletin says about two-thirds of gross inflows went to manufacturing, communication and computer services, with Singapore and the United States the main source countries.",
+    "The wider picture is less bleak. For April to September, net FDI inflows were $8.82 billion, up 20 per cent from $7.35 billion a year earlier, and gross inflows reached $60.9 billion, up 16 per cent. Net inflows for 2025-26 were $7.49 billion, held down by rising repatriation and outward investment.",
+    "Economists at ICICI Securities Primary Dealership, cited in the report, called the September figure a surprise that will dampen optimism for the year, and see net inflows of about $15 billion in 2026-27. The weak flows have fed pressure on the rupee."
+   ],
+   "url": "https://indianexpress.com/article/business/india-net-fdi-outflow-4-95-billion-september-worst-15-years-rbi-data-10979033/",
+   "section": "business",
+   "scope": "business",
+   "source": "The Indian Express",
+   "sourceGroup": "indian-express",
+   "publishedAt": "2026-11-26T09:40:24+05:30",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Indian Express",
+     "group": "indian-express",
+     "url": "https://indianexpress.com/article/business/india-net-fdi-outflow-4-95-billion-september-worst-15-years-rbi-data-10979033/"
+    }
+   ]
+  },
+  {
+   "id": "5a4689745e61697f9034",
+   "title": "Rupee rebounds from Asia's weakest currency to its strongest in November",
+   "deck": "A gain of almost 3 per cent follows RBI curbs on speculation, record foreign equity buying and cooler oil prices.",
+   "summary": [
+    "The rupee has gained almost 3 per cent in November, moving from Asia's worst-performing currency to its best, The Indian Express reports. It closed at 92.24 per dollar on Wednesday, up 0.6 per cent on the day, after touching an eight-month high of 92.18. In May it had come close to 97. The currency is now down 2.6 per cent for 2026, against a fall of more than 7 per cent on 9 October.",
+    "The paper credits several causes. On 10 October the Reserve Bank of India introduced measures that made betting against the rupee costlier, including a Foreign Exchange Risk Reserve that requires banks to hold 20 per cent of larger forex derivative contracts in cash with the central bank. The RBI also supplies $500 million a day directly to oil marketing companies. Foreign investors bought a record $15 billion of Indian shares in November, and oil prices have cooled.",
+    "Analysts urge caution. Dhiraj Nim of ANZ said the current rate may not reflect true value and remains heavily shaped by policy, and he sees support for the dollar-rupee pair around 90 to 91. Economists at ICICI Securities Primary Dealership said fundamentals should improve considerably before the October curbs are reversed.",
+    "The recovery sits awkwardly beside the RBI's data on net FDI, which showed a $4.9 billion outflow in September, the worst since at least 2011."
+   ],
+   "url": "https://indianexpress.com/article/business/rupee-91-dollar-rbi-fpi-10978976/",
+   "section": "business",
+   "scope": "business",
+   "source": "The Indian Express",
+   "sourceGroup": "indian-express",
+   "publishedAt": "2026-11-26T08:26:18+05:30",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Indian Express",
+     "group": "indian-express",
+     "url": "https://indianexpress.com/article/business/rupee-91-dollar-rbi-fpi-10978976/"
+    }
+   ]
+  },
+  {
+   "id": "35dbca4e0759225793f0",
+   "title": "Parliament to reconvene on 30 November as delimitation bill returns",
+   "deck": "The government has called a short sitting, and the opposition says it is courting numbers for a two-thirds majority.",
+   "summary": [
+    "Parliamentary Affairs Minister Kiren Rijiju announced on Thursday that Parliament will meet again, 104 days after the Monsoon Session was adjourned on 13 August without being prorogued. The Lok Sabha sits from 30 November and the Rajya Sabha from 2 December, and both houses are due to finish on 3 December. Mr Rijiju described only \"essential government business\", but both The Hindu and The Indian Express link the session to an amended delimitation bill and women's reservation. The Union Cabinet is to meet on Friday.",
+    "The Hindu, citing unnamed sources, says the revised plan would raise Lok Sabha seats by a uniform 50 per cent, extend the freeze on using the 1971 Census for each state's share by 25 years, and use the 2011 Census to redraw constituencies within states. These details are not confirmed officially.",
+    "The earlier attempt failed. The Constitution (131st Amendment) Bill was defeated in April after falling short of two-thirds, with 298 votes for and 230 against among 528 present. A senior NDA leader told The Hindu the coalition expects at least 358 MPs, two short of what 540 present and voting would require.",
+    "Congress's Jairam Ramesh called the move an insult to the Constitution after 105 days of \"operation lotus\", and K C Venugopal said the party would not let the bill pass. Congress is also disputing a breakaway of 20 Trinamool MPs, which is under review by the Speaker. A top DMK leader said Tamil Nadu could lose up to 12 seats on newer Census figures. These are party claims, not established facts."
+   ],
+   "url": "https://www.thehindu.com/news/national/government-to-reconvene-parliament-from-november-30-to-december-3-kiren-rijiju/article71747089.ece",
+   "section": "world",
+   "scope": "india",
+   "source": "The Hindu",
+   "sourceGroup": "the-hindu",
+   "publishedAt": "2026-11-26T19:37:18+05:30",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Hindu",
+     "group": "the-hindu",
+     "url": "https://www.thehindu.com/news/national/government-to-reconvene-parliament-from-november-30-to-december-3-kiren-rijiju/article71747089.ece"
+    },
+    {
+     "source": "The Indian Express",
+     "group": "indian-express",
+     "url": "https://indianexpress.com/article/india/parliament-session-2026-lok-sabha-rajya-sabha-reconvene-10979976/"
+    }
+   ]
+  },
+  {
+   "id": "840c9c8a610d8daf92ca",
+   "title": "Supreme Court quashes Bihar's early release of former MP Anand Mohan",
+   "deck": "A two-judge bench called the 2023 change to prison rules indefensible and ordered him to surrender within a month.",
+   "summary": [
+    "The Supreme Court has set aside Bihar's decision to release former MP Anand Mohan early from his sentence for the 1994 lynching of district magistrate G Krishnaiah, the Times of India reports. The bench of Justices Dipankar Datta and Sheel Nagu held that the state's move was illegal and ordered Mohan to surrender within a month.",
+    "At issue is a change to prison rules. Bihar amended its remission rule so that those convicted of killing public servants were no longer disqualified from early release, and Mohan was freed after the change. The court declared the 10 April 2023 notification unconstitutional, invalid and inoperative, and quashed the 24 April 2023 order that released him. It called the amendment indefensible and said the state had given no rationale for altering the law.",
+    "The judges quoted Theodore Roosevelt for the idea that justice means finding out what is right and upholding it, rather than staying neutral between right and wrong.",
+    "The ruling does not close the policy question. The state may start a fresh process to amend its remission policy, but the court said any move to revise or amend Rule 481 must not happen before Mohan surrenders within the month or is taken into custody. Our account rests on the Times of India's report of the judgment and has not been checked against the written order."
+   ],
+   "url": "https://timesofindia.indiatimes.com/india/bihar-move-illegal-says-supreme-court-quashes-premature-release-of-former-mp-anand-mohan/articleshow/136205451.cms",
+   "section": "world",
+   "scope": "india",
+   "source": "Times of India",
+   "sourceGroup": "times-group",
+   "publishedAt": "2026-11-27T03:43:09+05:30",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Times of India",
+     "group": "times-group",
+     "url": "https://timesofindia.indiatimes.com/india/bihar-move-illegal-says-supreme-court-quashes-premature-release-of-former-mp-anand-mohan/articleshow/136205451.cms"
+    }
+   ]
+  },
+  {
+   "id": "131c06f133bce9b44af9",
+   "title": "Supreme Court sets deadlines for warning labels on packaged food",
+   "deck": "FSSAI has four months to frame the rules, and companies get a year after notification to comply.",
+   "summary": [
+    "The Supreme Court has ordered the food regulator FSSAI to bring in front-of-pack warning labels, the Times of India reports. A bench of Justices J B Pardiwala and K Vinod Chandran gave the regulator four months to frame the rules. Food companies will then have one year from notification to comply, and the intervening 365 days work as a voluntary implementation period.",
+    "The labels are meant to flag high levels of sugar, saturated fat and salt inside red hexagons. The court rejected FSSAI's request for a single hexagon and directed a separate one for each nutrient, with a clear, prominent and legible font.",
+    "The judges were sharply critical of the regulator's pace. They said FSSAI had shown reluctance about international labelling practices, that India faces a major public-health crisis driven by unhealthy food, and that preventive measures are needed to protect the right to health. The court said it could not remain a mute spectator and that every day of delay means unlabelled foods keep being sold. It told FSSAI to anticipate impediments and act actively.",
+    "What happens next depends on the draft rules. Industry reaction and the exact thresholds for each nutrient are not in the report we reviewed."
+   ],
+   "url": "https://timesofindia.indiatimes.com/india/supreme-court-sets-timer-for-fssai-companies-to-implement-warning-labels/articleshow/136203147.cms",
+   "section": "world",
+   "scope": "india",
+   "source": "Times of India",
+   "sourceGroup": "times-group",
+   "publishedAt": "2026-11-27T02:42:17+05:30",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Times of India",
+     "group": "times-group",
+     "url": "https://timesofindia.indiatimes.com/india/supreme-court-sets-timer-for-fssai-companies-to-implement-warning-labels/articleshow/136203147.cms"
+    }
+   ]
+  },
+  {
+   "id": "070fa6bfc84f4bc91731",
+   "title": "New Zealand's governing coalition falls one seat short of a majority",
+   "deck": "Final results leave Christopher Luxon needing the centrist Opportunity party, or the country may face another election.",
+   "summary": [
+    "Final results in New Zealand's election show Prime Minister Christopher Luxon's right-leaning coalition one seat short of a majority, The Guardian and the BBC report. After special votes were counted, National holds 40 seats, its partners Act 13 and New Zealand First 12, a total of 65 in the 130-seat parliament. A majority needs 66. Preliminary results on 7 November had given the bloc a slim lead.",
+    "The other seats are Labour 36, the Greens 17, Te Pati Maori 5 and the centrist newcomer Opportunity 7. Official results show a Labour-led government is not possible either. Three electorate seats changed hands: Labour won Wairarapa from National by 81 votes and Hamilton East by 173, and the Greens took Wellington Bays from Labour by 1,610. Recount applications close on 3 December, and a recount could take about five more days.",
+    "Opportunity's leader, Qiulae Wong, has said she will negotiate first with the party holding the most seats. The party has listed bottom lines including action on the supermarket duopoly, capping political donations, a 10-year cross-party health plan, ending bottom trawling and stronger climate commitments. It says it will not do a deal if Winston Peters is foreign minister. Mr Luxon has softened an earlier ruling-out and says he wants common ground. Act and New Zealand First hold opposed climate policies, and Act is unlikely to back donation reforms, so talks may be hard. In 2023 coalition talks took five weeks."
+   ],
+   "url": "https://www.theguardian.com/world/2026/nov/27/new-zealand-nz-election-2026-final-results",
+   "section": "world",
+   "scope": "world",
+   "source": "The Guardian",
+   "sourceGroup": "guardian",
+   "publishedAt": "2026-11-27T01:41:50+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Guardian",
+     "group": "guardian",
+     "url": "https://www.theguardian.com/world/2026/nov/27/new-zealand-nz-election-2026-final-results"
+    },
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/c670278qk879o"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Indian Express",
+   "section": "world",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "NDTV",
+   "section": "world",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "The Hindu",
+   "section": "world",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "Times of India",
+   "section": "world",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "BBC News",
+   "section": "world",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "The Guardian",
+   "section": "world",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "TechCrunch",
+   "section": "technology",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "The Verge",
+   "section": "technology",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "BBC News",
+   "section": "technology",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "Indian Express",
+   "section": "business",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "BBC News",
+   "section": "business",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "Economic Times",
+   "section": "business",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "BBC Sport",
+   "section": "formula-one",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "Autosport",
+   "section": "formula-one",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "BBC Sport",
+   "section": "sport",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "Indian Express",
+   "section": "sport",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "Gadgets 360",
+   "section": "deals",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "Indian Express",
+   "section": "local",
+   "status": "ok",
+   "count": 0
+  }
+ ]
+}
