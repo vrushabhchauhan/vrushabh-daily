@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "date": "2026-11-27",
- "generatedAt": "2026-11-27T02:12:00+00:00",
+ "date": "2026-11-28",
+ "generatedAt": "2026-11-28T02:13:41.686163+00:00",
  "timezone": "Asia/Kolkata",
  "windowHours": 48,
  "primaryWindowHours": 24,
@@ -9,350 +9,22 @@
  "localLimit": 1,
  "stories": [
   {
-   "id": "33b3d08d99aeb285e8be",
-   "title": "Nvidia pauses server shipments to four Southeast Asian countries",
-   "deck": "The chipmaker has reportedly told manufacturing partners to hold back deliveries while it checks that regional customers meet US export rules.",
+   "id": "2a895774aad5a36d0d6b",
+   "title": "OpenAI hits back at Apple with its own trade-secrets lawsuit",
+   "deck": "OpenAI has filed counterclaims accusing Apple of stealing trade secrets and trapping staff, months after Apple sued it over alleged poaching.",
    "summary": [
-    "Nvidia has told its manufacturing partners to stop shipping servers to Malaysia, Singapore, Thailand and Indonesia, according to a report from the Wall Street Journal that TechCrunch relays. The pause has no announced end date. The report names Dell and Super Micro among the partners affected. Nvidia has not been quoted in that account, and the detail comes from the newspaper's sourcing rather than from a company statement.",
-    "The reported reason is compliance. The pause gives Nvidia time to check whether partners and customers in the region satisfy American export requirements. It follows a tightening of Washington's effort to keep advanced AI chips away from China.",
-    "The background is a loophole. Chinese companies had been renting access to Nvidia chips remotely, running workloads in data centres located in these Southeast Asian countries rather than buying the hardware for use at home. TechCrunch notes that the US Commerce Department closed that route earlier this month.",
-    "The Institute for Progress, a research group, estimates that such remote data centres supply about 24 per cent of China's AI computing power. If that figure is right, a lasting halt on shipments could matter well beyond the four countries named.",
-    "Readers should treat the details as reported, not confirmed: the length of the pause and the exact scope of the checks are not yet public."
+    "OpenAI has sued Apple, accusing the iPhone maker of stealing its trade secrets and of discouraging hardware suppliers from working on future OpenAI devices. The counterclaims were filed on Friday, 27 November, in a federal court in northern California, according to a Reuters report carried by the Guardian.",
+    "The filing answers a case Apple brought in July against OpenAI and two former Apple employees, Tang Tan and Chang Liu. Apple alleged that its trade secrets were misappropriated to help the ChatGPT maker enter consumer hardware. Tan spent 24 years at Apple and later helped launch the AI device startup io Products, which OpenAI acquired in 2025. OpenAI and the two men deny the allegations and say Apple's case relies on unauthorised monitoring of Liu's personal messages after he left.",
+    "In its new filing, OpenAI claims Apple gained confidential information by rehiring a former employee who had spent six months at OpenAI and saw details of a new device and its hardware roadmap. It says that, given the timing, taking those documents may have been his reason for joining. OpenAI also alleges that Apple's employment practices are designed to trap workers: staff are encouraged to use personal devices and accounts for work, then cannot cleanly separate them on leaving, and Apple keeps accessing them to monitor departing employees. OpenAI says 400 people have moved from Apple to OpenAI.",
+    "Apple denies using the rehired employee to reach OpenAI's confidential information and denies trying to suppress competition. It called the counterclaims a transparent attempt to distract from its own lawsuit. All of these are allegations from the two sides, and none has been tested in court. OpenAI and lawyers for Tan and Liu did not immediately comment, the report says.",
+    "The dispute reflects intensifying competition over talent and proprietary technology, as OpenAI develops AI-enabled personal devices that it says could outcompete Apple on its home turf."
    ],
-   "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
+   "url": "https://www.theguardian.com/technology/2026/nov/27/openai-countersues-apple-trade-secrets",
    "section": "technology",
    "scope": "technology",
-   "source": "TechCrunch",
-   "sourceGroup": "techcrunch",
-   "publishedAt": "2026-11-26T20:03:54+00:00",
-   "timestampType": "published",
-   "older": false,
-   "updated": false,
-   "kind": "news",
-   "summaryType": "ai-article",
-   "coverage": [
-    {
-     "source": "TechCrunch",
-     "group": "techcrunch",
-     "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/"
-    }
-   ]
-  },
-  {
-   "id": "6017eb39d3e996ca3092",
-   "title": "Rockstar staff vote against recognising a union ahead of Grand Theft Auto VI",
-   "deck": "Workers at the studio rejected the IWGB recognition agreement by 75 per cent, while the union says organising will continue.",
-   "summary": [
-    "Workers at Rockstar Games have voted against a union recognition agreement with the Independent Workers' Union of Great Britain, the IWGB. Voting ran from 12 to 26 November. The Verge reports that 75 per cent of votes were cast against the agreement and 25 per cent in favour, so the studio, which is preparing the release of Grand Theft Auto VI, will not be unionised under this process.",
-    "The result lands against a dispute that is still unresolved. The union says Rockstar fired 31 IWGB members last year and calls that union busting. That claim has gone to a UK employment tribunal, and no judgment has been issued. The tribunal's eventual finding is separate from the vote and could still shape how the company's labour relations are viewed.",
-    "The two sides read the outcome differently. The IWGB told The Verge that workers will keep organising and that hundreds of their coworkers voted in favour. Jennifer Kolbe, Rockstar's head of publishing, told Bloomberg News that she is proud of the team, its culture and the launch of the game, and that the result reflects strong support for continuing direct relationships between the company and its staff.",
-    "Those statements are positions, not findings. The vote counts are as reported by The Verge, and no turnout figure was given in the account we reviewed."
-   ],
-   "url": "https://www.theverge.com/games/1043169/rockstar-games-union-vote-iwgb",
-   "section": "technology",
-   "scope": "technology",
-   "source": "The Verge",
-   "sourceGroup": "the-verge",
-   "publishedAt": "2026-11-26T15:55:24+00:00",
-   "timestampType": "published",
-   "older": false,
-   "updated": false,
-   "kind": "news",
-   "summaryType": "ai-article",
-   "coverage": [
-    {
-     "source": "The Verge",
-     "group": "the-verge",
-     "url": "https://www.theverge.com/games/1043169/rockstar-games-union-vote-iwgb"
-    }
-   ]
-  },
-  {
-   "id": "046ea33a313a0f1b1e38",
-   "title": "Judge blocks FCC from reviewing ABC's broadcast licences early",
-   "deck": "A federal court found Disney's network is likely to succeed on its claim that the regulator acted in retaliation for ABC's speech.",
-   "summary": [
-    "A US district judge has barred the Federal Communications Commission from carrying out an early review of ABC's broadcast licences. Judge Loren AliKhan issued a preliminary injunction on Wednesday, and she also refused the FCC's attempt to have ABC's First Amendment lawsuit dismissed, The Verge reports.",
-    "Disney, ABC's parent, was not due to renew the licences until 2028. The FCC had ordered the network to file for renewal early, saying the step was part of an investigation into Disney's diversity, equity and inclusion policies. The Verge notes the order came a day after President Donald Trump demanded that ABC fire late-night host Jimmy Kimmel over a skit about Melania Trump. Disney and ABC sued in August, arguing that the agency was punishing the network for its speech by threatening its licences.",
-    "The judge wrote that the plaintiffs are likely to succeed on their retaliation claim and that intervention is in the public interest. She added: \"No one doubts that the Commission may enforce the law in the manner it sees fit. But in doing so, Defendants may not retaliate against or punish Plaintiffs and other broadcast license holders for disfavored speech.\"",
-    "An injunction at this stage is not a final ruling. It pauses the FCC's review while the case continues, and the commission may still appeal. The Verge's account does not include a response from the FCC."
-   ],
-   "url": "https://www.theverge.com/policy/1043116/fcc-disney-abc-broadcast-licenses-review-early-judge-block",
-   "section": "technology",
-   "scope": "technology",
-   "source": "The Verge",
-   "sourceGroup": "the-verge",
-   "publishedAt": "2026-11-26T16:38:00+00:00",
-   "timestampType": "published",
-   "older": false,
-   "updated": false,
-   "kind": "news",
-   "summaryType": "ai-article",
-   "coverage": [
-    {
-     "source": "The Verge",
-     "group": "the-verge",
-     "url": "https://www.theverge.com/policy/1043116/fcc-disney-abc-broadcast-licenses-review-early-judge-block"
-    }
-   ]
-  },
-  {
-   "id": "ad78321ace8680254f26",
-   "title": "Google will publish many Android developers' phone numbers and addresses",
-   "deck": "The change responds to EU rules, and small developers worry about privacy, since Google shows the details worldwide.",
-   "summary": [
-    "Independent Android developers are raising privacy concerns after Google announced that many of them must make a phone number and address public on their Play Store listings. The Verge reports that the change is meant to satisfy European Union rules under the Digital Services Act.",
-    "Developers have until 1 February 2027 to declare whether they count as traders under UK and European law. Google says the definition broadly covers anyone earning revenue from apps, especially regular or high-volume revenue. Hobbyists, non-commercial developers and those who do not publish in the UK or Europe are exempt. Anyone who declares as a trader will have contact details shown publicly from 1 March, and Google says they will be visible worldwide.",
-    "Google does not accept PO boxes for the address on a developer's payment profile. One independent developer told The Elec that they were considering renting an office just to comply. The Verge's update says developers can use a registered agent service to supply a business address.",
-    "Apple faces the same regulations but handles them differently. It shows developer addresses only in the relevant European countries and accepts a PO box if the developer supplies a bill or receipt linking it to a regular address. The Verge asked Google why it bars PO boxes and shares details globally; the account we reviewed carries no answer."
-   ],
-   "url": "https://www.theverge.com/tech/1043228/android-play-store-google-developer-address-eu",
-   "section": "technology",
-   "scope": "technology",
-   "source": "The Verge",
-   "sourceGroup": "the-verge",
-   "publishedAt": "2026-11-26T17:06:24+00:00",
-   "timestampType": "published",
-   "older": false,
-   "updated": false,
-   "kind": "news",
-   "summaryType": "ai-article",
-   "coverage": [
-    {
-     "source": "The Verge",
-     "group": "the-verge",
-     "url": "https://www.theverge.com/tech/1043228/android-play-store-google-developer-address-eu"
-    }
-   ]
-  },
-  {
-   "id": "969298e6b06f5406bd09",
-   "title": "X adds parental controls for teenage accounts",
-   "deck": "Accounts for 13-to-17-year-olds default to a protected mode, and parents get limits but cannot read private messages.",
-   "summary": [
-    "X has introduced parental controls for teenagers, TechCrunch reports, roughly two decades after the service launched. Accounts held by 13-to-17-year-olds now default to what X calls protected mode, which blocks sensitive content and targeted ads. Teens can see which restrictions apply to their account.",
-    "Parents and guardians can see a weekly summary of time spent, set daily limits, require approval for new followers, filter words and manage direct-message settings. There are firm limits on what they can see. They cannot read private messages, view search or viewing history, or post as their teenager.",
-    "Michael O'Herlihy, X's head of safety, wrote that parents want practical tools while teens deserve room to grow and ownership of their accounts.",
-    "The launch follows months of criticism over X's AI chatbot producing sexualised images of children, child sexual abuse material, misinformation and the platform's rules on adult content. TechCrunch also cites a 2024 study finding that nearly a third of Gen Alpha children use an X account, although the service requires users to be at least 13. Whether the controls will reach younger users who join without accurate age details is not addressed in the account we reviewed."
-   ],
-   "url": "https://techcrunch.com/2026/11/26/x-finally-gets-parental-controls-after-20-years/",
-   "section": "technology",
-   "scope": "technology",
-   "source": "TechCrunch",
-   "sourceGroup": "techcrunch",
-   "publishedAt": "2026-11-26T19:31:50+00:00",
-   "timestampType": "published",
-   "older": false,
-   "updated": false,
-   "kind": "news",
-   "summaryType": "ai-article",
-   "coverage": [
-    {
-     "source": "TechCrunch",
-     "group": "techcrunch",
-     "url": "https://techcrunch.com/2026/11/26/x-finally-gets-parental-controls-after-20-years/"
-    }
-   ]
-  },
-  {
-   "id": "52319a0c7082c3954f07",
-   "title": "Tata Trusts take the chairman's casting vote to the Bombay High Court",
-   "deck": "Two trusts want the court to stop Tata Sons using a casting vote at its 30 November board meeting and to declare N Chandrasekaran's reappointment invalid.",
-   "summary": [
-    "Sir Dorabji Tata Trust and R D Tata Trust have gone to the Bombay High Court to block the Tata Sons chairman from using a casting vote when the board meets on 30 November, the Times of India and The Indian Express report. They also ask the court to declare invalid the 17 September resolution that reappointed N Chandrasekaran as chairman. His present term ends on 20 February 2027.",
-    "The reappointment was carried with a casting vote. The trusts' two nominee directors split: Noel Tata voted against and Venu Srinivasan for. Independent director Harish Manwani chaired that item and cast the deciding vote. The trusts argue that under Article 121 of the articles of association both nominees must back such a decision, and that a casting vote cannot cure a one-one split. They also seek Rs 65 crore in damages, Rs 50 crore for one trust and Rs 15 crore for the other. Tata Sons holds that Article 118 covers only new chairmen and that Article 121 gives the chairman a casting vote when the trusts' nominees differ.",
-    "The decision to sue was not unanimous. In the Sir Dorabji trust it passed 3-2, with Noel Tata, Neville Tata and Bhaskar Bhat in favour. Srinivasan and Vijay Singh opposed it and then approached the Charity Commissioner of Maharashtra.",
-    "The case was first mentioned before Justice Arif Doctor, who recused himself, and is due before Justice Abhay Ahuja on Friday. These are the trusts' arguments and a Tata group source's description, not findings. The two papers also differ on the trusts' combined stake in Tata Sons, so we leave that figure out."
-   ],
-   "url": "https://indianexpress.com/article/business/tata-battle-moves-to-court-tata-trusts-to-challenge-chandra-reappointment-via-casting-vote-n-chandrasekaran-10979140/",
-   "section": "business",
-   "scope": "business",
-   "source": "The Indian Express",
-   "sourceGroup": "indian-express",
-   "publishedAt": "2026-11-26T05:39:09+00:00",
-   "timestampType": "published",
-   "older": false,
-   "updated": false,
-   "kind": "news",
-   "summaryType": "ai-article",
-   "coverage": [
-    {
-     "source": "The Indian Express",
-     "group": "indian-express",
-     "url": "https://indianexpress.com/article/business/tata-battle-moves-to-court-tata-trusts-to-challenge-chandra-reappointment-via-casting-vote-n-chandrasekaran-10979140/"
-    },
-    {
-     "source": "Times of India",
-     "group": "times-group",
-     "url": "https://timesofindia.indiatimes.com/india/trusts-move-hc-to-block-chairs-casting-vote-at-tata-sons-meet/articleshow/136206446.cms"
-    }
-   ]
-  },
-  {
-   "id": "a6643b5706d084aa187c",
-   "title": "India's net FDI turns sharply negative in September, worst in at least 15 years",
-   "deck": "Net outflows of $4.95 billion reflect weak gross inflows, record repatriation and a jump in Indian companies' overseas investment.",
-   "summary": [
-    "India recorded net foreign direct investment outflows of $4.95 billion in September, the worst monthly figure in the Reserve Bank of India's series, which begins in March 2011, The Indian Express reports. The previous worst was a $2.69 billion outflow in July 2024.",
-    "Three things drove the result. Gross inflows fell to $5.91 billion, down 18 per cent from a year earlier and 47 per cent from August. Repatriations, which include profits, dividends and asset sales by foreign companies, hit a record $6.45 billion. And Indian firms' own direct investment abroad rose to $4.41 billion, more than double August's level. The RBI's monthly bulletin says about two-thirds of gross inflows went to manufacturing, communication and computer services, with Singapore and the United States the main source countries.",
-    "The wider picture is less bleak. For April to September, net FDI inflows were $8.82 billion, up 20 per cent from $7.35 billion a year earlier, and gross inflows reached $60.9 billion, up 16 per cent. Net inflows for 2025-26 were $7.49 billion, held down by rising repatriation and outward investment.",
-    "Economists at ICICI Securities Primary Dealership, cited in the report, called the September figure a surprise that will dampen optimism for the year, and see net inflows of about $15 billion in 2026-27. The weak flows have fed pressure on the rupee."
-   ],
-   "url": "https://indianexpress.com/article/business/india-net-fdi-outflow-4-95-billion-september-worst-15-years-rbi-data-10979033/",
-   "section": "business",
-   "scope": "business",
-   "source": "The Indian Express",
-   "sourceGroup": "indian-express",
-   "publishedAt": "2026-11-26T09:40:24+05:30",
-   "timestampType": "published",
-   "older": false,
-   "updated": false,
-   "kind": "news",
-   "summaryType": "ai-article",
-   "coverage": [
-    {
-     "source": "The Indian Express",
-     "group": "indian-express",
-     "url": "https://indianexpress.com/article/business/india-net-fdi-outflow-4-95-billion-september-worst-15-years-rbi-data-10979033/"
-    }
-   ]
-  },
-  {
-   "id": "5a4689745e61697f9034",
-   "title": "Rupee rebounds from Asia's weakest currency to its strongest in November",
-   "deck": "A gain of almost 3 per cent follows RBI curbs on speculation, record foreign equity buying and cooler oil prices.",
-   "summary": [
-    "The rupee has gained almost 3 per cent in November, moving from Asia's worst-performing currency to its best, The Indian Express reports. It closed at 92.24 per dollar on Wednesday, up 0.6 per cent on the day, after touching an eight-month high of 92.18. In May it had come close to 97. The currency is now down 2.6 per cent for 2026, against a fall of more than 7 per cent on 9 October.",
-    "The paper credits several causes. On 10 October the Reserve Bank of India introduced measures that made betting against the rupee costlier, including a Foreign Exchange Risk Reserve that requires banks to hold 20 per cent of larger forex derivative contracts in cash with the central bank. The RBI also supplies $500 million a day directly to oil marketing companies. Foreign investors bought a record $15 billion of Indian shares in November, and oil prices have cooled.",
-    "Analysts urge caution. Dhiraj Nim of ANZ said the current rate may not reflect true value and remains heavily shaped by policy, and he sees support for the dollar-rupee pair around 90 to 91. Economists at ICICI Securities Primary Dealership said fundamentals should improve considerably before the October curbs are reversed.",
-    "The recovery sits awkwardly beside the RBI's data on net FDI, which showed a $4.9 billion outflow in September, the worst since at least 2011."
-   ],
-   "url": "https://indianexpress.com/article/business/rupee-91-dollar-rbi-fpi-10978976/",
-   "section": "business",
-   "scope": "business",
-   "source": "The Indian Express",
-   "sourceGroup": "indian-express",
-   "publishedAt": "2026-11-26T08:26:18+05:30",
-   "timestampType": "published",
-   "older": false,
-   "updated": false,
-   "kind": "news",
-   "summaryType": "ai-article",
-   "coverage": [
-    {
-     "source": "The Indian Express",
-     "group": "indian-express",
-     "url": "https://indianexpress.com/article/business/rupee-91-dollar-rbi-fpi-10978976/"
-    }
-   ]
-  },
-  {
-   "id": "35dbca4e0759225793f0",
-   "title": "Parliament to reconvene on 30 November as delimitation bill returns",
-   "deck": "The government has called a short sitting, and the opposition says it is courting numbers for a two-thirds majority.",
-   "summary": [
-    "Parliamentary Affairs Minister Kiren Rijiju announced on Thursday that Parliament will meet again, 104 days after the Monsoon Session was adjourned on 13 August without being prorogued. The Lok Sabha sits from 30 November and the Rajya Sabha from 2 December, and both houses are due to finish on 3 December. Mr Rijiju described only \"essential government business\", but both The Hindu and The Indian Express link the session to an amended delimitation bill and women's reservation. The Union Cabinet is to meet on Friday.",
-    "The Hindu, citing unnamed sources, says the revised plan would raise Lok Sabha seats by a uniform 50 per cent, extend the freeze on using the 1971 Census for each state's share by 25 years, and use the 2011 Census to redraw constituencies within states. These details are not confirmed officially.",
-    "The earlier attempt failed. The Constitution (131st Amendment) Bill was defeated in April after falling short of two-thirds, with 298 votes for and 230 against among 528 present. A senior NDA leader told The Hindu the coalition expects at least 358 MPs, two short of what 540 present and voting would require.",
-    "Congress's Jairam Ramesh called the move an insult to the Constitution after 105 days of \"operation lotus\", and K C Venugopal said the party would not let the bill pass. Congress is also disputing a breakaway of 20 Trinamool MPs, which is under review by the Speaker. A top DMK leader said Tamil Nadu could lose up to 12 seats on newer Census figures. These are party claims, not established facts."
-   ],
-   "url": "https://www.thehindu.com/news/national/government-to-reconvene-parliament-from-november-30-to-december-3-kiren-rijiju/article71747089.ece",
-   "section": "world",
-   "scope": "india",
-   "source": "The Hindu",
-   "sourceGroup": "the-hindu",
-   "publishedAt": "2026-11-26T19:37:18+05:30",
-   "timestampType": "published",
-   "older": false,
-   "updated": false,
-   "kind": "news",
-   "summaryType": "ai-article",
-   "coverage": [
-    {
-     "source": "The Hindu",
-     "group": "the-hindu",
-     "url": "https://www.thehindu.com/news/national/government-to-reconvene-parliament-from-november-30-to-december-3-kiren-rijiju/article71747089.ece"
-    },
-    {
-     "source": "The Indian Express",
-     "group": "indian-express",
-     "url": "https://indianexpress.com/article/india/parliament-session-2026-lok-sabha-rajya-sabha-reconvene-10979976/"
-    }
-   ]
-  },
-  {
-   "id": "840c9c8a610d8daf92ca",
-   "title": "Supreme Court quashes Bihar's early release of former MP Anand Mohan",
-   "deck": "A two-judge bench called the 2023 change to prison rules indefensible and ordered him to surrender within a month.",
-   "summary": [
-    "The Supreme Court has set aside Bihar's decision to release former MP Anand Mohan early from his sentence for the 1994 lynching of district magistrate G Krishnaiah, the Times of India reports. The bench of Justices Dipankar Datta and Sheel Nagu held that the state's move was illegal and ordered Mohan to surrender within a month.",
-    "At issue is a change to prison rules. Bihar amended its remission rule so that those convicted of killing public servants were no longer disqualified from early release, and Mohan was freed after the change. The court declared the 10 April 2023 notification unconstitutional, invalid and inoperative, and quashed the 24 April 2023 order that released him. It called the amendment indefensible and said the state had given no rationale for altering the law.",
-    "The judges quoted Theodore Roosevelt for the idea that justice means finding out what is right and upholding it, rather than staying neutral between right and wrong.",
-    "The ruling does not close the policy question. The state may start a fresh process to amend its remission policy, but the court said any move to revise or amend Rule 481 must not happen before Mohan surrenders within the month or is taken into custody. Our account rests on the Times of India's report of the judgment and has not been checked against the written order."
-   ],
-   "url": "https://timesofindia.indiatimes.com/india/bihar-move-illegal-says-supreme-court-quashes-premature-release-of-former-mp-anand-mohan/articleshow/136205451.cms",
-   "section": "world",
-   "scope": "india",
-   "source": "Times of India",
-   "sourceGroup": "times-group",
-   "publishedAt": "2026-11-27T03:43:09+05:30",
-   "timestampType": "published",
-   "older": false,
-   "updated": false,
-   "kind": "news",
-   "summaryType": "ai-article",
-   "coverage": [
-    {
-     "source": "Times of India",
-     "group": "times-group",
-     "url": "https://timesofindia.indiatimes.com/india/bihar-move-illegal-says-supreme-court-quashes-premature-release-of-former-mp-anand-mohan/articleshow/136205451.cms"
-    }
-   ]
-  },
-  {
-   "id": "131c06f133bce9b44af9",
-   "title": "Supreme Court sets deadlines for warning labels on packaged food",
-   "deck": "FSSAI has four months to frame the rules, and companies get a year after notification to comply.",
-   "summary": [
-    "The Supreme Court has ordered the food regulator FSSAI to bring in front-of-pack warning labels, the Times of India reports. A bench of Justices J B Pardiwala and K Vinod Chandran gave the regulator four months to frame the rules. Food companies will then have one year from notification to comply, and the intervening 365 days work as a voluntary implementation period.",
-    "The labels are meant to flag high levels of sugar, saturated fat and salt inside red hexagons. The court rejected FSSAI's request for a single hexagon and directed a separate one for each nutrient, with a clear, prominent and legible font.",
-    "The judges were sharply critical of the regulator's pace. They said FSSAI had shown reluctance about international labelling practices, that India faces a major public-health crisis driven by unhealthy food, and that preventive measures are needed to protect the right to health. The court said it could not remain a mute spectator and that every day of delay means unlabelled foods keep being sold. It told FSSAI to anticipate impediments and act actively.",
-    "What happens next depends on the draft rules. Industry reaction and the exact thresholds for each nutrient are not in the report we reviewed."
-   ],
-   "url": "https://timesofindia.indiatimes.com/india/supreme-court-sets-timer-for-fssai-companies-to-implement-warning-labels/articleshow/136203147.cms",
-   "section": "world",
-   "scope": "india",
-   "source": "Times of India",
-   "sourceGroup": "times-group",
-   "publishedAt": "2026-11-27T02:42:17+05:30",
-   "timestampType": "published",
-   "older": false,
-   "updated": false,
-   "kind": "news",
-   "summaryType": "ai-article",
-   "coverage": [
-    {
-     "source": "Times of India",
-     "group": "times-group",
-     "url": "https://timesofindia.indiatimes.com/india/supreme-court-sets-timer-for-fssai-companies-to-implement-warning-labels/articleshow/136203147.cms"
-    }
-   ]
-  },
-  {
-   "id": "070fa6bfc84f4bc91731",
-   "title": "New Zealand's governing coalition falls one seat short of a majority",
-   "deck": "Final results leave Christopher Luxon needing the centrist Opportunity party, or the country may face another election.",
-   "summary": [
-    "Final results in New Zealand's election show Prime Minister Christopher Luxon's right-leaning coalition one seat short of a majority, The Guardian and the BBC report. After special votes were counted, National holds 40 seats, its partners Act 13 and New Zealand First 12, a total of 65 in the 130-seat parliament. A majority needs 66. Preliminary results on 7 November had given the bloc a slim lead.",
-    "The other seats are Labour 36, the Greens 17, Te Pati Maori 5 and the centrist newcomer Opportunity 7. Official results show a Labour-led government is not possible either. Three electorate seats changed hands: Labour won Wairarapa from National by 81 votes and Hamilton East by 173, and the Greens took Wellington Bays from Labour by 1,610. Recount applications close on 3 December, and a recount could take about five more days.",
-    "Opportunity's leader, Qiulae Wong, has said she will negotiate first with the party holding the most seats. The party has listed bottom lines including action on the supermarket duopoly, capping political donations, a 10-year cross-party health plan, ending bottom trawling and stronger climate commitments. It says it will not do a deal if Winston Peters is foreign minister. Mr Luxon has softened an earlier ruling-out and says he wants common ground. Act and New Zealand First hold opposed climate policies, and Act is unlikely to back donation reforms, so talks may be hard. In 2023 coalition talks took five weeks."
-   ],
-   "url": "https://www.theguardian.com/world/2026/nov/27/new-zealand-nz-election-2026-final-results",
-   "section": "world",
-   "scope": "world",
    "source": "The Guardian",
    "sourceGroup": "guardian",
-   "publishedAt": "2026-11-27T01:41:50+00:00",
+   "publishedAt": "2026-11-27T23:28:00+00:00",
    "timestampType": "published",
    "older": false,
    "updated": false,
@@ -362,12 +34,624 @@
     {
      "source": "The Guardian",
      "group": "guardian",
-     "url": "https://www.theguardian.com/world/2026/nov/27/new-zealand-nz-election-2026-final-results"
-    },
+     "url": "https://www.theguardian.com/technology/2026/nov/27/openai-countersues-apple-trade-secrets"
+    }
+   ]
+  },
+  {
+   "id": "e61623718150f3be2297",
+   "title": "Asia's AI economies feel the shock of Nvidia's boardroom turmoil",
+   "deck": "Jensen Huang's sudden return as Nvidia chief shook tech stocks in Japan, South Korea and Taiwan and exposed how dependent the region has become on one company.",
+   "summary": [
+    "Jensen Huang's return as Nvidia's chief executive has jolted Asian markets and highlighted the region's heavy dependence on the chipmaker, according to a BBC report published on 26 November. Tech-heavy indexes in Japan, South Korea and Taiwan swung sharply this week: they rose after a near-trillion-dollar jump in Nvidia's share price, then fell on worries about political and regulatory scrutiny.",
+    "The exposure is broad. Nvidia outsources most chip production to Taiwan's TSMC, so Taiwan is vulnerable to shifts in AI demand, says Paul Cavey of East Asia Econ, who ties the island's growth since 2024 to AI-related exports. South Korea and Japan supply memory chips and equipment, with Samsung and SK Hynix making components. CBRE describes an unprecedented regional datacentre boom, with record investment of $11.6bn in 2025.",
+    "Risks are mounting. Washington announced rules last week to scrutinise datacentre operators in Singapore, Malaysia, Thailand, Indonesia and Brazil and to restrict access to computing power that Chinese firms rent abroad. The Financial Times reports Nvidia has paused shipments to South East Asia, though it is unclear whether that is temporary. The US also intends to ban Singapore-based Megaspeed, accused of smuggling chips to China; Megaspeed says it acts lawfully.",
+    "Politics adds uncertainty. President Trump said he persuaded Nvidia's board to reinstate Huang, drawing bipartisan criticism, and Huang is due to testify before Congress next week. Saxo Bank's Charu Chanana says his return leaves legal and political overhangs unresolved."
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo",
+   "section": "technology",
+   "scope": "technology",
+   "source": "BBC News",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-11-26T23:08:00+00:00",
+   "timestampType": "published",
+   "older": true,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
     {
      "source": "BBC News",
      "group": "bbc",
-     "url": "https://www.bbc.co.uk/news/articles/c670278qk879o"
+     "url": "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo"
+    }
+   ]
+  },
+  {
+   "id": "51474ac5f3935430a8fe",
+   "title": "Is Alice Huang a Chinese spy? The claim remains unproven",
+   "deck": "A TechCrunch analysis says the allegation at the heart of the Nvidia scandal rests on conflicting, mostly anonymous reports and no public evidence.",
+   "summary": [
+    "The claim that Alice Huang is a Chinese spy remains unproven, according to a TechCrunch analysis published on 26 November. Huang is a former executive at the data-centre company Megaspeed. She had an affair with Nvidia chief executive Jensen Huang, who resigned abruptly on 12 November after acknowledging it and was reinstated this week.",
+    "The claim first appeared in a classified memo written in March under Secretary of State Marco Rubio's oversight. Accounts differ: the Wall Street Journal says the memo did not definitively call her a spy, while CNN says it judged her an intelligence asset. The New York Times, citing people familiar with intelligence reports, says she was in contact with an officer of China's Ministry of State Security from spring 2025 until this autumn. China calls the claims a smear.",
+    "Since President Trump pushed for Jensen Huang's return, the administration has softened its tone. Attorney General Todd Blanche said he had no reason to call Nvidia anything but a good corporate citizen, and intelligence officials reportedly told Congress there is apparently no evidence the ministry directed the affair. TechCrunch says this does not clear her.",
+    "The author's opinion is that officials may be recasting the case to suit Trump's agenda, though that would not make their assessments wrong, and no new intelligence has been publicly identified. Who leaked the memo is unclear. Jensen Huang is due before a Senate committee next week."
+   ],
+   "url": "https://techcrunch.com/2026/11/26/is-alice-huang-a-spy-or-not/",
+   "section": "technology",
+   "scope": "technology",
+   "source": "TechCrunch",
+   "sourceGroup": "techcrunch",
+   "publishedAt": "2026-11-26T20:00:00+00:00",
+   "timestampType": "published",
+   "older": true,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "TechCrunch",
+     "group": "techcrunch",
+     "url": "https://techcrunch.com/2026/11/26/is-alice-huang-a-spy-or-not/"
+    }
+   ]
+  },
+  {
+   "id": "db367a35fb282de990d7",
+   "title": "Belgium orders Google to stop work on Wallonia datacentre",
+   "deck": "Regional officials say the building is nearly finished even though its modified planning permit was refused, and a prosecutor referral is planned.",
+   "summary": [
+    "Belgian authorities have ordered Google to halt construction of a large datacentre in the south of the country, because its requests to change the original planning permission were not approved. Wallonia regional official Raphaël Stokis told public broadcaster RTBF that inspectors found the building almost finished, with structural work complete, even though the permit had been refused. The Guardian reported it on 27 November.",
+    "According to Stokis, the roughly 300 workers on site received a verbal stop order, later confirmed in writing. Google said it is committed to open dialogue with the regional authorities. A regional government spokesperson told Agence France-Presse that a report is going to public prosecutors alleging a major offence, the illegal construction of a 3-hectare building.",
+    "The site is a former coalmine at Aiseau-Presles, about 15km west of Charleroi. Google's 2024 permit covered three smaller air-cooled datacentres. In 2025 it asked to merge two into one larger facility and switch to liquid cooling, drawing 600 cubic metres of water an hour from the Sambre River. Officials approved this in April, but after appeals from residents and protest groups the infrastructure minister revoked the amended permit in August over drought concerns. Google has appealed to Belgium's council of state, with a ruling expected on 7 January.",
+    "Greenpeace published drone footage this week that it says shows work continuing. The case follows a Finnish criminal investigation, opened in October, into Google's forest clearing for a datacentre."
+   ],
+   "url": "https://www.theguardian.com/world/2026/nov/27/belgian-authorities-order-google-to-halt-datacentre-construction-over-lack-of-permits",
+   "section": "technology",
+   "scope": "technology",
+   "source": "The Guardian",
+   "sourceGroup": "guardian",
+   "publishedAt": "2026-11-27T17:21:00+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Guardian",
+     "group": "guardian",
+     "url": "https://www.theguardian.com/world/2026/nov/27/belgian-authorities-order-google-to-halt-datacentre-construction-over-lack-of-permits"
+    }
+   ]
+  },
+  {
+   "id": "004b94d5fc206f02f23c",
+   "title": "Gamers turn to AI and leaked files to build a PC version of GTA 6",
+   "deck": "With no official PC release announced, coders are using AI tools and a leaked Xbox build to recreate the game, and the publisher is issuing takedown notices.",
+   "summary": [
+    "Fans are using artificial intelligence tools and leaked files to try to make Grand Theft Auto 6 playable on PC, even though Rockstar has not announced an official PC version, according to a BBC report published on 28 November. The console game reportedly took $3.8bn in retail sales on its first full day. Rockstar has historically waited long after console launches, 19 months for GTA 5.",
+    "The report says a hacker or group called Cyberleek earlier this month released what it claimed was a near-complete Xbox development build, and later a file needed to launch it. Rockstar and parent company Take-Two have not confirmed the leak is authentic. Several groups say on X that they are using AI to decompile and adapt it. Take-Two has issued takedown notices to public projects on platforms such as GitHub.",
+    "YouTuber Mark Brown describes two cloning approaches: replication, where AI builds a copy from descriptions or screenshots, and reverse engineering, which works backwards from a finished game. Smaller studios worry, citing the makers of 204Snake, who had a near-identical copy removed. Anthropic has reportedly told Claude Code to avoid recreating specific existing games.",
+    "On legality, AI consultant Tommy Thompson calls decompilation a grey area that becomes largely illegal once used to redistribute software, and UK lawyer Aaron Treble says anyone selling a clone will almost certainly infringe copyright. Take-Two reportedly says it is focused on technical defences and legal action."
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo",
+   "section": "technology",
+   "scope": "technology",
+   "source": "BBC News",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-11-28T01:30:00+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo"
+    }
+   ]
+  },
+  {
+   "id": "05748362d8eb306720df",
+   "title": "High Court lets Tata Sons board meet on November 30 despite trusts' plea",
+   "deck": "The Bombay High Court refused Tata Trusts interim relief but said anything decided at the meeting will depend on its final orders.",
+   "summary": [
+    "The Bombay High Court on Friday, November 27, declined to give Tata Trusts any urgent relief and allowed the Tata Sons board meeting planned for November 30 to go ahead. Justice Abhay Ahuja said whatever the board decides will remain subject to the court's final orders.",
+    "Two of the trusts, Sir Dorabji Tata Trust and RD Tata Trust, filed suits on Thursday against Tata Sons and six of its directors. They challenge the September 17 board decision to reappoint N Chandrasekaran as executive chairman for another five years. They claim it passed only through the chairman's casting vote, which they say the Articles of Association do not permit where a majority of trust-nominated directors must approve. Noel Tata, who chairs the trusts, voted against it, according to The Indian Express.",
+    "These are the trusts' claims, and the court has not ruled on them. Harish Salve, for Tata Sons, said the company cannot be paralysed by trustee differences and that the board must meet because the Reserve Bank of India has set a December 12 deadline on the mandated listing. Abhishek Manu Singhvi, for the trusts, called that deadline a ploy. The judge asked what the trusts feared, given that Chandrasekaran already holds the post.",
+    "Tata Sons and the other respondents must file replies, and the matter returns to court in January 2027; the two reports give slightly different dates."
+   ],
+   "url": "https://indianexpress.com/article/business/bombay-hc-tata-trusts-relief-tata-sons-board-meeting-november-30-10981533/",
+   "section": "business",
+   "scope": "business",
+   "source": "Indian Express",
+   "sourceGroup": "indian-express",
+   "publishedAt": "2026-11-27T14:40:00+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Indian Express",
+     "group": "indian-express",
+     "url": "https://indianexpress.com/article/business/bombay-hc-tata-trusts-relief-tata-sons-board-meeting-november-30-10981533/"
+    },
+    {
+     "source": "Other publisher",
+     "group": "other",
+     "url": "https://www.thehindu.com/business/bombay-high-court-gives-go-ahead-for-tata-sons-board-meeting-on-november-30/article71752235.ece"
+    }
+   ]
+  },
+  {
+   "id": "3c2ddedb7429b084141f",
+   "title": "Goyal says India-US trade deal is close after Washington unveils new tariff plan",
+   "deck": "The commerce minister said the path to an agreement is taking shape, as the US offered India a lower tariff rate if a deal is signed.",
+   "summary": [
+    "Commerce Minister Piyush Goyal said on Friday, November 27, that an India-US trade deal is \"close to culmination\" and that the process which had held up a final agreement is now taking shape. He was speaking at the Debt Capital Market Summit, a day after the United States published a new tariff structure following two Section 301 investigations covering India and 15 other countries.",
+    "According to The Indian Express, the US plan would charge India 17 per cent if a trade deal is signed, against 25 per cent with no deal. That is slightly better than the 18 to 20 per cent offered to ASEAN members such as Malaysia and Vietnam. Exporters quoted by the paper say the government must now decide what concessions to give for the eight-point difference.",
+    "Goyal also said India's October exports reached a record $90 billion, and that he hopes an EU trade agreement will be signed later this year and take effect in March. These are the minister's statements. India did not formally sign the deal outlined in February's joint statement, in which, the newspaper notes, it agreed to cut or remove tariffs on US industrial goods and many farm products.",
+    "The Indian Express also points to US leverage from a 2026 law allowing tariffs of up to 100 per cent on buyers of Russian oil and gas, a power paused before the November 3 midterm elections."
+   ],
+   "url": "https://indianexpress.com/article/business/us-trade-deal-path-piyush-goyal-us-tariff-10980874/",
+   "section": "business",
+   "scope": "business",
+   "source": "Indian Express",
+   "sourceGroup": "indian-express",
+   "publishedAt": "2026-11-27T08:05:00+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Indian Express",
+     "group": "indian-express",
+     "url": "https://indianexpress.com/article/business/us-trade-deal-path-piyush-goyal-us-tariff-10980874/"
+    }
+   ]
+  },
+  {
+   "id": "6d51fa8a6f326a156fd2",
+   "title": "Food regulator seeks prosecution of Bisleri over second failed water sample",
+   "deck": "Sources say FSSAI found coliform bacteria in a West Bengal sample; the company has said its product is safe.",
+   "summary": [
+    "India's food safety regulator, FSSAI, has sanctioned prosecution against Bisleri International after a packaged drinking water sample from its West Bengal plant failed laboratory testing, according to sources cited by the Press Trust of India. The reports appeared late on November 27 and early on November 28, before either side had commented on this case.",
+    "According to those sources, the sample came from a plant in Telipara village in Jalpaiguri and tested positive for coliform bacteria. Both a primary laboratory and a referral laboratory reportedly confirmed this. The Economic Times says such bacteria can enter water through sewage leaks or damaged pipes. The regulator barred sale of one batch, PB 201, on August 12, the sources say.",
+    "This is the second such action this week. FSSAI announced prosecution on Sunday over a sample from a Goa plant, which it said breached bromate limits and was later classed unsafe by a referral laboratory after polynuclear aromatic hydrocarbons were detected, according to the regulator. On Monday, Bisleri said its product is safe for consumption and that it would cooperate with FSSAI. That statement came before the West Bengal report, and the company has not been reported replying to it.",
+    "The cases sit within a wider campaign. FSSAI chief executive Rajit Punhani said earlier this week that samples of packaged water are being collected nationwide, with testing expected within one to two months, and that enforcement aims at compliance, not at causing panic."
+   ],
+   "url": "https://economictimes.indiatimes.com/industry/cons-products/fmcg/bisleri-in-fresh-trouble-after-fssai-finds-bacteria-in-west-bengal-sample/articleshow/136236026.cms",
+   "section": "business",
+   "scope": "business",
+   "source": "Economic Times",
+   "sourceGroup": "times-group",
+   "publishedAt": "2026-11-28T00:52:00+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Economic Times",
+     "group": "times-group",
+     "url": "https://economictimes.indiatimes.com/industry/cons-products/fmcg/bisleri-in-fresh-trouble-after-fssai-finds-bacteria-in-west-bengal-sample/articleshow/136236026.cms"
+    },
+    {
+     "source": "Other publisher",
+     "group": "other",
+     "url": "https://www.ndtv.com/india-news/bisleri-water-fails-lab-tests-coliform-bacteria-found-in-one-sample-report-12386738"
+    },
+    {
+     "source": "Other publisher",
+     "group": "other",
+     "url": "https://timesofindia.indiatimes.com/india/bisleri-in-fresh-trouble-after-fssai-finds-bacteria-in-west-bengal-water-sample/articleshow/136232845.cms"
+    }
+   ]
+  },
+  {
+   "id": "8820bba8e47d7e2ca92e",
+   "title": "Hiding number plates to dodge toll will cost five times the fee, on top of the toll",
+   "deck": "India's road transport ministry announced a heavy penalty for deliberately masking number plates at barrier-free toll plazas.",
+   "summary": [
+    "The Ministry of Road Transport and Highways announced on Friday, November 27, that motorists who deliberately mask, tamper with or hide their number plates to avoid toll at barrier-free plazas will pay a penalty of five times the toll. The penalty comes on top of the toll itself. The Indian Express and NDTV call it a five-times penalty, while the Times of India says six times the toll, counting the fee itself. On a Rs 100 toll, NDTV says, the total would be Rs 600.",
+    "The ministry said the penalty applies only where intent to evade the fee is established. It covers plates on the front, the rear or both, in cases where the FASTag also could not be detected. It applies at all multi-lane free flow plazas, now and in future. The Times of India says the ministry has asked the highways authority to start a pilot.",
+    "Identification will rely on technology. NDTV says the authority is using artificial intelligence-based vehicle fingerprinting and the Vahan registration database to trace owners, and the Times of India says images may be compared with those held in Vahan.",
+    "According to the ministry, seven plazas using the system showed a 19.84 per cent rise in net revenue by October 31. A low FASTag balance is not treated as evasion, NDTV notes: such motorists get an e-notice and owe only the toll if they pay within 72 hours."
+   ],
+   "url": "https://indianexpress.com/article/business/number-plate-tampering-five-times-toll-penalty-10981291/",
+   "section": "business",
+   "scope": "business",
+   "source": "Indian Express",
+   "sourceGroup": "indian-express",
+   "publishedAt": "2026-11-27T11:51:00+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Indian Express",
+     "group": "indian-express",
+     "url": "https://indianexpress.com/article/business/number-plate-tampering-five-times-toll-penalty-10981291/"
+    },
+    {
+     "source": "Other publisher",
+     "group": "other",
+     "url": "https://www.ndtv.com/india-news/hiding-number-plates-to-skip-toll-a-rs-100-toll-could-cost-you-rs-600-12387192"
+    },
+    {
+     "source": "Other publisher",
+     "group": "other",
+     "url": "https://timesofindia.indiatimes.com/india/masking-number-plates-to-evade-fastag-face-six-times-the-toll/articleshow/136230328.cms"
+    }
+   ]
+  },
+  {
+   "id": "c28a4b04e09368a6b881",
+   "title": "Norse Atlantic files for bankruptcy and cancels all flights",
+   "deck": "The Norwegian low-cost long-haul airline collapsed a day after suspending flights, blaming a fuel-price surge and failed rescue efforts.",
+   "summary": [
+    "Norse Atlantic Airways, the Norwegian low-cost carrier that flew long-haul routes on Boeing 787 Dreamliners, has filed for bankruptcy and cancelled all future flights. According to The Guardian, the airline told customers not to go to airports, including passengers stranded away from home. The collapse came on Friday, November 27, a day after the airline suspended all flights and warned that its finances were critical.",
+    " The Guardian says the board concluded operations were no longer viable after jet fuel costs doubled following the Iran war's start in February. The BBC adds that Norse did not hedge its fuel purchases, leaving it fully exposed, and that it lost $94.6m in the first half of the year. According to The Guardian, lessors served termination notices on all 12 of its aircraft on Friday.",
+    "Chief executive Eivind Roald said in a stock exchange statement that the board acted despite extensive efforts to find a solution, and apologised to those affected. He said the owning group and its UK subsidiary were trying to keep part of the business running. For now, UK flights are cancelled and ticket sales halted.",
+    "On Thursday the BBC reported that consumer group Which? advised customers not to cancel bookings themselves, because that could remove refund rights. Whether passengers get money back, it said, depends on how they booked and paid, so card providers, insurers and travel agents are the main routes."
+   ],
+   "url": "https://www.theguardian.com/business/2026/nov/27/norse-atlantic-airways-files-for-bankruptcy-cancels-all-future-flights",
+   "section": "business",
+   "scope": "business",
+   "source": "The Guardian",
+   "sourceGroup": "guardian",
+   "publishedAt": "2026-11-27T15:40:00+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Guardian",
+     "group": "guardian",
+     "url": "https://www.theguardian.com/business/2026/nov/27/norse-atlantic-airways-files-for-bankruptcy-cancels-all-future-flights"
+    },
+    {
+     "source": "Other publisher",
+     "group": "other",
+     "url": "https://www.bbc.co.uk/news/articles/c9kgmd0ldy0lo"
+    }
+   ]
+  },
+  {
+   "id": "b3989675921bbe79a86c",
+   "title": "Cabinet clears bills to add 50% more Lok Sabha seats and freeze state shares to 2051",
+   "deck": "The Union Cabinet approved a constitutional amendment and a delimitation bill on Friday, with Parliament due to take them up from November 30.",
+   "summary": [
+    "The Union Cabinet on Friday, November 27, cleared a new constitutional amendment bill, the 132nd, and a separate delimitation bill. They would raise Lok Sabha seats by 50 per cent in every state and Union territory, lifting the House's maximum strength from 550 to 850, according to The Hindu and The Times of India. The stated aim is to give immediate effect to one-third reservation for women in the Lok Sabha and state assemblies.",
+    "The main change from the 131st Amendment Bill, which failed to win a two-thirds majority in April, is how seats are shared. According to The Hindu, each state's share of Lok Sabha seats would stay frozen until 2051, a 25-year extension. The Times of India reports that 1971 Census proportions would still divide seats among states, while boundaries inside states would be redrawn using 2011 Census figures. A third bill covers seat increases in Delhi, Jammu and Kashmir and Puducherry.",
+    "Some opposition parties have shifted, according to reports. DMK chief M K Stalin said Tamil Nadu's 7.18 per cent share should not fall and state proportions should stay frozen for 25 years, The Times of India reported. The Indian Express quoted NCP (SP) spokesperson Jitendra Awhad saying the party will back the bill if the 50 per cent rise is uniform, and said the Congress has signalled a different position ahead of an INDIA bloc meeting on Saturday.",
+    "The Times of India's own tally puts the NDA at 355 Lok Sabha votes with DMK, NCP (SP) and YSR Congress, against 360 needed for two-thirds. That is not an official count, and no vote has been held. The Lok Sabha meets on November 30 and the Rajya Sabha on December 2."
+   ],
+   "url": "https://timesofindia.indiatimes.com/india/cabinet-clears-bills-to-raise-50-lok-sabha-seats-across-states-freeze-delimitation-till-2051/articleshow/136232892.cms",
+   "section": "world",
+   "scope": "india",
+   "source": "Times of India",
+   "sourceGroup": "times-group",
+   "publishedAt": "2026-11-27T20:12:00+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Times of India",
+     "group": "times-group",
+     "url": "https://timesofindia.indiatimes.com/india/cabinet-clears-bills-to-raise-50-lok-sabha-seats-across-states-freeze-delimitation-till-2051/articleshow/136232892.cms"
+    },
+    {
+     "source": "Other publisher",
+     "group": "other",
+     "url": "https://www.thehindu.com/news/national/centre-proposes-freeze-on-lok-sabha-seat-proportions-for-states-until-2051/article71752150.ece"
+    },
+    {
+     "source": "Other publisher",
+     "group": "other",
+     "url": "https://indianexpress.com/article/india/delimitation-bill-full-text-constitution-132nd-amendment-bill-lok-sabha-seats-10981637/"
+    },
+    {
+     "source": "Other publisher",
+     "group": "other",
+     "url": "https://indianexpress.com/article/india/ncp-sp-support-delimitation-bill-congress-india-bloc-10981405/"
+    }
+   ]
+  },
+  {
+   "id": "22b3b07c13eae83436e1",
+   "title": "Supreme Court suspends Madurai temple board, orders Karthigai lamp lit on hill pillar",
+   "deck": "The court said Tamil Nadu officials and temple trustees disobeyed its November 20 order and issued contempt notices, with the lighting ordered for Saturday.",
+   "summary": [
+    "The Supreme Court on Friday, November 27, ordered the Karthigai Deepam to be lit on Saturday, November 28, on the stone pillar called the deepathoon atop Thirupparankundram hill in Madurai. It also suspended the board of trustees of the Arulmigu Subramaniaswamy temple and began contempt proceedings. A bench of Justices Aravind Kumar and Vipul M. Pancholi said its November 20 order had not been followed, according to The Hindu.",
+    "The lamp was lit on Wednesday at the customary spot, the Deepa Mandapam, not on the pillar. The bench called the non-compliance wilful and described a pre-meditated conspiracy between the state and the trustees, The Hindu reported. Show-cause notices went to the Chief Secretary, the police chief, the Madurai Collector and others, who must appear on December 15. The Chief Secretary must file an affidavit within 10 days.",
+    "Two former High Court judges, S. Vaidyanathan and V. Parthiban, were named receivers. Central forces will provide security, with a 50-metre zone around the dargah cordoned off, and the public may light lamps on the hill. The court said the interim order gives no party future rights, and the main religious-rights case will be heard in January 2027.",
+    "Political reactions are claims, not findings. The Times of India reports that the BJP accused the Vijay government of treating Hindus as second-class citizens, while the DMK, Congress and Left parties have opposed lighting at the pillar."
+   ],
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/supreme-court-orders-karthigai-deepam-to-be-lit-on-deepathoon-on-november-28-issues-contempt-notice/article71751465.ece",
+   "section": "world",
+   "scope": "india",
+   "source": "The Hindu",
+   "sourceGroup": "the-hindu",
+   "publishedAt": "2026-11-27T18:36:00+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Hindu",
+     "group": "the-hindu",
+     "url": "https://www.thehindu.com/news/national/tamil-nadu/supreme-court-orders-karthigai-deepam-to-be-lit-on-deepathoon-on-november-28-issues-contempt-notice/article71751465.ece"
+    },
+    {
+     "source": "Other publisher",
+     "group": "other",
+     "url": "https://timesofindia.indiatimes.com/india/supreme-court-raps-tvk-government-orders-lamp-lit-at-tamil-nadu-site-today/articleshow/136233257.cms"
+    }
+   ]
+  },
+  {
+   "id": "0ee55cb0595725e90ab0",
+   "title": "Zelensky says Trump's 'friend' label for Putin is strange and urges tougher US line",
+   "deck": "In a BBC interview in Kyiv, Ukraine's president also said delays in US Patriot deliveries are costing lives.",
+   "summary": [
+    "Ukrainian President Volodymyr Zelensky has criticised Donald Trump for calling Vladimir Putin a friend, in a BBC interview at his Kyiv office, reported on November 27. He called it strange that Trump posted a photo embracing Putin, saying an aggressor cannot be a friend, and that neutrality toward an aggressor in effect supports both sides.",
+    "Zelensky said the United States was not pushing Russia hard enough in peace talks. The latest round, in Abu Dhabi earlier this month, made no obvious progress, he said, and talks are expected to resume in December. Asked again on Thursday, Trump said he could say Putin is not a friend, but wanted a deal and that the leaders' mutual dislike was the main obstacle.",
+    "On defence, Zelensky said Ukraine can now destroy about 70 per cent of Russia's fastest drones, but faces a very big shortage of ballistic-missile interceptors. He said Washington was delaying Patriot deliveries and had focused on the Middle East, and called the shortage a matter of lives. He confirmed Starlink and Starshield remain restricted in occupied areas, saying he did not know whose political decision that was.",
+    "He defended a strike that sank the Russian warship Merkury in eastern Libya, which Italy's Giorgia Meloni said risked spreading the war to the Mediterranean, calling it a fair target. He said Ukraine was bracing for a hard winter and would defend Kyiv."
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo",
+   "section": "world",
+   "scope": "world",
+   "source": "BBC News",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-11-27T18:00:00+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo"
+    }
+   ]
+  },
+  {
+   "id": "bd6ce6132fe50dc817a9",
+   "title": "Canada's Supreme Court largely upholds Quebec's religious symbols ban",
+   "deck": "A 6-1 ruling lets Bill 21 stand under the notwithstanding clause, while striking down its application to face coverings worn by elected members of the National Assembly.",
+   "summary": [
+    "Canada's Supreme Court on Friday, November 27, largely upheld Quebec's Bill 21, a 2019 law barring many public sector workers from wearing religious symbols such as the hijab, turban, kippah or cross at work. The Guardian reports the ruling was 6-1. Chief Justice Richard Wagner wrote that the law is rooted in Quebec's legitimate and historical commitment to state secularism.",
+    "The law is shielded by the notwithstanding clause, which lets governments override certain Charter rights. The court rejected most arguments that Bill 21 breached rights outside the clause, such as sex equality. It did find that the law infringes democratic rights by stopping elected members of the National Assembly from taking part if they wear a religious face covering. In a 4-3 split, it also said lower courts may declare a law inconsistent with the Charter even when the clause protects it, though it declined to do so here.",
+    "Reactions split. Prime Minister Mark Carney said his government would study the ruling and urged legislatures to respect minority rights, according to the BBC. Stephen Brown of the National Council of Canadian Muslims called the law discriminatory. The English Montreal School Board, a challenger, said it was disappointed but took comfort from some declarations. Bloc Québécois leader Yves-François Blanchet said the ruling confirmed Quebec's right to protect its values."
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cq3dgpy9lem3o",
+   "section": "world",
+   "scope": "world",
+   "source": "BBC News",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-11-27T16:53:00+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/cq3dgpy9lem3o"
+    },
+    {
+     "source": "Other publisher",
+     "group": "other",
+     "url": "https://www.theguardian.com/world/2026/nov/27/canadas-top-court-upholds-quebec-law-barring-public-sector-workers-from-wearing-religious-symbols"
+    }
+   ]
+  },
+  {
+   "id": "21d8bca4dce98adf5a68",
+   "title": "Spain's leaders make final pitches before Sunday's general election",
+   "deck": "Polls before the blackout showed the People's Party narrowly ahead, but the vote on November 29 is expected to be close.",
+   "summary": [
+    "Spain's main party leaders held closing rallies on Friday, November 27, before Sunday's general election, according to the BBC. Almost 39 million people can vote. No polls have been published since Monday, as Spanish law requires. Earlier surveys suggested a close contest, with the conservative People's Party (PP) narrowly ahead.",
+    "Prime Minister Pedro Sánchez, speaking in Madrid, said he could not imagine losing and accused PP leader Alberto Núñez Feijóo of planning a coalition with the far right. Feijóo, who ended in Seville, promised a new era of truth, decency and good governance and accused Sánchez of dodging questions on corruption, rail disasters, immigration and debt. He says he wants a majority backed by support agreements with Vox, and has not discussed ministerial posts with its leader, Santiago Abascal.",
+    "Vox ran its final rally in a Valencia bullring and hopes to nearly double the 33 seats it won three years ago. The BBC reported that a small part of the crowd chanted \"Viva Franco\". Ada Colau, head of the left-wing Broad Front, vowed a progressive government.",
+    "Thursday's TV debate was dominated by housing. Feijóo promised a million homes over four years, while Sánchez said housing should be a right, not an object of speculation. Sánchez accused Feijóo of sexism over a remark to Colau, which Feijóo later said was aimed at her silence on corruption."
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo",
+   "section": "world",
+   "scope": "world",
+   "source": "BBC News",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-11-27T21:55:00+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo"
+    }
+   ]
+  },
+  {
+   "id": "851264f07fed447a9473",
+   "title": "Antonelli leads Mercedes one-two in disrupted Qatar practice",
+   "deck": "Kimi Antonelli topped a second practice session at the Qatar Grand Prix that was broken up by two red flags, with Mercedes clear of the field.",
+   "summary": [
+    "Kimi Antonelli finished fastest in both Friday practice sessions at the Qatar Grand Prix, with Mercedes team-mate George Russell second in the evening running at Lusail. According to Autosport and the BBC, the gap between them was 0.127 seconds, and both set their times on medium tyres.",
+    "The second session was stopped twice. The first red flag let marshals clear gravel thrown onto the track after Ferrari's Charles Leclerc spun. The second came when Alpine's Pierre Gasly went off at Turn 14 and ended up stuck in the run-off area. Race control added 13 minutes to the session. Lewis Hamilton also stopped with an apparent power unit problem, bringing out a virtual safety car.",
+    "McLaren's Lando Norris and Oscar Piastri were next, followed by Max Verstappen and Isack Hadjar of Red Bull. Leclerc and Hamilton were seventh and eighth, more than a second off the pace. Race control noted a Hamilton and Verstappen moment for \"driving erratically\" but took no further action.",
+    "The drivers gave their own assessments. Norris said Mercedes were \"in a different category\", while Verstappen called it a difficult day and said his car's balance was too disconnected. Leclerc said Mercedes were faster than anyone expected.",
+    "Tyre wear is a concern at Lusail. According to the BBC, drivers will be limited to 27 laps per set of tyres in Sunday's 57-lap race, which forces at least two pit stops. The race starts at 16:00 GMT."
+   ],
+   "url": "https://www.autosport.com/f1/news/f1-qatar-gp-fp2-report/10878347/",
+   "section": "formula-one",
+   "scope": "formula-one",
+   "source": "Autosport",
+   "sourceGroup": "motorsport-network",
+   "publishedAt": "2026-11-27T18:20:00+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Autosport",
+     "group": "motorsport-network",
+     "url": "https://www.autosport.com/f1/news/f1-qatar-gp-fp2-report/10878347/"
+    },
+    {
+     "source": "Other publisher",
+     "group": "other",
+     "url": "https://www.bbc.co.uk/sport/formula1/articles/cqpv903y40jko"
+    }
+   ]
+  },
+  {
+   "id": "1ecbbdd105b073898a44",
+   "title": "FIA sets mid-2028 freeze on current F1 engines",
+   "deck": "The FIA's single-seater director says power unit development will stop in 2028 and work on the 2030 V8 will be restricted until then.",
+   "summary": [
+    "Formula 1 engine makers will be barred from developing the current hybrid V6 power units from mid-2028, according to Nikolas Tombazis, the FIA's single-seater director, who spoke to Autosport. Autosport first reported the plan at the Las Vegas Grand Prix.",
+    "The freeze begins with the 13th race of the 2028 season. After that point only reliability updates will be allowed, and performance upgrades will be banned. The FIA also wants to limit early work on the 2.1-litre turbocharged V8 due in 2030. Until 1 October 2027, manufacturers cannot run single-cylinder tests on a dynamometer. Full V8 power unit dyno work is not allowed before 1 July 2028. Newcomers are exempt, so General Motors can start simulation work on its Cadillac engine sooner.",
+    "Tombazis gave two reasons: cost, since manufacturers would otherwise run two programmes at once, and fairness. He said a manufacturer that is already competitive could stop work on the current engine early and move on to 2030, while a rival still catching up could not. Autosport cited Honda as a maker that could still be well behind.",
+    "That concern is tied to the ADUO system, which is under review in the paddock. Tombazis said the FIA is \"a bit late\" there and no decision has been made. He said the freeze itself has been agreed with all parties, and the aim is to allow as much convergence as possible before it starts."
+   ],
+   "url": "https://www.autosport.com/f1/news/fia-details-f1-engine-freeze-and-imposes-testing-restrictions-ahead-of-v8-return/10878336/",
+   "section": "formula-one",
+   "scope": "formula-one",
+   "source": "Autosport",
+   "sourceGroup": "motorsport-network",
+   "publishedAt": "2026-11-27T17:14:00+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Autosport",
+     "group": "motorsport-network",
+     "url": "https://www.autosport.com/f1/news/fia-details-f1-engine-freeze-and-imposes-testing-restrictions-ahead-of-v8-return/10878336/"
+    }
+   ]
+  },
+  {
+   "id": "8b74974a05e818b9bb28",
+   "title": "Marc Marquez to retire after Valencia finale",
+   "deck": "The eight-time MotoGP champion announced on Friday that this weekend's Valencia Grand Prix will be his last race, days after equalling the premier-class title record.",
+   "summary": [
+    "Marc Marquez will retire from MotoGP after the season-ending Valencia Grand Prix on Sunday, his Ducati team confirmed on Friday. The announcement came only days after the 33-year-old Spaniard won his eighth premier-class title in Portugal on 22 November, which equalled Giacomo Agostini's record and put him one ahead of Valentino Rossi.",
+    "According to the BBC, Marquez made the news public during live coverage of first practice. He held up handwritten cards from his garage, in the style of a scene from the film Love Actually. The cards thanked everyone who had been part of the journey and said: \"We made history.\" The Indian Express reported that he said he decided to retire at last month's Japanese Grand Prix, after the physical and mental cost of repeated injuries and operations.",
+    "The BBC reported that Marquez recovered from a 102-point deficit this year, the largest ever overcome in MotoGP, after injuries and surgery. He has now won ten world titles in all and has 80 premier-class victories, against Rossi's 89. His Ducati contract was extended to 2028 in June. The BBC added that the 2027 grid had already been set, with Marquez due to race alongside Pedro Acosta, so that line-up will now change.",
+    "The BBC's analysis called the news shocking and said many fans had hoped he would stay to chase a ninth title. That is the reporter's view."
+   ],
+   "url": "https://www.bbc.co.uk/sport/motorsport/articles/c539gd3r3mk2o",
+   "section": "sport",
+   "scope": "sport",
+   "source": "BBC Sport",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-11-27T12:28:00+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC Sport",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/sport/motorsport/articles/c539gd3r3mk2o"
+    },
+    {
+     "source": "Other publisher",
+     "group": "other",
+     "url": "https://indianexpress.com/article/sports/motor-sport/marc-marquez-retires-from-motogp-historic-8th-title-win-10981690/"
+    }
+   ]
+  },
+  {
+   "id": "aab84da469afb1e142dd",
+   "title": "Rohit Sharma named Mumbai Indians captain for IPL 2027",
+   "deck": "Mumbai Indians have handed the captaincy back to Rohit Sharma three years after replacing him with Hardik Pandya.",
+   "summary": [
+    "Mumbai Indians announced on Friday evening that Rohit Sharma will captain the side in the 2027 Indian Premier League season. The Indian Express reported that the statement came at 5:45 pm IST, a time that matches the number of IPL titles Rohit won as captain and his jersey number. He replaces Hardik Pandya, and the change comes three years to the day after the franchise removed Rohit from the job.",
+    "In the franchise's statement, Rohit said Mumbai Indians had been a huge part of his life and that leading the team was something he had always taken great pride in. The Indian Express said Hardik was traded earlier this month in a deal that brought left-arm seamer Arshdeep Singh from Punjab Kings. It also reported last month that the club wanted Rohit back.",
+    "The newspaper described the appointment, at age 39, as a stop-gap, since the next IPL mega auction follows the 2027 edition. That is the paper's interpretation, not something the club has said. The mini-auction for the coming season is set for Goa on 16 December.",
+    "Rohit first took charge of Mumbai in 2013 and won that year's title. He is the first captain to win five IPL titles, and he has scored 5,698 runs for Mumbai, a franchise record. In the IPL he has led 158 matches and won 87, and only MS Dhoni has more wins as a captain."
+   ],
+   "url": "https://indianexpress.com/article/sports/cricket/rohit-sharma-mumbai-indians-captain-hardik-pandya-ipl-2027-three-years-10980482/",
+   "section": "sport",
+   "scope": "sport",
+   "source": "Indian Express",
+   "sourceGroup": "indian-express",
+   "publishedAt": "2026-11-27T12:16:00+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Indian Express",
+     "group": "indian-express",
+     "url": "https://indianexpress.com/article/sports/cricket/rohit-sharma-mumbai-indians-captain-hardik-pandya-ipl-2027-three-years-10980482/"
+    }
+   ]
+  },
+  {
+   "id": "d4608df840085362e1fb",
+   "title": "India women beat Malaysia 6-2 to reach Asian Champions Trophy final",
+   "deck": "The defending champions will face China on Saturday in Bhopal as they chase a third straight title.",
+   "summary": [
+    "India's women beat Malaysia 6-2 in the second semi-final of the Asian Champions Trophy in Bhopal on Friday evening. They now play China in the final on Saturday, with a 7 pm start. According to the Indian Express, they are aiming for a third straight title.",
+    "India controlled the match from the start. A goal by Navneet Kaur in the second minute was ruled out by the video umpire. Mumtaz Khan then scored from a goalmouth scramble in the tenth minute. Navneet scored in the 18th minute with a diagonal shot, and Deepika made it 3-0 from a drag-flick in the 25th. Malaysia replied through Nur Azhar to make it 3-1, but Deepika scored another drag-flick before half-time to restore a three-goal lead.",
+    "Sunelita Toppo converted a penalty corner soon after the break for 5-1. Nuramirah Zulkifli, who the report called Malaysia's best player, struck a first-time shot in the 52nd minute to make it 5-2. Ishika added a sixth in the 57th minute from a rebound after a saved drag-flick.",
+    "Toppo was named player of the match. She said India knew Malaysia could cause problems with their speed and wanted to give their all in the tournament. Her comment came in a broadcast interview quoted by the Indian Express.",
+    "India and China have already met in this tournament. According to the report, India won that group-stage game 6-2."
+   ],
+   "url": "https://indianexpress.com/article/sports/hockey/india-asian-champions-trophy-final-6-2-win-over-malaysia-10981686/",
+   "section": "sport",
+   "scope": "sport",
+   "source": "Indian Express",
+   "sourceGroup": "indian-express",
+   "publishedAt": "2026-11-27T17:12:00+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Indian Express",
+     "group": "indian-express",
+     "url": "https://indianexpress.com/article/sports/hockey/india-asian-champions-trophy-final-6-2-win-over-malaysia-10981686/"
     }
    ]
   }
