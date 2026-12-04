@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "date": "2026-12-03",
- "generatedAt": "2026-12-03T02:10:10.881243+00:00",
+ "date": "2026-12-04",
+ "generatedAt": "2026-12-04T02:12:04.570322+00:00",
  "timezone": "Asia/Kolkata",
  "windowHours": 48,
  "primaryWindowHours": 24,
@@ -9,22 +9,21 @@
  "localLimit": 1,
  "stories": [
   {
-   "id": "eec821ab517f514967b4",
-   "title": "Canada warns some public websites may go offline after AI cyber threats",
-   "deck": "Ottawa says AI-enabled attackers reached nearly 125,000 files in an export-permit system and some public webpages will go offline as a precaution.",
+   "id": "cc2b04bff32fdacedc46",
+   "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+   "deck": "Nvidia's chief executive faced about three hours of bipartisan questioning in the Senate on chip smuggling to China and on his own credibility.",
    "summary": [
-    "Canada's government said on Tuesday that hackers using artificial-intelligence tools broke into one of its web-based systems and reached nearly 125,000 files, and that some public-facing webpages will be taken offline while security patches are applied.",
-    "The affected system is Nexcol, which manages export permits and certificates. Foreign Minister Anita Anand's office said about 4,600 individuals or organisations were affected and that Global Affairs Canada has contacted all of them directly. Her department first learned of the threat on 25 November, and services were restored three days later after the breach was contained. Officials described the unauthorised activity as the likely work of \"malicious cyber threat actors using AI-enabled tools\". The Canadian Centre for Cyber Security says such tools can link, automate and repeat several stages of an attack across many targets, and can help intruders find weaknesses faster than before.",
-    "Prime Minister Mark Carney told reporters that attacks of this kind will become \"more prevalent\" because of advances in AI, and said agencies are working on the problem. Defence Minister David McGuinty said the pattern is not unique to Canada and has also appeared in the United States and Europe.",
-    "The announcement follows a similar warning in Britain. Prime Minister Andy Burnham told a parliamentary committee that a recent attack on the Department for Work and Pensions was likely carried out with AI help, citing the speed and nature of the activity. That incident left millions of people without online access to pensions and benefits for several days. BBC reporting also lists recent attacks on Ukraine's air-raid alert app and on FBI databases.",
-    "What is established so far is limited to the government's own account: the scale of the breach, the number of people notified and the precautionary shutdown of some pages. The attackers have not been identified, and officials have not said what data the files contained beyond permits and certificates."
+    "Nvidia chief executive Jensen Huang appeared before the Senate Banking Committee on Thursday and was pressed by senators from both parties on whether the company's advanced AI chips have been diverted to China. TechCrunch and The Verge both described a hearing of roughly three hours in which lawmakers questioned what Nvidia knew, when it knew it, and whether its controls on downstream customers were adequate.",
+    "Huang acknowledged that chip smuggling to China happens, but disputed that Nvidia knowingly sold to customers it believed would divert chips. He said the supply chain is complicated and that Nvidia cannot reliably track chips once customers resell them. He said the company's own investigations into the Malaysian data-centre operator Megaspeed had not substantiated diversion, though Nvidia was still examining recent reports, including a Bloomberg report that Blackwell chips were found in a Chinese facility linked to Megaspeed. He added that Megaspeed was placed on a no-ship list in June 2025 after it seemed reluctant to let Nvidia inspect equipment.",
+    "Senators also raised Huang's relationship with Alice Huang, a former Megaspeed executive described in reports as an alleged Chinese spy. Huang stepped down in November after reports of his personal relationships surfaced and was reinstated by the board weeks later, which cited input from government officials that his return posed no national security risk. Under questioning he often answered that he did not recall details, and Republican Senator Pete Ricketts said Huang had spent years downplaying smuggling that he now acknowledged.",
+    "Senator Elizabeth Warren said afterwards that Huang had lied to Congress and that the committee would discuss referring him to the Justice Department. Those are her claims; Huang said his earlier statements were not lies and reflected his belief at the time. Huang pointed to new compliance roles, a board oversight committee and chip-tracking technology as steps to tighten controls. President Trump has signalled support for a thorough congressional probe."
    ],
-   "url": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o",
+   "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
    "section": "technology",
    "scope": "technology",
-   "source": "BBC News",
-   "sourceGroup": "bbc",
-   "publishedAt": "2026-12-02T17:43:28+00:00",
+   "source": "TechCrunch",
+   "sourceGroup": "techcrunch",
+   "publishedAt": "2026-12-04T00:35:52+00:00",
    "timestampType": "published",
    "older": false,
    "updated": false,
@@ -32,181 +31,32 @@
    "summaryType": "ai-article",
    "coverage": [
     {
-     "source": "BBC News",
-     "group": "bbc",
-     "url": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o"
+     "source": "TechCrunch",
+     "group": "techcrunch",
+     "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
     },
     {
-     "source": "The Guardian",
-     "group": "guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack"
+     "source": "The Verge",
+     "group": "the-verge",
+     "url": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments"
     }
    ]
   },
   {
-   "id": "d93486b9c69741251e23",
-   "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-   "deck": "Perplexity's postmortem describes a week-long, AI-driven intrusion that it stopped before attackers could hijack its cloud model account.",
+   "id": "82c8b61dade32f3b863d",
+   "title": "Tech companies issue urgent call for advanced security over AI threat",
+   "deck": "Eight major technology companies urged organisations to move to stronger encryption after a US government warning about advances in AI.",
    "summary": [
-    "Perplexity has published a detailed postmortem of an autonomous, AI-driven cyberattack that it says it fended off during the first week of November. The report appeared on the company's blog on Wednesday, and TechCrunch summarised it.",
-    "According to that account, the attacker spent a few days quietly collecting credentials and then began flooding Perplexity's servers with attempts to escalate privileges. The apparent goal was to gain enough access to hijack the company's Amazon Bedrock account, which provides access to frontier AI models. The attack ran on an open-source harness called Cairn, which resembles the Artex harness that security teams have been struggling with in recent weeks. Hundreds of Artex tools were found publicly exposed in early November.",
-    "The most unusual detail is how much Perplexity learned. It located one of the command-and-control servers directing the campaign, which had been left openly reachable on the internet, and so obtained an unusually complete picture of the operation. At least two other companies were targeted in the same way. The report calls them only \"Company A\" and \"Company B\" and does not name them. In each case the aim was the same: compromise accounts that can reach frontier models.",
-    "Perplexity says it repelled the attack. The episode fits a pattern reported elsewhere this week, including Canada's breach of an export-permit system and a UK welfare-site outage, in which automated, AI-assisted tools make attacks faster and harder to follow. The details here come from Perplexity's own report as relayed by TechCrunch; they have not been independently audited."
+    "Some of the world's largest technology companies have called on organisations to upgrade their encryption as soon as possible. OpenAI, Anthropic, Microsoft and Google are among eight signatories of a joint statement that also includes Cloudflare, Amazon, Oracle and Apple. It backs US guidance to move to post-quantum cryptography, a newer family of methods designed to withstand future attacks.",
+    "The call follows a warning from the US National Security Agency that recent but undisclosed findings by leading AI companies could pose a significant threat to encryption protecting sensitive information. The NSA said the findings do not represent an immediate and widespread threat. The companies have not said exactly what was discovered or how it could be used. On Monday Anthropic said one of its newest models had found potential weaknesses in advanced encryption, but not ones that endanger today's systems.",
+    "Reaction has been uneven. Cloudflare chief executive Matthew Prince said he had been briefed and that it was a big deal, then added that researchers had acted responsibly, there was time before any techniques were released, and it was still time to act. Ciaran Martin, a former head of Britain's National Cyber Security Centre, called Prince's first post grotesquely irresponsible and noted that existing UK guidance already gives organisations until 2031 to finish the most urgent upgrades. The Verge reported that cryptographers have worried for over a year that AI could speed up cryptographic research."
    ],
-   "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-   "section": "technology",
-   "scope": "technology",
-   "source": "TechCrunch",
-   "sourceGroup": "techcrunch",
-   "publishedAt": "2026-12-02T19:29:16+00:00",
-   "timestampType": "published",
-   "older": false,
-   "updated": false,
-   "kind": "news",
-   "summaryType": "ai-article",
-   "coverage": [
-    {
-     "source": "TechCrunch",
-     "group": "techcrunch",
-     "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
-    }
-   ]
-  },
-  {
-   "id": "200523ad9b3342c1341a",
-   "title": "Bernie Sanders declares AI a 'national emergency' and calls upon Congress to 'prevent a catastrophe for humanity'",
-   "deck": "The Vermont senator used a Senate floor speech to call for safeguards, as Nvidia's chief faces a second round of questioning.",
-   "summary": [
-    "Senator Bernie Sanders, an independent from Vermont, used a speech on the Senate floor on Wednesday to declare artificial intelligence a national emergency and to urge Congress to act. \"Right now, we are dealing with a product that leading experts warn could potentially wipe out all of humanity,\" he said, adding that Congress is letting it be built and deployed \"without even the most basic safeguards\".",
-    "The speech arrived while AI is already dominating Capitol Hill. Nvidia chief executive Jensen Huang spent nearly 12 hours before House committee leaders on Tuesday, answering questions about his relationship with an alleged Chinese spy and about AI chip diversion to China. Lawmakers worry that diversion could weaken the United States in the AI race. Huang is due at a public hearing of the Senate Banking Committee on Thursday.",
-    "Sanders leaned heavily on the warnings of researchers such as Yoshua Bengio and Geoffrey Hinton, arguing that their words may carry more weight with colleagues than his own. He acknowledged that he is known for opposing Big Tech and that critics call him an alarmist and anti-innovation. \"I would rather be safe than sorry,\" he said.",
-    "He also pointed to public sentiment. According to his remarks, voters this year decided 47 local ballot measures about AI data centres, and only one measure favouring data-centre development passed.",
-    "This is a statement of opinion and political advocacy, not a finding. The claim that AI could end humanity reflects concern voiced by some researchers, and others disagree about its likelihood. No legislation was announced alongside the speech."
-   ],
-   "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-   "section": "technology",
-   "scope": "technology",
-   "source": "TechCrunch",
-   "sourceGroup": "techcrunch",
-   "publishedAt": "2026-12-02T20:46:53+00:00",
-   "timestampType": "published",
-   "older": false,
-   "updated": false,
-   "kind": "news",
-   "summaryType": "ai-article",
-   "coverage": [
-    {
-     "source": "TechCrunch",
-     "group": "techcrunch",
-     "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/"
-    }
-   ]
-  },
-  {
-   "id": "d9d412b2f4a912a3f230",
-   "title": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
-   "deck": "Manifest says its purchase of a New York immigration firm is the first AI-native law-firm roll-up in the US; the price was reportedly about $5 million.",
-   "summary": [
-    "Manifest, an AI legal startup, announced on Wednesday that it has bought DiRaimondo & Schroeder, a 14-year-old New York immigration law firm. The company says the deal is part of a push to become a law firm in its own right rather than only a software vendor.",
-    "Manifest describes the purchase as the first AI-native law-firm roll-up in the United States. TechCrunch notes that Lawhive, another venture-backed company, did something similar in Britain last year by acquiring Woodstock Legal Services. The announcement says the founding partners had considered an eight-figure offer from a private-equity firm but chose Manifest for less money. A source told TechCrunch the price was around $5 million, mostly in equity. That figure is unconfirmed by the companies.",
-    "The firm's staff will join Manifest Law, the startup's legal arm, which runs on Manifest OS, software that automates administrative work. The New York company is almost three years old and raised a $60 million Series A in April from Menlo Ventures, Kleiner Perkins, First Round Capital and Quiet Capital.",
-    "The idea of AI companies operating as law firms is not new; Crosby launched a similar model about two years ago. TechCrunch argues that AI-led roll-ups are gaining attention and funding in Silicon Valley, and points to the recent collapse of the large firm Weil, Gotshal & Manges as a warning sign for traditional practices. That interpretation is the outlet's view. One acquisition does not yet show a trend, but it shows how investors are pushing AI companies toward owning the businesses they serve."
-   ],
-   "url": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/",
-   "section": "technology",
-   "scope": "technology",
-   "source": "TechCrunch",
-   "sourceGroup": "techcrunch",
-   "publishedAt": "2026-12-03T01:44:59+00:00",
-   "timestampType": "published",
-   "older": false,
-   "updated": false,
-   "kind": "news",
-   "summaryType": "ai-article",
-   "coverage": [
-    {
-     "source": "TechCrunch",
-     "group": "techcrunch",
-     "url": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/"
-    }
-   ]
-  },
-  {
-   "id": "baf3c33a2e2f63ebb8e4",
-   "title": "Waymo is opening its robotaxi services to teens in 6 more cities",
-   "deck": "Teenagers aged 13 to 17 with a linked parent account can now ride in driverless cars in Dallas, Houston, Miami, Orlando, San Antonio and Tampa.",
-   "summary": [
-    "Waymo said on Wednesday that it is widening a programme that lets teenagers hail its driverless taxis. Riders aged 13 to 17 who are linked to a parent or guardian account can now book rides in six more US cities: Dallas, Houston, Miami, Orlando, San Antonio and Tampa.",
-    "The programme began in summer 2025 in Phoenix and reached Nashville in September, so teens can now use the service in eight cities. Once an account is active, a teenager can request a ride anywhere inside Waymo's service area and bring friends. The company has previously said up to three guests aged 13 to 17 may join. It did not say how ages are verified.",
-    "The move comes as Waymo's business grows quickly. The company gave about 50,000 paid rides a week in May 2024 and reported more than 500,000 a week earlier this year, a tenfold rise. Over the same two years it went from a couple of markets to 15, with more planned. TechCrunch notes that new cities alone will not sustain growth. Rivals including Motional, Tesla and Zoox are also expanding, and every operator wants repeat customers who use robotaxis as a habit.",
-    "Winning families is one route to that habit. Uber has taken similar steps: it offers teen accounts and has opened rides to children as young as 10 in three US cities as a test. The commercial logic is clear, but parents and regulators may ask questions about supervision and safety. Waymo's announcement did not address how it handles an emergency when a minor travels without an adult."
-   ],
-   "url": "https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/",
-   "section": "technology",
-   "scope": "technology",
-   "source": "TechCrunch",
-   "sourceGroup": "techcrunch",
-   "publishedAt": "2026-12-02T21:41:32+00:00",
-   "timestampType": "published",
-   "older": false,
-   "updated": false,
-   "kind": "news",
-   "summaryType": "ai-article",
-   "coverage": [
-    {
-     "source": "TechCrunch",
-     "group": "techcrunch",
-     "url": "https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/"
-    }
-   ]
-  },
-  {
-   "id": "8baf9f33e017c0c6136a",
-   "title": "Uber rival Bolt to acquire Bird and Spin assets in North American expansion",
-   "deck": "Bolt confirms an agreement with Bird and Spin's parent company for select operating markets, while Bird pulls scooters from dozens of cities.",
-   "summary": [
-    "Estonian mobility company Bolt has agreed to acquire the operations of scooter brands Bird and Spin in select North American markets. Bolt confirmed the agreement with Third Lane Mobility, the parent of Bird and Spin, on Wednesday after TechCrunch reported that Bird had been asking cities to transfer its operating permits to Bolt.",
-    "The deal covers certain markets along with the rider apps and technology behind them. The companies did not disclose its value. Stewart Lyons, chief executive of Bird and Spin, said Bolt is \"the right partner\" for the brands' next chapter and praised its growth record and safety-focused technology.",
-    "The announcement coincides with a retreat. As of Tuesday, Bird had removed shared scooters from dozens of markets, including Dallas, Los Angeles, New York, San Francisco, Minneapolis and St. Paul, according to city officials and notices to users. It has also left every Italian and Spanish city, and local media in Spain report layoffs and sales of permits and scooters.",
-    "Documents show how the handover is working in practice. Arlington County in Virginia and Nashville have received requests to move Bird's permits to Bolt. Records from Pullman, Washington, indicate that Bolt's Hopp brand has acquired Spin there.",
-    "In markets that remain active, riders can keep using the Bird and Spin apps as before, the companies said, and they promised a seamless transition. Bolt, which also runs ride-hailing, car-sharing and delivery in Europe and Africa, is using the purchase to enter or expand in the US micromobility market."
-   ],
-   "url": "https://techcrunch.com/2026/12/02/uber-rival-bolt-to-acquire-bird-and-spin-assets-in-north-america-expansion/",
-   "section": "technology",
-   "scope": "technology",
-   "source": "TechCrunch",
-   "sourceGroup": "techcrunch",
-   "publishedAt": "2026-12-02T14:50:26+00:00",
-   "timestampType": "published",
-   "older": false,
-   "updated": false,
-   "kind": "news",
-   "summaryType": "ai-article",
-   "coverage": [
-    {
-     "source": "TechCrunch",
-     "group": "techcrunch",
-     "url": "https://techcrunch.com/2026/12/02/uber-rival-bolt-to-acquire-bird-and-spin-assets-in-north-america-expansion/"
-    }
-   ]
-  },
-  {
-   "id": "2a140383433e121f7576",
-   "title": "Government confirm 'historic' £1.7bn rail fleet deal",
-   "deck": "Alstom will build 149 trains in Derby to replace Southeastern's ageing fleet, in what ministers call the biggest mainline order by number of trains.",
-   "summary": [
-    "The UK government has confirmed a £1.7bn order for 149 new Great British Railways trains, to be built by Alstom at its Litchurch Lane Works in Derby. The Department for Transport calls it the largest mainline rolling-stock order by number of trains.",
-    "The new Adessia Stream fleet will replace Southeastern's ageing trains across south-east London and north Kent, serving 81 stations. It consists of 67 five-car and 82 three-car units. The department says the trains will carry about 31,000 more passengers at peak times. They offer air conditioning, satellite-enabled wi-fi, better CCTV, phone charging and more space for wheelchairs, pushchairs and luggage.",
-    "Designers have prepared the trains for hotter summers. They are meant to run in temperatures up to 45C, while underfloor heating will keep carriages warm in winter. Short-range battery capability will let them keep moving during incidents such as power disruption, which the department says will cut cancellations.",
-    "The order is expected to add 120 jobs at the Derby factory, the UK's only end-to-end train manufacturing site, along with 50 apprenticeship and T-Level places. For Alstom, the news follows a £370m Elizabeth line contract in 2024 and a redundancy consultation that put 1,300 jobs at risk.",
-    "Transport Secretary Heidi Alexander called it a \"historic deal\", and Prime Minister Andy Burnham said the government is investing in British-built trains. Alstom's UK managing director, Rob Whyte, said the contract secures future rail manufacturing in Derby. Those are official statements and company claims; the delivery timetable was not given in the announcement."
-   ],
-   "url": "https://www.bbc.co.uk/news/articles/c3vg2kq44gx1o?at_medium=RSS&at_campaign=rss",
-   "section": "business",
-   "scope": "business",
+   "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no",
+   "section": "world",
+   "scope": "world",
    "source": "BBC News",
    "sourceGroup": "bbc",
-   "publishedAt": "2026-12-02T22:00:36+00:00",
+   "publishedAt": "2026-12-03T14:55:41+00:00",
    "timestampType": "published",
    "older": false,
    "updated": false,
@@ -216,26 +66,36 @@
     {
      "source": "BBC News",
      "group": "bbc",
-     "url": "https://www.bbc.co.uk/news/articles/c3vg2kq44gx1o?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no"
+    },
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no"
+    },
+    {
+     "source": "The Verge",
+     "group": "the-verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors"
     }
    ]
   },
   {
-   "id": "e7d676c1bc6c6ed5835c",
-   "title": "Open second bank account in case of cyber shutdown, Britons told",
-   "deck": "A UK minister said a second account could add resilience against outages, but Downing Street said the view was personal and not official guidance.",
+   "id": "df58ad654fe76ad440c2",
+   "title": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
+   "deck": "Researchers say several US banks passed applicants' Social Security numbers to advertising firms through website trackers, and only one bank has acted.",
    "summary": [
-    "A UK government minister has said people should consider opening a second bank account to protect themselves against disruption caused by cyber incidents or technology outages. Downing Street then distanced itself from the remark.",
-    "AI Minister Kanishka Narayan told the BBC that having two accounts would \"add a bit of resilience\" and said he has two himself. A prime minister's spokesman later said those were the minister's personal words, not official guidance, and declined to discuss Andy Burnham's personal finances. The comments follow a cyber attack on the Department for Work and Pensions that Burnham said was likely carried out with AI tools. The Bank of England has also warned that cyber attacks are a growing threat to financial stability, and the Financial Conduct Authority's chief executive, Nikhil Rathi, suggested last month that people consider holding more than one account.",
-    "The BBC sets out the practical limits. Accounts need to be with different banking groups, because brands under one group, such as Lloyds and Halifax, could be hit by the same outage. People may also want different card networks. Anyone who might slip into an overdraft should watch charges. Money in a failed bank remains protected up to £120,000 per person per firm under the Financial Services Compensation Scheme.",
-    "Consumer groups offered simpler backups. Which? suggested an emergency-only credit card and a little cash at home, while Moneysupermarket said a second account is useful only if it holds money and has a card. Official \"Be Ready\" guidance also advises keeping coins, notes and cards at home in case electronic payments or cash machines fail."
+    "Security researchers say more than half a dozen US banks have been sharing personal details of people applying for accounts with outside technology and advertising companies, including Reddit and X. The data reportedly included email addresses, phone numbers, Social Security numbers and, in some cases, driver's licence numbers.",
+    "The findings come from Sam Jadali and Subham Chatterjee of the cybersecurity startup Melurna, who watched their browsers' network traffic while filling out online applications. They found the information was sent even when an applicant never submitted the form. They told TechCrunch, which published the work exclusively, that they warned eight banks and only one removed the offending code.",
+    "That bank, Northwest Bank of Pennsylvania, had been sharing the details with Reddit, plus account and routing numbers used to fund new accounts, according to Jadali. The bank said it is not standard practice, that the data was shared during an eight-week customer-acquisition campaign, and that it paused the campaign once alerted. It would not say how many people were affected.",
+    "Reddit said it forbids advertisers from sending sensitive information through its tracking tools and that the personal data it receives is hashed, so it does not store it in readable form. The researchers countered that hashing is weak protection: if the same email is on file at Reddit or X, matching hashes can link banking activity to an existing profile, and numeric identifiers such as Social Security numbers are easy to reverse."
    ],
-   "url": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss",
-   "section": "business",
-   "scope": "business",
-   "source": "BBC News",
-   "sourceGroup": "bbc",
-   "publishedAt": "2026-12-02T14:48:03+00:00",
+   "url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
+   "section": "technology",
+   "scope": "technology",
+   "source": "TechCrunch",
+   "sourceGroup": "techcrunch",
+   "publishedAt": "2026-12-03T22:10:01+00:00",
    "timestampType": "published",
    "older": false,
    "updated": false,
@@ -243,29 +103,179 @@
    "summaryType": "ai-article",
    "coverage": [
     {
-     "source": "BBC News",
-     "group": "bbc",
-     "url": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss"
+     "source": "TechCrunch",
+     "group": "techcrunch",
+     "url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/"
     }
    ]
   },
   {
-   "id": "932467a3c68dcab22990",
-   "title": "Indian stock markets lose heat amid AI trade rebound, rising bond yields",
-   "deck": "The Sensex fell 1% to 83,630.69 and the Nifty 50 closed at 25,670 as US yields rose and profit-taking followed last month's gains.",
+   "id": "59ee3950ad2428070869",
+   "title": "Inference startup Baseten raises $3B at $30B valuation",
+   "deck": "Baseten raised a $3 billion Series G at valuations of $26 billion and $30 billion, six months after its previous round.",
    "summary": [
-    "Indian shares fell about 1% on Wednesday as investors booked profits after a gain of 13-14% last month, and as rising US Treasury yields and some reversal in AI-led markets weighed on sentiment. The Sensex lost 852.39 points to close at 83,630.69. The Nifty 50 fell 0.9% to 25,670 after touching a low about 1.2% down. Both indices have lost nearly 2% over two sessions. Almost all sector indices ended lower, with information technology, financial services and consumer goods among the weakest.",
-    "Analysts quoted by The Indian Express said the Nifty formed a bearish candle, a sign of selling at higher levels. One said the fall erased almost 88% of the gains from Monday's rally tied to an index rebalancing, and that worries about inflation, global bond yields and currency pressure are returning.",
-    "The US 10-year yield rose to 5.06%, its highest in two weeks, after stronger-than-expected data. Traders now see the Federal Reserve raising rates at its 9 December meeting, with most expecting 25 basis points and a few expecting 50. Higher US yields tend to pull money out of emerging markets such as India.",
-    "Crude oil rose from about $90 a barrel in mid-November to around $95 amid tensions in West Asia, which is painful for a net importer like India. One analyst expects the rise to fade as supply chains normalise.",
-    "Markets that depend on AI, including the US, South Korea and Taiwan, have rebounded 5-14% in recent sessions after a heavy sell-off that had driven a record $16.7 billion of foreign inflow into India last month. Most analysts still call the Indian pullback a healthy consolidation. This is market commentary, not investment advice."
+    "Baseten, a startup that helps companies run AI models in production, has raised a $3 billion Series G in two tranches. One tranche was priced at a $26 billion valuation and the other at $30 billion, and the round was led by Sands Capital and Altimeter Capital. TechCrunch's report was updated to reflect the two valuations.",
+    "The speed of the climb stands out. In June Baseten raised $1.5 billion in two tranches at $11 billion and $13 billion, so the headline valuation has more than doubled in about six months. The company said its annual revenue run rate has tripled over that period, which it offered as the reason investors are so eager.",
+    "Baseten operates in AI inference, the infrastructure needed to keep AI models running after they are trained. It sells tools to manage how a business uses several models, both frontier and open-weight, including an AI gateway, guardrails and sandboxes for software agents. It has also moved into training with a product called Loops, which helps companies post-train open-weight models using their own data. Canva, Cognition, Coinbase, Datadog and HubSpot are named as customers.",
+    "Other investors in the round include Battery Ventures, BOND, CapitalG, Conviction, D. E. Shaw Ventures, General Atlantic, Greylock, IVP, Nvidia and Sapphire Ventures. The round fits a broader pattern this year of AI infrastructure and coding startups raising very large rounds at sharply higher valuations within months of each other."
    ],
-   "url": "https://indianexpress.com/article/business/market/indian-stock-markets-lose-heat-amid-ai-trade-rebound-rising-bond-yields-10988499/",
+   "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+   "section": "technology",
+   "scope": "technology",
+   "source": "TechCrunch",
+   "sourceGroup": "techcrunch",
+   "publishedAt": "2026-12-03T23:49:46+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "TechCrunch",
+     "group": "techcrunch",
+     "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/"
+    }
+   ]
+  },
+  {
+   "id": "c51a92da80a9efaa4219",
+   "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
+   "deck": "At Tesla's annual meeting, investors asked Elon Musk about robots and robotaxis, and the board kept SpaceX merger talks off the agenda.",
+   "summary": [
+    "Tesla's annual shareholder meeting in Austin on Thursday ran about 90 minutes and was dominated by friendly questions about robotaxis, humanoid robots and an optimistic vision of abundance, The Verge reported. The topic investors might have been expected to raise, a possible merger with SpaceX that could be worth up to $3.7 trillion, was largely avoided.",
+    "The board had asked for that. Chair Robyn Denholm, who leads the special committee exploring the merger, said in her opening remarks that Tesla continues to work with advisers and counterparts at SpaceX on a number of complex issues. She said progress is being made, but there is no agreement and no guarantee of one, and the topic would not be addressed at the meeting. Musk said he would take questions and answer some of them.",
+    "Not everyone stayed silent beforehand. The proxy advisers ISS and Glass Lewis urged shareholders to vote against Denholm's re-election precisely because of her role in negotiating the merger. Shareholders re-elected her through 2029 without seeing any deal terms. Denholm joked about the quiet room after barring merger questions, saying she had expected to be booed."
+   ],
+   "url": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
+   "section": "technology",
+   "scope": "technology",
+   "source": "The Verge",
+   "sourceGroup": "the-verge",
+   "publishedAt": "2026-12-04T00:06:25+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Verge",
+     "group": "the-verge",
+     "url": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence"
+    },
+    {
+     "source": "TechCrunch",
+     "group": "techcrunch",
+     "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/"
+    }
+   ]
+  },
+  {
+   "id": "954a5cab6888cd47b95a",
+   "title": "The most important indicator in AI hasn’t turned red yet",
+   "deck": "GPU rental prices, a closely watched gauge of AI demand, have held steady despite the turmoil around Nvidia and new limits on China sales.",
+   "summary": [
+    "Investors worried about an AI bubble are watching the price of renting GPUs for early signs of trouble, and TechCrunch reports that the signal has not yet turned negative. Price indexes from providers such as SemiAnalysis, SiliconData and Ornn show spot prices fairly steady, even as Nvidia has been hit by scandal and new restrictions on selling advanced chips to data centres serving Chinese users.",
+    "Executives quoted in the report described only a small, one-time effect. Charlie Sheiner of Ornn said there was a slight dip in the on-demand market when a remote-access ban took effect a few weeks ago, but it did not recur. Steve Hou of SiliconData said there is no evidence of any demand impact from the change. Estimates of China's importance to Nvidia vary widely: short-sellers suggest up to 20 percent of its data-centre revenue is linked to China, while investment-bank researchers forecast the new rules could cut sales by as much as $66 billion next year.",
+    "Finn Puklowski, chief executive of the computing provider General Compute, said prices have barely moved even as inference providers cut ties with Chinese customers. He estimated that roughly one gigawatt of computing capacity could return to the market, which he called a lot but not enough to cause an extreme glut."
+   ],
+   "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+   "section": "technology",
+   "scope": "technology",
+   "source": "TechCrunch",
+   "sourceGroup": "techcrunch",
+   "publishedAt": "2026-12-03T19:59:55+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "TechCrunch",
+     "group": "techcrunch",
+     "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/"
+    }
+   ]
+  },
+  {
+   "id": "94bcc8641b1b8f6ddf04",
+   "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+   "deck": "Two European groups have filed a UN complaint arguing that OpenAI's data-centre expansion contributes to climate-related human rights harms.",
+   "summary": [
+    "Environmental law group ClientEarth and the European think tank Leitmotiv have filed a complaint with the United Nations Human Rights Council accusing OpenAI of failing to prevent human rights harms linked to climate change. The Verge reports the groups say the company's energy-hungry data centres contribute to climate pollution that fuels disasters.",
+    "The complaint alleges OpenAI is not taking adequate action to prevent or reduce those harms. It says the company's plans to expand data-centre capacity through the end of the decade would create as much climate pollution in a year as Ireland and Norway combined. These figures are the complainants' claims; the article does not include a response from OpenAI.",
+    "The complaint was sent on 1 December to the UN's special procedures, the system of independent experts or special rapporteurs who focus on issues such as climate change and business. It is not legally binding and OpenAI would not have to appear in court. Even so, it could prompt a human rights investigation into the company's business dealings.",
+    "Natascha Hospedales, a law and policy adviser at ClientEarth, told The Verge that a clarification from the UN body could enable others to bring cases against large AI and technology companies over the climate-related human rights effects of their operations. She said that could reach well beyond one company."
+   ],
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+   "section": "technology",
+   "scope": "technology",
+   "source": "The Verge",
+   "sourceGroup": "the-verge",
+   "publishedAt": "2026-12-03T20:22:46+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Verge",
+     "group": "the-verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate"
+    }
+   ]
+  },
+  {
+   "id": "82c34baf74654a0a61d4",
+   "title": "Hospitals, schools and power plants to be banned from paying hacker ransoms",
+   "deck": "The UK plans a world-first ban on ransom payments by hospitals, schools, councils and critical infrastructure operators.",
+   "summary": [
+    "Hospitals, schools, councils, power stations and train companies in the United Kingdom will be barred from paying ransoms to hackers under plans to be set out in the government's National Cyber Action Plan, the BBC reports. Publicly funded bodies and firms that run critical national infrastructure would face sanctions or fines if they pay. The ban would also cover extortion attacks in which stolen data is threatened with release but systems are left intact.",
+    "Security Minister Dan Jarvis said such attacks are a direct threat to national security and that the policy aims to undermine the criminals' business model. A broader ban covering all private firms was rejected as not proportionate. Instead, private businesses will have to report ransomware attacks to the government and will be able to get specialist support if they do.",
+    "Experts quoted by the BBC doubted the ban would end the problem. Jen Ellis of the Ransomware Task Force said it may improve resilience among listed organisations but would need to be much broader to stop attackers. Neil Hare-Brown of STORM Guidance said criminals target vulnerabilities, not sectors, and AI is making that easier. The government will tell organisations whether they count as critical infrastructure but will not publish a list."
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo",
+   "section": "technology",
+   "scope": "technology",
+   "source": "BBC News",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-12-03T00:52:38+00:00",
+   "timestampType": "published",
+   "older": true,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo"
+    },
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo"
+    }
+   ]
+  },
+  {
+   "id": "ab4a5a7092580233fd19",
+   "title": "Tata Sons sets up team for IPO; shareholder approval remains key hurdle",
+   "deck": "Tata Sons has formed a team to prepare a stock-market listing, but the Tata Trusts, which hold about 66 percent, are a major hurdle.",
+   "summary": [
+    "Tata Sons, the holding company of the Tata Group, has set up an internal team to prepare for a stock-market listing, The Indian Express reports. The team is led by group chief financial officer Saurabh Agrawal and chief strategy officer Ankur Verma. JP Morgan and Bank of America are among the banks engaged for the paperwork.",
+    "The move follows a board decision on Monday to go ahead with an initial public offering, despite strong opposition from Noel Tata, chairman of the Tata Trusts. The listing is being pursued to comply with a Reserve Bank of India rule that places the company in the NBFC Upper Layer category, which expects such firms to list. The paper says the decision ends a long period of uncertainty over the ownership and regulatory status of the group's main holding company.",
+    "The Express stresses that the road to listing is not clear. The biggest obstacle is shareholder approval, particularly from the Tata Trusts, which collectively hold about 66 percent of the equity. Noel Tata has argued that Tata Sons should remain private, warning that a public listing could change the character of a 150-year-old group, shift its focus to commercial priorities and dilute its philanthropic aims."
+   ],
+   "url": "https://indianexpress.com/article/business/tata-sons-sets-up-team-for-ipo-shareholder-approval-remains-key-hurdle-10990526/",
    "section": "business",
    "scope": "business",
    "source": "Indian Express",
    "sourceGroup": "indian-express",
-   "publishedAt": "2026-12-02T11:30:54+00:00",
+   "publishedAt": "2026-12-03T16:52:23+00:00",
    "timestampType": "published",
    "older": false,
    "updated": false,
@@ -275,26 +285,27 @@
     {
      "source": "Indian Express",
      "group": "indian-express",
-     "url": "https://indianexpress.com/article/business/market/indian-stock-markets-lose-heat-amid-ai-trade-rebound-rising-bond-yields-10988499/"
+     "url": "https://indianexpress.com/article/business/tata-sons-sets-up-team-for-ipo-shareholder-approval-remains-key-hurdle-10990526/"
     }
    ]
   },
   {
-   "id": "e3240c046d7d89afa869",
-   "title": "APL Apollo deal not scrapped, only restructured; acquisition objective stands: Tata Steel CEO",
-   "deck": "Tata Steel's chief says the acquisition goal stands, but the outlay falls to about Rs 26,000 crore and the planned business transfers are dropped.",
+   "id": "248d9dfa74e701d5cd87",
+   "title": "SpiceJet operates no scheduled flights on Thursday after DGCA cuts daily cap by 70%",
+   "deck": "SpiceJet ran no scheduled flights on Thursday after the aviation regulator cut its daily flight cap by about 70 percent.",
    "summary": [
-    "Tata Steel chief executive T V Narendran said on Wednesday that the company's deal to acquire APL Apollo Tubes has not been scrapped but restructured. In an interview with PTI, he said the change responds to feedback from minority shareholders on both sides while keeping the core aim, controlling ownership, intact.",
-    "Under the revised structure, Tata Steel has dropped an earlier plan to transfer its own tubes and colour-coated businesses to APL Apollo. It will also buy a smaller promoter stake. Narendran said this reduces the total outlay from about Rs 32,000 crore to Rs 26,000 crore, of which about Rs 6,000 crore has already been paid. He said the rest will be met from internal cash flows while net debt to EBITDA stays below 2.5 times.",
-    "After the deal, Tata Steel expects to hold about 42% of APL Apollo: roughly 16% bought from the promoter and 26% through an open offer. Narendran said that is enough for management control. The next step is approval from the Competition Commission of India, after which the open offer will start. Promoter Sanjay Gupta, who will keep 10%, will then sell the remaining 6% over a 26-week window, so that purchase is likely only toward the end of next year.",
-    "Narendran said Tata Steel's shareholders worried about the price and about debt, while APL Apollo's investors had their own concerns. The companies still aim to lift combined capacity from 7 million tonnes to 15 million tonnes by 2035, with detailed plans to follow regulatory clearance. These are statements by the acquirer's chief executive, not independently verified projections."
+    "Indian budget airline SpiceJet did not operate any scheduled commercial flights on Thursday, running only a non-scheduled charter, according to sources cited by the news agency ANI. The airline had flown just six flights on Wednesday, underlining how sharply its operations have shrunk.",
+    "The disruption follows a decision by the Directorate General of Civil Aviation to cut SpiceJet's approved daily flights from 66 to 20, a reduction of roughly 70 percent. The regulator acted after finding the airline's reply to a show-cause notice issued on 17 November unsatisfactory. The new cap is less than a third of the earlier allocation.",
+    "Pressure on the carrier has been building. The Airline Pilots' Association of India wrote to the Civil Aviation Ministry over what it called serious financial distress at SpiceJet, with implications for flight safety, staff welfare and accountability. The association cited repeated delays in paying pilots and cabin crew, and worried that unpaid maintenance organisations and parts suppliers could lead to aircraft groundings.",
+    "The pilots' body argued that financial insecurity and stress can affect the alertness and decision-making of safety-critical staff, and that employees increasingly face anger from passengers over delays and cancellations that they do not control. The Indian Express and The Economic Times both describe the crisis as deepening.",
+    "The reports do not say when scheduled services will resume or how many passengers have been affected. Travellers booked on SpiceJet should check their booking status directly with the airline."
    ],
-   "url": "https://economictimes.indiatimes.com/industry/indl-goods/svs/steel/apl-apollo-deal-not-scrapped-only-restructured-acquisition-objective-stands-tata-steel-ceo/articleshow/136373227.cms",
+   "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/spicejet-operates-no-scheduled-flights-on-thursday-after-dgca-cuts-daily-cap-by-70/articleshow/136437299.cms",
    "section": "business",
    "scope": "business",
    "source": "Economic Times",
    "sourceGroup": "times-group",
-   "publishedAt": "2026-12-02T11:53:04+00:00",
+   "publishedAt": "2026-12-04T01:25:07+00:00",
    "timestampType": "published",
    "older": false,
    "updated": false,
@@ -304,27 +315,31 @@
     {
      "source": "Economic Times",
      "group": "times-group",
-     "url": "https://economictimes.indiatimes.com/industry/indl-goods/svs/steel/apl-apollo-deal-not-scrapped-only-restructured-acquisition-objective-stands-tata-steel-ceo/articleshow/136373227.cms"
+     "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/spicejet-operates-no-scheduled-flights-on-thursday-after-dgca-cuts-daily-cap-by-70/articleshow/136437299.cms"
+    },
+    {
+     "source": "Indian Express",
+     "group": "indian-express",
+     "url": "https://indianexpress.com/article/business/aviation/spicejet-unable-to-operate-scheduled-flights-thursday-crisis-10990478/"
     }
    ]
   },
   {
-   "id": "48a7520b236061d5ab38",
-   "title": "AI Express expects to take delivery of 1st B737 MAX-10 in Feb; aims to complete white-tail aircraft retrofit by March-end",
-   "deck": "Sources say the airline will receive its first 737 MAX 10 in February 2027 and finish retrofitting 50 white-tail aircraft by March.",
+   "id": "8742a0e752b0133d47eb",
+   "title": "Global investment firm KKR gets CCI nod to acquire minority stake in BookMyShow",
+   "deck": "India's competition regulator has cleared KKR's plan to buy a minority stake in BookMyShow's parent, Big Tree Entertainment.",
    "summary": [
-    "Air India Express expects to take delivery of its first Boeing 737 MAX 10 in February 2027 and to finish retrofitting its white-tail Boeing 737 MAX 8 aircraft by the end of March 2027, according to unnamed sources quoted by PTI. If the schedule holds, it would be the first airline in Asia to bring in the MAX 10.",
-    "The loss-making carrier, part of the Air India Group, currently flies 108 aircraft, mostly Boeing 737s and Airbus A320s. Fifty of them are white-tail 737 MAX 8 jets: aircraft built for another airline and delivered to a different one. About 40 have a two-class layout, and seat counts differ between planes. The retrofit will give all 50 a single-class cabin of 189 economy seats. At least 20 have already been converted, one source said.",
-    "The MAX 10 carries more passengers than other 737 versions. The US Federal Aviation Administration certified it on 20 October after years of review, which clears Boeing to deliver the type to airlines.",
-    "New chief executive Deepak Rajawat, who took charge on 1 December, told staff the airline is well placed to grow. He listed upcoming milestones, including its highest-ever daily departures, further fleet and network expansion, completion of the 737-8 retrofit and induction of the MAX 10, which is subject to regulatory approvals. The airline operates over 500 daily flights to 48 domestic and 17 international destinations.",
-    "The delivery dates come from unnamed sources and could change; the airline's own statement is conditional on approvals."
+    "The Competition Commission of India has approved global investment firm KKR's proposal to acquire a minority stake in Big Tree Entertainment, the company behind the ticketing and entertainment platform BookMyShow. The regulator said it granted the nod on Wednesday. The stake will be bought through a KKR affiliate, Broadway Asia Holdings II Pte Ltd.",
+    "In its statement the commission described the transaction as a subscription to certain shares of the target company by the acquirer. Big Tree Entertainment mainly runs an online ticketing platform for movies and events, and also provides turnkey ticketing for events. It manages and organises large live events such as concerts, festivals and corporate shows, including merchandise and food and beverage sales.",
+    "KKR announced in August that it had signed definitive agreements to take a minority stake in BookMyShow. At the time the investment was described as support for the company's next phase of growth as it scales its live entertainment business and deepens its full-stack offering across India. Neither the CCI statement nor the report gives the size of the stake or the price.",
+    "Deals above certain thresholds need clearance from the competition regulator, which reviews whether a transaction could harm fair competition. The approval removes one of the formal steps needed before the investment can be completed, though closing conditions beyond the CCI nod are not described in the report. BookMyShow is among India's best-known consumer internet brands for tickets."
    ],
-   "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/ai-express-expects-to-take-delivery-of-1st-b737-max-10-in-feb-aims-to-complete-white-tail-aircraft-retrofit-by-march-end/articleshow/136381192.cms",
+   "url": "https://economictimes.indiatimes.com/industry/media/entertainment/global-investment-firm-kkr-gets-cci-nod-to-acquire-minority-stake-in-bookmyshow/articleshow/136414626.cms",
    "section": "business",
    "scope": "business",
    "source": "Economic Times",
    "sourceGroup": "times-group",
-   "publishedAt": "2026-12-02T15:29:28+00:00",
+   "publishedAt": "2026-12-03T10:58:25+00:00",
    "timestampType": "published",
    "older": false,
    "updated": false,
@@ -334,26 +349,91 @@
     {
      "source": "Economic Times",
      "group": "times-group",
-     "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/ai-express-expects-to-take-delivery-of-1st-b737-max-10-in-feb-aims-to-complete-white-tail-aircraft-retrofit-by-march-end/articleshow/136381192.cms"
+     "url": "https://economictimes.indiatimes.com/industry/media/entertainment/global-investment-firm-kkr-gets-cci-nod-to-acquire-minority-stake-in-bookmyshow/articleshow/136414626.cms"
     }
    ]
   },
   {
-   "id": "6085f15ed4495d028b7b",
-   "title": "PM Modi Didn't Mention 'Delimitation' Once In Rajya Sabha, M Kharge Says 'Old Speech, Real Issue Missing'",
-   "deck": "The Rajya Sabha votes on Thursday on the constitutional amendment and related bills after a bitter Lok Sabha passage and claims of coercion.",
+   "id": "b4274dbec6fac10b0985",
+   "title": "Oscars move to YouTube comes at a lower price, platform to pay $415 million over five years",
+   "deck": "YouTube will pay about $415 million over five years for the Oscars, a lower annual fee than the Academy now receives from Disney.",
    "summary": [
-    "India's Parliament is heading to a decisive Rajya Sabha vote on Thursday on three linked bills covering women's reservation and delimitation, the redrawing of constituencies. The Lok Sabha passed them on Tuesday, with 363 votes for and 166 against according to reports in the Times of India and others.",
-    "Prime Minister Narendra Modi urged the opposition in the Rajya Sabha on Wednesday to \"make amends\" and support the bills, calling the package the biggest decision on women's empowerment since Independence. He recalled that the bills were defeated in April, called that the first such loss of his 12-year career, and said the government never labelled opponents traitors. Congress president Mallikarjun Kharge replied that Modi repeated a three-year-old speech and did not once use the word \"delimitation\". NDTV confirmed from the text that the word was absent.",
-    "The disputed claims are political and unproven. Kharge alleges the government \"manufactured\" its two-thirds majority by splitting opposition parties. Rahul Gandhi said the BJP could not threaten or buy a single Congress MP. Reports say he also repeated a claim that Home Minister Amit Shah threatened an MP; those are allegations, and Shah has hit back. The government says the package brings the women's quota into effect from the 2029 election. The Congress argues it is cover for delimitation, which comes with a 50% rise in Lok Sabha and Assembly seats.",
-    "Tensions have also spilled into the street. DMK and Congress workers held rival protests in Tamil Nadu, and Youth Congress members defaced the Delhi home of DMK MP Kanimozhi. By NDTV's count the government has 175 votes in the Rajya Sabha, 12 more than the two-thirds it needs."
+    "The Academy of Motion Picture Arts and Sciences will receive less each year from YouTube for the Oscars telecast than it currently gets from Disney, according to its financial report released on Thursday. Reuters, carried by The Economic Times, reports that Google's YouTube will pay $415 million over a five-year deal starting in 2029 for exclusive worldwide rights, an average of about $83 million a year.",
+    "By comparison the Academy expects to collect almost $149 million from Disney for television rights in 2028, the last year of their partnership. The report says the Disney figure includes a guaranteed payment to air the show on ABC in the United States, plus sales to foreign broadcasters handled by Disney.",
+    "The Academy announced last year that the ceremony would leave Disney-owned ABC, which has aired it since 1976, and stream live on YouTube around the world from 2029. The new figures show the financial cost of that choice in rights fees. The Wall Street Journal, which first reported the numbers, said the Oscars will also move in 2029 to a larger venue in downtown Los Angeles, where the Academy will profit from naming rights and the sale of about 1,000 more tickets."
    ],
-   "url": "https://www.ndtv.com/india-news/pm-modi-didnt-say-delimitation-once-in-rajya-sabha-m-kharge-says-real-issue-missing-in-same-old-speech-12409214",
+   "url": "https://economictimes.indiatimes.com/industry/media/entertainment/oscars-move-to-youtube-comes-at-a-lower-price-platform-to-pay-415-million-over-five-years/articleshow/136437260.cms",
+   "section": "business",
+   "scope": "business",
+   "source": "Economic Times",
+   "sourceGroup": "times-group",
+   "publishedAt": "2026-12-04T01:22:14+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Economic Times",
+     "group": "times-group",
+     "url": "https://economictimes.indiatimes.com/industry/media/entertainment/oscars-move-to-youtube-comes-at-a-lower-price-platform-to-pay-415-million-over-five-years/articleshow/136437260.cms"
+    }
+   ]
+  },
+  {
+   "id": "1dce7961e0045f538309",
+   "title": "New political era begins with passage of Delimitation Bills: PM Modi",
+   "deck": "Parliament passed the delimitation and women's reservation Bills; the PM called it a new era while opponents raised objections.",
+   "summary": [
+    "Parliament has passed the legislation linked to implementing 33 percent reservation for women, along with changes to delimitation. According to The Times of India, the Rajya Sabha approved the Constitution Amendment Bill with 177 votes in favour and 65 against, with the other two Bills passed by voice vote. The package would raise the Lok Sabha's strength to 850 seats and bring women's reservation into effect from the 2029 general election. It still needs ratification by at least half of the state legislatures.",
+    "Prime Minister Narendra Modi called the passage unprecedented and the dawn of a new era in politics when he addressed party workers at BJP headquarters, The Hindu reported. He thanked parties and MPs who, he said, put national interest first, and accused the Congress, Samajwadi Party and AAP of opposing women's empowerment. He also said he would visit Tirupati on Friday and Madurai on 6 December. These are the Prime Minister's political claims, and the opposition rejects them.",
+    "The opposition has raised separate concerns. Rahul Gandhi alleged a deal worth ₹1,000 crore to secure the numbers, according to The Hindu's coverage; no evidence is given in the report and the claim is unverified. Congress MP Manickam Tagore argued that delimitation could undermine minority representation, and Congress leader P Chidambaram warned of gerrymandering. National Conference chief Farooq Abdullah accused an independent MP of switching his vote, which that MP's party rejected."
+   ],
+   "url": "https://www.thehindu.com/news/national/pm-narendra-modi-on-womens-quota-implementation-delimitation-bills-on-december-3-2026/article71773527.ece",
+   "section": "world",
+   "scope": "india",
+   "source": "The Hindu",
+   "sourceGroup": "the-hindu",
+   "publishedAt": "2026-12-04T01:17:22+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Hindu",
+     "group": "the-hindu",
+     "url": "https://www.thehindu.com/news/national/pm-narendra-modi-on-womens-quota-implementation-delimitation-bills-on-december-3-2026/article71773527.ece"
+    },
+    {
+     "source": "Times of India",
+     "group": "times-group",
+     "url": "https://timesofindia.indiatimes.com/india/rajya-sabha-okays-bigger-lok-sabha-by-73-majority/articleshow/136436469.cms"
+    },
+    {
+     "source": "NDTV",
+     "group": "ndtv",
+     "url": "https://www.ndtv.com/india-news/delimitation-bill-live-updates-rajya-sabha-voting-live-parliament-session-amit-shah-pm-modi-delimitation-bill-congress-india-bloc-12410126"
+    }
+   ]
+  },
+  {
+   "id": "30817bcf1c9205c0e59b",
+   "title": "India, US To Finalise Contours Of Trade Pact Soon: Piyush Goyal",
+   "deck": "Commerce Minister Piyush Goyal said India and the US will soon settle the final terms of their trade agreement.",
+   "summary": [
+    "Commerce and Industry Minister Piyush Goyal said on Thursday that India and the United States will soon finalise the contours of a trade agreement. Speaking at an event, he said India has also concluded a free trade agreement with the European Union, which he expects to be signed very soon, and that India has finalised nine such agreements in about four and a half years.",
+    "On the US pact, Goyal said the two sides announced a conclusion in February. He said the deal has been reworked more than once because the American legal and policy framework kept changing. When the details were first agreed, US lower courts had ruled the IEEPA tariffs illegal. After the sides announced the conclusion in February, the US Supreme Court finally struck down the tariffs, and officials had to return to the drawing board. He said the US has now largely put a new framework in place and that India should be able to cross the hump soon.",
+    "Goyal explained what India wants from such a deal. In his view, the key is a margin of preference: Indian goods should face lower duties than competitors' goods. He used textiles as an example, saying Bangladesh enjoys zero duty under the US Generalised System of Preferences and Vietnam has a free trade agreement, so Indian exporters competed on unfair terms."
+   ],
+   "url": "https://www.ndtv.com/india-news/india-us-to-finalise-contours-of-trade-pact-soon-piyush-goyal-12414562",
    "section": "world",
    "scope": "india",
    "source": "NDTV",
    "sourceGroup": "ndtv",
-   "publishedAt": "2026-12-03T00:36:55+00:00",
+   "publishedAt": "2026-12-03T18:36:15+00:00",
    "timestampType": "published",
    "older": false,
    "updated": false,
@@ -363,36 +443,55 @@
     {
      "source": "NDTV",
      "group": "ndtv",
-     "url": "https://www.ndtv.com/india-news/pm-modi-didnt-say-delimitation-once-in-rajya-sabha-m-kharge-says-real-issue-missing-in-same-old-speech-12409214"
-    },
-    {
-     "source": "Times of India",
-     "group": "times-group",
-     "url": "https://timesofindia.indiatimes.com/india/make-amends-vote-for-bills-in-rajya-sabha-pm-modi-to-opposition/articleshow/136391235.cms"
-    },
+     "url": "https://www.ndtv.com/india-news/india-us-to-finalise-contours-of-trade-pact-soon-piyush-goyal-12414562"
+    }
+   ]
+  },
+  {
+   "id": "b3dbd721e024c86775f5",
+   "title": "No commercial vessels should be a battlefield: In a first, Indian seafarer addresses UNSC, flags security threats",
+   "deck": "An Indian ship's master addressed the UN Security Council for the first time, urging protection for civilian seafarers in conflict zones.",
+   "summary": [
+    "Captain Avhilash Rawat became the first Indian seafarer to address the United Nations Security Council on Thursday, speaking at a high-level debate on protecting civilian seafarers affected by armed conflict, held under Liberia's presidency, PTI reported in The Hindu. He told the Council that the surge in armed attacks on merchant ships has put seafarers' safety at risk and harmed the foundations of the global economy.",
+    "UN Secretary-General Antonio Guterres told the meeting that hundreds of merchant ships have been delayed, stranded, caught in crossfire or directly attacked in areas from the Strait of Hormuz and Bab al-Mandeb to the Black Sea. He said thousands of seafarers have been caught up in conflicts they are not party to and several dozen have been killed this year alone.",
+    "Rawat urged stakeholders to review security protocols, strengthen emergency preparedness and adapt maritime training. He said timely, reliable threat assessments can help shipmasters make informed decisions. He argued that no commercial vessel should be a battlefield and that seafarers' safety is a shared responsibility of the international community, not just an industry concern.",
+    "He recalled the January 2024 attack on the tanker Marlin Luanda, which he commanded, when a Houthi-fired missile hit the vessel in the Gulf of Aden and started a fire that lasted more than 19 hours. Indian, French and US naval ships helped, and he received the International Maritime Organization's award for exceptional bravery at sea in 2024."
+   ],
+   "url": "https://www.thehindu.com/news/national/no-commercial-vessels-should-be-a-battlefield-in-a-first-indian-seafarer-addresses-unsc-flags-security-threats/article71774649.ece",
+   "section": "world",
+   "scope": "india",
+   "source": "The Hindu",
+   "sourceGroup": "the-hindu",
+   "publishedAt": "2026-12-03T21:44:39+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
     {
      "source": "The Hindu",
      "group": "the-hindu",
-     "url": "https://www.thehindu.com/news/national/parliament-session-on-delimitation-bill-rajya-sabha-voting-debate-live-updates-december-3-2026/article71771703.ece"
+     "url": "https://www.thehindu.com/news/national/no-commercial-vessels-should-be-a-battlefield-in-a-first-indian-seafarer-addresses-unsc-flags-security-threats/article71774649.ece"
     }
    ]
   },
   {
-   "id": "d41e306861c7823c6909",
-   "title": "Universities in England face £1.4bn loss amid fall in foreign students, regulator says",
-   "deck": "The regulator says international student numbers are down 15% and that 15 institutions face acute financial concerns.",
+   "id": "e7ee780927685c5b7b94",
+   "title": "Lebanon’s government faces test of will in clashes with Hezbollah over arms shipment",
+   "deck": "A seizure of explosives bound for Hezbollah has set off Lebanon's most serious confrontation between the state and the group in almost two decades.",
    "summary": [
-    "Universities in England face a £1.4bn gap in their budgets this year because of falling income from international students, according to a forecast from the Office for Students, the sector regulator.",
-    "The OfS said 15 universities are classified as having \"acute financial concerns\", its second most serious category, and a further 58 universities and colleges have \"actual financial concerns\". Both groups face closer monitoring. It said a worst-case scenario is now unfolding: international recruitment is down 15% on the previous year and competition for undergraduate and postgraduate students is intense. Its joint chief executives, Ruth Hannant and Polly Payne, said the fall is driven by global political and economic factors that \"cannot be dismissed as a statistical blip\", and told universities to forecast more conservatively and consider transformative change.",
-    "Other pressures are building. The government plans an international student levy of £925 per student from 2028. Talks between the UK and EU on a youth mobility scheme could also cost income if EU students are allowed discounted fees. Universities UK has called for an independent inquiry into rising Home Office refusals of student visa applications, and Home Office figures last month showed the drop in study visas equal to about 100,000 fewer arrivals than in 2025-26.",
-    "International postgraduate recruitment has been hit hardest, and some providers are now recruiting more UK undergraduates. The OfS added that many institutions beyond large research universities have also seen domestic recruitment fall, in some cases significantly. A Russell Group spokesperson called the findings \"deeply concerning\" for economic growth and competitiveness."
+    "Lebanon is facing its sharpest civil confrontation in almost 20 years after a routine army checkpoint stop turned into a dispute between the government and Hezbollah, The Guardian reports. In early October soldiers inspected an overloaded minivan at a crossroads between the Bekaa valley and Mount Lebanon and found hundreds of pounds of explosives. The two drivers were arrested.",
+    "According to the Guardian, the cargo was headed for Hezbollah fighters in the south. The group says such weapons are essential to protect Lebanon from Israel; the government says the state alone should own arms and decide on war. On Tuesday, despite heavy pressure from Hezbollah, the government said it was referring the two drivers and nine others to the judiciary for trial.",
+    "Hours later Beirut's streets were ablaze. Hezbollah has called on supporters to take to the streets each night, where they have blocked highways, burned tyres and fired fireworks at the army. On Tuesday night a truck ran over a soldier, killing him. The group staged motorcades on Wednesday and has called for a day of rage on Friday and demonstrations outside mosques nationwide.",
+    "The case is the first real test of the government's pledge to restore its monopoly on the use of force. Early in 2025, after the 2024 war with Israel left Hezbollah weakened, Lebanon's new government resolved to disarm non-state groups. Memories of the country's 15-year sectarian civil war still shape public anxiety."
    ],
-   "url": "https://www.theguardian.com/education/2026/dec/03/universities-england-14bn-loss-fall-international-students-ofs",
+   "url": "https://www.theguardian.com/world/2026/dec/03/lebanon-government-hezbollah-clashes-arms-shipment-israel",
    "section": "world",
    "scope": "world",
    "source": "The Guardian",
    "sourceGroup": "guardian",
-   "publishedAt": "2026-12-03T00:01:36+00:00",
+   "publishedAt": "2026-12-03T19:22:03+00:00",
    "timestampType": "published",
    "older": false,
    "updated": false,
@@ -402,56 +501,25 @@
     {
      "source": "The Guardian",
      "group": "guardian",
-     "url": "https://www.theguardian.com/education/2026/dec/03/universities-england-14bn-loss-fall-international-students-ofs"
+     "url": "https://www.theguardian.com/world/2026/dec/03/lebanon-government-hezbollah-clashes-arms-shipment-israel"
     }
    ]
   },
   {
-   "id": "9eb067062ef8e55a2b07",
-   "title": "Albanese government approves largest coalmine expansion in NSW history",
-   "deck": "Environmental groups condemned the approval of Hunter Valley Operations to 2045, while the minister cited conditions and an economic benefit of $5.7bn.",
+   "id": "027eed014eb06021f72c",
+   "title": "New York City to ban fast e-bikes after fatal crashes",
+   "deck": "New York City's council voted to ban the fastest e-bikes after 19 deaths this year; the bill now goes to the mayor.",
    "summary": [
-    "Australia's federal government has approved the largest coalmine expansion in New South Wales history. The National Environmental Protection Agency on Wednesday cleared the Hunter Valley Operations Continuation Project near Singleton, letting mining continue until 2045 in its north mine and 2042 in its south mine. The state's Independent Planning Commission had approved it in September.",
-    "The project would produce 430 million tonnes of coal and generate about 809 million tonnes of additional greenhouse gas, mostly when the coal is burned overseas. That is close to eight times the state's total annual emissions, according to the figures cited by the Guardian. The mine is a joint venture between Glencore and Yancoal, which welcomed the decision.",
-    "Federal environment minister Murray Watt said the expansion would give an estimated net economic benefit of almost $5.7bn to New South Wales. He said approval carries 121 strict conditions on threatened species, ecological communities and water, and that the mine falls under the safeguard mechanism, which requires emissions cuts of 5% a year.",
-    "Critics were fierce. NSW Greens MLC Sue Higginson called it a betrayal, the Australian Conservation Foundation said it was reckless ahead of an El Niño summer, and the Climate Council said the decision would leave families worse off. They pointed to a recent High Court ruling on the Mount Pleasant mine, which said planners must properly consider emissions from exported coal. Research published on Wednesday found climate change made the current El Niño six times more likely.",
-    "The environmental claims come from advocacy groups and the minister's statement; the legal and economic estimates were not independently tested here."
+    "The New York City Council has voted to restrict high-speed e-bikes after a series of fatal crashes, the BBC reports. The legislation bans the sale, distribution and eventually the operation of e-bikes able to reach 25 mph (40 km/h). It now goes to Mayor Zohran Mamdani to sign into law.",
+    "New York police say 19 people have died in incidents involving e-bikes so far this year, and that there were 1,023 e-bike collisions through the end of November, up from 867 in the same period of 2025. Council Speaker Julie Menin said more New Yorkers are choosing micromobility devices, but with that rise has come more incidents. She cited two deaths in a crash on the Queensboro Bridge involving a high-speed stand-up scooter and a jogger who spent several days in a coma after hitting an e-bike in Central Park.",
+    "Under the bill, the sale and rental of the fastest, Class 3 e-bikes ends after one year and they are phased out entirely over three years. A trade-in programme will be offered to delivery workers, who protested on Thursday against the measures and warn that the rules could threaten their livelihoods. New York is set to consider further restrictions next year."
    ],
-   "url": "https://www.theguardian.com/australia-news/2026/dec/03/albanese-government-approves-hunter-valley-operations-singleton-largest-coalmine-expansion-nsw-history",
-   "section": "world",
-   "scope": "world",
-   "source": "The Guardian",
-   "sourceGroup": "guardian",
-   "publishedAt": "2026-12-03T01:24:16+00:00",
-   "timestampType": "published",
-   "older": false,
-   "updated": false,
-   "kind": "news",
-   "summaryType": "ai-article",
-   "coverage": [
-    {
-     "source": "The Guardian",
-     "group": "guardian",
-     "url": "https://www.theguardian.com/australia-news/2026/dec/03/albanese-government-approves-hunter-valley-operations-singleton-largest-coalmine-expansion-nsw-history"
-    }
-   ]
-  },
-  {
-   "id": "4ee85fcfe392d9a22232",
-   "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
-   "deck": "In a two-hour hearing, justices questioned Connecticut and Cook County bans on AR-15-style rifles; a decision is expected in the first half of next year.",
-   "summary": [
-    "The US Supreme Court on Wednesday heard two hours of arguments in a closely watched challenge to state and local bans on assault-style rifles. The case concerns laws in Connecticut and Cook County, Illinois. A decision is expected in the first half of next year.",
-    "Lawyer Peter Patterson, for the challengers, said tens of millions of Americans own AR-15-style rifles, which 11 states and the District of Columbia ban. \"The solution to violence is to arm the law-abiding, not to disarm them,\" he said. Solicitor General John Sauer, representing the Trump administration, also urged the court to strike the laws down. Elizabeth Prelogar, defending the bans, argued that the weapons' lethality, range and ability to defeat walls and police body armour justify regulation, citing a history of restricting dangerous weapons.",
-    "The bench seemed divided. Justice Sonia Sotomayor said the rifle's effectiveness lies not in hunting or self-defence but \"in the number of people it can kill\". Justice Neil Gorsuch noted that many new firearms were once seen as unusually dangerous. Justice Amy Coney Barrett said the arguments against AR-15s could also apply to semi-automatic handguns, which the 2008 Heller decision protects, but suggested that governments could still \"regulate the heck\" out of such rifles with extra restrictions and taxes.",
-    "A law professor quoted by the BBC said Barrett appeared to be exploring in-between solutions. The conservative-majority court has recently ruled against several gun-control laws. A ruling for the challengers could also make a future federal ban harder; Congress let its 1994 ban expire in 2004. The arguments show the court's thinking but do not predict the result."
-   ],
-   "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o",
    "section": "world",
    "scope": "world",
    "source": "BBC News",
    "sourceGroup": "bbc",
-   "publishedAt": "2026-12-02T23:01:50+00:00",
+   "publishedAt": "2026-12-04T00:19:25+00:00",
    "timestampType": "published",
    "older": false,
    "updated": false,
@@ -461,27 +529,25 @@
     {
      "source": "BBC News",
      "group": "bbc",
-     "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o"
     }
    ]
   },
   {
-   "id": "5bce00f7525881cc90e6",
-   "title": "Verstappen to make debut at Daytona 24-hour race",
-   "deck": "The four-time world champion will drive a Mercedes-AMG GT3 for his own team on 30-31 January, his second 24-hour race.",
+   "id": "d2d5f68580fa5d4ae67a",
+   "title": "I can do better when racing Leclerc, says Hamilton",
+   "deck": "Lewis Hamilton said he can do better in avoiding clashes with Charles Leclerc, as Ferrari keeps its team rules for the Abu Dhabi finale.",
    "summary": [
-    "Four-time Formula 1 world champion Max Verstappen will race in the 24 Hours of Daytona during the off-season, making his sports-car debut in the United States. The event runs on 30-31 January in Florida and opens the IMSA SportsCar Championship.",
-    "The 29-year-old will drive a Mercedes-AMG GT3 for his own team, Verstappen Racing, in the GT class alongside previous Daytona winners Dani Juncadella and Jules Gounon. GT cars are slower than the prototype classes. Autosport also reports the Mercedes tie-up. It is his second endurance race: a late problem with his team's car denied them a chance to win the Nürburgring 24 Hours in May.",
-    "\"I have always said that I wanted to compete in all the big 24-hour races,\" Verstappen said, adding that he has watched Daytona for years from home. He has already won the virtual 24 Hours of Daytona and says the aim is to win it for real, \"step by step\".",
-    "Daytona forms part of the unofficial endurance Triple Crown with the Sebring 12 Hours and the Le Mans 24 Hours. Fernando Alonso won at Daytona in 2019, and Lando Norris, Lance Stroll and Jenson Button have also raced there.",
-    "Verstappen has kept taking on outside challenges: he won on his GT3 debut last year and finished ninth on his GT World Challenge Europe debut in October. The F1 season ends in Abu Dhabi on Sunday, with Verstappen already assured of a second straight runner-up finish, this time behind Kimi Antonelli."
+    "Lewis Hamilton says he and Ferrari team-mate Charles Leclerc can do better at avoiding on-track conflict, BBC Sport reports from Abu Dhabi ahead of the season-closing Grand Prix. Team principal Frederic Vasseur stopped the pair racing each other at the Qatar Grand Prix after a series of incidents in the second half of 2026. Ferrari has not said what rules were imposed, but says the same ones remain for Abu Dhabi.",
+    "The orders came after the two collided in Las Vegas, which Vasseur called unacceptable. Earlier flashpoints include a first-lap battle in Mexico that cost Leclerc a penalty and let Max Verstappen win, and a first-lap clash at Monza. Hamilton, who leads Leclerc by 19 points, said the team had learned a lot and that racing each other next year should never come at the team's expense. He said he gave the team a plan after Monza and described the issue as one of communication, adding that he has confidence in Vasseur and Leclerc. Leclerc said everything is clear on how the last race will be handled.",
+    "Little remains to settle in the championship. Red Bull and McLaren are level on points for third in the constructors' standings, with Red Bull ahead on countback. In the drivers' standings, Mercedes' George Russell leads Hamilton by seven points and McLaren's Lando Norris by eight for third place. Russell said he cannot wait for a torrid season to end after debris damaged his car in Qatar and cost him the win."
    ],
-   "url": "https://www.bbc.co.uk/sport/formula1/articles/cv4gn9yjxwdro?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/sport/formula1/articles/cmj4rl8k8g8wo?at_medium=RSS&at_campaign=rss",
    "section": "formula-one",
    "scope": "formula-one",
    "source": "BBC Sport",
    "sourceGroup": "bbc",
-   "publishedAt": "2026-12-02T17:31:31+00:00",
+   "publishedAt": "2026-12-03T15:48:27+00:00",
    "timestampType": "published",
    "older": false,
    "updated": false,
@@ -491,32 +557,61 @@
     {
      "source": "BBC Sport",
      "group": "bbc",
-     "url": "https://www.bbc.co.uk/sport/formula1/articles/cv4gn9yjxwdro?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Autosport",
-     "group": "motorsport-network",
-     "url": "https://www.autosport.com/imsa/news/verstappen-to-contest-daytona-24-hours-with-mercedes/10879912/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
+     "url": "https://www.bbc.co.uk/sport/formula1/articles/cmj4rl8k8g8wo"
     }
    ]
   },
   {
-   "id": "d8af222024dd65a7a9ba",
-   "title": "Despite draw, Gukesh makes statement of intent in Game 7 against Sindarov",
-   "deck": "The world champion pressed for a win in Geneva but the game ended level, leaving Sindarov ahead 4.5-2.5 at the halfway point.",
+   "id": "9f2b7a4af75c8e35d11f",
+   "title": "Mercedes to run split specification F1 cars in Abu Dhabi GP to evaluate Sepang upgrade",
+   "deck": "With both titles secured, Mercedes will run its two cars in different specifications in Abu Dhabi to study its Sepang upgrade.",
    "summary": [
-    "Gukesh Dommaraju and Javokhir Sindarov drew game 7 of the World Chess Championship in Geneva on Wednesday after about four and a half hours. Sindarov leads 4.5-2.5 at the halfway point and is three points away from becoming the 19th world champion.",
-    "The result left Gukesh, the reigning champion from India, with a feeling of a missed chance. The Indian Express reports that he created major complications and forced Sindarov to play very accurately for much of the game, though the challenger found a way out. Gukesh is still waiting for his first classical win over Sindarov in their meetings.",
-    "The context made the approach notable. Gukesh had lost games 5 and 6 back to back before Tuesday's rest day. While the game was on, his mentor Viswanathan Anand suggested on ChessBase India that he should \"play sensibly\", and FIDE commentators Peter Leko and Peter Svidler said he should try to stabilise and survive. Gukesh instead played ambitiously.",
-    "FIDE's recent social-media video asked seven elite players to describe the two finalists in one word. Three, including Vincent Keymer, who served as Gukesh's second at the previous championship, called him a fighter, and Levon Aronian chose \"tenacity\".",
-    "There are seven games left, and Gukesh will have the white pieces in four of them. Needing to win from here, he has a narrow path but real opportunities. That outlook is the newspaper's reading of the standings rather than a forecast."
+    "With both Formula 1 world titles already won, Mercedes plans to use the Abu Dhabi Grand Prix weekend to prepare for 2027, Autosport reports. Kimi Antonelli and George Russell will run different aerodynamic configurations at Yas Marina so the team can better understand the upgrade package introduced at the Malaysian Grand Prix.",
+    "Russell will race the same car specification he used in Qatar. Antonelli has been given a hybrid version of the W17: Mercedes has reverted to its pre-Sepang sidepod package and adapted it to work with the latest floor from Malaysia. The aim is to separate the effects of the individual updates and find the cause of weaknesses that appeared after they were introduced.",
+    "The package gave a clear step forward in overall performance, but Mercedes is still investigating two areas: the car's low-speed performance and an increase in drag. The team's dominant showing in Qatar last weekend did not fully answer those questions, because the Lusail layout and high-grip surface suit the W17 and are less representative of the traits Mercedes wants to understand ahead of next season.",
+    "Antonelli told Autosport the programme planned for Abu Dhabi is important. BBC Sport added that Mercedes will also introduce one of the flip-flop rear wings first used by Ferrari and since adopted by Red Bull and McLaren."
    ],
-   "url": "https://indianexpress.com/article/sports/chess/despite-draw-gukesh-makes-statement-of-intent-in-game-7-against-sindarov-10989015/",
+   "url": "https://www.autosport.com/f1/news/mercedes-to-run-split-specification-f1-cars-in-abu-dhabi-gp-to-evaluate-sepang-upgrade/10880036/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "section": "formula-one",
+   "scope": "formula-one",
+   "source": "Autosport",
+   "sourceGroup": "motorsport-network",
+   "publishedAt": "2026-12-03T10:06:58+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Autosport",
+     "group": "motorsport-network",
+     "url": "https://www.autosport.com/f1/news/mercedes-to-run-split-specification-f1-cars-in-abu-dhabi-gp-to-evaluate-sepang-upgrade/10880036/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
+    },
+    {
+     "source": "BBC Sport",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/sport/formula1/articles/cmj4rl8k8g8wo"
+    }
+   ]
+  },
+  {
+   "id": "c4e51be48e7769618348",
+   "title": "Gukesh vs Sindarov highlights: Game 8 of the World Championship ends in draw",
+   "deck": "Game 8 of the World Chess Championship ended in a 40-move draw, leaving Gukesh two points behind with six games left.",
+   "summary": [
+    "Game 8 of the 2026 World Chess Championship in Geneva ended in a draw after 40 moves, leaving defending champion D Gukesh trailing challenger Javokhir Sindarov of Uzbekistan by 3 to 5, The Indian Express reports. Gukesh had the white pieces and needed a win, having started the day 2.5 to 4.5 behind at the halfway mark.",
+    "Gukesh tried to surprise his opponent with the English Opening, but Sindarov neutralised everything thrown at him. The two players exchanged queens early and the game moved into an endgame in which neither side could force a breakthrough. After 32 moves Gukesh had just 24 minutes left on the clock while Sindarov had more than an hour, a sign of how comfortably Sindarov was defending with black.",
+    "The FIDE broadcast gave the game a 94 percent chance of ending in a draw as it entered the later stages, with Gukesh at 2 percent and Sindarov at 4 percent. Commentator Peter Svidler said even the 2 percent for Gukesh was too high in the position.",
+    "The Express's analysis says the numbers are now stark. Gukesh must win at least three of the remaining six games just to force tiebreaks, a comeback it says no modern champion has achieved from such a position. Sindarov has so far proved almost impossible to break down.",
+    "The match continues, with Gukesh needing decisive results soon to stay in contention."
+   ],
+   "url": "https://indianexpress.com/article/sports/chess/gukesh-vs-sindarov-game-8-live-updates-world-championship-score-10989018/",
    "section": "sport",
    "scope": "sport",
    "source": "Indian Express",
    "sourceGroup": "indian-express",
-   "publishedAt": "2026-12-02T19:18:56+00:00",
+   "publishedAt": "2026-12-03T13:06:34+00:00",
    "timestampType": "published",
    "older": false,
    "updated": false,
@@ -526,36 +621,7 @@
     {
      "source": "Indian Express",
      "group": "indian-express",
-     "url": "https://indianexpress.com/article/sports/chess/despite-draw-gukesh-makes-statement-of-intent-in-game-7-against-sindarov-10989015/"
-    }
-   ]
-  },
-  {
-   "id": "acf8890af67bb8a9b19c",
-   "title": "In Navsari, Congress MLA alleges police ‘abduction’ during house-sealing drive",
-   "deck": "Vansda MLA Anant Patel says he was held overnight; the district police chief called the steps lawful and promised a thorough inquiry.",
-   "summary": [
-    "A Congress MLA in Navsari district has alleged that plainclothes police abducted him and a friend, subjected him to caste-based slurs and assaulted him. Police say they took lawful preventive steps while sealing an illegal construction at Unai, and the district's police chief has promised a thorough investigation.",
-    "In a written complaint to Superintendent of Police Rahul Patel, Vansda MLA Anant Patel said 12 men in plain clothes approached him and a friend near their car in Bhinar on the night of 1 December. He says they were police officers, including Local Crime Branch inspectors, who made him sit in a private car without notice or explanation of any offence. He alleges that officers took his phone, made derogatory remarks about a tribal community and threatened to kill him. He was held at Navsari police headquarters at Eru overnight, he says, without food, water or bedding, and was released around 5.30 am.",
-    "The police said the operation was linked to sealing a house built on land owned by the Roads and Buildings Department in Unai. Department sources said the house belonged to Unai's deputy sarpanch, Dhaval Dhimmer, whose father Jayenti Dhimmer is a former taluka panchayat member and a political mentor to the MLA. They said the sarpanch, the MLA's wife and other supporters were held for a couple of hours during the sealing.",
-    "Patel says police held more than 50 people and that the action is illegal. He said he was not on a protest and will challenge the department's action in court. These are the MLA's allegations and the police's response; no independent findings have been published."
-   ],
-   "url": "https://indianexpress.com/article/cities/ahmedabad/in-navsari-congress-mla-alleges-police-abduction-during-house-sealing-drive-10989103/",
-   "section": "local",
-   "scope": "local",
-   "source": "Indian Express",
-   "sourceGroup": "indian-express",
-   "publishedAt": "2026-12-02T21:06:05+00:00",
-   "timestampType": "published",
-   "older": false,
-   "updated": false,
-   "kind": "news",
-   "summaryType": "ai-article",
-   "coverage": [
-    {
-     "source": "Indian Express",
-     "group": "indian-express",
-     "url": "https://indianexpress.com/article/cities/ahmedabad/in-navsari-congress-mla-alleges-police-abduction-during-house-sealing-drive-10989103/"
+     "url": "https://indianexpress.com/article/sports/chess/gukesh-vs-sindarov-game-8-live-updates-world-championship-score-10989018/"
     }
    ]
   }
@@ -565,7 +631,7 @@
    "name": "Indian Express",
    "section": "world",
    "status": "ok",
-   "count": 74
+   "count": 70
   },
   {
    "name": "NDTV",
@@ -583,43 +649,43 @@
    "name": "Times of India",
    "section": "world",
    "status": "ok",
-   "count": 8
+   "count": 4
   },
   {
    "name": "BBC News",
    "section": "world",
    "status": "ok",
-   "count": 29
+   "count": 38
   },
   {
    "name": "The Guardian",
    "section": "world",
    "status": "ok",
-   "count": 35
+   "count": 40
   },
   {
    "name": "TechCrunch",
    "section": "technology",
    "status": "ok",
-   "count": 16
+   "count": 15
   },
   {
    "name": "The Verge",
    "section": "technology",
    "status": "ok",
-   "count": 9
+   "count": 10
   },
   {
    "name": "BBC News",
    "section": "technology",
    "status": "ok",
-   "count": 12
+   "count": 5
   },
   {
    "name": "Indian Express",
    "section": "business",
    "status": "ok",
-   "count": 10
+   "count": 11
   },
   {
    "name": "BBC News",
@@ -631,31 +697,31 @@
    "name": "Economic Times",
    "section": "business",
    "status": "ok",
-   "count": 33
+   "count": 31
   },
   {
    "name": "BBC Sport",
    "section": "formula-one",
    "status": "ok",
-   "count": 1
+   "count": 3
   },
   {
    "name": "Autosport",
    "section": "formula-one",
    "status": "ok",
-   "count": 6
+   "count": 8
   },
   {
    "name": "BBC Sport",
    "section": "sport",
    "status": "ok",
-   "count": 54
+   "count": 46
   },
   {
    "name": "Indian Express",
    "section": "sport",
    "status": "ok",
-   "count": 40
+   "count": 39
   },
   {
    "name": "Gadgets 360",
