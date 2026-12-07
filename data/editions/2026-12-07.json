@@ -1,0 +1,649 @@
+{
+ "schemaVersion": 1,
+ "date": "2026-12-07",
+ "generatedAt": "2026-12-07T02:11:19.383474+00:00",
+ "timezone": "Asia/Kolkata",
+ "windowHours": 48,
+ "primaryWindowHours": 24,
+ "summaryMode": "original-articles",
+ "localLimit": 1,
+ "stories": [
+  {
+   "id": "506897dade422ccdb2ee",
+   "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+   "deck": "The US attorney general says he has seen no evidence that Nvidia broke criminal law, even as Congress presses Jensen Huang over chip smuggling to China.",
+   "summary": [
+    "US Attorney General Todd Blanche went on several Sunday news programmes to say the Justice Department has no evidence that Nvidia has broken American criminal law. On Meet the Press he said: \"We don't have evidence that Nvidia is violating our criminal laws, and we do view them as a good corporate citizen.\" TechCrunch reported his remarks.",
+    "They follow a week of hard questioning for Nvidia's chief executive, Jensen Huang, on Capitol Hill. Committee chairmen in the House criticised what they called his \"willful blindness to his role in our national security\", and Senator Elizabeth Warren suggested he had lied to Congress and should be prosecuted. TechCrunch also reported that Huang said \"I do not recall\" 138 times during closed-door testimony. These are the views of the lawmakers quoted, not findings of fact.",
+    "Blanche said his view rests on watching the hearing. He added that the department is running several investigations into how advanced servers reach China, and argued that anyone doing so \"has to lie to Nvidia\". Asked about Alice Huang, the Megaspeed executive with whom Huang has acknowledged an affair, he said on Face the Nation: \"I don't even know that she is a spy, right?\"",
+    "Two things are worth keeping in mind. Blanche's comments are an official statement from a government that has its own political ties to the case: TechCrunch notes he once worked as a defence lawyer for Donald Trump, who has backed Huang. And a lack of evidence today is not the same as a closed investigation. Nvidia's own board inquiry, which has delayed its quarterly report, is still running."
+   ],
+   "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+   "section": "technology",
+   "scope": "technology",
+   "source": "TechCrunch",
+   "sourceGroup": "techcrunch",
+   "publishedAt": "2026-12-06T20:29:22+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "TechCrunch",
+     "group": "techcrunch",
+     "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
+    }
+   ]
+  },
+  {
+   "id": "37a15557d782a08091a4",
+   "title": "YouTube is demonetizing AI music",
+   "deck": "Google's video platform will stop paying out subscription revenue for music made entirely by AI, and is adding a tool to flag imitations of artists' singing voices.",
+   "summary": [
+    "YouTube is cutting fully AI-generated music out of its subscription payouts, according to The Verge. The company stopped short of removing such tracks, but they will no longer share in the money that comes from paying subscribers. It is also extending its likeness-detection system, which already worked on faces in videos, so that it can flag fake imitations of an artist's singing voice.",
+    "The policy follows similar moves elsewhere. The Verge notes that Tidal and Deezer have taken most fully AI-generated music out of their royalty pools. Tidal first demonetised such music and then, a few months later, announced an outright ban, due to start in the coming weeks.",
+    "The music industry has welcomed the change. Michael Nash, chief digital officer at Universal Music Group, said in YouTube's announcement that the platform \"is taking a very meaningful step by excluding fully AI-generated tracks from subscription payouts\". He said the new tool would help artists who opt in to flag deceptive imitations of their voices so they can be removed.",
+    "The details matter here. The rule covers tracks that are fully AI-generated, so it is unclear how the platform will treat music that mixes human and machine work. Artists must also opt in to the likeness tool before it protects them. Still, the direction is clear: as AI music spreads, big platforms are deciding that it should not earn the same money as human work."
+   ],
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+   "section": "technology",
+   "scope": "technology",
+   "source": "The Verge",
+   "sourceGroup": "the-verge",
+   "publishedAt": "2026-12-06T16:21:15+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Verge",
+     "group": "the-verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
+    }
+   ]
+  },
+  {
+   "id": "ada9c56cad5a09a248aa",
+   "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+   "deck": "The San Francisco startup, valued at $100 million a year ago, is shutting its app builder and telling customers to move to rival Replit.",
+   "summary": [
+    "Anything, a San Francisco startup that let people build apps by describing them in plain English, is closing its AI app builder just over a year after raising money at a $100 million valuation. TechCrunch reported that the company emailed users over the weekend. The app editor will be disabled on 11 December, and hosting will end on 4 January 2027, which will take apps running on the platform offline.",
+    "Customers have until 4 March to export their code, databases and other assets before everything is permanently deleted. The company is recommending that they move to Replit, a direct rival, and says projects can be exported as a single ZIP file. A sister product called Skydive, which let users build AI agents, is also being wound down on 4 January, with refunds promised for unused credits.",
+    "Anything was founded by Dhruv Amin and Marcus Lowe and raised $11 million last year. It spent $2 million on the Anything.com domain name and says it has a community of 1.5 million builders. Earlier this year it had a public dispute with Apple, which twice removed its app from the App Store.",
+    "The company has not said why it is closing, and it did not respond to TechCrunch's requests for comment. Its email says only that it has decided to \"take Anything in a new direction\". The closure comes days after Indian vibe-coding startup Rocket also announced it was shutting down when a funding round fell through. Anything has not said whether money was a factor."
+   ],
+   "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+   "section": "technology",
+   "scope": "technology",
+   "source": "TechCrunch",
+   "sourceGroup": "techcrunch",
+   "publishedAt": "2026-12-06T21:42:49+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "TechCrunch",
+     "group": "techcrunch",
+     "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+    }
+   ]
+  },
+  {
+   "id": "ad18710cb1f63218ddc0",
+   "title": "India's chipmaking ambitions are taking off, but the real challenge is ahead",
+   "deck": "Five years into a $10 billion national mission, India has chip plants rising, but experts say catching up with Taiwan or South Korea will take at least a decade.",
+   "summary": [
+    "India is trying to build a semiconductor industry almost from scratch, and the BBC reports that it is making real progress. A $10 billion government mission launched in 2021 has drawn about $20 billion of investment into at least 12 plants. Assembly and testing units run by companies such as Micron, Kaynes and CG Power have started commercial production.",
+    "The most important project is a chip fabrication plant being built by the Tata Group with Taiwan's PSMC. It will make mature chips in the 28 to 110 nanometre range, which are widely used in cars and industrial equipment, and is expected to start up by 2028. In October the government announced a second phase of the mission worth $13 billion, a 70 per cent rise in rupee terms, aimed at the wider supply chain rather than just factories.",
+    "Analysts quoted by the BBC say the gap with the leaders will not close soon. Jefferies says India \"cannot compete at the technology frontier\". Manu Gopinath of the engineering firm UST said it will take at least a decade of steady capital and talent building. India does have an edge in design: it accounts for about 20 per cent of the world's chip design talent.",
+    "The hard part is the materials and equipment ecosystem and the money. Former electronics minister Rajeev Chandrasekhar admitted in an opinion piece that most approved units sit in the \"lowest-margin\" part of the chain, with a tenfold margin gap to chip designers. Some critics also question the cost of the subsidies."
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
+   "section": "business",
+   "scope": "business",
+   "source": "BBC News",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-12-07T00:28:13+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": "e89b0020b42aa6085f2b",
+   "title": "Business secretary warns against laws to slow AI development",
+   "deck": "Jonathan Reynolds says a UK law to slow AI development would backfire, while one MP and an Anthropic investor call for tougher action.",
+   "summary": [
+    "Britain's Business Secretary, Jonathan Reynolds, has argued that a law to slow the development of artificial intelligence would be counterproductive. Speaking on BBC One's Sunday with Laura Kuenssberg, he said that if the UK took such a step alone it could lose access to the most advanced models. He added that such a law was \"not something any one country could pass in its own regard\".",
+    "His remarks came after a week of warnings. Jaan Tallinn, the Skype co-founder and an investor in Anthropic, told the BBC that governments should halt further training of AI models and that he fears \"human extinction in the next few years\" if they do not act. The head of MI6 also called for more spending on testing models for safety before release. Reynolds acknowledged the concerns but said the test was how to control and regulate AI \"rather than necessarily the pace of it\".",
+    "Not everyone agrees. Labour MP Liam Byrne, who chairs Parliament's business committee, wrote that the UK is not \"powerless\" and should bring in AI safety laws, ideally with the European Union. Prime Minister Andy Burnham said on Monday that AI is \"at the tipping point where it could tip into a technology that creates significant harm\", and wants safeguards agreed at next year's G20.",
+    "The UK has no AI-specific legislation at present. The technology is overseen through existing regulators such as Ofcom and the Information Commissioner's Office, and a bill promised earlier has not yet been introduced. Separately, the head of the National Cyber Security Centre said \"urgent action\" is needed to update ageing technology systems."
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+   "section": "business",
+   "scope": "business",
+   "source": "BBC News",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-12-06T14:43:37+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": "5583df96163cde8b9360",
+   "title": "Hits, misses and hidden gems - the games that made 2026",
+   "deck": "The BBC's year-end round-up picks the hits, misses and surprises of 2026, from Grand Theft Auto 6 to Pokémon Pokopia.",
+   "summary": [
+    "The BBC's technology team has picked the games that defined 2026, and the list says as much about the industry as about play. Grand Theft Auto 6, which the BBC says was the biggest entertainment launch in history last month, dominated the year. It has also overtaken the original Ocarina of Time as the best-reviewed game ever on Metacritic.",
+    "There were revivals too. Nintendo's remake of The Legend of Zelda: Ocarina of Time arrived in November and briefly held the year's top rating. Pokémon Pokopia, a Minecraft-style building game, has sold more than five million copies and is the third best-selling game on the Switch 2. On the other side, Sony's Marvel's Wolverine sold 2.4 million copies by November but drew only average reviews, so no Sony-published game is among this year's Game of the Year nominees at The Game Awards for the first time since 2014.",
+    "The business story ran underneath. Xbox kept Gears of War: E-Day exclusive to its own consoles, though estimates suggest it did little to change the console race. Capcom had a strong year with Resident Evil Requiem and other well-reviewed releases, which prompted comparisons with the mass layoffs hitting Western studios. A small cooperative game called Big Walk drew debate after its makers said a chatbot wrote 0.1 per cent of the code.",
+    "The BBC adds a reminder that no list can cover everything: more than 29,000 games were released on PC this year, according to SteamDB."
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
+   "section": "technology",
+   "scope": "technology",
+   "source": "BBC News",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-12-06T10:17:43+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": "ead0e370247757cf9643",
+   "title": "The uncredited father of the CD has died",
+   "deck": "James T. Russell conceived storing music with light in 1964 and patented it in 1970, but never received credit or money when Sony and Philips launched the CD.",
+   "summary": [
+    "James T. Russell, the inventor often described as the uncredited father of the compact disc, has died, The Verge reports. Russell came up with the idea of replacing a record player's needle with a beam of light as early as 1964, storing music digitally instead. He also developed a way of correcting errors in digitally encoded music, which removed cracks and pops.",
+    "His design differed from the CD we know. Because he judged a spinning disc to be unstable, his version of optical storage would have used a transparent card. He patented the technology in 1970, but never managed to turn it into a product.",
+    "According to The New York Times, which The Verge cites, several companies including Sony and Philips visited Russell and then declined to license his work. The two firms later worked together on the standard that became the compact disc in 1982. Neither credited Russell.",
+    "By then his patents belonged to a Canadian company, Optical Recording Corporation, which had hired him as a consultant. That company threatened to sue Sony and Philips, and the matter was settled out of court. Because Russell no longer owned the patents, he saw no financial benefit from the settlement. His story is a reminder that in technology, who builds a standard and who earns from it are often different people."
+   ],
+   "url": "https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died",
+   "section": "technology",
+   "scope": "technology",
+   "source": "The Verge",
+   "sourceGroup": "the-verge",
+   "publishedAt": "2026-12-06T18:25:27+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Verge",
+     "group": "the-verge",
+     "url": "https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died"
+    }
+   ]
+  },
+  {
+   "id": "64ed6ca55016896e3dbb",
+   "title": "Indian Oil in talks with foreign customers to sell green ammonia, opproves 500,000 tn/annum plant",
+   "deck": "The state-run refiner has approved a ₹10,071 crore plant at Nagapattinam and says it is in advanced talks with overseas buyers, with Japan and Europe the main targets.",
+   "summary": [
+    "Indian Oil Corporation says it is in talks with customers abroad for the green ammonia it plans to make in Tamil Nadu. The Economic Times reports that the company's board approved a ₹10,071 crore plant at Nagapattinam on Saturday. It will produce 500,000 tonnes a year and is expected to be ready in about three and a half years. Chairman A S Sahney said the company is in \"advanced-stage talks\" but did not name any buyers.",
+    "Japan and Europe look like the strongest markets. Hydrogen is hard to ship, so countries trying to cut emissions are turning to green ammonia, which can be used as a fuel or as feedstock for fertiliser. Several Indian groups, including Acme, AM Green and L&T Greentech, have already signed long-term supply agreements with Japanese buyers. Tokyo offers price support to importers through a contract-for-difference scheme.",
+    "Indian Oil is also building a green hydrogen unit at Panipat with a capacity of 10,000 tonnes a year, due by December 2027. It has no customers for that output yet and may use it at its own refinery in place of hydrogen made from fossil fuels. Sahney said green hydrogen would cost about ₹350 a kilogram, against ₹150 for the conventional kind, but would add only a few paise to the cost of each litre of fuel.",
+    "The Nagapattinam site was once earmarked for a 9-million-tonne refinery approved in 2021. The company has since leaned towards a standalone petrochemicals complex there."
+   ],
+   "url": "https://economictimes.indiatimes.com/industry/energy/oil-gas/indian-oil-in-talks-with-foreign-customers-to-sell-green-ammonia-from-tamil-nadu-unit-oks-500000-tn/annum-plant/articleshow/136507149.cms",
+   "section": "business",
+   "scope": "business",
+   "source": "Economic Times",
+   "sourceGroup": "times-group",
+   "publishedAt": "2026-12-06T18:37:26+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Economic Times",
+     "group": "times-group",
+     "url": "https://economictimes.indiatimes.com/industry/energy/oil-gas/indian-oil-in-talks-with-foreign-customers-to-sell-green-ammonia-from-tamil-nadu-unit-oks-500000-tn/annum-plant/articleshow/136507149.cms"
+    }
+   ]
+  },
+  {
+   "id": "0b9a66cf984414d2cea9",
+   "title": "SpiceJet auditors say can’t vouch for airline’s financial health, flag uncertainty over its survival",
+   "deck": "SpiceJet's auditors have declined to give an opinion on its 2025-26 accounts, citing uncertainty about funding, liabilities and grounded aircraft.",
+   "summary": [
+    "The auditors of SpiceJet have said they cannot vouch for the airline's finances, a rare and serious step. In accounts released on Sunday for the year to March 2026, Kalyaniwalla & Mistry LLP issued what is called a \"disclaimer of opinion\". That means they could not gather enough evidence to say whether the statements give a true and fair picture. The Indian Express reported the details.",
+    "The numbers are stark. SpiceJet reported a net loss of ₹697.65 crore for the March quarter and ₹1,838.20 crore for the full year. Its standalone net worth is negative at ₹675.35 crore, and its current liabilities exceed its current assets by around ₹5,000 crore.",
+    "Management has prepared the accounts on the basis that the airline will keep operating. That relies on plans to raise more money, bring back grounded aircraft, add wet-leased planes and renegotiate what it owes lessors and other creditors, through to 2033. The auditors said they could not judge whether those plans are realistic or can be delivered in time. They also noted unpaid dues to staff, vendors and lessors, and that several aircraft are not flying.",
+    "The airline has already announced that it is suspending all scheduled flights from 5 to 10 December and plans a revised schedule from 11 December. Once India's second-largest carrier, it now faces what the Indian Express calls one of its most serious crises ever."
+   ],
+   "url": "https://indianexpress.com/article/business/aviation/spicejet-auditors-financial-health-survival-uncertainty-10993921/",
+   "section": "business",
+   "scope": "business",
+   "source": "Indian Express",
+   "sourceGroup": "indian-express",
+   "publishedAt": "2026-12-06T09:27:20+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Indian Express",
+     "group": "indian-express",
+     "url": "https://indianexpress.com/article/business/aviation/spicejet-auditors-financial-health-survival-uncertainty-10993921/"
+    }
+   ]
+  },
+  {
+   "id": "e826cda0c30e2963c410",
+   "title": "Tighten undersea cable security, study traits of Gen Z: PM Modi’s message to DGPs, CAPF heads",
+   "deck": "At a police chiefs' conference in Tirupati, the Prime Minister reportedly asked for 10-year policing roadmaps, undersea cable security and a study of Gen Z.",
+   "summary": [
+    "Prime Minister Narendra Modi has reportedly asked state police chiefs to tighten security around undersea cables and to study the characteristic traits of Gen Z. The Indian Express says it learned of the directions from sources who attended the conference of Directors General and Inspectors General of Police in Tirupati, so the details come from unnamed sources rather than an official release.",
+    "Modi flagged the misuse of artificial intelligence by criminals who clone voices and faces to commit fraud. He asked every state to prepare a 10-year roadmap for modern policing that reflects new threats and changing social conditions. He called for a \"whole-of-government and whole-of-nation\" approach to cybercrime and stronger coordination between states.",
+    "Sources said he wants police trained to trace digital payments and the proceeds of crime. \"Catching offenders should not be the only goal,\" Modi said. \"Victims getting their hard-earned money back is just as important.\" He also asked chiefs to audit the many apps that state police forces have launched, cut their number and make police websites friendlier to the public.",
+    "On public safety, he asked for better crowd management at airports and railway stations, and for forces to plan ahead for seasonal traffic surges, particularly around 25 December. He praised the police chiefs of Assam and Haryana for improving conviction rates and asked others to follow. He also urged more states to set up special tourist police, noting that more than 15 already have."
+   ],
+   "url": "https://indianexpress.com/article/india/tighten-undersea-cable-security-study-traits-of-gen-z-pm-narendra-modi-to-dgps-capf-heads-10994460/",
+   "section": "world",
+   "scope": "india",
+   "source": "Indian Express",
+   "sourceGroup": "indian-express",
+   "publishedAt": "2026-12-06T23:50:05+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Indian Express",
+     "group": "indian-express",
+     "url": "https://indianexpress.com/article/india/tighten-undersea-cable-security-study-traits-of-gen-z-pm-narendra-modi-to-dgps-capf-heads-10994460/"
+    }
+   ]
+  },
+  {
+   "id": "041d17af006216d148ca",
+   "title": "Mamata Banerjee moves Supreme Court to join challenge against CEC appointment law",
+   "deck": "The former West Bengal chief minister wants to join a Supreme Court challenge to the 2023 law on picking election commissioners, ahead of a hearing on Tuesday.",
+   "summary": [
+    "Mamata Banerjee has asked the Supreme Court to let her join a legal challenge to the law governing how India's Chief Election Commissioner and other election commissioners are chosen. The Hindu reports that the former West Bengal chief minister filed an urgent application on Sunday. A five-judge Constitution Bench headed by Justice M.M. Sundresh is due to begin hearing the petitions on 8 December.",
+    "The 2023 Act replaced the Chief Justice of India on the selection panel with a Union Cabinet minister. The panel now consists of the Prime Minister, a Union minister and the Leader of the Opposition in the Lok Sabha. Banerjee argues that this tilts the process towards the government and removes the independence the Constitution requires. She wants the relevant provisions struck down.",
+    "She ties the case to delimitation, the redrawing of constituency boundaries. Parliament has just passed the Constitution (132nd Amendment) Bill on the subject. Under it, the Chief Election Commissioner, or a commissioner nominated by them, will sit on the Delimitation Commission. Her application says a commission with a member who was not independently appointed would \"amplify a reasonable apprehension of bias\".",
+    "These are arguments made in court by a political party leader, not rulings. The government has not yet responded in this report, and the court will decide the question. The hearing will test how far the 2023 changes can stand once the Supreme Court has heard both sides."
+   ],
+   "url": "https://www.thehindu.com/news/national/mamata-banerjee-moves-supreme-court-to-join-challenge-against-cec-appointment-law/article71784700.ece",
+   "section": "world",
+   "scope": "india",
+   "source": "The Hindu",
+   "sourceGroup": "the-hindu",
+   "publishedAt": "2026-12-06T18:37:00+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Hindu",
+     "group": "the-hindu",
+     "url": "https://www.thehindu.com/news/national/mamata-banerjee-moves-supreme-court-to-join-challenge-against-cec-appointment-law/article71784700.ece"
+    }
+   ]
+  },
+  {
+   "id": "9c274a4b251dfc117a67",
+   "title": "'There Was Conspiracy Against Tradition': PM Modi At Madurai Temple Amid Deepam Pillar Row",
+   "deck": "Narendra Modi visited Thiruparankundram hill in Madurai and accused the Congress of obstructing a lamp-lighting tradition. The state says the pillar is a British-era survey marker.",
+   "summary": [
+    "Prime Minister Narendra Modi said on Sunday that \"conspiracies were hatched\" to stop the lighting of the Karthigai Deepam on a disputed pillar atop Thiruparankundram hill in Madurai. Speaking after prayers at the Subramaniya Swamy Temple, as reported by NDTV, he promised a \"permanent solution\". The hill also has a Muslim dargah at its summit. These were claims made at a political rally, and NDTV did not report a response from the Congress.",
+    "The dispute is about one pillar. Devotees want the lamp lit on the hilltop pillar they call a deepathoon. The Tamil Nadu government says it is a 19th-century British survey marker, and the temple has long lit the lamp lower down the hill. The Supreme Court allowed the lamp to be lit at the pillar on 28 November as a one-time measure, and it will hear the main appeals in January.",
+    "Modi thanked the court for respecting devotees' feelings and attacked the Congress, a partner in the state government led by Chief Minister Vijay's TVK. He also welcomed Parliament's passage of the women's reservation laws and thanked the DMK for backing them. NDTV notes his visit fell on the anniversary of the Babri Masjid demolition, which critics have highlighted.",
+    "State Congress president Manickam Tagore said he stayed away from the airport because the visit was \"purely political\". The BJP holds one seat in the state assembly and has an alliance with the AIADMK, which finished third in this year's election."
+   ],
+   "url": "https://www.ndtv.com/india-news/pm-modi-in-madurai-amid-deepam-row-pm-modi-says-there-was-conspiracy-to-scuttle-deepam-lighting-on-madurai-hill-pillar-12425539",
+   "section": "world",
+   "scope": "india",
+   "source": "NDTV",
+   "sourceGroup": "ndtv",
+   "publishedAt": "2026-12-06T15:10:15+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "NDTV",
+     "group": "ndtv",
+     "url": "https://www.ndtv.com/india-news/pm-modi-in-madurai-amid-deepam-row-pm-modi-says-there-was-conspiracy-to-scuttle-deepam-lighting-on-madurai-hill-pillar-12425539"
+    }
+   ]
+  },
+  {
+   "id": "dd7698eb15b3566471d2",
+   "title": "Israel’s Eisenkot announces formation of new government to oust Netanyahu – as it happened",
+   "deck": "Gadi Eisenkot told Israel's president he is ready to form a government, setting up a confidence vote within seven days, but he has not yet secured a majority.",
+   "summary": [
+    "Gadi Eisenkot, the former army chief who leads the Yashar party, has told Israeli President Isaac Herzog that he is ready to form a government, bringing him a step closer to replacing Benjamin Netanyahu. The BBC reports that he did so hours before his deadline ran out. He said he had \"no choice\" but to set up an \"emergency government\" while talks continue with other parties.",
+    "Wording differs between outlets. The Guardian's live coverage describes a new government as already formed. The BBC is more careful: it says Eisenkot is heading for a minority government, and the Guardian itself notes that he remains short of the 61 seats needed for a majority. He has about 47 seats with his core partners, and talks with the ultra-Orthodox United Torah Judaism party have not produced a deal.",
+    "Parliament must now hold a confidence vote within seven days, which Eisenkot can win with a simple majority. That would need the support of Israel's Arab parties, which won an unprecedented 19 seats, or of several parties that have backed Netanyahu. Yashar and three other opposition parties won 48 seats in October's election, against 53 for Likud and its allies.",
+    "Netanyahu said Eisenkot was \"consciously choosing a minority government\" controlled by \"enemies of the state\", an apparent reference to the Arab parties, and posted: \"We don't resign, we fight.\" Eisenkot said his hand remained extended to every faction, including Likud."
+   ],
+   "url": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates",
+   "section": "world",
+   "scope": "world",
+   "source": "The Guardian",
+   "sourceGroup": "guardian",
+   "publishedAt": "2026-12-06T23:04:10+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Guardian",
+     "group": "guardian",
+     "url": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates"
+    },
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno"
+    }
+   ]
+  },
+  {
+   "id": "65af3cf00a7ef24343ac",
+   "title": "Gambian president wins third term in tight election",
+   "deck": "Adama Barrow won 39.3 per cent of the vote against 34.5 per cent for Ousainu Darboe, extending a presidency that began in 2017.",
+   "summary": [
+    "Gambian President Adama Barrow has won a third term after a tight election, according to results from the country's Independent Election Commission reported by the BBC. Barrow took 39.3 per cent of the vote and his main rival, former vice-president Ousainu Darboe, 34.5 per cent. Turnout was nearly 70 per cent of the 1.1 million registered voters.",
+    "Barrow, a 61-year-old former property developer, has led the small West African nation since 2017, when he ended the 22-year authoritarian rule of Yahya Jammeh. His decision to seek a third term drew criticism because he had pledged in 2016 to introduce a two-term limit. Two attempts to change the constitution failed in parliament. Barrow told Reuters that if re-elected he would campaign \"vigorously\" for a limit.",
+    "The campaign centred on the cost of living, unreliable electricity and unemployment, especially among young people. Migration also featured, as the Gambian coast has become a departure point for people trying to reach the Canary Islands. Five other candidates shared 26.3 per cent of the vote and won none of the 53 constituencies.",
+    "The Gambia has an unusual voting system: voters drop a glass marble into a metal drum for their chosen candidate, and the marbles are counted afterwards. It was introduced after independence in 1965 because of high illiteracy. Darboe was Barrow's vice-president in 2018 and 2019 before being dismissed, and stood this time for his former party."
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
+   "section": "world",
+   "scope": "world",
+   "source": "BBC News",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-12-06T18:53:33+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": "62888268fe0e0c34bcbd",
+   "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
+   "deck": "The New York Times reports that $300 million from a 2024 TikTok child-privacy settlement went to a National Park Service account used for donations to the President's projects.",
+   "summary": [
+    "The Trump administration used $300 million from a settlement with TikTok to help pay for its remaking of Washington, DC, according to a report in The New York Times that The Verge summarised. The projects include a stalled arch and the White House ballroom. This is a newspaper report, not an official finding, and TikTok did not respond to the Times's requests for comment.",
+    "The money comes from a 2024 settlement in which TikTok agreed to pay $400 million over alleged violations of the Children's Online Privacy Protection Act. The Times notes that settlements like this normally go to the US Treasury or to people who were harmed. The settlement agreement said only that the money would be paid to the \"Treasurer of the United States\".",
+    "A Justice Department spokesperson told the Times that the funds were placed in a National Park Service bank account set up to collect anonymous donations for the President's projects. The Times says there was no public notice that the settlement would be used this way. The Justice Department acknowledged it only after the paper noticed a mysterious $300 million in the donations account and began tracing it.",
+    "The Verge's account rests on one outlet's reporting and a Justice Department confirmation of the account. Other publishers have not yet been cited, and the White House position was not given in the report we read."
+   ],
+   "url": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover",
+   "section": "technology",
+   "scope": "technology",
+   "source": "The Verge",
+   "sourceGroup": "the-verge",
+   "publishedAt": "2026-12-07T01:05:21+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Verge",
+     "group": "the-verge",
+     "url": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover"
+    }
+   ]
+  },
+  {
+   "id": "0509d4749eade4d337cc",
+   "title": "Emotions overwhelm Verstappen as he makes major statement with one of his great drives",
+   "deck": "Max Verstappen came from fourth on the grid to win the season finale, overtaking Antonelli and both McLarens, and dedicated the win to his late uncle.",
+   "summary": [
+    "Max Verstappen ended the Formula 1 season in style, winning the Abu Dhabi Grand Prix from fourth on the grid. BBC Sport's Andrew Benson called it one of his great drives. Kimi Antonelli had already won the drivers' title for Mercedes, but Verstappen finished with five wins in the last eight races and, in Benson's view, would be champion had the season started at the summer break.",
+    "The key was a set of fresh soft tyres saved for the final stint. Verstappen passed George Russell, then Antonelli, then McLaren's Lando Norris and Oscar Piastri, several of them at Turn 12, a corner not normally used for overtaking. He said he managed to have slightly more battery charge than his rivals at that spot. Antonelli admitted he \"didn't really see that coming\".",
+    "The win was emotional. Verstappen lost an uncle earlier in the week and dedicated the victory to his family. It was also the last race of an 11-year partnership with race engineer Gianpiero Lambiase, who is moving to McLaren. \"I couldn't keep it dry on the final lap,\" Verstappen said.",
+    "Afterwards he criticised the new engine rules. \"I'm very happy that I never have to drive this car again,\" he said, calling the driveability \"awful\". Those are his opinions. Benson notes that rule tweaks have improved racing through the year, and that a new engine formula arrives in 2030."
+   ],
+   "url": "https://www.bbc.co.uk/sport/formula1/articles/cm0qj9d40377o?at_medium=RSS&at_campaign=rss",
+   "section": "formula-one",
+   "scope": "formula-one",
+   "source": "BBC Sport",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-12-06T19:27:42+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC Sport",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/sport/formula1/articles/cm0qj9d40377o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": "d5c5b06bfae0dbc48586",
+   "title": "McLaren loses third place in F1 constructors' championship after Norris penalty",
+   "deck": "A five-second penalty for Lando Norris dropped him behind George Russell and gave Red Bull third place in the constructors' championship by a single point.",
+   "summary": [
+    "McLaren lost third place in the Formula 1 constructors' championship to Red Bull after stewards penalised Lando Norris following the Abu Dhabi Grand Prix, Autosport reports. On the penultimate lap, Norris cut the chicane at Turns 6 and 7 while George Russell was alongside on the inside, and stayed ahead. He asked his team by radio whether to give the place back and was told to \"stay ahead\".",
+    "Russell later got past in a legitimate move, and Norris re-passed him at Turn 9 to finish fourth. With Oscar Piastri second, that kept McLaren one point ahead of Red Bull until the stewards ruled after the race. They gave Norris a five-second penalty, which dropped him to fifth behind Russell and cost him two points.",
+    "The stewards accepted that Norris left the track to avoid a collision. They also accepted that he reduced his throttle over the next seven corners and cut the gap from 1.1 seconds to 0.3. But they found that he gave back the time and not the position, so he kept a lasting advantage. \"A driver who leaves the track whilst defending should generally concede the position,\" they wrote. The penalty was reduced to five seconds because he tried to give back part of the advantage.",
+    "The result leaves Red Bull one point ahead of the Woking-based team. Autosport puts the difference in prize money at about $10 million."
+   ],
+   "url": "https://www.autosport.com/f1/news/mclaren-loses-third-place-in-f1-constructors-championship-after-norris-penalty/10881109/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "section": "formula-one",
+   "scope": "formula-one",
+   "source": "Autosport",
+   "sourceGroup": "motorsport-network",
+   "publishedAt": "2026-12-06T17:51:59+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Autosport",
+     "group": "motorsport-network",
+     "url": "https://www.autosport.com/f1/news/mclaren-loses-third-place-in-f1-constructors-championship-after-norris-penalty/10881109/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
+    }
+   ]
+  },
+  {
+   "id": "94e5d0e87cc31a8b7939",
+   "title": "Gukesh vs Sindarov highlights, World Chess Championship 2026 Game 10 ends in a draw",
+   "deck": "Gukesh pressed hard with an exchange sacrifice, but Javokhir Sindarov escaped, and the Uzbek challenger leads the 14-game match 6-4 with four games left.",
+   "summary": [
+    "World champion Gukesh produced his best chance of the match in Game 10 of the World Chess Championship, but Javokhir Sindarov held on for a draw. The Indian Express reported that the game was one of the sharpest of the match. The result leaves Sindarov leading 6-4 in the 14-game contest, two points clear with four games left.",
+    "Gukesh came into the day trailing 5.5-3.5 after losing two games and drawing seven. With the white pieces he surprised Sindarov with 8.Qe2, and spent 23 minutes on his tenth move before playing h4. Commentators praised the patience of 12.Qf4. Then he sacrificed a rook for a bishop with 17.Ng5, a move grandmaster Peter Leko compared to the style of Gukesh's mentor, Viswanathan Anand.",
+    "The pressure showed on the clock. At one point Sindarov had just over 22 minutes for 15 moves. At the time control Gukesh had 48 seconds left, and Sindarov 21 seconds. But Sindarov found his way out, and the draw means Gukesh still has no win in the match.",
+    "Time is now short for the champion. To retain his title he needs to win games, and with only four left, he can no longer afford a quiet draw. The Indian Express ranked Game 10 as his best winning chance so far, ahead of Game 9, which it called one of the most entertaining battles of the event."
+   ],
+   "url": "https://indianexpress.com/article/sports/chess/gukesh-vs-sindarov-game-10-live-score-updates-world-chess-championship-2026-10994134/",
+   "section": "sport",
+   "scope": "sport",
+   "source": "Indian Express",
+   "sourceGroup": "indian-express",
+   "publishedAt": "2026-12-06T13:35:43+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Indian Express",
+     "group": "indian-express",
+     "url": "https://indianexpress.com/article/sports/chess/gukesh-vs-sindarov-game-10-live-score-updates-world-chess-championship-2026-10994134/"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Autosport",
+   "section": "formula-one",
+   "status": "ok",
+   "count": 16
+  },
+  {
+   "name": "Times of India",
+   "section": "world",
+   "status": "ok",
+   "count": 20
+  },
+  {
+   "name": "Indian Express",
+   "section": "business",
+   "status": "ok",
+   "count": 6
+  },
+  {
+   "name": "NDTV",
+   "section": "world",
+   "status": "ok",
+   "count": 20
+  },
+  {
+   "name": "BBC Sport",
+   "section": "formula-one",
+   "status": "ok",
+   "count": 6
+  },
+  {
+   "name": "The Verge",
+   "section": "technology",
+   "status": "ok",
+   "count": 10
+  },
+  {
+   "name": "Gadgets 360",
+   "section": "deals",
+   "status": "ok",
+   "count": 1
+  },
+  {
+   "name": "The Guardian",
+   "section": "world",
+   "status": "ok",
+   "count": 33
+  },
+  {
+   "name": "Indian Express",
+   "section": "world",
+   "status": "ok",
+   "count": 46
+  },
+  {
+   "name": "BBC Sport",
+   "section": "sport",
+   "status": "ok",
+   "count": 52
+  },
+  {
+   "name": "BBC News",
+   "section": "world",
+   "status": "ok",
+   "count": 36
+  },
+  {
+   "name": "Indian Express",
+   "section": "local",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "BBC News",
+   "section": "business",
+   "status": "ok",
+   "count": 16
+  },
+  {
+   "name": "Indian Express",
+   "section": "sport",
+   "status": "ok",
+   "count": 38
+  },
+  {
+   "name": "Economic Times",
+   "section": "business",
+   "status": "ok",
+   "count": 9
+  },
+  {
+   "name": "The Hindu",
+   "section": "world",
+   "status": "ok",
+   "count": 60
+  },
+  {
+   "name": "BBC News",
+   "section": "technology",
+   "status": "ok",
+   "count": 4
+  },
+  {
+   "name": "TechCrunch",
+   "section": "technology",
+   "status": "ok",
+   "count": 5
+  }
+ ]
+}
