@@ -1,0 +1,596 @@
+{
+ "schemaVersion": 1,
+ "date": "2026-12-09",
+ "generatedAt": "2026-12-09T02:10:55.658431+00:00",
+ "timezone": "Asia/Kolkata",
+ "windowHours": 48,
+ "primaryWindowHours": 24,
+ "summaryMode": "original-articles",
+ "localLimit": 1,
+ "stories": [
+  {
+   "id": "dd36ee15edb5f2089a33",
+   "title": "Anthropic tightens Claude's guardrails on code-breaking research as AI-security fears mount",
+   "deck": "Anthropic has told its AI models to stay out of research that could produce new ways of breaking the cryptography that protects online life.",
+   "summary": [
+    "Anthropic announced on Tuesday that it is adding safeguards to stop its Claude models from being used to find new ways of breaking encryption, and has updated its usage policy to match. The measures cover its Fable 5.2, Opus 5.5 and Mythos 5.2 models, according to reports from the BBC and The Verge.",
+    "The company says it will block work on 'new ways to break widely used cryptography', including attacks on today's standard algorithms, their post-quantum replacements and the design of secure communication protocols. Anthropic's chief architect, Sam McCandlish, wrote on X that AI's abilities in mathematics and cryptography are 'improving rapidly' and that safeguards must keep pace. The stated aim is to make Claude as hard as possible to misuse while putting more powerful AI in the hands of defenders.",
+    "The company says the rules are not meant to stop people adding encryption to an app, writing non-cryptographic quantum algorithms or hunting for bugs in cryptography code. It also admits the policy may block some legitimate work, such as designing new cryptography or certain mathematics research, and says it will keep refining the safeguards as feedback arrives.",
+    "The move follows a busy week. Anthropic and OpenAI jointly warned last week that AI could be used to target newly discovered vulnerabilities, and each said its unreleased models had found flaws in current cryptographic systems, while stressing there was no immediate threat to the public. Earlier this month the US National Security Agency said undisclosed findings by leading AI firms could pose a significant threat to digital systems, and urged operators of critical infrastructure to move towards post-quantum cryptography.",
+    "The two companies have said they were responsible for the discoveries behind that warning, and that they are working with the government on what to disclose and when. Microsoft's president, Brad Smith, separately told the BBC the world is living on borrowed time on AI risk. Taken together, the announcements show an industry trying to be seen acting before regulators force its hand."
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+   "section": "technology",
+   "scope": "technology",
+   "source": "BBC News",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-12-09T01:52:49+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "The Verge",
+     "group": "the-verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+    }
+   ]
+  },
+  {
+   "id": "a283a8730840e3338b14",
+   "title": "Microsoft president warns the world is 'on borrowed time' over AI risk",
+   "deck": "Brad Smith says governments should evaluate frontier models and consider keeping the most dangerous steps in public hands.",
+   "summary": [
+    "Microsoft president Brad Smith has told the BBC that the world is 'living on some borrowed time' unless it does more to manage the risks of artificial intelligence. Speaking on Radio 4's World at One, he said that if the current course continues, a cyber-attack on a city's water supply could become possible as soon as 2027.",
+    "Smith said people who work in the leading labs worry that what they are building for 2027 will be even more powerful, and harder to control, than this year's systems. His biggest concern, he said, is the next stage of development known as recursive self-improvement, where AI effectively improves itself. 'Are we going to wait for something truly catastrophic to happen, or will we act before there is this kind of accident?' he asked.",
+    "His proposals were specific. Governments should carry out what he called real evaluation of the most advanced models, and operators of large data centres should face controls so the public can trust what their computing power is used for.",
+    "Earlier this month the King gathered AI leaders at Buckingham Palace, where they agreed principles for safe development. The BBC says wider efforts are hampered because the US and China have distanced themselves from meaningful regulation, with President Trump arguing the US must keep its lead over China."
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+   "section": "world",
+   "scope": "world",
+   "source": "BBC News",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-12-08T17:47:05+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": "9ceb0ac837bc6bb3d438",
+   "title": "Canva launches Cora, a cheaper AI assistant, after layoffs and slower growth",
+   "deck": "The design platform says its in-house models will cut AI costs by 90 percent.",
+   "summary": [
+    "Canva has released Cora, a new AI assistant that works across the platform to build posters, websites, spreadsheets, presentations and charts. TechCrunch reports the launch comes after Canva laid off 22 percent of its staff and cut its growth projection for the year, as AI reshapes the software industry.",
+    "Cora is meant to fix that. It runs on Canva's own image generation and design editing models, plus a model introduced last year that understands editable designs. The company says this approach lowers costs by 90 percent compared with using the most advanced third-party models.",
+    "Cora coordinates between tools better than the earlier setup of several agents for different parts of the platform and follows design guidelines more closely. To stop AI-made designs from all looking alike, Canva is giving templates more prominent places and keeping the assistant to the side. Users can also describe rough ideas out loud.",
+    "TechCrunch points out that this figure alone does not show AI is the cause. Competition is growing from chatbots such as Gemini, ChatGPT and Claude, and from Adobe, Figma and Gamma. Cora begins rolling out to free and paid users this week."
+   ],
+   "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+   "section": "technology",
+   "scope": "technology",
+   "source": "TechCrunch",
+   "sourceGroup": "techcrunch",
+   "publishedAt": "2026-12-08T18:00:00+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "TechCrunch",
+     "group": "techcrunch",
+     "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"
+    }
+   ]
+  },
+  {
+   "id": "64ecd3903893d5f569f9",
+   "title": "Formal raises $35 million to put old-school access limits around AI agents",
+   "deck": "The cybersecurity startup applies the 1975 'least privilege' idea at the network layer.",
+   "summary": [
+    "Formal, a cybersecurity startup founded in 2023, announced on Tuesday a $35 million Series A round led by Zane Lackey of Andreessen Horowitz. Thrive Capital, Y Combinator and Definition Capital also took part, bringing total funding to about $40 million, according to founder Mokhtar Bacha. TechCrunch reported the news as an exclusive.",
+    "Customers install a client on each device, or each AI agent, they want to protect, plus a programmable proxy that sits between agents and the systems they reach. Formal then enforces policies at the point of communication, setting which systems an agent may use, what actions it may take and where it may send data, even when the underlying application would allow more.",
+    "The core idea is the principle of least privilege, which says a process or person should have only the access its job requires. Bacha notes the concept dates to at least 1975, yet people still hold too much access because tighter limits can get in the way of work. His example is a customer-support worker who should see only the cases they are handling, although an administrator cannot know in advance which cases will be assigned.",
+    "AI makes the old problem worse, Bacha argues, because agents inherit those permissions and can take thousands of actions at speed. The company, which TechCrunch says has quickly signed big-name customers, is betting that controlling what agents may do matters more than watching what they have done."
+   ],
+   "url": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/",
+   "section": "technology",
+   "scope": "technology",
+   "source": "TechCrunch",
+   "sourceGroup": "techcrunch",
+   "publishedAt": "2026-12-08T16:41:00+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "TechCrunch",
+     "group": "techcrunch",
+     "url": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/"
+    }
+   ]
+  },
+  {
+   "id": "f5bd89f375d06e8ed6e1",
+   "title": "US charges three over diverting Nvidia-powered servers to China for Megaspeed",
+   "deck": "A superseding indictment ties a Chinese executive to the Singapore firm at the centre of the Nvidia affair.",
+   "summary": [
+    "The US Department of Justice announced charges on Tuesday against three people accused of conspiring to illegally divert servers featuring Nvidia technology to China. The Guardian reports that one of the men, a Chinese executive, allegedly worked on behalf of Megaspeed, the Singapore-based company caught up in the scandal around Nvidia chief executive Jensen Huang and his relationship with a former Megaspeed executive.",
+    "A superseding indictment names Shuwei 'Sam' Shao, who runs a company that makes components for Chinese missile and radar systems, alongside Yih-Shyan 'Wally' Liaw and Ruei-Tsang 'Steven' Chang. It alleges they violated export controls, with Shao using his company as a front for Megaspeed and customers in China. Liaw is awaiting trial and has pleaded not guilty, while Shao and Chang remain fugitives, according to the Associated Press, which first reported the indictment.",
+    "An FBI counterintelligence official called it a multibillion-dollar conspiracy to buy servers equipped with Nvidia technology for Megaspeed and other customers in China.",
+    "Huang has said he does not believe Alice Huang, the former Megaspeed executive US officials suspect of spying for China, is an intelligence asset, and China's government rejects the allegations. Lawmakers have promised more hearings on what Nvidia's leaders knew. These are allegations in an indictment, not findings of guilt."
+   ],
+   "url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
+   "section": "world",
+   "scope": "world",
+   "source": "The Guardian",
+   "sourceGroup": "guardian",
+   "publishedAt": "2026-12-08T20:05:39+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Guardian",
+     "group": "guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china"
+    }
+   ]
+  },
+  {
+   "id": "5cd072107541b4a4228b",
+   "title": "RBI proposes clearer loan-rate disclosure from banks, to take effect on 1 April 2027",
+   "deck": "Draft rules would require banks to state benchmarks, spreads and reset dates and publish rates online.",
+   "summary": [
+    "The Reserve Bank of India has proposed new rules to make the interest rates banks charge on loans more transparent, citing a rise in borrower complaints. The Indian Express reports that the draft directions would apply from 1 April 2027 and cover commercial banks, though not small finance banks, payments banks, regional rural banks or local area banks.",
+    "For fixed-rate loans, banks would have to state the applicable rate clearly. For floating-rate loans they would have to disclose the benchmark used, how often the rate resets and the spread added over the benchmark. These details must appear in the sanction letter and in the Key Fact Statement or Most Important Terms and Conditions given to borrowers.",
+    "Banks would also have to publish lending rates for all categories of individual loans, including microfinance, and for loans to micro, small and medium enterprises. The information must appear on bank websites and mobile apps in a prescribed format and be updated promptly when rates change. The requirement extends to digital lending apps run by banks or their lending service providers, a channel where borrowers often deal with no bank official.",
+    "The RBI says the change follows a review of existing disclosure rules. Its latest Ombudsman report flagged a sharp rise in complaints, with loans and advances making up 32.09 percent of the total. They are a draft proposal and could change after consultation."
+   ],
+   "url": "https://indianexpress.com/article/business/rbi-bank-loan-interest-rate-disclosure-rules-2027-10997413/",
+   "section": "business",
+   "scope": "business",
+   "source": "Indian Express",
+   "sourceGroup": "indian-express",
+   "publishedAt": "2026-12-08T16:56:08+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Indian Express",
+     "group": "indian-express",
+     "url": "https://indianexpress.com/article/business/rbi-bank-loan-interest-rate-disclosure-rules-2027-10997413/"
+    }
+   ]
+  },
+  {
+   "id": "6111a1f6eb63371fc66d",
+   "title": "Godrej Properties books Rs 2,300 crore on launch day of Bandra Bay project",
+   "deck": "The company calls it the biggest single-day sales figure for any of its projects.",
+   "summary": [
+    "Godrej Properties said on Tuesday that it booked sales of Rs 2,300 crore on the first day of launch of Godrej Bandra Bay, a sea-facing luxury housing project in Mumbai. The company made the announcement in a regulatory filing, and the Press Trust of India report was carried by the Economic Times. The project is being developed jointly with RC Group.",
+    "Godrej Properties described the figure as the highest single-day sales achieved by any project in its history. It did not say how many homes were sold on the day. Chief executive Gaurav Pandey called Bandra Bay a 'once-in-a-generation address' and said the response showed Mumbai recognises it. He said buyers want homes where wellbeing is part of daily life, on a waterfront where they trust the Godrej name to deliver.",
+    "The launch adds to what is already a strong year. Sales bookings in 2026-27 are expected to rise 22 percent to a record Rs 41,500 crore, ahead of its Rs 39,000 crore guidance. In the previous fiscal it sold properties worth Rs 34,171 crore. In the first six months of this fiscal, bookings rose 7 percent to Rs 16,659 crore from Rs 15,587 crore a year earlier.",
+    "The sales figures are company-reported and have not been independently verified."
+   ],
+   "url": "https://economictimes.indiatimes.com/industry/services/property-/-cstruction/godrej-properties-sells-homes-worth-rs-2300-crore-on-launch-day-of-bandra-bay-project-in-mumbai/articleshow/136548261.cms",
+   "section": "business",
+   "scope": "business",
+   "source": "Economic Times",
+   "sourceGroup": "times-group",
+   "publishedAt": "2026-12-08T04:53:39+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Economic Times",
+     "group": "times-group",
+     "url": "https://economictimes.indiatimes.com/industry/services/property-/-cstruction/godrej-properties-sells-homes-worth-rs-2300-crore-on-launch-day-of-bandra-bay-project-in-mumbai/articleshow/136548261.cms"
+    }
+   ]
+  },
+  {
+   "id": "67c322e755223bb9a066",
+   "title": "State government employees plan 12 December march to Parliament over old pension scheme",
+   "deck": "Federation leaders say 50,000 workers from 28 states will join, and warn of a wider movement.",
+   "summary": [
+    "The All India State Government Employees Federation, which says it represents about 80 lakh state government employees, has announced a march to Parliament on 12 December to demand restoration of the Old Pension Scheme. Leaders told reporters in Delhi on Tuesday that more than 50,000 employees and teachers from 28 states are expected to take part, according to The Hindu.",
+    "General secretary A. Sreekumar and president Subhash Lamba said they have submitted a 10-point charter of demands to the Union government. If the Centre and states fail to take concrete steps, they said, a nationwide movement will be announced at the rally.",
+    "On pensions, the leaders want the Pension Fund Regulatory and Development Authority Act repealed and both the National Pension System and the Unified Pension Scheme abolished in favour of the old scheme. They also asked that accumulated pension funds be returned to state governments, that Employees' Pension Scheme-95 subscribers be covered by a defined-benefit system, and that the Pension Act, 2025 be repealed.",
+    "They also called for equal pay for equal work, implementation of the 8th Pay Commission, payment of pending dearness allowance arrears, cashless healthcare, repeal of four labour codes and an end to privatisation. These are the organisers' claims and demands; the report does not carry a government response."
+   ],
+   "url": "https://www.thehindu.com/news/national/state-govt-employees-call-parliament-march-to-restore-old-pension-scheme/article71792812.ece",
+   "section": "world",
+   "scope": "india",
+   "source": "The Hindu",
+   "sourceGroup": "the-hindu",
+   "publishedAt": "2026-12-08T18:27:57+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Hindu",
+     "group": "the-hindu",
+     "url": "https://www.thehindu.com/news/national/state-govt-employees-call-parliament-march-to-restore-old-pension-scheme/article71792812.ece"
+    }
+   ]
+  },
+  {
+   "id": "e14ac9f49f778a084156",
+   "title": "Supreme Court: child born of rape is also a victim and entitled to compensation",
+   "deck": "A bench directs Kerala's legal services authority to assess separate payments for a survivor and her teenage child.",
+   "summary": [
+    "The Supreme Court ruled on Monday that a child born as a result of rape is also a victim of the crime and is independently entitled to compensation. A bench of Justices J.B. Pardiwala and K. Vinod Chandran said the child must be recognised as a victim in their own right, not merely as someone affected by the crime against the mother, NDTV reported.",
+    "'The victim in this crime is not only the woman, who was subjected to rape but also the child born out of the offence committed,' the bench said. It was hearing a criminal appeal by Kooda Rajan, who appeared in person. The survivor's lawyer told the court she is struggling financially while raising her teenage child, and that a state pension for unmarried mothers stopped after she married four years ago.",
+    "The court directed the Kerala State Legal Services Authority to decide the compensation due to the survivor and pay it within three months. It must also separately assess compensation for the child. That amount is to be placed in a fixed deposit in the child's name, with the mother as guardian, and can be withdrawn after the first one-year lock-in."
+   ],
+   "url": "https://www.ndtv.com/india-news/child-born-out-of-rape-also-a-victim-entitled-to-compensation-supreme-court-12435997",
+   "section": "world",
+   "scope": "india",
+   "source": "NDTV",
+   "sourceGroup": "ndtv",
+   "publishedAt": "2026-12-08T15:46:34+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "NDTV",
+     "group": "ndtv",
+     "url": "https://www.ndtv.com/india-news/child-born-out-of-rape-also-a-victim-entitled-to-compensation-supreme-court-12435997"
+    }
+   ]
+  },
+  {
+   "id": "2935cd90efb36ce6bccd",
+   "title": "Supreme Court declines to examine conflict-of-interest charge against ex-judge in election commissioner case",
+   "deck": "A five-judge bench rejects a recall application and tells petitioners to argue the law on merit.",
+   "summary": [
+    "The Supreme Court on Tuesday refused to examine an allegation that its former judge Justice Satish Chandra Sharma did not disclose a conflict of interest in a case on the law governing appointment of election commissioners. The Times of India reported the hearing before a five-judge constitution bench.",
+    "Petitioners' counsel Gopal Sankaranarayanan and Shadan Farasat argued that Justice Sharma's son, an advocate, was a standing counsel for the Election Commission in the Madhya Pradesh High Court while his father sat on the bench that dealt with the law. They said the court should first decide an application seeking recall of the order Justice Sharma had passed. Solicitor General Tushar Mehta objected strongly, saying such 'embarrassing applications' should not appear again.",
+    "The five-judge bench of Justices M. Sundresh, Manoj Misra, Prasanna B. Varale, Vijay Bishnoi and Devendra Kumar Upadhyaya noted that administrative and judicial orders had sent the matter to a constitution bench. It told the petitioners to 'move on and visit the larger issue', rejected the recall application and listed the case for the third week of January.",
+    "The case challenges the 2023 law on appointing the Chief Election Commissioner and other election commissioners. Petitioners say it gives the executive 'overwhelming' power because the selection panel of the Prime Minister, a cabinet minister and the leader of opposition gives the government a 2:1 majority. The conflict allegation is the petitioners' claim; the court did not rule on it."
+   ],
+   "url": "https://timesofindia.indiatimes.com/india/supreme-court-wont-examine-conflict-of-interest-charge-on-ex-judge/articleshow/136576922.cms",
+   "section": "world",
+   "scope": "india",
+   "source": "Times of India",
+   "sourceGroup": "times-group",
+   "publishedAt": "2026-12-09T00:57:35+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Times of India",
+     "group": "times-group",
+     "url": "https://timesofindia.indiatimes.com/india/supreme-court-wont-examine-conflict-of-interest-charge-on-ex-judge/articleshow/136576922.cms"
+    }
+   ]
+  },
+  {
+   "id": "215cd358a5755ee12f93",
+   "title": "UK confirms under-16 social media ban from 26 May, with about 200 services in scope",
+   "deck": "Culture secretary Lisa Nandy calls the ban an 'emergency brake' on online harm to children.",
+   "summary": [
+    "Children in the UK will be barred from many popular social media platforms from Wednesday 26 May, culture secretary Lisa Nandy told Parliament on Tuesday. She called the ban an 'emergency brake' on the harms young people face online. The government estimates about 200 services could meet its criteria, including TikTok, YouTube and Instagram.",
+    "Regulator Ofcom will publish the final list in May, and is expected to include X, Facebook, Snapchat, Reddit, Discord, Twitch, Pinterest and Threads. A service is likely to be covered if users can see other people's content and it has an infinite feed or uses 'persuasive features' to keep people engaged. YouTube Kids is not believed to be covered, though Nandy said it may need changes. Companies must either stop offering accounts to under-16s or redesign their products so they no longer rely on addictive mechanics.",
+    "Age checks must be hard to bypass, Nandy said, and many adults may also have to verify their age. Methods could include matching photo ID to a selfie, bank checks, digital identity checks or facial age estimation. Firms that break the ban face fines of up to £18m or 10 percent of global revenue, whichever is greater.",
+    "The Molly Rose Foundation questioned whether the ban can be enforced, and Samaritans called a blanket ban short-sighted."
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c620521px5xzo?at_medium=RSS&at_campaign=rss",
+   "section": "technology",
+   "scope": "technology",
+   "source": "BBC News",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-12-08T17:14:28+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/c620521px5xzo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": "5011fb85a6b8335a08f4",
+   "title": "Woolworths pulls online shopping and refunds customers after second cyber-attack in a week",
+   "deck": "Stores stay open, but websites, apps and home delivery are down across the Australian grocer's brands.",
+   "summary": [
+    "Australia's biggest supermarket group, Woolworths, kept its websites and apps offline on Wednesday and began refunding online orders after reporting a second cyber-attack this month. The Guardian says the company first disclosed the latest breach on Tuesday. BBC News described it as a 'criminal cyber-attack' that left shoppers facing a second day of chaos.",
+    "All Woolworths stores remained open and the Everyday Rewards service still worked, but home delivery and direct-to-boot collection were suspended. Big W stores were open with its website down, and online shopping at BWS and Dan Murphy's, which run on Woolworths systems, was also suspended. Chief executive Amanda Bardwell apologised and said the company is working to resolve the problem. It is investigating the origin of the attack with the Australian Signals Directorate, the National Office of Cyber Security and other agencies.",
+    "The Sydney Morning Herald, cited by the Guardian, reported an internal memo telling staff not to use store phones, to check fridge alarms by hand and to cancel customer orders. Woolworths did not immediately comment on the memo.",
+    "The incident is part of a run of attacks in Australia. Australia Post said on Tuesday that the personal details of five million customers, plus 335,000 current and former employees, had been compromised. Monash IVF said data on 53 patients had been accessed. The Australian Computer Society said Australia Post would not be the last victim and that every organisation needs to prepare."
+   ],
+   "url": "https://www.theguardian.com/business/2026/dec/09/woolworths-customers-refunded-for-online-orders-amid-second-cyber-attack-this-month",
+   "section": "world",
+   "scope": "world",
+   "source": "The Guardian",
+   "sourceGroup": "guardian",
+   "publishedAt": "2026-12-08T21:58:33+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Guardian",
+     "group": "guardian",
+     "url": "https://www.theguardian.com/business/2026/dec/09/woolworths-customers-refunded-for-online-orders-amid-second-cyber-attack-this-month"
+    },
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": "ca3beee4b82b8e1ac989",
+   "title": "McLaren seeks review of Abu Dhabi penalty that cost it third in the constructors' standings",
+   "deck": "The team argues Lando Norris's five-second penalty should be reconsidered, but needs a significant new element to succeed.",
+   "summary": [
+    "McLaren has formally asked for a right of review of the stewards' decision to give Lando Norris a five-second time penalty at the Abu Dhabi Grand Prix, a penalty that cost the team third place in the constructors' championship. Autosport reports the team had signalled on Sunday evening that it was considering a challenge and has now confirmed its petition under Article 14 of the FIA International Sporting Code.",
+    "Norris crossed the line fourth, which together with Oscar Piastri's podium would have put McLaren one point ahead of Red Bull. The penalty, for leaving the track and gaining a lasting advantage at the Turn 6 and 7 chicane while racing George Russell, dropped him to fifth. McLaren's case is that Russell did not leave Norris enough room. Norris told the stewards he had given back the time he gained. The stewards ruled that was not enough because he had not handed the place back to Russell, and they did not count Russell's brief lead on the last lap as a voluntary surrender.",
+    "The bar is high. To succeed, McLaren must first present a significant and relevant new element that was not available to the parties at the time of the original decision. Only if the stewards accept that threshold will they reconsider the case itself.",
+    "The stakes are financial as well as sporting. Autosport estimates the prize money gap between third and fourth in the constructors' championship at around $10 million."
+   ],
+   "url": "https://www.autosport.com/f1/news/mclaren-launches-bid-to-overturn-abu-dhabi-gp-result-and-reclaim-third-in-f1-standings/10881654/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "section": "formula-one",
+   "scope": "formula-one",
+   "source": "Autosport",
+   "sourceGroup": "motorsport-network",
+   "publishedAt": "2026-12-08T20:18:25+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Autosport",
+     "group": "motorsport-network",
+     "url": "https://www.autosport.com/f1/news/mclaren-launches-bid-to-overturn-abu-dhabi-gp-result-and-reclaim-third-in-f1-standings/10881654/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
+    }
+   ]
+  },
+  {
+   "id": "684660c2b56b7b0feda8",
+   "title": "Hamilton says he will keep speaking out after Musk calls him a 'hypocrite'",
+   "deck": "The seven-time champion says the debate has become about one individual rather than child hunger.",
+   "summary": [
+    "Lewis Hamilton says he will keep speaking out on social and humanitarian issues despite being called a 'hypocrite' by Elon Musk. In a statement on Tuesday, the seven-time Formula 1 champion said he would 'rather face criticism for speaking up than avoid it by staying quiet', the BBC reports.",
+    "The row began after Hamilton spoke about wealth inequality at last weekend's Abu Dhabi Grand Prix. 'There are kids that are starving, when there's a trillionaire out there today, and there's more billionaires than ever before,' he said, adding that there is plenty of money 'but in all the wrong places'. Musk, the world's richest person, then questioned why Hamilton was not doing more with his own wealth and called his comments nonsense. That is Musk's claim; the BBC does not test it.",
+    "Hamilton said the conversation had become 'more about one individual than the issue I was actually raising'. He accepted that people can ask about his lifestyle, where he lives and what he pays. 'I'm wealthy and privileged, and I benefit from the same system I'm questioning,' he said. 'I've never pretended otherwise, and I'm not asking for a pass. Scrutinise me.'",
+    "The Sunday Times Rich List puts his net worth at £435m."
+   ],
+   "url": "https://www.bbc.co.uk/sport/formula1/articles/cxyvd2n44mjzo?at_medium=RSS&at_campaign=rss",
+   "section": "formula-one",
+   "scope": "formula-one",
+   "source": "BBC Sport",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-12-08T23:31:09+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC Sport",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/sport/formula1/articles/cxyvd2n44mjzo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": "2e3422aeae8ecbfcb052",
+   "title": "Formula 1 will launch the 2027 season with a Milan show on 18 February",
+   "deck": "All 11 teams and 22 drivers must attend 'F1 The Show', with tickets on sale from 10 December.",
+   "summary": [
+    "Formula 1 will launch its 2027 season with a ceremonial event in Milan on 18 February, Autosport reports. It is the second such show organised by F1's owner, Liberty Media, after last year's launch at London's O2 Arena, which F1 chose to repeat once the new regulation cycle no longer prevented it.",
+    "The event, branded F1 The Show, will bring together all 11 teams and 22 drivers to present their 2027 liveries. Rules for 2027 are largely stable, with only the engine regulations refined after complaints about the growing use of electric power. Attendance is mandatory for every team, though they may still hold separate launches for partners and sponsors. The venue is the 16,000-capacity Unipol Dome, an indoor arena west of Linate Airport, and the show will include hosts, music and entertainment acts. It will be open to the public, with tickets on sale on 10 December.",
+    "Casa F1 will be open at the Automobile Club Milano from 17 to 20 February to showcase the sport's history.",
+    "The 2027 season opens in Bahrain on 14 March."
+   ],
+   "url": "https://www.autosport.com/f1/news/f1-75-to-be-replicated-in-milan-for-2027/10881531/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "section": "formula-one",
+   "scope": "formula-one",
+   "source": "Autosport",
+   "sourceGroup": "motorsport-network",
+   "publishedAt": "2026-12-08T13:05:22+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Autosport",
+     "group": "motorsport-network",
+     "url": "https://www.autosport.com/f1/news/f1-75-to-be-replicated-in-milan-for-2027/10881531/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
+    }
+   ]
+  },
+  {
+   "id": "f5d423daffccc27505a3",
+   "title": "Steve Waugh calls it 'a shame' that Kolkata and Mumbai miss out on the Border-Gavaskar Trophy",
+   "deck": "The BCCI's rotation policy leaves the traditional centres off the Test schedule as India need a 5-0 sweep.",
+   "summary": [
+    "Former Australia captain Steve Waugh has said it is 'a bit of a shame' that current players will not feel the crowds he remembers from India. Speaking in Mumbai on Tuesday, the Indian Express reports, he recalled about 90,000 spectators at Eden Gardens on five days in a row during the 2001 series.",
+    "Pat Cummins' Australians arrive next month for a series that starts at Nagpur on 21 January, followed by Chennai, Guwahati, Ranchi and Ahmedabad. Neither Kolkata nor Mumbai hosts a Test. Eden Gardens last staged a Border-Gavaskar match in 2001, when V.V.S. Laxman's 281, Rahul Dravid's 180 and 13 wickets by Harbhajan Singh set up a famous win. The Wankhede last did so in 2004. Waugh's side arrived on 15 straight Test wins in 2001, made it 16 in Mumbai, then lost the series 2-1.",
+    "The omission is deliberate. The BCCI has been rotating Tests away from traditional centres, and the Wankhede hosted one in November 2024 and Eden Gardens in November 2025. Sourav Ganguly, president of the Cricket Association of Bengal, has backed the spread, saying he is happy to see Tests reach Guwahati and Ranchi, while Mumbai Cricket Association president Ajinkya Naik declined to question it.",
+    "The stakes are high. After a drawn series in New Zealand, Shubman Gill's India are fourth in the World Test Championship on 48.72 percent. They need a 5-0 win to stay in the race for the final, and even that does not guarantee a place."
+   ],
+   "url": "https://indianexpress.com/article/sports/cricket/steve-waugh-border-gavaskar-trophy-kolkata-mumbai-miss-out-10997441/",
+   "section": "sport",
+   "scope": "sport",
+   "source": "Indian Express",
+   "sourceGroup": "indian-express",
+   "publishedAt": "2026-12-08T17:25:27+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Indian Express",
+     "group": "indian-express",
+     "url": "https://indianexpress.com/article/sports/cricket/steve-waugh-border-gavaskar-trophy-kolkata-mumbai-miss-out-10997441/"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Indian Express",
+   "section": "world",
+   "status": "ok",
+   "count": 62
+  },
+  {
+   "name": "NDTV",
+   "section": "world",
+   "status": "ok",
+   "count": 20
+  },
+  {
+   "name": "The Hindu",
+   "section": "world",
+   "status": "ok",
+   "count": 60
+  },
+  {
+   "name": "Times of India",
+   "section": "world",
+   "status": "ok",
+   "count": 19
+  },
+  {
+   "name": "BBC News",
+   "section": "world",
+   "status": "ok",
+   "count": 26
+  },
+  {
+   "name": "The Guardian",
+   "section": "world",
+   "status": "ok",
+   "count": 37
+  },
+  {
+   "name": "TechCrunch",
+   "section": "technology",
+   "status": "ok",
+   "count": 19
+  },
+  {
+   "name": "The Verge",
+   "section": "technology",
+   "status": "ok",
+   "count": 10
+  },
+  {
+   "name": "BBC News",
+   "section": "technology",
+   "status": "ok",
+   "count": 13
+  },
+  {
+   "name": "Indian Express",
+   "section": "business",
+   "status": "ok",
+   "count": 12
+  },
+  {
+   "name": "BBC News",
+   "section": "business",
+   "status": "ok",
+   "count": 27
+  },
+  {
+   "name": "Economic Times",
+   "section": "business",
+   "status": "ok",
+   "count": 30
+  },
+  {
+   "name": "BBC Sport",
+   "section": "formula-one",
+   "status": "ok",
+   "count": 6
+  },
+  {
+   "name": "Autosport",
+   "section": "formula-one",
+   "status": "ok",
+   "count": 9
+  },
+  {
+   "name": "BBC Sport",
+   "section": "sport",
+   "status": "ok",
+   "count": 46
+  },
+  {
+   "name": "Indian Express",
+   "section": "sport",
+   "status": "ok",
+   "count": 47
+  },
+  {
+   "name": "Gadgets 360",
+   "section": "deals",
+   "status": "ok",
+   "count": 2
+  },
+  {
+   "name": "Indian Express",
+   "section": "local",
+   "status": "ok",
+   "count": 0
+  }
+ ]
+}
