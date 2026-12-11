@@ -1,0 +1,577 @@
+{
+ "schemaVersion": 1,
+ "date": "2026-12-11",
+ "generatedAt": "2026-12-11T02:11:42.171198+00:00",
+ "timezone": "Asia/Kolkata",
+ "windowHours": 48,
+ "primaryWindowHours": 24,
+ "summaryMode": "original-articles",
+ "localLimit": 1,
+ "stories": [
+  {
+   "id": "2428f0133924e16a9693",
+   "title": "Nvidia says it will keep ownership of the AI servers it sells to cloud partners",
+   "deck": "Jensen Huang told a US House committee that Nvidia will track every system it supplies to regional cloud firms, after chip-diversion cases tied to Megaspeed.",
+   "summary": [
+    "Nvidia chief executive Jensen Huang has told US lawmakers that the company will change how it sells computing power to smaller cloud providers. According to remarks prepared for a closed-door session of the House Intelligence Committee on Thursday, Nvidia will keep legal ownership of the computer systems it supplies to regional cloud firms rather than selling them outright. Bloomberg reported the plan first, and The Verge saw the prepared text.",
+    "Huang argued the change would have stopped the kind of diversion alleged in the Megaspeed case. \"A cloud provider cannot resell systems it does not own,\" the remarks say. Nvidia says the framework will give it \"visibility into where every system is and who is using it\", and will include physical inspections of equipment. The prepared statement also concedes that Nvidia chips have been diverted to China. Huang called that a danger to national security and said the complexity of the supply chain explains how diversion happens but does not excuse it.",
+    "The appearance is Huang's third before Congress this month. He stepped down last month after reports of relationships with two employees, one of them a former Megaspeed executive who is accused of being a Chinese spy. He returned within weeks, and federal prosecutors then tied Megaspeed to a scheme to funnel Nvidia chips to China.",
+    "These are Huang's own prepared words, not a finding by the committee or an independent review, and the closed-door format means lawmakers' reactions are not yet public. Nvidia's cloud customers have not said how a leasing-style model would affect their costs or contracts. Those details will decide whether the policy is a real control or a statement of intent."
+   ],
+   "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+   "section": "technology",
+   "scope": "technology",
+   "source": "The Verge",
+   "sourceGroup": "the-verge",
+   "publishedAt": "2026-12-10T21:28:16+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Verge",
+     "group": "the-verge",
+     "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
+    }
+   ]
+  },
+  {
+   "id": "e988c2266d7e0befac76",
+   "title": "Nscale pauses a huge West Virginia data centre planned for Anthropic",
+   "deck": "The British developer says financing is taking longer than expected, a day after Nvidia warned that its cloud partners face delays in raising capital.",
+   "summary": [
+    "Nscale, a UK-based AI infrastructure developer, has begun what it calls a managed ramp-down of work at its Monarch Compute Campus in West Virginia. In a post on the project's Facebook page it said work was expected to pause temporarily while it addresses project financing. West Virginia MetroNews reported the pause first, and TechCrunch followed.",
+    "The site is meant to reach eight gigawatts of capacity. Nscale was slated to provide roughly a third of Monarch's initial 1.38 gigawatts to Anthropic, which has said it would spend up to $45 billion on Nvidia chips hosted there. Construction was already due to stop for the holidays, but the break now looks likely to run into 2027. Nscale says it hopes to close new financing in the first quarter, adding that current market conditions are making that take longer.",
+    "The timing matters because of Nvidia. The chipmaker has acted as a financial backstop for data-centre builders, earning the nickname \"Bank of Nvidia\". TechCrunch reports it has committed more than $40 billion in equity to other AI companies this year and offered to support resale prices for its processors if an owner fails. In its delayed quarterly report on Wednesday, Nvidia warned that neocloud partners have faced, and may keep facing, delays in raising capital, securing land and power, or finishing buildings on time. Nothing here shows Anthropic has cancelled its plans."
+   ],
+   "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+   "section": "technology",
+   "scope": "technology",
+   "source": "TechCrunch",
+   "sourceGroup": "techcrunch",
+   "publishedAt": "2026-12-10T14:58:02+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "TechCrunch",
+     "group": "techcrunch",
+     "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+    }
+   ]
+  },
+  {
+   "id": "8163b3f10519225d2f81",
+   "title": "Google engineer resigns, citing AI weapons and a 'reckless pace' of development",
+   "deck": "After 14 years at the company, Jeff Klingner says Google broke its promise on autonomous weapons and is racing towards self-improving AI.",
+   "summary": [
+    "Jeff Klingner, an engineer who spent 14 years at Google, has publicly resigned and published a letter explaining why. He says he is leaving because the company broke its promise not to develop AI for autonomous weapons, and because he is alarmed by the reckless pace of AI development at Google and other leading labs.",
+    "In the letter, as quoted by TechCrunch, Klingner writes that when AI is used to improve AI, \"things move faster than we can handle\". He lists his fears: engineered pandemics, and the wider economic and social effects. He says Google has poured resources into models and tools for AI-assisted coding across the whole company, while the best models and the most computing always seemed to go to the Gemini research teams. In his view Google is taking part in a race to build self-improving AI.",
+    "Klingner also describes a gap between Google's words and actions. Its 2018 pledge not to build AI weapons whose main purpose is to hurt people was dropped from new AI principles published in 2025, and earlier this year the company signed a contract to supply the Pentagon with AI. He joined an internal safety community, but says it was all talk and made no important difference. These are his own claims; Google has not been quoted in the report."
+   ],
+   "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+   "section": "technology",
+   "scope": "technology",
+   "source": "TechCrunch",
+   "sourceGroup": "techcrunch",
+   "publishedAt": "2026-12-10T21:14:59+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "TechCrunch",
+     "group": "techcrunch",
+     "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
+    }
+   ]
+  },
+  {
+   "id": "862afd1dbf82745410ba",
+   "title": "FBI hack exposed data on 100,000 people, a senior lawmaker says",
+   "deck": "Rep. Jamie Raskin also accuses FBI director Kash Patel of covering up a second breach of the bureau's national crime database; the FBI says it met its notification deadline.",
+   "summary": [
+    "A senior Democratic lawmaker says a September cyberattack on the Federal Bureau of Investigation let hackers steal personal information on at least 100,000 people. Rep. Jamie Raskin, the top Democrat on the House Judiciary Committee, said on Thursday that the stolen files included security-clearance records for White House staff, federal judges, congressional staff and FBI agents.",
+    "According to TechCrunch, the group ShinyHunters took the records from the bureau's careers and hiring portal by exploiting an unpatched weakness. The data reportedly includes names, addresses, job titles and Social Security numbers. The hackers told TechCrunch that they did not seek a ransom but wanted the FBI to correct what they called false information about them. Raskin's letter calls the unpatched server part of a \"string of failures\" during cuts to US cyber defences, including layoffs at the cyber agency CISA.",
+    "Raskin also alleges a second incident. He says a November breach touched the National Crime Information Center, an FBI-run database of more than 18 million records used by police and prosecutors, and was never formally disclosed. He says the committee has information that director Kash Patel told staff to put nothing in writing about the investigation, and he wants Patel to testify. These are the lawmaker's allegations from committee information not yet public; an FBI spokesperson said only that Congress was notified before the legal deadline."
+   ],
+   "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/",
+   "section": "technology",
+   "scope": "technology",
+   "source": "TechCrunch",
+   "sourceGroup": "techcrunch",
+   "publishedAt": "2026-12-10T21:09:39+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "TechCrunch",
+     "group": "techcrunch",
+     "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/"
+    }
+   ]
+  },
+  {
+   "id": "c25262a68e857b433be5",
+   "title": "Hackers steal booking data on 1.7 million passengers at Singapore's Changi Airport",
+   "deck": "Passport details were taken from a cloud system that supports airport operations; flights and payment details were not affected, officials say.",
+   "summary": [
+    "Changi Airport has disclosed that hackers stole the personal data of about 1.7 million passengers. Officials say the intruders gained unauthorised access to a cloud-based computing environment that hosts support systems, and that the breach was first detected on 6 December.",
+    "The stolen information relates to flight bookings and includes passport details. Changi says no credit card or banking information was taken and that critical airport systems were not touched, so flights and passenger travel carried on as normal. The airport apologised and told travellers to watch for identity fraud and phishing, particularly unsolicited emails, calls or messages that claim to come from airlines, airport operators or government agencies.",
+    "Asked by the BBC why the announcement took four days, a spokesperson said the airport first had to complete an internal assessment and notify the authorities. It could not say when the affected passengers had travelled through Changi, because the investigation is continuing. The airport handles about six million passengers a month and has often been named the world's best, which makes this the first hack of such a size it has made public."
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o",
+   "section": "technology",
+   "scope": "technology",
+   "source": "BBC News",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-12-10T11:25:53+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o"
+    }
+   ]
+  },
+  {
+   "id": "e8111501bd7249f05e5f",
+   "title": "India eases its SIM-binding rule for WhatsApp, Telegram and Signal",
+   "deck": "Less than three weeks before the 31 December deadline, the telecom department lets existing users keep using messaging apps while companies phase in compliance.",
+   "summary": [
+    "India's Department of Telecommunications has softened a year-old rule that would have tied messaging accounts permanently to the SIM card used to register them. In an order issued on Thursday, it said existing users of apps such as WhatsApp, Telegram and Signal may keep using them even if their accounts are not SIM-bound, so that companies can move to compliance in stages. The Indian Express reported the order.",
+    "The original directions, issued on 28 November 2025, would have stopped apps from working on phones that lacked the matching active SIM, which worried travellers and people using several devices. The government has not formally withdrawn the requirement, but it has dropped immediate enforcement for existing users on 31 December and set no end date for the transition. Instead it suggests steps for companies: bind automatically where technically possible, retry if checks fail, ask users to cooperate through in-app notices, mark unbound accounts to other users as riskier, and later limit features before making continued use conditional on binding.",
+    "The order went to WhatsApp, Telegram, Signal, Arattai, ShareChat and JioChat, and the department says it will review compliance periodically. It follows pushback led by WhatsApp, which has more than 500 million users in India. Reuters reported that WhatsApp offered to bind only 3 to 4 per cent of users judged high-risk, an idea a home-ministry-led committee rejected. Industry groups and consumer bodies had also warned about disruption."
+   ],
+   "url": "https://indianexpress.com/article/business/government-eases-sim-binding-mandate-amid-pushback-11000614/",
+   "section": "technology",
+   "scope": "technology",
+   "source": "The Indian Express",
+   "sourceGroup": "indian-express",
+   "publishedAt": "2026-12-11T00:00:01+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Indian Express",
+     "group": "indian-express",
+     "url": "https://indianexpress.com/article/business/government-eases-sim-binding-mandate-amid-pushback-11000614/"
+    }
+   ]
+  },
+  {
+   "id": "e9333c1f894746df5076",
+   "title": "Tata Sons tells RBI its listing plan depends on court outcome and shareholder approval",
+   "deck": "A letter dated 10 December adds uncertainty to the regulator's demand that the Tata group's holding company list on the stock exchanges.",
+   "summary": [
+    "Tata Sons has written to the Reserve Bank of India to say that its plan to list the company is conditional. The letter, dated 10 December, says the board-approved implementation plan is subject to the outcome of a suit pending in the Bombay High Court and to approval from shareholders at a general meeting. It gives an indicative timeline of 180 days from the date of that meeting. The Indian Express reported the letter.",
+    "The background is a regulatory squeeze. The RBI classed Tata Sons as an upper-layer non-banking financial company, a status that requires listing, and in September it rejected the group's request to give up its registration as a core investment company. Tata Sons says it cannot call a shareholders' meeting because of a restraining order from the Maharashtra Charity Commissioner on Sir Ratan Tata Trust. It still says it will comply with the listing requirement within the timelines it has set out.",
+    "The letter is expected to relieve Tata Trusts, led by Noel Tata, which has opposed listing and objected at the 30 November board meeting. The High Court declined interim relief on 27 November but said any board decisions remain subject to further orders, and it fixed the next hearing for 21 January 2027. Separately, trustees Noel Tata and Venu Srinivasan are split over the Trust's board nominee, which has also stalled the annual meeting."
+   ],
+   "url": "https://indianexpress.com/article/business/companies/tata-sons-ipo-listing-rbi-shareholders-approval-11000662/",
+   "section": "business",
+   "scope": "business",
+   "source": "The Indian Express",
+   "sourceGroup": "indian-express",
+   "publishedAt": "2026-12-11T00:04:13+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Indian Express",
+     "group": "indian-express",
+     "url": "https://indianexpress.com/article/business/companies/tata-sons-ipo-listing-rbi-shareholders-approval-11000662/"
+    }
+   ]
+  },
+  {
+   "id": "30ac6647547270221cf8",
+   "title": "India and the Czech Republic upgrade ties to a strategic partnership",
+   "deck": "Prime Minister Narendra Modi's talks in Prague, the first stop of a four-nation tour, produced plans on defence, nuclear cooperation and cybersecurity.",
+   "summary": [
+    "India and the Czech Republic have agreed to raise their relationship to a full strategic partnership, up from the 2024 Strategic Partnership on Innovation. The decision came after Prime Minister Narendra Modi met Czech Prime Minister Andrej Babiš in Prague on Thursday and had dinner with him. It is the first visit to the country by an Indian prime minister since the Czech Republic was formed in 1993, according to The Indian Express.",
+    "The two sides agreed to draw up a bilateral defence cooperation plan that will include aerospace, and to work together on the nuclear sector. They will set up joint working groups on mining and education and start a cybersecurity dialogue. They also agreed to prepare documents on cooperation in health, the environment and sport. India's foreign ministry described the talks as productive and said the leaders exchanged views on regional and global issues.",
+    "The paper's diplomatic editor reads the upgrade as a signal that India sees the Czech Republic, in the middle of Europe and a member of the European Union, as a gateway for Indian business, with room for trade growth, Czech investment in Indian manufacturing and industrial partnerships. That is an interpretation rather than an official statement."
+   ],
+   "url": "https://indianexpress.com/article/india/india-czech-republic-strategic-partnership-narendra-modi-visit-11000634/",
+   "section": "world",
+   "scope": "india",
+   "source": "The Indian Express",
+   "sourceGroup": "indian-express",
+   "publishedAt": "2026-12-11T00:00:58+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Indian Express",
+     "group": "indian-express",
+     "url": "https://indianexpress.com/article/india/india-czech-republic-strategic-partnership-narendra-modi-visit-11000634/"
+    }
+   ]
+  },
+  {
+   "id": "e7ab55ec456de719f6a8",
+   "title": "Women's quota and delimitation bill clears the states; Kerala votes against",
+   "deck": "Fourteen state assemblies have now ratified the 132nd Amendment, sending it to the President, with a delimitation commission expected within weeks.",
+   "summary": [
+    "The Constitution (132nd Amendment) Bill, which provides for 33 per cent reservation for women in legislatures and links it to a redrawing of constituencies, has cleared the state-ratification hurdle. Uttarakhand, Gujarat, Odisha and West Bengal ratified it on Thursday, taking the number of states to the constitutionally required 14. Times of India, citing PTI sources, says President Droupadi Murmu's assent is likely by 16 December.",
+    "After that, the government is expected to set up a delimitation commission later this month, which sources say should begin work by March next year. It would be led by a serving or retired Supreme Court judge and include the Chief Election Commissioner or a nominee, state election commissioners and, as associate members, five MPs and five MLAs from each state.",
+    "The bill raises the number of Lok Sabha seats in each state by 50 per cent, taking the House from 543 to a maximum of 850, with state assemblies expanded by the same proportion. The new strength stays frozen until 2051. Parliament passed it on 1 December in the Lok Sabha by 363 votes to 166 and on 3 December in the Rajya Sabha by 177 to 65, along with two related bills. Kerala's assembly rejected the ratification resolution on Thursday, calling the proposal a threat to democracy; the Indian Express reports it was the first state to do so."
+   ],
+   "url": "https://timesofindia.indiatimes.com/india/womens-quota-delimitation-clears-another-step-as-14-states-ratify-bill-presidents-assent-likely-within-a-week/articleshow/136633300.cms",
+   "section": "world",
+   "scope": "india",
+   "source": "Times of India",
+   "sourceGroup": "times-group",
+   "publishedAt": "2026-12-10T17:56:24+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Times of India",
+     "group": "times-group",
+     "url": "https://timesofindia.indiatimes.com/india/womens-quota-delimitation-clears-another-step-as-14-states-ratify-bill-presidents-assent-likely-within-a-week/articleshow/136633300.cms"
+    },
+    {
+     "source": "The Indian Express",
+     "group": "indian-express",
+     "url": "https://indianexpress.com/article/india/keralam-assembly-passes-resolution-rejecting-centres-delimitation-bill-10999793/"
+    }
+   ]
+  },
+  {
+   "id": "1cef4d712047e8ec3282",
+   "title": "Gadi Eisenkot replaces Netanyahu as Israel's prime minister",
+   "deck": "The former army chief won a confidence vote 58 to 50 with 11 abstentions, leading a fragile minority coalition six weeks after an inconclusive election.",
+   "summary": [
+    "Gadi Eisenkot, a former military chief, has become Israel's 15th prime minister after his new government won a confidence vote in the Knesset on Thursday, ending Benjamin Netanyahu's long tenure. According to the BBC, the vote was 58 in favour, 50 against and 11 abstentions, short of the 61 needed for a majority, so Eisenkot leads a minority government. It came six weeks after an inconclusive general election.",
+    "Eisenkot, 66, is the first Mizrahi prime minister. His coalition runs from the right-wing Yisrael Beiteinu through the centrist Yesh Atid and Beyachad parties and the left-wing Democrats to the ultra-Orthodox United Torah Judaism. The two Arab-led parties are not part of it. In a speech heckled by right-wing members, he promised to close the chapter of 7 October 2023, set up a state commission of inquiry into the security failures before the attack, and keep Iran from getting nuclear weapons.",
+    "On Gaza he says he will pursue Donald Trump's 20-point peace plan and aims to dismantle Hamas, and he plans to act against settler violence in the West Bank. He also promised to repair ties with allies, including the United States. Trump called him excellent. Haaretz reports the coalition will work to strengthen West Bank settlements, which are illegal under international law."
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o",
+   "section": "world",
+   "scope": "world",
+   "source": "BBC News",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-12-10T21:51:00+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o"
+    }
+   ]
+  },
+  {
+   "id": "f6f8460d081781c09ed3",
+   "title": "Ukrainian drone strike on Taganrog kills 14, Russian officials say",
+   "deck": "The attack is among the deadliest on Russian territory in the war; Ukraine says it hit a drone factory, while Russia reports damage to homes and a college.",
+   "summary": [
+    "Russian officials say a Ukrainian drone attack on the southern city of Taganrog has killed 14 people. Rostov region governor Yuri Slyusar said on Thursday that nine more people were unaccounted for and 69 had been taken to hospital after the strike on Wednesday. Rescue crews spent the day clearing rubble. The BBC describes it as one of the deadliest Ukrainian attacks on Russia since the full-scale invasion began in 2022.",
+    "The two sides give different accounts. Ukraine's military says its target was the Altant-Aero drone plant, which it says makes combat drones, and that hitting it would disrupt the supply chain for those weapons. Russian authorities say several private homes, commercial buildings and vehicles were damaged, along with an academic building of the Taganrog Mechanical College and a workshop at an equipment plant. The BBC could not verify either version. Ukraine denies targeting civilians and has struck the city before, in July and November.",
+    "The attack came as President Vladimir Putin appeared on television with military chief Valery Gerasimov and said Ukraine's Zaporizhzhia region would also be conquered \"in a steady and systematic manner\". Independent estimates suggest Ukraine controls nearly a quarter of it, and Ukraine's military accused Gerasimov of misleading Putin. At his annual end-of-year press conference on Thursday, Putin said Russia would go on until victory."
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o",
+   "section": "world",
+   "scope": "world",
+   "source": "BBC News",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-12-10T19:23:11+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o"
+    }
+   ]
+  },
+  {
+   "id": "43b4a115da3804914147",
+   "title": "Canada launches its first foreign spy agency",
+   "deck": "Prime Minister Mark Carney says the service, modelled on bodies such as MI6, will give Canada more independence from US intelligence.",
+   "summary": [
+    "Canada is to create its first foreign intelligence agency, Prime Minister Mark Carney announced on Thursday. He said Canada was the only member of the G7 without a foreign spy service, and that it would use the new powers \"to determine its own destiny\". The Guardian reported the announcement, which Carney made at the headquarters of the Canadian Security Intelligence Service in Ottawa.",
+    "The agency, comparable to Britain's MI6 or the US Central Intelligence Agency, will begin inside CSIS and focus on diplomacy, economic issues and geopolitics abroad. CSIS already works covertly overseas but is limited in collecting foreign human intelligence, and new legislation is meant to widen its reach. The strategy also gives the domestic agency a permanent presence in the Arctic. Canada proposed C$6 billion over ten years for it in its November budget.",
+    "The announcement follows a foreign policy update released on Wednesday, the first major one in two decades, which sets out a move away from reliance on the United States and emphasises strategic autonomy and national resilience. For decades Canada leaned on American intelligence, but Donald Trump has questioned the relationship, spoken of annexing Canada and criticised its defence spending. The Financial Times reported early in his second term that the White House had considered expelling Canada from the Five Eyes sharing group."
+   ],
+   "url": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency",
+   "section": "world",
+   "scope": "world",
+   "source": "The Guardian",
+   "sourceGroup": "guardian",
+   "publishedAt": "2026-12-10T20:12:34+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Guardian",
+     "group": "guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency"
+    }
+   ]
+  },
+  {
+   "id": "ae1b2cee06b2a97c5943",
+   "title": "UK suspends visas for all Eritreans in a first for any country",
+   "deck": "The Home Office says the ban follows Asmara's refusal to take back criminals and failed asylum seekers; Eritrea earlier called the threat a 'political gimmick'.",
+   "summary": [
+    "The UK has banned Eritreans from visiting the country, a step the Home Office says is the first time visas have been suspended for an entire nationality. The measure covers all visits, including holidays, family trips and business travel. The Guardian reported that it follows Eritrea's refusal to accept the return of criminals and rejected asylum seekers.",
+    "Home secretary Shabana Mahmood had threatened the move in October unless a returns agreement was reached. She said then that she had given Eritrea an ultimatum to accept returns or lose visa access, and that Thursday's decision showed it was not an empty threat. She added a warning to other governments that they would lose the privilege of entering the UK if they do not take back their citizens who are here illegally or have committed crimes. She has used the threat of visa penalties to improve cooperation from Angola, Namibia and the Democratic Republic of Congo.",
+    "The Home Office says Eritreans are the most common nationality crossing the Channel in small boats, around one in six arrivals. It says more than 41,000 people were returned from the UK in the year to September 2026, including 6,000 foreign national offenders. In October it also restricted Eritrean diplomats' movements outside London and withdrew fast-track visa access from VIPs."
+   ],
+   "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
+   "section": "world",
+   "scope": "world",
+   "source": "The Guardian",
+   "sourceGroup": "guardian",
+   "publishedAt": "2026-12-10T11:52:03+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Guardian",
+     "group": "guardian",
+     "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits"
+    }
+   ]
+  },
+  {
+   "id": "2007b82501656cfd44e3",
+   "title": "Jonathan Wheatley to become Aston Martin team principal",
+   "deck": "The former Red Bull and Audi manager takes over the title from Adrian Newey on 1 January as the team reshuffles after a poor season.",
+   "summary": [
+    "Aston Martin have named Jonathan Wheatley as their Formula 1 team principal, starting on 1 January 2027. The BBC's Andrew Benson reports that Wheatley, who left a role with the same title at Audi after one race this season, takes the title from Adrian Newey, the team's managing technical partner. Newey, 67, stays second in command beneath owner Lawrence Stroll.",
+    "As part of the restructure, Enrico Cardile, previously chief technical officer, becomes managing director of performance and technical. Both he and Wheatley report to Newey, which in effect leaves Newey in overall charge in partnership with Stroll. Wheatley will run the race team trackside and Cardile will lead design and engineering. Stroll said the team now has the right leadership structure, and Newey called Wheatley the final piece of the jigsaw.",
+    "Newey became team principal at the start of this year when Andy Cowell was removed as principal and chief executive after the two clashed over direction. Handing the role to Wheatley lets Newey concentrate on building the fastest car. Wheatley spent 20 years at Red Bull, leaving in 2024 during the upheaval around Christian Horner, who denies the allegations against him and was later sacked in July 2025. He then joined Audi, then known as Sauber, but split from them after details of Aston Martin's approach became public."
+   ],
+   "url": "https://www.bbc.co.uk/sport/formula1/articles/c6vg27eeq3vko",
+   "section": "formula-one",
+   "scope": "formula-one",
+   "source": "BBC Sport",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-12-10T17:02:49+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC Sport",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/sport/formula1/articles/c6vg27eeq3vko"
+    }
+   ]
+  },
+  {
+   "id": "d8b62e8f4c0db819d819",
+   "title": "Sindarov beats Gukesh to become the 19th world chess champion",
+   "deck": "The 21-year-old Uzbek clinched the title with a draw in Game 13 in Geneva, winning the match 7.5-5.5.",
+   "summary": [
+    "Javokhir Sindarov of Uzbekistan is the new world chess champion. On Thursday he drew Game 13 in Geneva against India's D. Gukesh, which was enough to clinch a 7.5-5.5 match victory and make him the 19th undisputed champion, The Indian Express reports. At 21, he took the title from the defending champion in a match that Gukesh had needed to win outright to keep alive.",
+    "The first four games were hard-fought draws before Sindarov broke the deadlock by winning Games 5 and 6 back to back, a two-point cushion that shaped the rest of the match. Gukesh spent the second half trying to squeeze winning chances out of tight positions. He came close in Game 10, creating strong chances after an exchange sacrifice, but Sindarov escaped with a draw in 43 moves.",
+    "Gukesh answered in Game 11, converting a 68-move endgame for his first classical win over Sindarov in eight years and 14 meetings, which cut the gap to a point and revived Indian hopes. That lasted less than a day. Playing on his 21st birthday, Sindarov punished an over-ambitious Gukesh in Game 12 with a queen sacrifice that won in 33 moves, restoring the two-point lead."
+   ],
+   "url": "https://indianexpress.com/article/sports/chess/javokhir-sindarov-19th-world-chess-champion-beat-gukesh-geneva-11000209/",
+   "section": "sport",
+   "scope": "sport",
+   "source": "The Indian Express",
+   "sourceGroup": "indian-express",
+   "publishedAt": "2026-12-10T19:23:34+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Indian Express",
+     "group": "indian-express",
+     "url": "https://indianexpress.com/article/sports/chess/javokhir-sindarov-19th-world-chess-champion-beat-gukesh-geneva-11000209/"
+    }
+   ]
+  },
+  {
+   "id": "bcb586fce616a213ee3e",
+   "title": "Harmanpreet Kaur's maiden Test hundred puts India in charge in Gqeberha",
+   "deck": "Free of the captaincy, she made 122 not out on day two, sharing a 160-run stand with Richa Ghosh to lead South Africa by 112.",
+   "summary": [
+    "Harmanpreet Kaur has scored her first Test century, an unbeaten 122, as India took control of the one-off women's Test against South Africa at St George's Park in Gqeberha. At the close of day two India were 388 for 6 in 95 overs, a lead of 112 runs over South Africa's 276, according to The Indian Express.",
+    "The innings came two months after Harmanpreet gave up the captaincy in all three formats, and the report links the release from responsibility to her freer batting. She had already made 91 not out in a T20 and 126 in a one-day international against Zimbabwe. On Thursday she started cautiously and was dropped on 45 when wicketkeeper Sinalo Jafta put down an edge off Nonkululeko Mlaba. She reached fifty in 85 balls and her hundred in 182, pulling and driving with control and hitting one six. Her celebration was muted, though the dressing room stood to applaud.",
+    "Richa Ghosh added a quick 88 and the pair put on 160 for the sixth wicket. Ghosh fell 12 short of a century after four boundaries in one over from Caitlin Wyngaard. Captain Smriti Mandhana, who laid the groundwork, made 95, her third successive Test fifty, before Sune Luus bowled her. Wyngaard took 3 for 66.",
+    "The century completes Harmanpreet's collection of hundreds in all three formats. With four wickets in hand and a healthy lead, India can build further on day three."
+   ],
+   "url": "https://indianexpress.com/article/sports/cricket/harmanpreet-kaur-unburdened-captain-maiden-test-century-india-11000469/",
+   "section": "sport",
+   "scope": "sport",
+   "source": "The Indian Express",
+   "sourceGroup": "indian-express",
+   "publishedAt": "2026-12-10T16:46:21+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Indian Express",
+     "group": "indian-express",
+     "url": "https://indianexpress.com/article/sports/cricket/harmanpreet-kaur-unburdened-captain-maiden-test-century-india-11000469/"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Indian Express",
+   "section": "world",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "NDTV",
+   "section": "world",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "The Hindu",
+   "section": "world",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "Times of India",
+   "section": "world",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "BBC News",
+   "section": "world",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "The Guardian",
+   "section": "world",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "TechCrunch",
+   "section": "technology",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "The Verge",
+   "section": "technology",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "BBC News",
+   "section": "technology",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "Indian Express",
+   "section": "business",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "BBC News",
+   "section": "business",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "Economic Times",
+   "section": "business",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "BBC Sport",
+   "section": "formula-one",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "Autosport",
+   "section": "formula-one",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "BBC Sport",
+   "section": "sport",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "Indian Express",
+   "section": "sport",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "Gadgets 360",
+   "section": "deals",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "Indian Express",
+   "section": "local",
+   "status": "ok",
+   "count": 0
+  }
+ ]
+}

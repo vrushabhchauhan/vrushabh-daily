@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "date": "2026-12-10",
- "generatedAt": "2026-12-10T02:13:12.068926+00:00",
+ "date": "2026-12-11",
+ "generatedAt": "2026-12-11T02:11:42.171198+00:00",
  "timezone": "Asia/Kolkata",
  "windowHours": 48,
  "primaryWindowHours": 24,
@@ -9,55 +9,21 @@
  "localLimit": 1,
  "stories": [
   {
-   "id": "092379b0a0169844f9c1",
-   "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of possible export fines",
-   "deck": "A delayed quarterly filing shows a symbolic salary for Nvidia's returning chief executive, a long list of government inquiries and a fresh review of chip shipments to Taiwan.",
+   "id": "2428f0133924e16a9693",
+   "title": "Nvidia says it will keep ownership of the AI servers it sells to cloud partners",
+   "deck": "Jensen Huang told a US House committee that Nvidia will track every system it supplies to regional cloud firms, after chip-diversion cases tied to Megaspeed.",
    "summary": [
-    "Nvidia has cut chief executive Jensen Huang's salary to $1 a year after bringing him back to run the company, according to a quarterly report it filed with US regulators on Wednesday. The filing came a few days late. It says Huang gave up unvested stock awards worth $189 million when he stepped down, and that he will receive no bonus until 2028. His previous base salary was $1.5 million.",
-    "Huang left after it emerged that he had extramarital relationships, one of them with a woman US officials say has links to Chinese intelligence, which Beijing denies. She was an executive at Megaspeed, a Singapore-based firm that bought billions of dollars of Nvidia chips. US prosecutors said this week that Megaspeed worked to divert chips to China illegally. Megaspeed says it ran a lawful business, and its boss told the BBC that a man who claimed to act for the firm was never authorised to do so. Huang has said he did not believe Megaspeed was diverting chips.",
-    "The filing lists inquiries by the Securities and Exchange Commission, the justice and commerce departments and several state authorities. They cover Huang's relationship, Megaspeed, Nvidia's export-control compliance and the board's decision to reinstate him. Nvidia also disclosed a new review of certain deliveries of controlled products to one customer in Taiwan. It said it would report any violation itself, that fines are reasonably possible and could be material, and that it cannot yet estimate the amount.",
-    "The report also admits to control weaknesses. Nvidia said senior management had failed to set an appropriate tone at the top, and warned that the problems could cause a material misstatement in future reports. Its finance chief and general counsel will each receive a $15 million retention bonus. A new chief compliance officer, a role the company had not had in 33 years, will report to Huang, and Nvidia said its fixes may not be enough. Shares have fallen more than 4 percent since the filing was delayed on 4 December."
+    "Nvidia chief executive Jensen Huang has told US lawmakers that the company will change how it sells computing power to smaller cloud providers. According to remarks prepared for a closed-door session of the House Intelligence Committee on Thursday, Nvidia will keep legal ownership of the computer systems it supplies to regional cloud firms rather than selling them outright. Bloomberg reported the plan first, and The Verge saw the prepared text.",
+    "Huang argued the change would have stopped the kind of diversion alleged in the Megaspeed case. \"A cloud provider cannot resell systems it does not own,\" the remarks say. Nvidia says the framework will give it \"visibility into where every system is and who is using it\", and will include physical inspections of equipment. The prepared statement also concedes that Nvidia chips have been diverted to China. Huang called that a danger to national security and said the complexity of the supply chain explains how diversion happens but does not excuse it.",
+    "The appearance is Huang's third before Congress this month. He stepped down last month after reports of relationships with two employees, one of them a former Megaspeed executive who is accused of being a Chinese spy. He returned within weeks, and federal prosecutors then tied Megaspeed to a scheme to funnel Nvidia chips to China.",
+    "These are Huang's own prepared words, not a finding by the committee or an independent review, and the closed-door format means lawmakers' reactions are not yet public. Nvidia's cloud customers have not said how a leasing-style model would affect their costs or contracts. Those details will decide whether the policy is a real control or a statement of intent."
    ],
-   "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go",
-   "section": "technology",
-   "scope": "technology",
-   "source": "BBC News",
-   "sourceGroup": "bbc",
-   "publishedAt": "2026-12-10T01:58:02+00:00",
-   "timestampType": "published",
-   "older": false,
-   "updated": false,
-   "kind": "news",
-   "summaryType": "ai-article",
-   "coverage": [
-    {
-     "source": "BBC News",
-     "group": "bbc",
-     "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go"
-    },
-    {
-     "source": "The Guardian",
-     "group": "guardian",
-     "url": "https://www.theguardian.com/technology/2026/dec/09/jensen-huang-paid-1-a-year-nvidia-delayed-filing"
-    }
-   ]
-  },
-  {
-   "id": "55fc62274a1356a0525e",
-   "title": "OpenAI adds ChatGPT interventions for conversations that fixate on violence",
-   "deck": "The chatbot will now warn users, end some conversations and pause accounts when a person keeps steering towards harming others.",
-   "summary": [
-    "OpenAI has described new safeguards in ChatGPT for conversations that show a persistent and worrying interest in violence. Depending on the situation, the chatbot may show an in-chat warning, end the exchange, or pause the user's access to their account. When a conversation is ended, it is no longer available to the user, and the message that replaces it points them towards a crisis service, a professional or someone they trust. For teenagers, it suggests a parent, guardian, counsellor or teacher.",
-    "OpenAI says that in testing, accounts with the protections switched on sent 43 percent fewer messages judged to indicate a potential risk of harm to others. It built the notices with Moonshot, an organisation that works on online safety problems such as the recruitment of people into terrorism.",
-    "The announcement follows a week of difficult headlines for the company. Families of victims of the Tumbler Ridge shooting in Canada, which killed eight people and injured at least 25, are suing OpenAI. An amended complaint unsealed this week accuses it of failing to alert police about the suspect's account and describes thousands of messages in which she wrote out attack scenarios. OpenAI told the Associated Press that it rejected her prompts more than 1,800 times and sent 500 messages urging her to seek help.",
-    "The lawsuit's claims are allegations that have not been tested in court. OpenAI's figures come from its own testing."
-   ],
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+   "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
    "section": "technology",
    "scope": "technology",
    "source": "The Verge",
    "sourceGroup": "the-verge",
-   "publishedAt": "2026-12-09T23:19:04+00:00",
+   "publishedAt": "2026-12-10T21:28:16+00:00",
    "timestampType": "published",
    "older": false,
    "updated": false,
@@ -67,55 +33,25 @@
     {
      "source": "The Verge",
      "group": "the-verge",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
+     "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
     }
    ]
   },
   {
-   "id": "d20655e32f2d49c9bc33",
-   "title": "Cloudflare chief's hint about Bitcoin sets crypto traders against him on X",
-   "deck": "Matthew Prince's vague post about weaknesses in Bitcoin's cryptography has drawn a backlash while the price of the coin keeps sliding.",
+   "id": "e988c2266d7e0befac76",
+   "title": "Nscale pauses a huge West Virginia data centre planned for Anthropic",
+   "deck": "The British developer says financing is taking longer than expected, a day after Nvidia warned that its cloud partners face delays in raising capital.",
    "summary": [
-    "Matthew Prince, the chief executive of Cloudflare, has set off a row on X after hinting that Bitcoin has security flaws. On Tuesday he reacted to a user who had mocked Bitcoin holders for not taking quantum computing seriously. Prince added that the problem would not even need a quantum computer. Many read this as a reference to last week's announcement by OpenAI and Anthropic that their AI systems had found weaknesses in cryptography that underpins much of the internet.",
-    "Prince did not say what he meant, and the Verge describes his style as vague posting. The crypto community pushed back. Cameron Winklevoss, a co-founder of the Gemini exchange, accused him of holding a short position on Bitcoin, which Prince denied. Samson Mow, who runs the Bitcoin company JAN3, asked him to stop.",
-    "The timing is awkward for Bitcoin holders. The price fell below $41,000 on Saturday for the first time since 2024, recovered towards $49,000 on Monday and dipped again after Prince's post. It stood near $50,900 on Wednesday, about 32 percent below its level of almost $75,000 on 9 November. No evidence has been published that links the price moves to any specific flaw, and the AI labs have said they found no immediate threat to the public.",
-    "A single cryptic comment from a well-known technology executive was enough to move a market that is already nervous about AI-driven attacks on encryption."
+    "Nscale, a UK-based AI infrastructure developer, has begun what it calls a managed ramp-down of work at its Monarch Compute Campus in West Virginia. In a post on the project's Facebook page it said work was expected to pause temporarily while it addresses project financing. West Virginia MetroNews reported the pause first, and TechCrunch followed.",
+    "The site is meant to reach eight gigawatts of capacity. Nscale was slated to provide roughly a third of Monarch's initial 1.38 gigawatts to Anthropic, which has said it would spend up to $45 billion on Nvidia chips hosted there. Construction was already due to stop for the holidays, but the break now looks likely to run into 2027. Nscale says it hopes to close new financing in the first quarter, adding that current market conditions are making that take longer.",
+    "The timing matters because of Nvidia. The chipmaker has acted as a financial backstop for data-centre builders, earning the nickname \"Bank of Nvidia\". TechCrunch reports it has committed more than $40 billion in equity to other AI companies this year and offered to support resale prices for its processors if an owner fails. In its delayed quarterly report on Wednesday, Nvidia warned that neocloud partners have faced, and may keep facing, delays in raising capital, securing land and power, or finishing buildings on time. Nothing here shows Anthropic has cancelled its plans."
    ],
-   "url": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
-   "section": "technology",
-   "scope": "technology",
-   "source": "The Verge",
-   "sourceGroup": "the-verge",
-   "publishedAt": "2026-12-09T18:20:18+00:00",
-   "timestampType": "published",
-   "older": false,
-   "updated": false,
-   "kind": "news",
-   "summaryType": "ai-article",
-   "coverage": [
-    {
-     "source": "The Verge",
-     "group": "the-verge",
-     "url": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare"
-    }
-   ]
-  },
-  {
-   "id": "054a16514d1d330eaa22",
-   "title": "Oura suffers US patent setback in its smart-ring fight with India's Ultrahuman",
-   "deck": "The patent office has rejected all the challenged claims behind the import ban on Ultrahuman's Ring Air, though the ban stays in place for now.",
-   "summary": [
-    "The US Patent and Trademark Office has issued a final rejection of the patent claims that Finnish wearable maker Oura used to win an import ban on smart rings from the Indian start-up Ultrahuman. In a 96-page decision dated 8 December, which TechCrunch reviewed, the examiner rejected all 10 claims that Ultrahuman challenged in January. Five of them underpin the ban on the Ring Air, which took effect in August last year. The examiner judged that descriptions such as how the battery, circuit board and sensors are arranged inside the ring were too basic to be patented.",
-    "The ruling does not cancel the ban. The International Trade Commission found that Ultrahuman infringed the patent, and that order remains in force unless the patent is finally invalidated. Mark Lemley, a Stanford law professor, cautioned that a so-called final action at the patent office is often not final, and patents sometimes issue even after one.",
-    "Oura says the claims remain enforceable and that it will appeal to the Patent Trial and Appeal Board if needed. Ultrahuman's chief executive, Mohit Kumar, called the decision a big step. His Bengaluru company is also challenging the trade commission's ruling at the US appeals court for the Federal Circuit.",
-    "The fight is wider than one patent. Oura sued Ultrahuman again in October over the Ring Pro, a redesigned ring that let the company return to the US market."
-   ],
-   "url": "https://techcrunch.com/2026/12/09/oura-faces-u-s-patent-setback-in-smart-ring-battle-with-ultrahuman/",
+   "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
    "section": "technology",
    "scope": "technology",
    "source": "TechCrunch",
    "sourceGroup": "techcrunch",
-   "publishedAt": "2026-12-09T21:43:58+00:00",
+   "publishedAt": "2026-12-10T14:58:02+00:00",
    "timestampType": "published",
    "older": false,
    "updated": false,
@@ -125,26 +61,25 @@
     {
      "source": "TechCrunch",
      "group": "techcrunch",
-     "url": "https://techcrunch.com/2026/12/09/oura-faces-u-s-patent-setback-in-smart-ring-battle-with-ultrahuman/"
+     "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
     }
    ]
   },
   {
-   "id": "464ff6d066840fb59b48",
-   "title": "AI search startup Exa raises $500 million at a $7 billion valuation",
-   "deck": "The company that builds a search engine for AI agents has tripled its valuation in seven months.",
+   "id": "8163b3f10519225d2f81",
+   "title": "Google engineer resigns, citing AI weapons and a 'reckless pace' of development",
+   "deck": "After 14 years at the company, Jeff Klingner says Google broke its promise on autonomous weapons and is racing towards self-improving AI.",
    "summary": [
-    "Exa Labs, a start-up that builds search tools for AI agents, has raised $500 million in a Series D round that values it at $7 billion. The round was led by Menlo Ventures and announced on Wednesday. It comes seven months after Exa raised $250 million at a valuation of $2.2 billion, a round led by Andreessen Horowitz, so the company's price has roughly tripled in that time.",
-    "Menlo said in a blog post that Exa has grown more than tenfold in each of the last three years and has recently passed $100 million in annual recurring revenue. The investor's argument is that knowledge work is largely a search problem, and that a search engine designed for software agents rather than people will capture a great deal of value.",
-    "Exa started as, in effect, a Google for AI models, crawling the web and organising it so that agents could find what they need. It has now widened its stated mission to organising all of the world's information, echoing Google's early slogan. Agents can already use its interfaces to reach other sources, including flight status data, financial documents, transit information and business directories.",
-    "The company was founded by two friends from Harvard, Will Bryk and Jeff Wang, about a year before ChatGPT launched. It says it has a million developers and 8,000 companies as users, among them Cursor, Cognition, Lovable and Factory, as well as AI labs it did not name. The figures on growth and users come from the company and its investor."
+    "Jeff Klingner, an engineer who spent 14 years at Google, has publicly resigned and published a letter explaining why. He says he is leaving because the company broke its promise not to develop AI for autonomous weapons, and because he is alarmed by the reckless pace of AI development at Google and other leading labs.",
+    "In the letter, as quoted by TechCrunch, Klingner writes that when AI is used to improve AI, \"things move faster than we can handle\". He lists his fears: engineered pandemics, and the wider economic and social effects. He says Google has poured resources into models and tools for AI-assisted coding across the whole company, while the best models and the most computing always seemed to go to the Gemini research teams. In his view Google is taking part in a race to build self-improving AI.",
+    "Klingner also describes a gap between Google's words and actions. Its 2018 pledge not to build AI weapons whose main purpose is to hurt people was dropped from new AI principles published in 2025, and earlier this year the company signed a contract to supply the Pentagon with AI. He joined an internal safety community, but says it was all talk and made no important difference. These are his own claims; Google has not been quoted in the report."
    ],
-   "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
-   "section": "business",
-   "scope": "business",
+   "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+   "section": "technology",
+   "scope": "technology",
    "source": "TechCrunch",
    "sourceGroup": "techcrunch",
-   "publishedAt": "2026-12-09T19:11:23+00:00",
+   "publishedAt": "2026-12-10T21:14:59+00:00",
    "timestampType": "published",
    "older": false,
    "updated": false,
@@ -154,26 +89,53 @@
     {
      "source": "TechCrunch",
      "group": "techcrunch",
-     "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/"
+     "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
     }
    ]
   },
   {
-   "id": "e04db52c05fcf6d13aa2",
-   "title": "US Federal Reserve raises interest rates again and signals more increases in 2027",
-   "deck": "The central bank lifted its target range to 4 percent to 4.25 percent, defying public demands from President Donald Trump for a cut.",
+   "id": "862afd1dbf82745410ba",
+   "title": "FBI hack exposed data on 100,000 people, a senior lawmaker says",
+   "deck": "Rep. Jamie Raskin also accuses FBI director Kash Patel of covering up a second breach of the bureau's national crime database; the FBI says it met its notification deadline.",
    "summary": [
-    "The US Federal Reserve has raised its main interest rate by a quarter of a percentage point, to a range of 4 percent to 4.25 percent, and signalled that more increases are likely next year. Chair Kevin Warsh said the committee voted unanimously and that the central bank is serious about bringing inflation down. Prices rose 3.8 percent in the year to October, almost double the Fed's 2 percent target.",
-    "The decision came as President Trump publicly demanded cuts. After the vote he said the Fed was doing everything possible to kill what could be the greatest economy in history. Warsh said several colleagues had received emails from the president asking for reductions, that their content matched Trump's public remarks, and that the vote was not a message to him. Independent, Warsh said, does not mean isolated.",
-    "The Fed's own projections were a surprise to some economists. Most members expect two or three more increases. Eight see rates needing to reach 4.75 percent to 5 percent next year, nine see a peak of 4.5 percent to 4.75 percent, and only one has pencilled in cuts.",
-    "The economy is running hot. Growth was revised up to an annualised 4.3 percent in the third quarter, but higher fuel and energy costs linked to the war in Iran have pushed up prices, and mortgage rates reached 7.4 percent in October, the highest since 2023."
+    "A senior Democratic lawmaker says a September cyberattack on the Federal Bureau of Investigation let hackers steal personal information on at least 100,000 people. Rep. Jamie Raskin, the top Democrat on the House Judiciary Committee, said on Thursday that the stolen files included security-clearance records for White House staff, federal judges, congressional staff and FBI agents.",
+    "According to TechCrunch, the group ShinyHunters took the records from the bureau's careers and hiring portal by exploiting an unpatched weakness. The data reportedly includes names, addresses, job titles and Social Security numbers. The hackers told TechCrunch that they did not seek a ransom but wanted the FBI to correct what they called false information about them. Raskin's letter calls the unpatched server part of a \"string of failures\" during cuts to US cyber defences, including layoffs at the cyber agency CISA.",
+    "Raskin also alleges a second incident. He says a November breach touched the National Crime Information Center, an FBI-run database of more than 18 million records used by police and prosecutors, and was never formally disclosed. He says the committee has information that director Kash Patel told staff to put nothing in writing about the investigation, and he wants Patel to testify. These are the lawmaker's allegations from committee information not yet public; an FBI spokesperson said only that Congress was notified before the legal deadline."
    ],
-   "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo",
-   "section": "business",
-   "scope": "business",
+   "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/",
+   "section": "technology",
+   "scope": "technology",
+   "source": "TechCrunch",
+   "sourceGroup": "techcrunch",
+   "publishedAt": "2026-12-10T21:09:39+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "TechCrunch",
+     "group": "techcrunch",
+     "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/"
+    }
+   ]
+  },
+  {
+   "id": "c25262a68e857b433be5",
+   "title": "Hackers steal booking data on 1.7 million passengers at Singapore's Changi Airport",
+   "deck": "Passport details were taken from a cloud system that supports airport operations; flights and payment details were not affected, officials say.",
+   "summary": [
+    "Changi Airport has disclosed that hackers stole the personal data of about 1.7 million passengers. Officials say the intruders gained unauthorised access to a cloud-based computing environment that hosts support systems, and that the breach was first detected on 6 December.",
+    "The stolen information relates to flight bookings and includes passport details. Changi says no credit card or banking information was taken and that critical airport systems were not touched, so flights and passenger travel carried on as normal. The airport apologised and told travellers to watch for identity fraud and phishing, particularly unsolicited emails, calls or messages that claim to come from airlines, airport operators or government agencies.",
+    "Asked by the BBC why the announcement took four days, a spokesperson said the airport first had to complete an internal assessment and notify the authorities. It could not say when the affected passengers had travelled through Changi, because the investigation is continuing. The airport handles about six million passengers a month and has often been named the world's best, which makes this the first hack of such a size it has made public."
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o",
+   "section": "technology",
+   "scope": "technology",
    "source": "BBC News",
    "sourceGroup": "bbc",
-   "publishedAt": "2026-12-09T21:02:37+00:00",
+   "publishedAt": "2026-12-10T11:25:53+00:00",
    "timestampType": "published",
    "older": false,
    "updated": false,
@@ -183,26 +145,25 @@
     {
      "source": "BBC News",
      "group": "bbc",
-     "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo"
+     "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o"
     }
    ]
   },
   {
-   "id": "bdd40f8cdef7404f35d7",
-   "title": "India asks Canada for a $100 billion long-term investment pledge in trade talks",
-   "deck": "Delhi wants pension-fund money, textile access and easier visas in return for opening its market to Canadian pulses and energy.",
+   "id": "e8111501bd7249f05e5f",
+   "title": "India eases its SIM-binding rule for WhatsApp, Telegram and Signal",
+   "deck": "Less than three weeks before the 31 December deadline, the telecom department lets existing users keep using messaging apps while companies phase in compliance.",
    "summary": [
-    "India is asking Canada for a large, long-term investment commitment as the two countries try to finish trade talks during Prime Minister Narendra Modi's visit to Canada this week. A government official told reporters on Wednesday that Delhi wants such a pledge written into the pact in return for access to Indian markets. India's high commissioner to Canada, Dinesh Patnaik, told Reuters the figure could be more than $100 billion. Both sides expect to announce that talks have ended this week, with signing likely next year.",
-    "The talks restarted this year after collapsing three years ago in a diplomatic row over the killing of a Sikh separatist in British Columbia, which India denies any role in. India has secured similar investment commitments elsewhere: $100 billion over 15 years in its deal with the European Free Trade Association and $20 billion in the New Zealand agreement.",
-    "The trade-offs are specific. India is considering duty-free quotas for Canadian lentils and yellow peas, at volumes below Canada's present shipments. It wants entry for its clothing into Canada, where textile tariffs reach 18 percent. Canada wants to sell critical minerals and uranium, and nuclear cooperation is on the table.",
-    "Experts urge caution. Canada is a small partner: India exported $4.67 billion of goods there in the last fiscal year and imported $3.3 billion. The Global Trade Research Initiative noted that most Indian products already enter Canada duty-free, so the gains may rest more on investment than on exports."
+    "India's Department of Telecommunications has softened a year-old rule that would have tied messaging accounts permanently to the SIM card used to register them. In an order issued on Thursday, it said existing users of apps such as WhatsApp, Telegram and Signal may keep using them even if their accounts are not SIM-bound, so that companies can move to compliance in stages. The Indian Express reported the order.",
+    "The original directions, issued on 28 November 2025, would have stopped apps from working on phones that lacked the matching active SIM, which worried travellers and people using several devices. The government has not formally withdrawn the requirement, but it has dropped immediate enforcement for existing users on 31 December and set no end date for the transition. Instead it suggests steps for companies: bind automatically where technically possible, retry if checks fail, ask users to cooperate through in-app notices, mark unbound accounts to other users as riskier, and later limit features before making continued use conditional on binding.",
+    "The order went to WhatsApp, Telegram, Signal, Arattai, ShareChat and JioChat, and the department says it will review compliance periodically. It follows pushback led by WhatsApp, which has more than 500 million users in India. Reuters reported that WhatsApp offered to bind only 3 to 4 per cent of users judged high-risk, an idea a home-ministry-led committee rejected. Industry groups and consumer bodies had also warned about disruption."
    ],
-   "url": "https://indianexpress.com/article/business/india-canada-trade-deal-100-billion-investment-narendra-modi-visit-carney-meeting-10999088/",
-   "section": "business",
-   "scope": "business",
-   "source": "Indian Express",
+   "url": "https://indianexpress.com/article/business/government-eases-sim-binding-mandate-amid-pushback-11000614/",
+   "section": "technology",
+   "scope": "technology",
+   "source": "The Indian Express",
    "sourceGroup": "indian-express",
-   "publishedAt": "2026-12-09T23:50:43+00:00",
+   "publishedAt": "2026-12-11T00:00:01+00:00",
    "timestampType": "published",
    "older": false,
    "updated": false,
@@ -210,28 +171,27 @@
    "summaryType": "ai-article",
    "coverage": [
     {
-     "source": "Indian Express",
+     "source": "The Indian Express",
      "group": "indian-express",
-     "url": "https://indianexpress.com/article/business/india-canada-trade-deal-100-billion-investment-narendra-modi-visit-carney-meeting-10999088/"
+     "url": "https://indianexpress.com/article/business/government-eases-sim-binding-mandate-amid-pushback-11000614/"
     }
    ]
   },
   {
-   "id": "df72c445947eecb7f84e",
-   "title": "Rubio says no India trade deal at the Miami G20, but calls one close",
-   "deck": "The US Secretary of State says the remaining obstacles are not insurmountable and need a few more weeks of attention.",
+   "id": "e9333c1f894746df5076",
+   "title": "Tata Sons tells RBI its listing plan depends on court outcome and shareholder approval",
+   "deck": "A letter dated 10 December adds uncertainty to the regulator's demand that the Tata group's holding company list on the stock exchanges.",
    "summary": [
-    "US Secretary of State Marco Rubio said on Wednesday that Washington is not scheduled to announce a trade deal with India at the G20 leaders' summit in Miami, but that one is close. Speaking at his year-end press conference in the State Department, he said significant progress has been made and that he is optimistic a deal will be reached.",
-    "Rubio said the obstacles were real but could be overcome. In his words, they are not insurmountable and need only a few more weeks of attention. He added that he did not know whether an India announcement would be ready by the summit, which does not mean the two sides are not very close. He also said he thought the United States was closer to a deal with India than it is with Canada, where separate talks are under way.",
-    "His remarks arrive as Prime Minister Narendra Modi prepares an eight-day tour of the Czech Republic, Canada, the United States and Belgium that begins on Thursday. Farm unions have urged the prime minister not to sign any bilateral agreement with the United States while he is at the Miami meeting, a sign of the domestic sensitivity of agricultural access in the talks.",
-    "Rubio's comments are an expression of optimism, not a commitment, and neither government has published the terms under discussion. No timetable has been set, so any date for a deal stays unconfirmed."
+    "Tata Sons has written to the Reserve Bank of India to say that its plan to list the company is conditional. The letter, dated 10 December, says the board-approved implementation plan is subject to the outcome of a suit pending in the Bombay High Court and to approval from shareholders at a general meeting. It gives an indicative timeline of 180 days from the date of that meeting. The Indian Express reported the letter.",
+    "The background is a regulatory squeeze. The RBI classed Tata Sons as an upper-layer non-banking financial company, a status that requires listing, and in September it rejected the group's request to give up its registration as a core investment company. Tata Sons says it cannot call a shareholders' meeting because of a restraining order from the Maharashtra Charity Commissioner on Sir Ratan Tata Trust. It still says it will comply with the listing requirement within the timelines it has set out.",
+    "The letter is expected to relieve Tata Trusts, led by Noel Tata, which has opposed listing and objected at the 30 November board meeting. The High Court declined interim relief on 27 November but said any board decisions remain subject to further orders, and it fixed the next hearing for 21 January 2027. Separately, trustees Noel Tata and Venu Srinivasan are split over the Trust's board nominee, which has also stalled the annual meeting."
    ],
-   "url": "https://www.thehindu.com/news/international/us-state-secretary-rubio-on-trade-deal-with-india/article71797393.ece",
-   "section": "world",
-   "scope": "india",
-   "source": "The Hindu",
-   "sourceGroup": "the-hindu",
-   "publishedAt": "2026-12-09T23:07:03+00:00",
+   "url": "https://indianexpress.com/article/business/companies/tata-sons-ipo-listing-rbi-shareholders-approval-11000662/",
+   "section": "business",
+   "scope": "business",
+   "source": "The Indian Express",
+   "sourceGroup": "indian-express",
+   "publishedAt": "2026-12-11T00:04:13+00:00",
    "timestampType": "published",
    "older": false,
    "updated": false,
@@ -239,28 +199,27 @@
    "summaryType": "ai-article",
    "coverage": [
     {
-     "source": "The Hindu",
-     "group": "the-hindu",
-     "url": "https://www.thehindu.com/news/international/us-state-secretary-rubio-on-trade-deal-with-india/article71797393.ece"
+     "source": "The Indian Express",
+     "group": "indian-express",
+     "url": "https://indianexpress.com/article/business/companies/tata-sons-ipo-listing-rbi-shareholders-approval-11000662/"
     }
    ]
   },
   {
-   "id": "d3c11f8fd9a79571238c",
-   "title": "Pavan Kapoor, a former envoy to Moscow, is named India's next Foreign Secretary",
-   "deck": "The deputy national security adviser will replace Vikram Misri on 30 December and joins the Prime Minister's four-nation tour this week.",
+   "id": "30ac6647547270221cf8",
+   "title": "India and the Czech Republic upgrade ties to a strategic partnership",
+   "deck": "Prime Minister Narendra Modi's talks in Prague, the first stop of a four-nation tour, produced plans on defence, nuclear cooperation and cybersecurity.",
    "summary": [
-    "The government has appointed Deputy National Security Adviser Pavan Kapoor as India's next Foreign Secretary. He will take over from Vikram Misri on 30 December, and an official order says his tenure will run until July 2028. Kapoor, a diplomat of the 1990 batch who would have turned 60 this month, was made an officer on special duty in the foreign ministry with immediate effect.",
-    "Kapoor has served as ambassador to Russia, the UAE and Israel and as high commissioner to Mozambique. He was India's envoy in Moscow from 2021 to 2024, when New Delhi refused to join Western sanctions on Russian oil after the invasion of Ukraine. The Hindu says this makes him the first Russian-speaking ambassador in decades to become Foreign Secretary. As deputy adviser he has worked on digital diplomacy, including cooperation on artificial intelligence.",
-    "The change was sudden. Misri was appointed in July 2024 and had been given an extension to July 2027 only this year, which has prompted speculation about a new role for him, possibly as an ambassador or senior adviser. No successor to Kapoor as deputy adviser has been named. Kapoor will travel with the Prime Minister from Thursday on a tour of the Czech Republic, Canada, the United States and Belgium.",
-    "He inherits a crowded agenda: the war in West Asia, trade talks, the likely lapse of the 30-year Ganga water treaty with Bangladesh and tension with Pakistan."
+    "India and the Czech Republic have agreed to raise their relationship to a full strategic partnership, up from the 2024 Strategic Partnership on Innovation. The decision came after Prime Minister Narendra Modi met Czech Prime Minister Andrej Babiš in Prague on Thursday and had dinner with him. It is the first visit to the country by an Indian prime minister since the Czech Republic was formed in 1993, according to The Indian Express.",
+    "The two sides agreed to draw up a bilateral defence cooperation plan that will include aerospace, and to work together on the nuclear sector. They will set up joint working groups on mining and education and start a cybersecurity dialogue. They also agreed to prepare documents on cooperation in health, the environment and sport. India's foreign ministry described the talks as productive and said the leaders exchanged views on regional and global issues.",
+    "The paper's diplomatic editor reads the upgrade as a signal that India sees the Czech Republic, in the middle of Europe and a member of the European Union, as a gateway for Indian business, with room for trade growth, Czech investment in Indian manufacturing and industrial partnerships. That is an interpretation rather than an official statement."
    ],
-   "url": "https://www.thehindu.com/news/national/pavan-kapoor-succeeds-vikram-misri-as-next-foreign-secretary/article71796597.ece",
+   "url": "https://indianexpress.com/article/india/india-czech-republic-strategic-partnership-narendra-modi-visit-11000634/",
    "section": "world",
    "scope": "india",
-   "source": "The Hindu",
-   "sourceGroup": "the-hindu",
-   "publishedAt": "2026-12-09T18:21:19+00:00",
+   "source": "The Indian Express",
+   "sourceGroup": "indian-express",
+   "publishedAt": "2026-12-11T00:00:58+00:00",
    "timestampType": "published",
    "older": false,
    "updated": false,
@@ -268,280 +227,172 @@
    "summaryType": "ai-article",
    "coverage": [
     {
-     "source": "The Hindu",
-     "group": "the-hindu",
-     "url": "https://www.thehindu.com/news/national/pavan-kapoor-succeeds-vikram-misri-as-next-foreign-secretary/article71796597.ece"
+     "source": "The Indian Express",
+     "group": "indian-express",
+     "url": "https://indianexpress.com/article/india/india-czech-republic-strategic-partnership-narendra-modi-visit-11000634/"
     }
    ]
   },
   {
-   "id": "bcf4afc71499ea081227",
-   "title": "Telangana reports five Nipah deaths as hundreds are isolated",
-   "deck": "The state is racing to contain an outbreak in the Jagtial and Karimnagar districts, with help from central teams.",
+   "id": "e7ab55ec456de719f6a8",
+   "title": "Women's quota and delimitation bill clears the states; Kerala votes against",
+   "deck": "Fourteen state assemblies have now ratified the 132nd Amendment, sending it to the President, with a delimitation commission expected within weeks.",
    "summary": [
-    "Five people have died of Nipah virus infection in Telangana, the state government said on Wednesday, and one more patient who tested positive is being treated. The Director of Public Health said in a bulletin that 64 samples have been tested so far, with 58 negative. Three deaths were recorded in Jagtial district and two in neighbouring Karimnagar. Two more suspected deaths in Jagtial have not been confirmed as Nipah, and their contacts have been traced and quarantined.",
-    "The bulletin said 398 people are in home quarantine and 294 are isolated in hospital. Chief Minister A Revanth Reddy reviewed the situation with officials and ordered strict containment measures, constant monitoring, and no lapses in contact tracing, testing or quarantine. He told officials to make sure medicines are not in short supply and, if necessary, to import them.",
-    "A mobile laboratory has been brought from Pune for testing, and a facility has been set up at Gandhi Hospital in Hyderabad. Reddy said he had spoken to Union Health Minister J P Nadda and wants the Centre's help. He also met two members of the National Joint Outbreak Response Team who visited the affected districts, and told officials to follow their recommendations.",
-    "The neighbouring state of Karnataka has issued a public health advisory and stepped up surveillance in five districts bordering Telangana, according to the Times of India."
+    "The Constitution (132nd Amendment) Bill, which provides for 33 per cent reservation for women in legislatures and links it to a redrawing of constituencies, has cleared the state-ratification hurdle. Uttarakhand, Gujarat, Odisha and West Bengal ratified it on Thursday, taking the number of states to the constitutionally required 14. Times of India, citing PTI sources, says President Droupadi Murmu's assent is likely by 16 December.",
+    "After that, the government is expected to set up a delimitation commission later this month, which sources say should begin work by March next year. It would be led by a serving or retired Supreme Court judge and include the Chief Election Commissioner or a nominee, state election commissioners and, as associate members, five MPs and five MLAs from each state.",
+    "The bill raises the number of Lok Sabha seats in each state by 50 per cent, taking the House from 543 to a maximum of 850, with state assemblies expanded by the same proportion. The new strength stays frozen until 2051. Parliament passed it on 1 December in the Lok Sabha by 363 votes to 166 and on 3 December in the Rajya Sabha by 177 to 65, along with two related bills. Kerala's assembly rejected the ratification resolution on Thursday, calling the proposal a threat to democracy; the Indian Express reports it was the first state to do so."
    ],
-   "url": "https://www.ndtv.com/india-news/5-nipah-virus-deaths-recorded-in-telangana-294-in-hospital-isolation-12441660",
+   "url": "https://timesofindia.indiatimes.com/india/womens-quota-delimitation-clears-another-step-as-14-states-ratify-bill-presidents-assent-likely-within-a-week/articleshow/136633300.cms",
    "section": "world",
    "scope": "india",
-   "source": "NDTV",
-   "sourceGroup": "ndtv",
-   "publishedAt": "2026-12-09T18:28:26+00:00",
+   "source": "Times of India",
+   "sourceGroup": "times-group",
+   "publishedAt": "2026-12-10T17:56:24+00:00",
    "timestampType": "published",
    "older": false,
    "updated": false,
    "kind": "news",
    "summaryType": "ai-article",
    "coverage": [
-    {
-     "source": "NDTV",
-     "group": "ndtv",
-     "url": "https://www.ndtv.com/india-news/5-nipah-virus-deaths-recorded-in-telangana-294-in-hospital-isolation-12441660"
-    },
     {
      "source": "Times of India",
      "group": "times-group",
-     "url": "https://timesofindia.indiatimes.com/india/nipah-virus-alert-karnataka-issues-public-health-advisory-urges-public-not-to-panic/articleshow/136600854.cms"
-    }
-   ]
-  },
-  {
-   "id": "38b28f8241026bfefd42",
-   "title": "Elephants and commandos join a fourth day of the hunt for an escaped tiger near Chennai",
-   "deck": "A 12-year-old tiger that was blamed for two killings in the Nilgiris broke out of Vandalur zoo on Saturday and has so far evaded capture.",
-   "summary": [
-    "A huge operation in Tamil Nadu to find a tiger that escaped from a zoo near Chennai entered its fourth day on Wednesday. The 12-year-old male, officially T37 and nicknamed Tiger Kumar on social media, got out of his enclosure at the Arignar Anna Zoological Park in Vandalur on Saturday morning after breaking a rusty lock. He has been seen four times but has not been caught.",
-    "The animal was captured only three months ago. He was blamed for killing and eating two men dragged from their homes in the Nilgiris hills in August, and was moved to the zoo in September after a three-week operation. That history has made the search tense. About 500 police, forest workers and vets are involved, with thermal drones, two tusker elephants usually used to look for missing people, and National Security Guard commandos stationed at 25 points around the forest.",
-    "Officials say the thick undergrowth and the tiger's aggression make the capture difficult. They are trying to lure him into cages with recordings of female tigers, female tiger urine and large amounts of meat. Local schools were closed on Tuesday after he was seen near a main road.",
-    "The Madras High Court ordered that every effort be made to take him alive, and the chief minister has said the same. Forests minister R V Ranjith Kumar said the animal is under constant watch and that the public need not panic."
-   ],
-   "url": "https://www.theguardian.com/world/2026/dec/09/elephants-deployed-as-part-of-massive-hunt-for-man-eating-tiger-that-escaped-zoo-in-india",
-   "section": "world",
-   "scope": "india",
-   "source": "The Guardian",
-   "sourceGroup": "guardian",
-   "publishedAt": "2026-12-09T06:37:56+00:00",
-   "timestampType": "published",
-   "older": false,
-   "updated": false,
-   "kind": "news",
-   "summaryType": "ai-article",
-   "coverage": [
-    {
-     "source": "The Guardian",
-     "group": "guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/09/elephants-deployed-as-part-of-massive-hunt-for-man-eating-tiger-that-escaped-zoo-in-india"
-    }
-   ]
-  },
-  {
-   "id": "847185c1218f49949bc2",
-   "title": "Australia faces a run of cyber-attacks as Woolworths stays offline for a third day",
-   "deck": "Banks and regulators are meeting the country's signals agency while ministers warn that outages and breaches will become more common.",
-   "summary": [
-    "Woolworths, Australia's biggest supermarket chain, kept its website and apps offline for a third day after what it calls a criminal cyber-attack. It is the second attack on the company in a week, and it has said it cannot say when online shopping will return. The outage is part of a run of incidents. Australia Post said this week that the details of more than five million people were exposed, and NAB had a banking outage.",
-    "Prime Minister Anthony Albanese said investigations were continuing. Asked whether a foreign state was involved, he did not rule it out but said there was no indication of that so far. The financial regulators ASIC and APRA called hundreds of financial institutions to an emergency roundtable with the Australian Signals Directorate.",
-    "Cyber minister Tony Burke said Australia has entered a new era of constant attacks by threat actors who are faster and better equipped than before. He told businesses to put security ahead of service and said people should expect websites to be unavailable for a while. That often will not be an attack, he said, but a company shutting a hole as soon as it finds one, as Woolworths did.",
-    "The regulators' statement tied the wave to wider fears. It said advances in frontier AI and quantum computing are raising risks to traditional cryptography, and urged firms to follow official guidance and prepare for a move to post-quantum encryption."
-   ],
-   "url": "https://www.theguardian.com/business/live/2026/dec/10/woolworths-outage-live-updates-albanese-says-no-indication-foreign-actor-behind-hacks-as-burke-says-australians-in-new-era-of-cyber-attacks",
-   "section": "world",
-   "scope": "world",
-   "source": "The Guardian",
-   "sourceGroup": "guardian",
-   "publishedAt": "2026-12-10T01:41:09+00:00",
-   "timestampType": "published",
-   "older": false,
-   "updated": false,
-   "kind": "news",
-   "summaryType": "ai-article",
-   "coverage": [
-    {
-     "source": "The Guardian",
-     "group": "guardian",
-     "url": "https://www.theguardian.com/business/live/2026/dec/10/woolworths-outage-live-updates-albanese-says-no-indication-foreign-actor-behind-hacks-as-burke-says-australians-in-new-era-of-cyber-attacks"
+     "url": "https://timesofindia.indiatimes.com/india/womens-quota-delimitation-clears-another-step-as-14-states-ratify-bill-presidents-assent-likely-within-a-week/articleshow/136633300.cms"
     },
     {
-     "source": "BBC News",
-     "group": "bbc",
-     "url": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o"
-    }
-   ]
-  },
-  {
-   "id": "a1d906592cfdb247e096",
-   "title": "Merz denies his party helped the AfD take power in Saxony-Anhalt",
-   "deck": "The chancellor threatens to expel any Christian Democrat found to have backed Ulrich Siegmund, Germany's first far-right state premier of the postwar era.",
-   "summary": [
-    "Chancellor Friedrich Merz has angrily denied that members of his own centre-right party helped put the far-right Alternative for Germany into power in the eastern state of Saxony-Anhalt. Ulrich Siegmund became state premier on Tuesday after winning 44 votes in a second round, and five of those votes are at the centre of the row. Merz told the Bundestag there was no evidence that any Christian Democrat had voted for him, and said anyone found to have co-operated with the AfD would be expelled. Because the ballot was secret, the truth may never be known.",
-    "The speculation has not faded. An AfD member of the Bundestag, Stefan Keuter, told the BBC that his party had very good connections with Christian Democrats before the vote and that they had decided to follow the sign of victory. The Christian Democrats' state leader, Sven Schulze, denies this. Merz said expulsion proceedings have begun against Mike Mohring, a former party leader in Thuringia who was named minister for efficiency and reconstruction in Siegmund's cabinet.",
-    "Siegmund's all-male government includes members who have been on the state intelligence agency's watchlist. He plans a 100-day programme that would cut funding to non-governmental groups and to the regional public broadcaster, reduce benefits for asylum seekers and start a deportation drive.",
-    "AfD leader Alice Weidel said the result marks the party's normalisation and that the Christian Democrats were the main victims of their own firewall against working with it."
-   ],
-   "url": "https://www.theguardian.com/world/2026/dec/09/germany-friedrich-merz-afd-saxony-anhalt",
-   "section": "world",
-   "scope": "world",
-   "source": "The Guardian",
-   "sourceGroup": "guardian",
-   "publishedAt": "2026-12-09T18:31:33+00:00",
-   "timestampType": "published",
-   "older": false,
-   "updated": false,
-   "kind": "news",
-   "summaryType": "ai-article",
-   "coverage": [
-    {
-     "source": "The Guardian",
-     "group": "guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/09/germany-friedrich-merz-afd-saxony-anhalt"
-    }
-   ]
-  },
-  {
-   "id": "f4d3e91b77ebed2f6cdf",
-   "title": "Israel's Knesset to vote on a new government led by Gadi Eisenkot",
-   "deck": "A deal with an ultra-Orthodox party has given the opposition a path to replace Benjamin Netanyahu, who has ruled for 19 of the last 30 years.",
-   "summary": [
-    "Israel's Knesset will vote at 2pm on Thursday on installing a new government led by Gadi Eisenkot, the former military chief who heads the Yashar party. The opposition tabled the vote after reaching a coalition deal on Wednesday with United Torah Judaism, an ultra-Orthodox party that broke its long alliance with Benjamin Netanyahu. Israeli law requires 24 hours for public scrutiny of coalition deals before the vote.",
-    "On the Guardian's count, the parties in Eisenkot's coalition hold 54 of the 120 seats, and Netanyahu's bloc is reduced to a core of 46. The Palestinian-led parties, with 19 members, are expected to abstain, which meets the demand of Eisenkot's right-wing allies for a government that does not rely on them. Even if former prime minister Naftali Bennett, who left Eisenkot's bloc last week, and a few unhappy Eisenkot lawmakers crossed over, Netanyahu still could not block the change.",
-    "The published coalition agreements repeal key parts of Netanyahu's plan to weaken the independence of the courts. They promise a state commission of inquiry into the Hamas-led attacks of 7 October 2023 within two weeks and an interim report within a year. They also commit to tackling attacks by Israeli militants in the occupied West Bank while strengthening the settlement movement, and to carrying out Donald Trump's recovery plan for Gaza.",
-    "Netanyahu has said he will fight to the end and lead a vigorous opposition."
-   ],
-   "url": "https://www.theguardian.com/world/2026/dec/09/knesset-vote-new-israel-government-gadi-eisenkot-netanyahu",
-   "section": "world",
-   "scope": "world",
-   "source": "The Guardian",
-   "sourceGroup": "guardian",
-   "publishedAt": "2026-12-09T17:28:04+00:00",
-   "timestampType": "published",
-   "older": false,
-   "updated": false,
-   "kind": "news",
-   "summaryType": "ai-article",
-   "coverage": [
-    {
-     "source": "The Guardian",
-     "group": "guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/09/knesset-vote-new-israel-government-gadi-eisenkot-netanyahu"
-    },
-    {
-     "source": "BBC News",
-     "group": "bbc",
-     "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo"
-    }
-   ]
-  },
-  {
-   "id": "9284879edd9a9fc4a2b7",
-   "title": "US House passes a stopgap bill to avoid a shutdown, but the Senate is split",
-   "deck": "The bipartisan 344-74 vote would fund the government until 19 March, but the two chambers disagree about how to proceed.",
-   "summary": [
-    "The US House of Representatives has approved a short-term funding bill that would keep the government open until 19 March. The vote on Wednesday was 344 to 74, with support from both parties. Current funding expires on Friday, so a shutdown would begin in two days if the Senate does not act.",
-    "The chambers disagree on the route. House Speaker Mike Johnson says the funding should be kept separate from other business, so that members are not forced to choose between paying troops and federal workers and voting on a large year-end package they have not had time to read. Senate Majority Leader John Thune wants one wide-ranging bill that would carry funding with the annual defence policy bill, the farm bill, the renewal of the surveillance law that expired in the summer, and modest tax and health changes. He says Congress has run out of time.",
-    "A Senate vote on a procedural step for the larger bill was expected on Wednesday, but it is unclear when it would be put up for a final vote. Democratic votes are needed, and the party is asking for new limits on funding for the war in Iran.",
-    "The deadline is complicated by politics. Republicans control Congress only until early January, when Democrats take both chambers. President Trump has threatened to end aid to Ukraine and withdraw US troops from NATO countries if the government shuts down."
-   ],
-   "url": "https://www.theguardian.com/us-news/2026/dec/09/house-government-funding-bill",
-   "section": "world",
-   "scope": "world",
-   "source": "The Guardian",
-   "sourceGroup": "guardian",
-   "publishedAt": "2026-12-10T00:46:09+00:00",
-   "timestampType": "published",
-   "older": false,
-   "updated": false,
-   "kind": "news",
-   "summaryType": "ai-article",
-   "coverage": [
-    {
-     "source": "The Guardian",
-     "group": "guardian",
-     "url": "https://www.theguardian.com/us-news/2026/dec/09/house-government-funding-bill"
-    }
-   ]
-  },
-  {
-   "id": "c2884cf474b4a6e54afc",
-   "title": "FIA sets Friday hearing on McLaren's bid to overturn Norris's Abu Dhabi penalty",
-   "deck": "A five-second penalty dropped McLaren to fourth in the constructors' standings, a difference of roughly $10 million in prize money.",
-   "summary": [
-    "The FIA has confirmed that it received McLaren's petition for a right of review over Lando Norris's five-second penalty at the Abu Dhabi Grand Prix, and will hear it online on Friday 11 December at 11:00 Central European Time. Norris finished fourth at Yas Marina but was penalised for cutting the track while fighting Mercedes driver George Russell. The penalty moved Russell ahead and pushed McLaren behind Red Bull, into fourth place in the constructors' championship.",
-    "McLaren argues that Russell did not leave Norris enough room. Norris told the stewards that he had given back the time he gained by leaving the track. Autosport estimates the gap in prize money between third and fourth place at about $10 million, not counting longer-term performance bonuses.",
-    "The hearing will have two stages. The first decides whether the petition is admissible, and only if it is will a second stage consider the review itself. To pass the first test a team must present new evidence that is significant, relevant and was not available to the stewards or the team when the decision was made. The FIA has set that bar high to discourage requests without merit.",
-    "After the race, McLaren team principal Andrea Stella said the team disagreed with the stewards. He noted that the result overshadowed a day when the team secured third place on the track, which had been its aim for the weekend."
-   ],
-   "url": "https://www.autosport.com/f1/news/fia-sets-date-for-mclarens-right-of-review-on-lando-norris-f1-abu-dhabi-gp-penalty/10881855/",
-   "section": "formula-one",
-   "scope": "formula-one",
-   "source": "Autosport",
-   "sourceGroup": "motorsport-network",
-   "publishedAt": "2026-12-09T17:25:41+00:00",
-   "timestampType": "published",
-   "older": false,
-   "updated": false,
-   "kind": "news",
-   "summaryType": "ai-article",
-   "coverage": [
-    {
-     "source": "Autosport",
-     "group": "motorsport-network",
-     "url": "https://www.autosport.com/f1/news/fia-sets-date-for-mclarens-right-of-review-on-lando-norris-f1-abu-dhabi-gp-penalty/10881855/"
-    }
-   ]
-  },
-  {
-   "id": "fea98e11d6f57641d662",
-   "title": "Hamilton says he will keep speaking up after Musk calls him a hypocrite",
-   "deck": "The Ferrari driver says he is wealthy and privileged, accepts scrutiny, and would still rather face criticism than stay silent.",
-   "summary": [
-    "Lewis Hamilton says he will keep speaking about social and humanitarian issues after Elon Musk called him a hypocrite. Hamilton said he would rather face criticism for speaking up than avoid it by staying quiet. The row began at last weekend's Abu Dhabi Grand Prix, where the seven-time champion said that children are starving while a trillionaire exists and there are more billionaires than ever. He did not name Musk. Hamilton was referring to a visit last month to the Rafah crossing between Egypt and Gaza, where he met aid workers and children hurt by the war.",
-    "Musk, who runs Tesla and SpaceX and is the world's richest person, asked why Hamilton was not doing more with his own money and accused him of talking nonsense. In a statement on Tuesday, Hamilton said the debate had become about one person rather than the issue he had raised. His point, he said, was that children are going hungry in a world with extraordinary wealth.",
-    "He did not dodge the personal criticism. He accepted that people had questioned his lifestyle, where he lives and what he pays, and said that was fair. He called himself wealthy and privileged, said he benefits from the system he questions, and asked for no pass, only for scrutiny.",
-    "Hamilton set up the charity Mission 44 in 2021 to support young people facing social injustice. The Sunday Times Rich List puts his net worth at £435 million."
-   ],
-   "url": "https://www.bbc.co.uk/sport/formula1/articles/cxyvd2n44mjzo",
-   "section": "formula-one",
-   "scope": "formula-one",
-   "source": "BBC Sport",
-   "sourceGroup": "bbc",
-   "publishedAt": "2026-12-08T23:31:09+00:00",
-   "timestampType": "published",
-   "older": true,
-   "updated": false,
-   "kind": "news",
-   "summaryType": "ai-article",
-   "coverage": [
-    {
-     "source": "BBC Sport",
-     "group": "bbc",
-     "url": "https://www.bbc.co.uk/sport/formula1/articles/cxyvd2n44mjzo"
-    },
-    {
-     "source": "Indian Express",
+     "source": "The Indian Express",
      "group": "indian-express",
-     "url": "https://indianexpress.com/article/sports/lewis-hamilton-vs-elon-musk-ferrari-new-trillionaire-target-gaza-10998780/"
+     "url": "https://indianexpress.com/article/india/keralam-assembly-passes-resolution-rejecting-centres-delimitation-bill-10999793/"
     }
    ]
   },
   {
-   "id": "7a4192c3f6c24ecbd07d",
-   "title": "Real Madrid beat Arsenal 4-2 as the Gunners' winless run reaches six matches",
-   "deck": "Kylian Mbappe scored twice in a first half that saw Arsenal concede four goals at home for the first time in 63 years.",
+   "id": "1cef4d712047e8ec3282",
+   "title": "Gadi Eisenkot replaces Netanyahu as Israel's prime minister",
+   "deck": "The former army chief won a confidence vote 58 to 50 with 11 abstentions, leading a fragile minority coalition six weeks after an inconclusive election.",
    "summary": [
-    "Arsenal lost 4-2 at home to Real Madrid in the Champions League on Wednesday, extending a run of six games without a win in all competitions. It is the longest such run under manager Mikel Arteta, who took over in 2019, and they have not kept a clean sheet in any of those games. Madrid led 2-0 within four minutes and 4-2 at the interval, with two goals from Kylian Mbappe and others from Yan Diomande and Jude Bellingham. Arsenal had not conceded four goals in a first half at home since October 1963, when they played Tottenham.",
-    "Arteta called it a really strange game and said it was impossible to imagine falling two goals behind so early. He credited Madrid's quality but also pointed to unusual mistakes by his own side. Centre-back Ezri Konsa was beaten for pace and strength by Mbappe for the third goal and was replaced at half-time by William Saliba, who has been recovering from a back injury.",
-    "Madrid manager Jose Mourinho said his team knew how to exploit Arsenal's DNA. Former Arsenal defender Matt Upson criticised the decision to leave Konsa one-on-one with Mbappe.",
-    "The situation is not yet critical. Arsenal, last season's Premier League champions, are top of the league and ninth in the Champions League table, just outside the top eight who qualify directly for the last 16, on goal difference."
+    "Gadi Eisenkot, a former military chief, has become Israel's 15th prime minister after his new government won a confidence vote in the Knesset on Thursday, ending Benjamin Netanyahu's long tenure. According to the BBC, the vote was 58 in favour, 50 against and 11 abstentions, short of the 61 needed for a majority, so Eisenkot leads a minority government. It came six weeks after an inconclusive general election.",
+    "Eisenkot, 66, is the first Mizrahi prime minister. His coalition runs from the right-wing Yisrael Beiteinu through the centrist Yesh Atid and Beyachad parties and the left-wing Democrats to the ultra-Orthodox United Torah Judaism. The two Arab-led parties are not part of it. In a speech heckled by right-wing members, he promised to close the chapter of 7 October 2023, set up a state commission of inquiry into the security failures before the attack, and keep Iran from getting nuclear weapons.",
+    "On Gaza he says he will pursue Donald Trump's 20-point peace plan and aims to dismantle Hamas, and he plans to act against settler violence in the West Bank. He also promised to repair ties with allies, including the United States. Trump called him excellent. Haaretz reports the coalition will work to strengthen West Bank settlements, which are illegal under international law."
    ],
-   "url": "https://www.bbc.co.uk/sport/football/articles/cmy0x20j9kq7o",
-   "section": "sport",
-   "scope": "sport",
+   "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o",
+   "section": "world",
+   "scope": "world",
+   "source": "BBC News",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-12-10T21:51:00+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o"
+    }
+   ]
+  },
+  {
+   "id": "f6f8460d081781c09ed3",
+   "title": "Ukrainian drone strike on Taganrog kills 14, Russian officials say",
+   "deck": "The attack is among the deadliest on Russian territory in the war; Ukraine says it hit a drone factory, while Russia reports damage to homes and a college.",
+   "summary": [
+    "Russian officials say a Ukrainian drone attack on the southern city of Taganrog has killed 14 people. Rostov region governor Yuri Slyusar said on Thursday that nine more people were unaccounted for and 69 had been taken to hospital after the strike on Wednesday. Rescue crews spent the day clearing rubble. The BBC describes it as one of the deadliest Ukrainian attacks on Russia since the full-scale invasion began in 2022.",
+    "The two sides give different accounts. Ukraine's military says its target was the Altant-Aero drone plant, which it says makes combat drones, and that hitting it would disrupt the supply chain for those weapons. Russian authorities say several private homes, commercial buildings and vehicles were damaged, along with an academic building of the Taganrog Mechanical College and a workshop at an equipment plant. The BBC could not verify either version. Ukraine denies targeting civilians and has struck the city before, in July and November.",
+    "The attack came as President Vladimir Putin appeared on television with military chief Valery Gerasimov and said Ukraine's Zaporizhzhia region would also be conquered \"in a steady and systematic manner\". Independent estimates suggest Ukraine controls nearly a quarter of it, and Ukraine's military accused Gerasimov of misleading Putin. At his annual end-of-year press conference on Thursday, Putin said Russia would go on until victory."
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o",
+   "section": "world",
+   "scope": "world",
+   "source": "BBC News",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-12-10T19:23:11+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o"
+    }
+   ]
+  },
+  {
+   "id": "43b4a115da3804914147",
+   "title": "Canada launches its first foreign spy agency",
+   "deck": "Prime Minister Mark Carney says the service, modelled on bodies such as MI6, will give Canada more independence from US intelligence.",
+   "summary": [
+    "Canada is to create its first foreign intelligence agency, Prime Minister Mark Carney announced on Thursday. He said Canada was the only member of the G7 without a foreign spy service, and that it would use the new powers \"to determine its own destiny\". The Guardian reported the announcement, which Carney made at the headquarters of the Canadian Security Intelligence Service in Ottawa.",
+    "The agency, comparable to Britain's MI6 or the US Central Intelligence Agency, will begin inside CSIS and focus on diplomacy, economic issues and geopolitics abroad. CSIS already works covertly overseas but is limited in collecting foreign human intelligence, and new legislation is meant to widen its reach. The strategy also gives the domestic agency a permanent presence in the Arctic. Canada proposed C$6 billion over ten years for it in its November budget.",
+    "The announcement follows a foreign policy update released on Wednesday, the first major one in two decades, which sets out a move away from reliance on the United States and emphasises strategic autonomy and national resilience. For decades Canada leaned on American intelligence, but Donald Trump has questioned the relationship, spoken of annexing Canada and criticised its defence spending. The Financial Times reported early in his second term that the White House had considered expelling Canada from the Five Eyes sharing group."
+   ],
+   "url": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency",
+   "section": "world",
+   "scope": "world",
+   "source": "The Guardian",
+   "sourceGroup": "guardian",
+   "publishedAt": "2026-12-10T20:12:34+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Guardian",
+     "group": "guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency"
+    }
+   ]
+  },
+  {
+   "id": "ae1b2cee06b2a97c5943",
+   "title": "UK suspends visas for all Eritreans in a first for any country",
+   "deck": "The Home Office says the ban follows Asmara's refusal to take back criminals and failed asylum seekers; Eritrea earlier called the threat a 'political gimmick'.",
+   "summary": [
+    "The UK has banned Eritreans from visiting the country, a step the Home Office says is the first time visas have been suspended for an entire nationality. The measure covers all visits, including holidays, family trips and business travel. The Guardian reported that it follows Eritrea's refusal to accept the return of criminals and rejected asylum seekers.",
+    "Home secretary Shabana Mahmood had threatened the move in October unless a returns agreement was reached. She said then that she had given Eritrea an ultimatum to accept returns or lose visa access, and that Thursday's decision showed it was not an empty threat. She added a warning to other governments that they would lose the privilege of entering the UK if they do not take back their citizens who are here illegally or have committed crimes. She has used the threat of visa penalties to improve cooperation from Angola, Namibia and the Democratic Republic of Congo.",
+    "The Home Office says Eritreans are the most common nationality crossing the Channel in small boats, around one in six arrivals. It says more than 41,000 people were returned from the UK in the year to September 2026, including 6,000 foreign national offenders. In October it also restricted Eritrean diplomats' movements outside London and withdrew fast-track visa access from VIPs."
+   ],
+   "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
+   "section": "world",
+   "scope": "world",
+   "source": "The Guardian",
+   "sourceGroup": "guardian",
+   "publishedAt": "2026-12-10T11:52:03+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Guardian",
+     "group": "guardian",
+     "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits"
+    }
+   ]
+  },
+  {
+   "id": "2007b82501656cfd44e3",
+   "title": "Jonathan Wheatley to become Aston Martin team principal",
+   "deck": "The former Red Bull and Audi manager takes over the title from Adrian Newey on 1 January as the team reshuffles after a poor season.",
+   "summary": [
+    "Aston Martin have named Jonathan Wheatley as their Formula 1 team principal, starting on 1 January 2027. The BBC's Andrew Benson reports that Wheatley, who left a role with the same title at Audi after one race this season, takes the title from Adrian Newey, the team's managing technical partner. Newey, 67, stays second in command beneath owner Lawrence Stroll.",
+    "As part of the restructure, Enrico Cardile, previously chief technical officer, becomes managing director of performance and technical. Both he and Wheatley report to Newey, which in effect leaves Newey in overall charge in partnership with Stroll. Wheatley will run the race team trackside and Cardile will lead design and engineering. Stroll said the team now has the right leadership structure, and Newey called Wheatley the final piece of the jigsaw.",
+    "Newey became team principal at the start of this year when Andy Cowell was removed as principal and chief executive after the two clashed over direction. Handing the role to Wheatley lets Newey concentrate on building the fastest car. Wheatley spent 20 years at Red Bull, leaving in 2024 during the upheaval around Christian Horner, who denies the allegations against him and was later sacked in July 2025. He then joined Audi, then known as Sauber, but split from them after details of Aston Martin's approach became public."
+   ],
+   "url": "https://www.bbc.co.uk/sport/formula1/articles/c6vg27eeq3vko",
+   "section": "formula-one",
+   "scope": "formula-one",
    "source": "BBC Sport",
    "sourceGroup": "bbc",
-   "publishedAt": "2026-12-10T00:19:27+00:00",
+   "publishedAt": "2026-12-10T17:02:49+00:00",
    "timestampType": "published",
    "older": false,
    "updated": false,
@@ -551,31 +402,25 @@
     {
      "source": "BBC Sport",
      "group": "bbc",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cmy0x20j9kq7o"
-    },
-    {
-     "source": "BBC News",
-     "group": "bbc",
-     "url": "https://www.bbc.co.uk/sport/football/videos/cm930x0q31wyo"
+     "url": "https://www.bbc.co.uk/sport/formula1/articles/c6vg27eeq3vko"
     }
    ]
   },
   {
-   "id": "c2ec6c2cd97299fee26f",
-   "title": "Gukesh must win both remaining games to keep his world chess crown",
-   "deck": "Javokhir Sindarov leads 7-5 in Geneva and needs only a draw from Thursday's and Friday's games to take the title.",
+   "id": "d8b62e8f4c0db819d819",
+   "title": "Sindarov beats Gukesh to become the 19th world chess champion",
+   "deck": "The 21-year-old Uzbek clinched the title with a draw in Game 13 in Geneva, winning the match 7.5-5.5.",
    "summary": [
-    "D Gukesh is close to losing the world chess championship. Challenger Javokhir Sindarov of Uzbekistan leads 7-5 after Game 12 in Geneva and needs only half a point from the last two classical games, on Thursday and Friday, to become champion. If the match is level after 14 games, it goes to rapid tiebreaks. To force that, Gukesh must win Game 13 with the black pieces and Game 14 with white.",
-    "Gukesh had come back strongly after losing Games 5 and 6. He chose sharper openings and took risks, including a sacrifice of an exchange in Game 10 that Sindarov defended in a 43-move draw. In Game 11 he finally beat Sindarov in classical chess for the first time in 14 meetings since 2018, grinding out a win in a level rook endgame.",
-    "Game 12 undid that progress. Surprised by a bishop manoeuvre in the opening and more than 30 minutes behind on the clock, Gukesh pushed too hard and blundered, and Sindarov won in 33 moves with a queen sacrifice on his 21st birthday. Gukesh admitted he had completely lost sense of the danger and said he should have taken a draw.",
-    "The Indian Express argues that Gukesh now has to invite chaos, steering towards unbalanced positions in the way his compatriot Arjun Erigaisi does. That is risky, because any error would give Sindarov an easy route to the title."
+    "Javokhir Sindarov of Uzbekistan is the new world chess champion. On Thursday he drew Game 13 in Geneva against India's D. Gukesh, which was enough to clinch a 7.5-5.5 match victory and make him the 19th undisputed champion, The Indian Express reports. At 21, he took the title from the defending champion in a match that Gukesh had needed to win outright to keep alive.",
+    "The first four games were hard-fought draws before Sindarov broke the deadlock by winning Games 5 and 6 back to back, a two-point cushion that shaped the rest of the match. Gukesh spent the second half trying to squeeze winning chances out of tight positions. He came close in Game 10, creating strong chances after an exchange sacrifice, but Sindarov escaped with a draw in 43 moves.",
+    "Gukesh answered in Game 11, converting a 68-move endgame for his first classical win over Sindarov in eight years and 14 meetings, which cut the gap to a point and revived Indian hopes. That lasted less than a day. Playing on his 21st birthday, Sindarov punished an over-ambitious Gukesh in Game 12 with a queen sacrifice that won in 33 moves, restoring the two-point lead."
    ],
-   "url": "https://indianexpress.com/article/sports/chess/gukesh-mayhem-javokhir-sindarov-chess-crown-world-championship-10998973/",
+   "url": "https://indianexpress.com/article/sports/chess/javokhir-sindarov-19th-world-chess-champion-beat-gukesh-geneva-11000209/",
    "section": "sport",
    "scope": "sport",
-   "source": "Indian Express",
+   "source": "The Indian Express",
    "sourceGroup": "indian-express",
-   "publishedAt": "2026-12-09T17:18:45+00:00",
+   "publishedAt": "2026-12-10T19:23:34+00:00",
    "timestampType": "published",
    "older": false,
    "updated": false,
@@ -583,28 +428,28 @@
    "summaryType": "ai-article",
    "coverage": [
     {
-     "source": "Indian Express",
+     "source": "The Indian Express",
      "group": "indian-express",
-     "url": "https://indianexpress.com/article/sports/chess/gukesh-mayhem-javokhir-sindarov-chess-crown-world-championship-10998973/"
+     "url": "https://indianexpress.com/article/sports/chess/javokhir-sindarov-19th-world-chess-champion-beat-gukesh-geneva-11000209/"
     }
    ]
   },
   {
-   "id": "15a35305bf1639f4bdd4",
-   "title": "Motorola Signature 27 launches in India from Rs 1,34,999, with launch offers",
-   "deck": "The flagship phone is the country's first with Qualcomm's Snapdragon 8 Elite Extreme Gen 6 chip and goes on sale on 16 December.",
+   "id": "bcb586fce616a213ee3e",
+   "title": "Harmanpreet Kaur's maiden Test hundred puts India in charge in Gqeberha",
+   "deck": "Free of the captaincy, she made 122 not out on day two, sharing a 160-run stand with Richa Ghosh to lead South Africa by 112.",
    "summary": [
-    "Motorola has launched the Signature 27 in India, a flagship phone priced at Rs 1,34,999 for the 12GB RAM and 256GB version and Rs 1,49,999 for the 16GB and 512GB model, according to Gadgets 360. It goes on sale on 16 December at noon through Flipkart and Motorola's online store, in Pantone Capulet Olive and Pantone Coal Smoke. These are launch prices reported by the publisher and have not been checked against live listings.",
-    "Launch offers include an instant discount of Rs 10,000 on selected bank cards, an exchange bonus of up to Rs 10,000 on eligible devices and up to 24 months of EMI. Buyers can also get benefits worth Rs 10,000 with a Jio SIM recharge, a month of Jio Hotstar and a year of Canva Pro Lite, along with a guaranteed buyback of up to 70 percent of the purchase price. Prices and offers may change before sale day.",
-    "The phone is described as India's first with the 2nm Snapdragon 8 Elite Extreme Gen 6. It has a 6.8-inch OLED display with up to a 120Hz refresh rate, a 7,000mAh battery with 90W wired and 50W wireless charging, and IP68 and IP69 ratings. The cameras are a 50-megapixel main sensor, a 200-megapixel periscope telephoto and a 50-megapixel ultrawide, with a separate action sensor.",
-    "It runs Android 17 with Motorola's Hello UI, and the company promises seven years of software support."
+    "Harmanpreet Kaur has scored her first Test century, an unbeaten 122, as India took control of the one-off women's Test against South Africa at St George's Park in Gqeberha. At the close of day two India were 388 for 6 in 95 overs, a lead of 112 runs over South Africa's 276, according to The Indian Express.",
+    "The innings came two months after Harmanpreet gave up the captaincy in all three formats, and the report links the release from responsibility to her freer batting. She had already made 91 not out in a T20 and 126 in a one-day international against Zimbabwe. On Thursday she started cautiously and was dropped on 45 when wicketkeeper Sinalo Jafta put down an edge off Nonkululeko Mlaba. She reached fifty in 85 balls and her hundred in 182, pulling and driving with control and hitting one six. Her celebration was muted, though the dressing room stood to applaud.",
+    "Richa Ghosh added a quick 88 and the pair put on 160 for the sixth wicket. Ghosh fell 12 short of a century after four boundaries in one over from Caitlin Wyngaard. Captain Smriti Mandhana, who laid the groundwork, made 95, her third successive Test fifty, before Sune Luus bowled her. Wyngaard took 3 for 66.",
+    "The century completes Harmanpreet's collection of hundreds in all three formats. With four wickets in hand and a healthy lead, India can build further on day three."
    ],
-   "url": "https://www.gadgets360.com/mobiles/news/motorola-signature-27-price-in-india-launch-sale-date-specifications-features-12438216",
-   "section": "deals",
-   "scope": "deals",
-   "source": "Gadgets 360",
-   "sourceGroup": "ndtv",
-   "publishedAt": "2026-12-09T06:47:48+00:00",
+   "url": "https://indianexpress.com/article/sports/cricket/harmanpreet-kaur-unburdened-captain-maiden-test-century-india-11000469/",
+   "section": "sport",
+   "scope": "sport",
+   "source": "The Indian Express",
+   "sourceGroup": "indian-express",
+   "publishedAt": "2026-12-10T16:46:21+00:00",
    "timestampType": "published",
    "older": false,
    "updated": false,
@@ -612,9 +457,9 @@
    "summaryType": "ai-article",
    "coverage": [
     {
-     "source": "Gadgets 360",
-     "group": "ndtv",
-     "url": "https://www.gadgets360.com/mobiles/news/motorola-signature-27-price-in-india-launch-sale-date-specifications-features-12438216"
+     "source": "The Indian Express",
+     "group": "indian-express",
+     "url": "https://indianexpress.com/article/sports/cricket/harmanpreet-kaur-unburdened-captain-maiden-test-century-india-11000469/"
     }
    ]
   }
@@ -624,103 +469,103 @@
    "name": "Indian Express",
    "section": "world",
    "status": "ok",
-   "count": 55
+   "count": 0
   },
   {
    "name": "NDTV",
    "section": "world",
    "status": "ok",
-   "count": 20
+   "count": 0
   },
   {
    "name": "The Hindu",
    "section": "world",
    "status": "ok",
-   "count": 60
+   "count": 0
   },
   {
    "name": "Times of India",
    "section": "world",
    "status": "ok",
-   "count": 20
+   "count": 0
   },
   {
    "name": "BBC News",
    "section": "world",
    "status": "ok",
-   "count": 34
+   "count": 0
   },
   {
    "name": "The Guardian",
    "section": "world",
    "status": "ok",
-   "count": 42
+   "count": 0
   },
   {
    "name": "TechCrunch",
    "section": "technology",
    "status": "ok",
-   "count": 20
+   "count": 0
   },
   {
    "name": "The Verge",
    "section": "technology",
    "status": "ok",
-   "count": 10
+   "count": 0
   },
   {
    "name": "BBC News",
    "section": "technology",
    "status": "ok",
-   "count": 20
+   "count": 0
   },
   {
    "name": "Indian Express",
    "section": "business",
    "status": "ok",
-   "count": 12
+   "count": 0
   },
   {
    "name": "BBC News",
    "section": "business",
    "status": "ok",
-   "count": 31
+   "count": 0
   },
   {
    "name": "Economic Times",
    "section": "business",
    "status": "ok",
-   "count": 28
+   "count": 0
   },
   {
    "name": "BBC Sport",
    "section": "formula-one",
    "status": "ok",
-   "count": 4
+   "count": 0
   },
   {
    "name": "Autosport",
    "section": "formula-one",
    "status": "ok",
-   "count": 8
+   "count": 0
   },
   {
    "name": "BBC Sport",
    "section": "sport",
    "status": "ok",
-   "count": 54
+   "count": 0
   },
   {
    "name": "Indian Express",
    "section": "sport",
    "status": "ok",
-   "count": 49
+   "count": 0
   },
   {
    "name": "Gadgets 360",
    "section": "deals",
    "status": "ok",
-   "count": 4
+   "count": 0
   },
   {
    "name": "Indian Express",
