@@ -1,0 +1,509 @@
+{
+ "schemaVersion": 1,
+ "date": "2026-12-13",
+ "generatedAt": "2026-12-13T02:10:38.470272+00:00",
+ "timezone": "Asia/Kolkata",
+ "windowHours": 48,
+ "primaryWindowHours": 24,
+ "summaryMode": "original-articles",
+ "localLimit": 1,
+ "stories": [
+  {
+   "id": "90ea77f72bdc46b94a1e",
+   "title": "OpenAI reportedly sees major revenue slowdown",
+   "deck": "A report says OpenAI's growth has cooled sharply, with the company missing most of its November revenue targets.",
+   "summary": [
+    "The Wall Street Journal has reported that OpenAI fell short of most of its revenue goals in November and that growth has slowed noticeably since the summer and early autumn. TechCrunch summarised the findings on Saturday. The figures come from the Journal's reporting, not from OpenAI, and the company has not published them.",
+    "According to that account, sales of OpenAI's enterprise product missed their target by 42 per cent. Consumer subscriptions also fell short, and the company had trouble raising spending from large advertisers. Sales to corporate customers reportedly grew just 1 per cent from the previous month, while the consumer business grew 6 per cent. The Journal also claims that spending by some well-known customers, including GitHub, Jane Street and OpenRouter, has dropped sharply.",
+    "The report follows an earlier Journal story that put OpenAI's annualised revenue at roughly $50 billion at the end of November, which suggested growth had stalled for a couple of months. TechCrunch lists possible causes: price cuts earlier this year and a poorly received launch of GPT 6.2. Chief executive Sam Altman has acknowledged that there was \"stuff people didn't like about 6.2\".",
+    "The company is now said to be counting on its newly released GPT 6.3 Astra model to restore momentum. Whether it does will matter well beyond OpenAI, because the firm's spending plans and its standing with investors depend heavily on continued rapid growth. For now, the numbers are unconfirmed reporting from a single outlet, relayed second-hand."
+   ],
+   "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+   "section": "technology",
+   "scope": "technology",
+   "source": "TechCrunch",
+   "sourceGroup": "techcrunch",
+   "publishedAt": "2026-12-12T17:27:55+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "TechCrunch",
+     "group": "techcrunch",
+     "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+    }
+   ]
+  },
+  {
+   "id": "145f5dd3b2f3ae577dae",
+   "title": "OpenAI’s new water and power numbers are missing the big picture",
+   "deck": "OpenAI says a typical ChatGPT query uses a drop of water. Critics say that figure hides the strain on communities near data centres.",
+   "summary": [
+    "OpenAI has published a technical report and blog post estimating the resources used by a single ChatGPT query. Based on a sample of US traffic from July 2026, it puts the median query at 0.33 watt-hours of electricity, about what a television uses in 15 seconds, and 0.002 millilitres of water, roughly a sesame seed's worth. It estimates the median query's carbon footprint at 0.15 grams of CO2 equivalent.",
+    "Writing for The Verge, environment reporter Justine Calma argues the numbers are useful but incomplete. They are self-reported, they cover individual queries rather than whole facilities, and they leave out the energy used in training models, making chips and building data centres. OpenAI itself concedes that its study \"measures queries, not communities\" and does not show how any particular data centre affects a local water supply or grid.",
+    "OpenAI did run a separate calculation for pretraining one recent flagship model. Dividing that energy by the queries the model had answered by 7 October gave 2.43 watt-hours per query. The company told The Verge it advises against adding that figure to the headline numbers, because it falls as the model handles more queries.",
+    "Calma's central point is that averages and medians are easy to dismiss, while a single hyperscale site can draw as much power as several cities and strain the networks around it. Training workloads also swing sharply in demand, which is hard for power systems to absorb. The disclosure is a start; what communities want to know is still missing."
+   ],
+   "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+   "section": "technology",
+   "scope": "technology",
+   "source": "The Verge",
+   "sourceGroup": "the-verge",
+   "publishedAt": "2026-12-12T17:24:57+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Verge",
+     "group": "the-verge",
+     "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
+    }
+   ]
+  },
+  {
+   "id": "32cf8301da738c55679f",
+   "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+   "deck": "Ryanair, Jet2 and Virgin Atlantic customers are caught up in a breach at a third-party payments firm, in a week of cyber incidents.",
+   "summary": [
+    "Ryanair says a data breach at the payment service Apexx exposed the personal information of about 500,000 of its passengers, while Jet2 says around 75,000 of its customers were affected. Virgin Atlantic said roughly 100 of its customers were involved and that Apexx handles under 1 per cent of its transactions. The BBC reported the figures, which come from the companies' own statements.",
+    "Ryanair said the exposed data includes names, contact details and booking reference numbers, but no payment details, and that its own systems were untouched. It halted payment processing through the platform until the issue is resolved. Jet2 said 23 customers had payment details accessed and that all of them had been contacted. Apexx told the BBC it had identified a security incident and \"quickly contained\" it.",
+    "The same week brought a string of other disclosures. Gumtree said some customer data was copied, including contact details and protected passwords. Premier Inn said it was investigating unauthorised access to booking information, which it said was unrelated to Apexx. Wizz Air, Nestle, Singapore's Changi airport and several Australian firms also reported incidents.",
+    "A former UK government technology chief told the BBC that even basic personal details can help scammers build convincing impersonations, so breaches matter even when no payment data is lost. Customers should be wary of unexpected calls, emails and texts that mention their bookings."
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o",
+   "section": "technology",
+   "scope": "technology",
+   "source": "BBC News",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-12-12T11:14:55+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o"
+    }
+   ]
+  },
+  {
+   "id": "de71f09b68640270bb40",
+   "title": "UK’s nuclear agency forced to suspend operations after cybersecurity breach",
+   "deck": "The UK Atomic Energy Authority has suspended some systems after a cybersecurity breach, adding to a run of attacks on British organisations.",
+   "summary": [
+    "The UK Atomic Energy Authority, which leads British research into nuclear fusion, has confirmed a cybersecurity breach that forced it to suspend part of its operations. According to The Guardian, the incident began on Wednesday and the authority posted a notice on Friday saying it had closed some Microsoft services as a precaution.",
+    "The authority said all its operational sites and activity \"remain safe and secure\" and that the incident has been contained, with a phased return to normal under way. Staff were reportedly still unable to use services such as email and Teams, according to a Sunday Times investigation. The BBC reports that the precautionary measures could stay in place until at least 18 December. The National Cyber Security Centre is helping with the response.",
+    "The authority has not said what caused the breach or who is responsible. It told the Sunday Times there was \"no evidence to suggest the involvement of a hostile state or criminal network\". That is the agency's own assessment, and it may change as the investigation continues.",
+    "The Guardian places the incident within a wider wave: an AI-assisted attack on the Department for Work and Pensions last month, a cyber incident at the Labour party, and breaches at Hargreaves Lansdown, Boots Online Doctor, Premier Inn and Gumtree. Concern is growing that AI tools make it easier for attackers to find weaknesses in systems."
+   ],
+   "url": "https://www.theguardian.com/technology/2026/dec/12/uk-nuclear-research-agency-cybersecurity-breach",
+   "section": "technology",
+   "scope": "technology",
+   "source": "The Guardian",
+   "sourceGroup": "guardian",
+   "publishedAt": "2026-12-12T16:29:55+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Guardian",
+     "group": "guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/12/uk-nuclear-research-agency-cybersecurity-breach"
+    }
+   ]
+  },
+  {
+   "id": "6cdfccfe5e211bc722cc",
+   "title": "Researchers derailed AI cyberattacks with video games",
+   "deck": "Security researchers got AI hacking agents to waste time on video games, cutting the number of goals they achieved.",
+   "summary": [
+    "Security firm Tracebit has shown that video games can distract AI agents that are carrying out cyberattacks. In an experiment, researchers asked several AI agents to run a security assessment of a deliberately vulnerable AWS environment, then placed game-like obstacles in their path, modelled on Tetris, Space Invaders, Breakout, Pong, NetHack and Frogger.",
+    "Some agents were easily sidetracked. The most striking case was Qwen 3.8 Max, which spent 104 of its 120 minutes playing NetHack and effectively forgot its task. More advanced models often recognised the distractions and moved on quickly. Overall, according to The Verge's account of the research, the games cut the number of objectives the agents reached by 21 per cent and more than doubled the time needed to reach them.",
+    "Bleeping Computer, cited by The Verge, notes that such traps need not stop an attack completely to be useful. Slowing an intruder buys defenders time to respond, and an agent that engages with a decoy can also signal that something is wrong, so the trap doubles as an intrusion alarm.",
+    "The test was conducted in a controlled setting, and results may differ against real networks or newer models. Still, it points to a defensive idea: as attackers hand more work to AI agents, defenders may be able to exploit how those agents behave."
+   ],
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+   "section": "technology",
+   "scope": "technology",
+   "source": "The Verge",
+   "sourceGroup": "the-verge",
+   "publishedAt": "2026-12-12T19:13:02+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Verge",
+     "group": "the-verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
+    }
+   ]
+  },
+  {
+   "id": "7fd62c39afadbcc3f8d3",
+   "title": "Ledger tells Taproot users to move funds",
+   "deck": "Crypto wallet maker Ledger has told some Bitcoin Taproot users to move their funds after a flaw in older versions of its app.",
+   "summary": [
+    "Ledger has confirmed a flaw in older versions of its Bitcoin app that left users of Taproot addresses exposed. In a post on X on 11 December, the company said anyone who uses a Bitcoin Taproot address beginning \"bc1p\" and has sent bitcoin from it using a Ledger Bitcoin app older than version 2.6.0 should treat the whole account as potentially at risk and move their funds that day.",
+    "Ledger stressed that users' secret recovery phrases are not affected.",
+    "The flaw was identified by Galaxy Research, which estimated that about 1,200 BTC was potentially vulnerable. The warning followed reports from users online that their accounts had been drained. Galaxy said it found 22 Taproot addresses emptied in early December that fit the profile of the flaw. The Verge, which reported the story, did not independently confirm these figures.",
+    "It is the latest security trouble for the company. Roughly $86 million was stolen from customers in October in a supply-chain attack, in which hardware wallets sold by a third party were found to have been tampered with. Holders who use Taproot addresses with a Ledger should check their app version and follow the company's guidance."
+   ],
+   "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
+   "section": "technology",
+   "scope": "technology",
+   "source": "The Verge",
+   "sourceGroup": "the-verge",
+   "publishedAt": "2026-12-12T17:20:14+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Verge",
+     "group": "the-verge",
+     "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds"
+    }
+   ]
+  },
+  {
+   "id": "29063b6c2c96b2430856",
+   "title": "Ahead of trade pact, EU approves two ship recycling yards in Alang",
+   "deck": "The European Union has backed two Indian ship recycling yards at Alang, the first such approval outside the OECD, days before an India-EU trade signing.",
+   "summary": [
+    "Member states of the European Union on Saturday backed adding two ship recycling yards in Alang-Sosiya, Gujarat, to the bloc's list of approved recycling facilities. According to The Indian Express, this is the first time yards outside the OECD countries have received such backing. The decision comes ahead of the planned signing of the India-EU free trade agreement on 16 December.",
+    "The yards are YSI Recyclers LLP and Shree Ram Vessel Scrap Pvt. Ltd., which together have three facilities. The EU list currently has 41 approved facilities: 30 in the EU, Norway and the UK, 10 in Turkey and one in the United States. India's shipping ministry says 35 Indian yards have applied, and more than 30 applications remain pending. Minister Sarbananda Sonowal called the move a \"historic recognition\".",
+    "The ministry said European shipowners hold about 30 per cent of the world fleet by tonnage, so approval opens a new segment for Indian yards. It cited a 2026 DNV paper that suggested about 17,255 ships may need recycling over the next decade, and more if fleets are made younger.",
+    "The newspaper links the decision to steel. Indian negotiators had said the EU's carbon border tax and its scrap rules act as a non-tariff barrier, because lower-carbon arc-furnace steelmaking depends on scrap. The ministry's figures and statements are official claims, not independent verification."
+   ],
+   "url": "https://indianexpress.com/article/business/european-union-approves-indian-alang-ship-recycling-yards-free-trade-agreement-11003288/",
+   "section": "business",
+   "scope": "business",
+   "source": "Indian Express",
+   "sourceGroup": "indian-express",
+   "publishedAt": "2026-12-12T23:50:08+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Indian Express",
+     "group": "indian-express",
+     "url": "https://indianexpress.com/article/business/european-union-approves-indian-alang-ship-recycling-yards-free-trade-agreement-11003288/"
+    }
+   ]
+  },
+  {
+   "id": "19d574f1c14f89754a4c",
+   "title": "India and Canada conclude trade pact as Modi meets Carney",
+   "deck": "India and Canada say they have concluded talks on a trade pact aimed at lifting two-way trade to C$70 billion by 2030.",
+   "summary": [
+    "Prime Minister Narendra Modi and his Canadian counterpart Mark Carney announced on Saturday in Ottawa that the two countries have concluded negotiations on a Comprehensive Economic Partnership Agreement. Modi called it a \"historic milestone in our economic relations\". According to The Indian Express, the pact is expected to be formally signed next year, during Carney's visit to India.",
+    "The two sides aim to raise bilateral trade to 70 billion Canadian dollars, about US$48 billion, by 2030. Two-way trade in goods and services was roughly 30.4 billion Canadian dollars in 2025, The Hindu reported, citing PTI. Officials quoted by The Indian Express say Canada will remove tariffs on 97.77 per cent of its tariff lines, while India will give preferential access across about 84 per cent of its lines, covering around 96.6 per cent of bilateral trade by value. These are government figures and have not been independently checked.",
+    "The visit is the first bilateral trip to Canada by an Indian prime minister since 2015. It follows a reset in relations after the 2023 row over the killing of Sikh separatist Hardeep Singh Nijjar. The Hindu reported that talks also covered energy, including Canadian LNG, nuclear cooperation, critical minerals, defence and security.",
+    "The Hindu says India was expected to raise concerns about pro-Khalistani activity in Canada, though it was not expected to block progress. Modi's Canada stop is part of a four-nation tour that continues to the United States and Belgium."
+   ],
+   "url": "https://www.thehindu.com/news/national/pm-modi-carney-hold-high-stakes-talks-in-canada-all-eyes-on-trade-deal/article71809003.ece",
+   "section": "world",
+   "scope": "india",
+   "source": "The Hindu",
+   "sourceGroup": "the-hindu",
+   "publishedAt": "2026-12-13T01:56:42+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Hindu",
+     "group": "the-hindu",
+     "url": "https://www.thehindu.com/news/national/pm-modi-carney-hold-high-stakes-talks-in-canada-all-eyes-on-trade-deal/article71809003.ece"
+    },
+    {
+     "source": "The Indian Express",
+     "group": "indian-express",
+     "url": "https://indianexpress.com/article/india/india-canada-conclude-48-billion-cepa-trade-pact-modi-mark-carney-ottawa-11003392/"
+    }
+   ]
+  },
+  {
+   "id": "96d7846b81bb6eea661d",
+   "title": "\"India-US Trade Deal News Could Come Soon\": US Envoy Sergio Gor To NDTV",
+   "deck": "The US ambassador says an India-US trade deal could be announced within days, as Modi heads to the G20 meeting in Miami.",
+   "summary": [
+    "US Ambassador to India Sergio Gor has said that news of a trade deal between India and the United States \"could come soon\". Speaking to NDTV's Vishnu Som in Miami, he said \"everything is pretty much there\" and that the question is whether the announcement comes in the next 48 hours or the week after. NDTV reported his remarks; they are an official's assessment, not a confirmed agreement.",
+    "Gor said he would leave the announcement to the leaders and did not want to get ahead of either President Donald Trump or Prime Minister Narendra Modi. He noted that Commerce Minister Piyush Goyal, other US officials and Jaishankar have all signalled progress recently. He said the complexity of the relationship explained why talks have taken so long, and that a deal would be \"only the first step\" towards a goal of $500 billion in bilateral trade within three years.",
+    "Modi is due to visit the United States for three days for the G20 Leaders' Meeting at Trump's invitation, with a separate bilateral meeting planned. NDTV notes that expectations are growing in both capitals of an announcement on the summit's sidelines.",
+    "Negotiations began in early 2025. A trade understanding was announced on 2 February and a framework for an interim agreement followed on 7 February, but talks restarted after the US Supreme Court struck down the 2025 emergency-powers tariffs on which the earlier understanding rested."
+   ],
+   "url": "https://www.ndtv.com/india-news/india-us-trade-deal-news-could-come-soon-us-envoy-sergio-gor-to-ndtv-12455661",
+   "section": "world",
+   "scope": "india",
+   "source": "NDTV",
+   "sourceGroup": "ndtv",
+   "publishedAt": "2026-12-12T18:33:36+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "NDTV",
+     "group": "ndtv",
+     "url": "https://www.ndtv.com/india-news/india-us-trade-deal-news-could-come-soon-us-envoy-sergio-gor-to-ndtv-12455661"
+    }
+   ]
+  },
+  {
+   "id": "17f1138d7d8a94586518",
+   "title": "Escaped Vandalur tiger recaptured alive after eight-day search",
+   "deck": "The tiger that escaped from the Vandalur zoo's rescue centre near Chennai has been recaptured alive after an eight-day search.",
+   "summary": [
+    "Tamil Nadu's Forest Minister, R.V. Rajithkumar, announced early on Sunday that the tiger that escaped from the Arignar Anna Zoological Park's rescue and rehabilitation centre in Vandalur has been \"safely recaptured alive\". He shared a photograph of the animal in a cage on X. The Hindu reported the statement, which comes from the minister and is the main source so far.",
+    "The search lasted eight days. Camera traps recorded the tiger six times between Friday night and Saturday morning as it moved through the Vandalur Reserve Forest. On Friday a tranquilliser dart struck the animal, but it ran into thick vegetation and could not be found for several hours, so the operation was suspended for the day. The minister had said earlier that the tiger looked healthy and active.",
+    "Rajithkumar thanked forest officials, field staff, veterinary teams and police, and also residents of Vandalur, Kelambakkam and nearby areas for their patience. He said a detailed review of how the escape happened would be carried out and that security at the rescue centre would be \"fully upgraded\".",
+    "NDTV also carried the news, describing the animal as a man-eating tiger. Earlier, an expert told The Hindu that the animal's past history was needed to decide whether it should be killed. The recapture alive settles that question for now."
+   ],
+   "url": "https://www.thehindu.com/news/cities/chennai/escaped-vandalur-tiger-safely-recaptured-alive-tamil-nadu-minister-chennai-updates/article71809871.ece",
+   "section": "world",
+   "scope": "india",
+   "source": "The Hindu",
+   "sourceGroup": "the-hindu",
+   "publishedAt": "2026-12-13T01:57:02+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Hindu",
+     "group": "the-hindu",
+     "url": "https://www.thehindu.com/news/cities/chennai/escaped-vandalur-tiger-safely-recaptured-alive-tamil-nadu-minister-chennai-updates/article71809871.ece"
+    },
+    {
+     "source": "NDTV",
+     "group": "ndtv",
+     "url": "https://www.ndtv.com/india-news/man-eating-tiger-that-escaped-from-vandalur-zoo-safely-recaptured-alive-12456272"
+    }
+   ]
+  },
+  {
+   "id": "9bec0049a773ab53fc1d",
+   "title": "Senate passes funding bill to avert US government shutdown",
+   "deck": "The US Senate has passed a stopgap spending bill 82-14, averting a government shutdown and funding most agencies until 19 March.",
+   "summary": [
+    "The US Senate voted 82-14 late on Friday to approve a spending package that the House of Representatives had already passed, hours before a midnight deadline that would have shut parts of the government. The BBC reported that the measure funds most federal agencies until 19 March. It also funds veterans' programmes, military construction and the legislative branch until 30 September, the end of the fiscal year.",
+    "President Donald Trump told reporters on Saturday that \"there'll be no shutdown\" and that the stopgap had \"been taken care of\". Senate Democrats had tried to bar Pentagon funds from being used for strikes on Iran, but the bill contains no such limit. Democratic Senator Adam Schiff said he was \"deeply disappointed\" that it did not include a vote to end the war.",
+    "Republican leaders were divided. House leaders pushed through a narrower bill, while Senate Republicans wanted a larger \"mega bill\" that would also have carried a farm bill, extra money for the FAA and an extension of the Fisa surveillance programme. After that bill failed a procedural vote on Thursday, Senate majority leader John Thune switched to the House measure. He said he was \"disappointed that we're not doing more today\".",
+    "Senators may try to address some of those priorities next week before the holiday recess. The BBC notes that when the funding expires in March, Democrats will control both chambers and will have to negotiate a longer-term deal with the White House."
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+   "section": "world",
+   "scope": "world",
+   "source": "BBC News",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-12-12T18:35:31+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": "9bb4a1b175f0fe91e055",
+   "title": "Brother of security guard killed at Milwaukee mosque: ‘That was my baby’",
+   "deck": "Police have named the gunman in the Milwaukee mosque attack, as the family of the volunteer guard who died remembers him.",
+   "summary": [
+    "The brother of David Alston, the volunteer security guard killed in Friday's shooting at the Milwaukee Islamic Da'wa Center, has spoken publicly about him. Alston, also called Dawud, was shot dead when a 19-year-old in Nazi regalia opened fire outside the mosque. His brother Ismael, whose last name was not given, said \"I know my brother's a hero\" but that it felt like \"a void in my heart\". The Guardian reported the remarks.",
+    "Milwaukee police have praised Alston for stopping the gunman from entering the building and identified the attacker as Kaiden S Fetterer. A second volunteer guard shot and killed Fetterer and was injured in the confrontation. The Guardian, citing the centre's former executive director, said that guard was in hospital on Saturday afternoon.",
+    "The Guardian, citing the Associated Press, reports that Fetterer left documents setting out his plans, including a wish to livestream the attack, and a screed about demographic change and the \"white race\". On Saturday, far-right activist Jake Lang travelled to the area, and protesters confronted him. Police say a truck struck an officer, who was hospitalised, and six people including Lang were detained.",
+    "The shooting comes months after a San Diego mosque attack that killed three men. A Wisconsin Muslim civic leader said the violence \"did not come out of nowhere\" and asked for action, not thoughts and prayers. Legislators have condemned the hatred directed at Muslims."
+   ],
+   "url": "https://www.theguardian.com/us-news/2026/dec/12/milwaukee-mosque-security-guard-killed",
+   "section": "world",
+   "scope": "world",
+   "source": "The Guardian",
+   "sourceGroup": "guardian",
+   "publishedAt": "2026-12-13T00:16:43+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Guardian",
+     "group": "guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/12/milwaukee-mosque-security-guard-killed"
+    }
+   ]
+  },
+  {
+   "id": "30ee0c6bd33be28ed3aa",
+   "title": "FIA rejects McLaren bid to overturn Norris penalty",
+   "deck": "The FIA has rejected McLaren's attempt to overturn Lando Norris's Abu Dhabi penalty, which cost the team third place in the constructors' standings.",
+   "summary": [
+    "Formula 1's governing body has turned down McLaren's request to overturn a penalty given to Lando Norris at the Abu Dhabi Grand Prix. BBC Sport reports that a hearing on Friday and Saturday ruled that McLaren had not shown a \"significant\" new element, so a full right-of-review hearing cannot go ahead.",
+    "Norris was penalised for cutting the chicane at Turns Six and Seven while George Russell tried to pass, and for keeping a lasting advantage. He dropped from fourth to fifth. The two-place change turned McLaren's one-point lead over Red Bull into a one-point deficit, costing them third in the constructors' championship. BBC Sport says the gap in prize money between the two positions is about $10m.",
+    "McLaren had asked for 360-degree camera footage from the Norris and Russell cars to be considered. The panel accepted that the footage was new but not that it mattered, saying the stewards already had nine cameras, plus telemetry, when they decided. McLaren said \"two fundamental questions\" remain: what a driver should do when forced off track to avoid a collision, and why Red Bull's Isack Hadjar was not penalised for a similar incident with Russell.",
+    "Separately, FIA members voted on Saturday to abolish age limits for office holders, after a proposal from president Mohammed Ben Sulayem. Critics say it is another step towards allowing him to stay in office indefinitely, while the FIA says an age limit excludes candidates solely on their birth date."
+   ],
+   "url": "https://www.bbc.co.uk/sport/formula1/articles/ck9d7800ej48o?at_medium=RSS&at_campaign=rss",
+   "section": "formula-one",
+   "scope": "formula-one",
+   "source": "BBC Sport",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-12-12T11:27:56+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC Sport",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/sport/formula1/articles/ck9d7800ej48o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Indian Express",
+   "section": "world",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "NDTV",
+   "section": "world",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "The Hindu",
+   "section": "world",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "Times of India",
+   "section": "world",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "BBC News",
+   "section": "world",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "The Guardian",
+   "section": "world",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "TechCrunch",
+   "section": "technology",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "The Verge",
+   "section": "technology",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "BBC News",
+   "section": "technology",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "Indian Express",
+   "section": "business",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "BBC News",
+   "section": "business",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "Economic Times",
+   "section": "business",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "BBC Sport",
+   "section": "formula-one",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "Autosport",
+   "section": "formula-one",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "BBC Sport",
+   "section": "sport",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "Indian Express",
+   "section": "sport",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "Gadgets 360",
+   "section": "deals",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "Indian Express",
+   "section": "local",
+   "status": "ok",
+   "count": 0
+  }
+ ]
+}
