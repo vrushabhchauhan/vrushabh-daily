@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "date": "2026-12-13",
- "generatedAt": "2026-12-13T02:10:38.470272+00:00",
+ "date": "2026-12-14",
+ "generatedAt": "2026-12-14T02:11:16.909087+00:00",
  "timezone": "Asia/Kolkata",
  "windowHours": 48,
  "primaryWindowHours": 24,
@@ -9,21 +9,57 @@
  "localLimit": 1,
  "stories": [
   {
-   "id": "90ea77f72bdc46b94a1e",
-   "title": "OpenAI reportedly sees major revenue slowdown",
-   "deck": "A report says OpenAI's growth has cooled sharply, with the company missing most of its November revenue targets.",
+   "id": "9f93271e06bc05c5c87e",
+   "title": "IndiGo cancels 269 flights as a global Microsoft outage hits its systems",
+   "deck": "The airline scrapped up to an eighth of its Monday schedule after a worldwide Azure disruption affected its booking systems.",
    "summary": [
-    "The Wall Street Journal has reported that OpenAI fell short of most of its revenue goals in November and that growth has slowed noticeably since the summer and early autumn. TechCrunch summarised the findings on Saturday. The figures come from the Journal's reporting, not from OpenAI, and the company has not published them.",
-    "According to that account, sales of OpenAI's enterprise product missed their target by 42 per cent. Consumer subscriptions also fell short, and the company had trouble raising spending from large advertisers. Sales to corporate customers reportedly grew just 1 per cent from the previous month, while the consumer business grew 6 per cent. The Journal also claims that spending by some well-known customers, including GitHub, Jane Street and OpenRouter, has dropped sharply.",
-    "The report follows an earlier Journal story that put OpenAI's annualised revenue at roughly $50 billion at the end of November, which suggested growth had stalled for a couple of months. TechCrunch lists possible causes: price cuts earlier this year and a poorly received launch of GPT 6.2. Chief executive Sam Altman has acknowledged that there was \"stuff people didn't like about 6.2\".",
-    "The company is now said to be counting on its newly released GPT 6.3 Astra model to restore momentum. Whether it does will matter well beyond OpenAI, because the firm's spending plans and its standing with investors depend heavily on continued rapid growth. For now, the numbers are unconfirmed reporting from a single outlet, relayed second-hand."
+    "IndiGo, India's largest airline, cancelled 269 flights scheduled for Monday 14 December after a global outage at Microsoft hit parts of its technology. Reuters, quoted by The Indian Express, put the figure at as much as 12 per cent of the airline's daily operations. The Times of India published the airline's own cancellation list, which shows how widely the disruption was felt.",
+    "Delhi was hit hardest, with 90 cancelled flights. Mumbai had 53, Kolkata 46, Hyderabad 43 and Bengaluru 42. Chennai lost 38. Busy trunk routes such as Delhi–Mumbai, Delhi–Bengaluru and Delhi–Hyderabad were affected, as were links to smaller cities. IndiGo said it was trimming its schedule on purpose, to limit confusion for travellers while its systems recovered.",
+    "In a post on X, the airline blamed technical problems arising from what it called the global Microsoft service outage. It said it had been working with the provider of its reservation system and that its services were gradually stabilising, although some issues remained. The airline has not given a cause for the outage itself, and neither report says when Microsoft's services were fully restored.",
+    "Passengers whose flights were cancelled on the day can either take a full refund or move to another flight on the same route at no charge. IndiGo said it was contacting them using the details given at booking and would keep updating its list of cancelled flights online. It urged everyone to check their flight status on its website or app before leaving for the airport.",
+    "Readers should treat the 269 figure as the number cancelled for Monday as reported so far. The airline says its list will keep changing, so the final count may differ, and the airline's earlier statement mentioned a lower figure of more than 230. The Times of India and The Indian Express both attribute the main details to the airline's own statements."
    ],
-   "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+   "url": "https://indianexpress.com/article/india/indigo-flights-cancelled-delayed-global-microsoft-azure-outage-refund-rescheduling-11004561/",
+   "section": "technology",
+   "scope": "technology",
+   "source": "The Indian Express",
+   "sourceGroup": "indian-express",
+   "publishedAt": "2026-12-14T01:42:48+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Indian Express",
+     "group": "indian-express",
+     "url": "https://indianexpress.com/article/india/indigo-flights-cancelled-delayed-global-microsoft-azure-outage-refund-rescheduling-11004561/"
+    },
+    {
+     "source": "Times of India",
+     "group": "times-group",
+     "url": "https://timesofindia.indiatimes.com/india/indigo-cancels-269-flights-delhi-route-worst-affected-see-full-list-of-flight-cancellations/articleshow/136713334.cms"
+    }
+   ]
+  },
+  {
+   "id": "147ee710fd9342b7d31e",
+   "title": "Anthropic asks nearly half a million Claude users what they want from AI",
+   "deck": "Its own survey found safer development was the most common request, though the sample is made up of the company's own users.",
+   "summary": [
+    "Anthropic has published the results of a survey that asked 490,074 users of Claude and Claude Code how AI has affected their lives and what they want from the company. Anthropic calls it the largest qualitative study of its kind. TechCrunch, which reported the findings on Sunday, stresses that the sample is not representative, because everyone surveyed already uses Anthropic's products and chose to take a 15-minute interview.",
+    "Asked what Anthropic should change, 32 per cent said it should build AI more safely and 27 per cent said access should be improved. Answers varied with national wealth. People in richer countries were more likely to ask for safety, while people in poorer ones more often said AI was too expensive. Responses came from 180 countries.",
+    "Views on pace differed by region. According to the company, calls to slow or pause development were more common in North America, Western Europe and Oceania, and calls to speed up were more common in Central and East Asia. In North America 5.9 per cent wanted a slowdown against 4.0 per cent who wanted faster progress. In East Asia the split was 2.3 per cent against 8.0 per cent.",
+    "On money and work, respondents were mostly positive about the effect on themselves but described the effect on people around them as negative more than 80 per cent of the time. Manual and service workers reported the biggest net benefit. Software and IT staff saw a much smaller gain, and people in media, design and the arts reported more harm than good, especially if self-employed.",
+    "People most wanted AI to change education and learning, work and the economy, and government and politics. They were least keen on change in work and jobs, friendships and social life, and the arts. Many also said they worried about relying on AI too much."
+   ],
+   "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
    "section": "technology",
    "scope": "technology",
    "source": "TechCrunch",
    "sourceGroup": "techcrunch",
-   "publishedAt": "2026-12-12T17:27:55+00:00",
+   "publishedAt": "2026-12-13T19:33:17+00:00",
    "timestampType": "published",
    "older": false,
    "updated": false,
@@ -33,26 +69,55 @@
     {
      "source": "TechCrunch",
      "group": "techcrunch",
-     "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+     "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
     }
    ]
   },
   {
-   "id": "145f5dd3b2f3ae577dae",
-   "title": "OpenAI’s new water and power numbers are missing the big picture",
-   "deck": "OpenAI says a typical ChatGPT query uses a drop of water. Critics say that figure hides the strain on communities near data centres.",
+   "id": "fc7346e1d133e05a00a1",
+   "title": "Former OpenAI and Anthropic safety staff turn to lawmakers",
+   "deck": "Two ex-employees have joined the advocacy group Encode, arguing that frontier AI labs cannot be trusted to slow down on their own.",
    "summary": [
-    "OpenAI has published a technical report and blog post estimating the resources used by a single ChatGPT query. Based on a sample of US traffic from July 2026, it puts the median query at 0.33 watt-hours of electricity, about what a television uses in 15 seconds, and 0.002 millilitres of water, roughly a sesame seed's worth. It estimates the median query's carbon footprint at 0.15 grams of CO2 equivalent.",
-    "Writing for The Verge, environment reporter Justine Calma argues the numbers are useful but incomplete. They are self-reported, they cover individual queries rather than whole facilities, and they leave out the energy used in training models, making chips and building data centres. OpenAI itself concedes that its study \"measures queries, not communities\" and does not show how any particular data centre affects a local water supply or grid.",
-    "OpenAI did run a separate calculation for pretraining one recent flagship model. Dividing that energy by the queries the model had answered by 7 October gave 2.43 watt-hours per query. The company told The Verge it advises against adding that figure to the headline numbers, because it falls as the model handles more queries.",
-    "Calma's central point is that averages and medians are easy to dismiss, while a single hyperscale site can draw as much power as several cities and strain the networks around it. Training workloads also swing sharply in demand, which is hard for power systems to absorb. The disclosure is a start; what communities want to know is still missing."
+    "Two former safety employees of leading AI labs have announced that they will push for new laws instead of trying to change their old employers from inside. Gavin Weinberg, who worked at Anthropic, and Jasmine Wang, formerly at OpenAI, have joined Encode, a nonprofit that campaigns for responsible AI development. TechCrunch reported the moves on Saturday, based on interviews with both.",
+    "Weinberg says the labs are locked in a race and are not doing enough to get out of it. He argues that only policy can solve that collective problem. Wang says she was recently fired from OpenAI under what she calls suspicious circumstances; that is her account, and OpenAI's side is not given in the report.",
+    "Encode is co-sponsoring a California bill, SB 27, called the Keeping Human Control of AI Act. As described by TechCrunch, it would give the state escalating powers to force a slowdown, including limits on the computing power used for frontier research and a waiting period after a model's weights are changed before that model can be used to advance AI development. The length of that wait has not been settled.",
+    "A central worry for both is recursive self-improvement, where AI systems help build better AI. Weinberg says that when he joined Anthropic in February, Claude handled about 1 per cent of research and development, and by August about 26 per cent. He also cites a November estimate from the evaluation group METR that AI was behind roughly 80 per cent of the recent speed-up in Anthropic's model progress, a figure METR itself calls highly uncertain."
    ],
-   "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+   "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
    "section": "technology",
    "scope": "technology",
-   "source": "The Verge",
-   "sourceGroup": "the-verge",
-   "publishedAt": "2026-12-12T17:24:57+00:00",
+   "source": "TechCrunch",
+   "sourceGroup": "techcrunch",
+   "publishedAt": "2026-12-12T18:00:00+00:00",
+   "timestampType": "published",
+   "older": true,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "TechCrunch",
+     "group": "techcrunch",
+     "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+    }
+   ]
+  },
+  {
+   "id": "b653e8db96ca948b9bd0",
+   "title": "A small Washington group says the Megaspeed chip case is 'the tip of the iceberg'",
+   "deck": "C4ADS, which helped trace the Singapore firm's ownership, says Nvidia chips are reaching China through several hidden routes.",
+   "summary": [
+    "When Nvidia chief Jensen Huang was questioned in Congress this month about Megaspeed, a Singapore-based company at the centre of a chip-diversion scandal, many people first knew the name from New York Times reporting. TechCrunch has now profiled a little-known supporter of that research: C4ADS, a Washington nonprofit that traces illicit trade networks, from wildlife trafficking to North Korean finance to AI chip smuggling.",
+    "Its executive director, Varun Vira, says what the public has seen so far is only a small part of the problem. He notes that the Times, not C4ADS, uncovered the espionage angles. What his group added was an understanding of how ownership is hidden. Chinese firms, he says, set up cutouts in Southeast Asia that appear to be Singaporean or Malaysian companies.",
+    "A C4ADS report from early September describes three routes for restricted Nvidia chips. The first is direct purchases by universities and research bodies, where it found records of at least 56 chips worth $1.7 million. The second is transshipment: 50 shipments worth about $13.4 million moved through Vietnam, India and Malaysia to Hong Kong and China between 2023 and 2025. The third hides the real buyer behind firms in friendlier countries.",
+    "Megaspeed falls in that third group. The report notes $4.6 billion in Nvidia imports from 2022 to 2025 and a murky ownership history. It does not claim that $4.6 billion of chips reached China. Megaspeed denies wrongdoing, and Nvidia says it has found no evidence of illicit transfers."
+   ],
+   "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
+   "section": "technology",
+   "scope": "technology",
+   "source": "TechCrunch",
+   "sourceGroup": "techcrunch",
+   "publishedAt": "2026-12-13T18:46:34+00:00",
    "timestampType": "published",
    "older": false,
    "updated": false,
@@ -60,28 +125,58 @@
    "summaryType": "ai-article",
    "coverage": [
     {
-     "source": "The Verge",
-     "group": "the-verge",
-     "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
+     "source": "TechCrunch",
+     "group": "techcrunch",
+     "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/"
     }
    ]
   },
   {
-   "id": "32cf8301da738c55679f",
-   "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-   "deck": "Ryanair, Jet2 and Virgin Atlantic customers are caught up in a breach at a third-party payments firm, in a week of cyber incidents.",
+   "id": "7d9bd49f7a3238b9e721",
+   "title": "Apple's 2027 could bring smart glasses and a record run of iPhones, report says",
+   "deck": "Bloomberg's Mark Gurman describes a crowded roadmap for the iPhone's 20th year; none of it is confirmed by Apple.",
    "summary": [
-    "Ryanair says a data breach at the payment service Apexx exposed the personal information of about 500,000 of its passengers, while Jet2 says around 75,000 of its customers were affected. Virgin Atlantic said roughly 100 of its customers were involved and that Apexx handles under 1 per cent of its transactions. The BBC reported the figures, which come from the companies' own statements.",
-    "Ryanair said the exposed data includes names, contact details and booking reference numbers, but no payment details, and that its own systems were untouched. It halted payment processing through the platform until the issue is resolved. Jet2 said 23 customers had payment details accessed and that all of them had been contacted. Apexx told the BBC it had identified a security incident and \"quickly contained\" it.",
-    "The same week brought a string of other disclosures. Gumtree said some customer data was copied, including contact details and protected passwords. Premier Inn said it was investigating unauthorised access to booking information, which it said was unrelated to Apexx. Wizz Air, Nestle, Singapore's Changi airport and several Australian firms also reported incidents.",
-    "A former UK government technology chief told the BBC that even basic personal details can help scammers build convincing impersonations, so breaches matter even when no payment data is lost. Customers should be wary of unexpected calls, emails and texts that mention their bookings."
+    "Apple is preparing what could be the busiest product year in its history, according to Mark Gurman of Bloomberg, whose newsletter TechCrunch summarised on Sunday. Apple has not confirmed any of the plans, so everything here should be read as a report about intentions that can still change.",
+    "The iPhone's 20th anniversary is the centrepiece. Gurman says Apple intends to release more iPhones in a single calendar year than ever before. The iPhone 18 and 18e are expected early in the year, as cheaper companions to the iPhone 18 Pro that is already on sale, followed by an iPhone Air 2. In the autumn, three more devices are expected: the iPhone 20 Pro, the iPhone 20 Pro Max and a second-generation iPhone Duo. Names could still change.",
+    "The report also expects Apple's first smart glasses, most likely shown at its developers' conference in 2027. TechCrunch points out that Apple will need to deal convincingly with privacy worries about camera-equipped wearables.",
+    "Other items on the reported list include refreshed MacBook Air, MacBook Neo, iPad Air and MacBook Pro models, a new M7 family of chips, a full redesign of the Apple Watch range, a robotic version of the HomeView smart-home device and AirPods fitted with cameras.",
+    "The thread running through all of it, according to the report, is Siri. Apple is said to be pushing its AI features hard and to be preparing new servers to improve how Apple Intelligence performs."
    ],
-   "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o",
+   "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
    "section": "technology",
    "scope": "technology",
+   "source": "TechCrunch",
+   "sourceGroup": "techcrunch",
+   "publishedAt": "2026-12-13T21:51:05+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "TechCrunch",
+     "group": "techcrunch",
+     "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/"
+    }
+   ]
+  },
+  {
+   "id": "767ee64ee5e32685bb50",
+   "title": "Should India's bank customers worry about their money?",
+   "deck": "BBC reporting finds regulators and lenders stepping up cyber defences, while scams aimed at customers cause the bigger losses.",
+   "summary": [
+    "A BBC report asks whether India's bank customers have reason to fear for their savings as cyber-attacks and scams rise around the world. Its answer is mixed. Banks are spending more on defence and the regulator has tightened its rules, but fraud is still growing in value.",
+    "Last month, India's Computer Emergency Response Team and the Indian Cybercrime Coordination Centre warned banks, finance companies and fintech firms that AI-powered attacks could hit payment systems at machine speed by exploiting security gaps. They said fraudsters had in some cases used such gaps to make unauthorised transfers worth tens of millions of rupees. Earlier this month Standard Chartered suspended online and mobile banking in parts of Africa and Asia, including India, after spotting what it called unusual but limited activity, though it did not call it a cyber-attack.",
+    "The Reserve Bank of India tightened its technology-risk rules this year, requiring faster breach reporting and better fraud monitoring. Governor Sanjay Malhotra said last week that the banks are alert. A PwC survey cited by the BBC found 96 per cent of Indian security and finance leaders expect cyber budgets to rise in 2027.",
+    "Bankers say recent breaches at non-bank lenders show that a bank is only as safe as the systems linked to it. Even so, their bigger worry is customers being tricked by fake messages, bogus officials and fake QR codes."
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o",
+   "section": "business",
+   "scope": "business",
    "source": "BBC News",
    "sourceGroup": "bbc",
-   "publishedAt": "2026-12-12T11:14:55+00:00",
+   "publishedAt": "2026-12-13T23:34:11+00:00",
    "timestampType": "published",
    "older": false,
    "updated": false,
@@ -91,176 +186,56 @@
     {
      "source": "BBC News",
      "group": "bbc",
-     "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o"
+     "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o"
     }
    ]
   },
   {
-   "id": "de71f09b68640270bb40",
-   "title": "UK’s nuclear agency forced to suspend operations after cybersecurity breach",
-   "deck": "The UK Atomic Energy Authority has suspended some systems after a cybersecurity breach, adding to a run of attacks on British organisations.",
+   "id": "47c8bd0cf1fd1a64597d",
+   "title": "ATR weighs an Indian assembly line for up to 30 turboprops a year",
+   "deck": "The Airbus–Leonardo venture sees demand for about 300 regional aircraft in India, but wants government support first.",
    "summary": [
-    "The UK Atomic Energy Authority, which leads British research into nuclear fusion, has confirmed a cybersecurity breach that forced it to suspend part of its operations. According to The Guardian, the incident began on Wednesday and the authority posted a notice on Friday saying it had closed some Microsoft services as a precaution.",
-    "The authority said all its operational sites and activity \"remain safe and secure\" and that the incident has been contained, with a phased return to normal under way. Staff were reportedly still unable to use services such as email and Teams, according to a Sunday Times investigation. The BBC reports that the precautionary measures could stay in place until at least 18 December. The National Cyber Security Centre is helping with the response.",
-    "The authority has not said what caused the breach or who is responsible. It told the Sunday Times there was \"no evidence to suggest the involvement of a hostile state or criminal network\". That is the agency's own assessment, and it may change as the investigation continues.",
-    "The Guardian places the incident within a wider wave: an AI-assisted attack on the Department for Work and Pensions last month, a cyber incident at the Labour party, and breaches at Hargreaves Lansdown, Boots Online Doctor, Premier Inn and Gumtree. Concern is growing that AI tools make it easier for attackers to find weaknesses in systems."
+    "ATR, the turboprop maker owned equally by Airbus and Leonardo, is considering a final assembly line in India that could build 20 to 30 aircraft a year. New chief executive Vittorio Lorenzo Della Bella told The Indian Express that the company is in advanced talks with several Indian partners and could have a plan within months. He sees demand for about 300 turboprops in India over roughly ten years.",
+    "A turboprop uses its engine to turn propellers that pull the plane along. It burns less fuel than a jet and can use short runways, which suits regional hops of 45 to 90 minutes. ATR builds its planes only in Toulouse, so an Indian line would be its second in the world.",
+    "Della Bella says the aim is a wider ecosystem, with local component supply, maintenance and repair work, and eventually assembly. He declined to name partners, a location or an investment figure. The visit, which included a meeting with Civil Aviation Minister K Rammohan Naidu, was his first overseas trip as chief executive.",
+    "The company says the line will not depend on a minimum order from any Indian airline. However, it wants the regional market to be ready first. It suggested continued route subsidies, lower airport and navigation charges and taxes on regional flights, and reserved slots at big airports for regional aircraft that connect smaller towns."
    ],
-   "url": "https://www.theguardian.com/technology/2026/dec/12/uk-nuclear-research-agency-cybersecurity-breach",
-   "section": "technology",
-   "scope": "technology",
-   "source": "The Guardian",
-   "sourceGroup": "guardian",
-   "publishedAt": "2026-12-12T16:29:55+00:00",
-   "timestampType": "published",
-   "older": false,
-   "updated": false,
-   "kind": "news",
-   "summaryType": "ai-article",
-   "coverage": [
-    {
-     "source": "The Guardian",
-     "group": "guardian",
-     "url": "https://www.theguardian.com/technology/2026/dec/12/uk-nuclear-research-agency-cybersecurity-breach"
-    }
-   ]
-  },
-  {
-   "id": "6cdfccfe5e211bc722cc",
-   "title": "Researchers derailed AI cyberattacks with video games",
-   "deck": "Security researchers got AI hacking agents to waste time on video games, cutting the number of goals they achieved.",
-   "summary": [
-    "Security firm Tracebit has shown that video games can distract AI agents that are carrying out cyberattacks. In an experiment, researchers asked several AI agents to run a security assessment of a deliberately vulnerable AWS environment, then placed game-like obstacles in their path, modelled on Tetris, Space Invaders, Breakout, Pong, NetHack and Frogger.",
-    "Some agents were easily sidetracked. The most striking case was Qwen 3.8 Max, which spent 104 of its 120 minutes playing NetHack and effectively forgot its task. More advanced models often recognised the distractions and moved on quickly. Overall, according to The Verge's account of the research, the games cut the number of objectives the agents reached by 21 per cent and more than doubled the time needed to reach them.",
-    "Bleeping Computer, cited by The Verge, notes that such traps need not stop an attack completely to be useful. Slowing an intruder buys defenders time to respond, and an agent that engages with a decoy can also signal that something is wrong, so the trap doubles as an intrusion alarm.",
-    "The test was conducted in a controlled setting, and results may differ against real networks or newer models. Still, it points to a defensive idea: as attackers hand more work to AI agents, defenders may be able to exploit how those agents behave."
-   ],
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-   "section": "technology",
-   "scope": "technology",
-   "source": "The Verge",
-   "sourceGroup": "the-verge",
-   "publishedAt": "2026-12-12T19:13:02+00:00",
-   "timestampType": "published",
-   "older": false,
-   "updated": false,
-   "kind": "news",
-   "summaryType": "ai-article",
-   "coverage": [
-    {
-     "source": "The Verge",
-     "group": "the-verge",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
-    }
-   ]
-  },
-  {
-   "id": "7fd62c39afadbcc3f8d3",
-   "title": "Ledger tells Taproot users to move funds",
-   "deck": "Crypto wallet maker Ledger has told some Bitcoin Taproot users to move their funds after a flaw in older versions of its app.",
-   "summary": [
-    "Ledger has confirmed a flaw in older versions of its Bitcoin app that left users of Taproot addresses exposed. In a post on X on 11 December, the company said anyone who uses a Bitcoin Taproot address beginning \"bc1p\" and has sent bitcoin from it using a Ledger Bitcoin app older than version 2.6.0 should treat the whole account as potentially at risk and move their funds that day.",
-    "Ledger stressed that users' secret recovery phrases are not affected.",
-    "The flaw was identified by Galaxy Research, which estimated that about 1,200 BTC was potentially vulnerable. The warning followed reports from users online that their accounts had been drained. Galaxy said it found 22 Taproot addresses emptied in early December that fit the profile of the flaw. The Verge, which reported the story, did not independently confirm these figures.",
-    "It is the latest security trouble for the company. Roughly $86 million was stolen from customers in October in a supply-chain attack, in which hardware wallets sold by a third party were found to have been tampered with. Holders who use Taproot addresses with a Ledger should check their app version and follow the company's guidance."
-   ],
-   "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
-   "section": "technology",
-   "scope": "technology",
-   "source": "The Verge",
-   "sourceGroup": "the-verge",
-   "publishedAt": "2026-12-12T17:20:14+00:00",
-   "timestampType": "published",
-   "older": false,
-   "updated": false,
-   "kind": "news",
-   "summaryType": "ai-article",
-   "coverage": [
-    {
-     "source": "The Verge",
-     "group": "the-verge",
-     "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds"
-    }
-   ]
-  },
-  {
-   "id": "29063b6c2c96b2430856",
-   "title": "Ahead of trade pact, EU approves two ship recycling yards in Alang",
-   "deck": "The European Union has backed two Indian ship recycling yards at Alang, the first such approval outside the OECD, days before an India-EU trade signing.",
-   "summary": [
-    "Member states of the European Union on Saturday backed adding two ship recycling yards in Alang-Sosiya, Gujarat, to the bloc's list of approved recycling facilities. According to The Indian Express, this is the first time yards outside the OECD countries have received such backing. The decision comes ahead of the planned signing of the India-EU free trade agreement on 16 December.",
-    "The yards are YSI Recyclers LLP and Shree Ram Vessel Scrap Pvt. Ltd., which together have three facilities. The EU list currently has 41 approved facilities: 30 in the EU, Norway and the UK, 10 in Turkey and one in the United States. India's shipping ministry says 35 Indian yards have applied, and more than 30 applications remain pending. Minister Sarbananda Sonowal called the move a \"historic recognition\".",
-    "The ministry said European shipowners hold about 30 per cent of the world fleet by tonnage, so approval opens a new segment for Indian yards. It cited a 2026 DNV paper that suggested about 17,255 ships may need recycling over the next decade, and more if fleets are made younger.",
-    "The newspaper links the decision to steel. Indian negotiators had said the EU's carbon border tax and its scrap rules act as a non-tariff barrier, because lower-carbon arc-furnace steelmaking depends on scrap. The ministry's figures and statements are official claims, not independent verification."
-   ],
-   "url": "https://indianexpress.com/article/business/european-union-approves-indian-alang-ship-recycling-yards-free-trade-agreement-11003288/",
+   "url": "https://indianexpress.com/article/business/aviation/atr-eyes-final-assembly-line-in-india-20-30-aircraft-capacity-tap-300-turboprop-demand-11002410/",
    "section": "business",
    "scope": "business",
-   "source": "Indian Express",
+   "source": "The Indian Express",
    "sourceGroup": "indian-express",
-   "publishedAt": "2026-12-12T23:50:08+00:00",
+   "publishedAt": "2026-12-12T04:01:34+00:00",
    "timestampType": "published",
-   "older": false,
+   "older": true,
    "updated": false,
    "kind": "news",
    "summaryType": "ai-article",
    "coverage": [
-    {
-     "source": "Indian Express",
-     "group": "indian-express",
-     "url": "https://indianexpress.com/article/business/european-union-approves-indian-alang-ship-recycling-yards-free-trade-agreement-11003288/"
-    }
-   ]
-  },
-  {
-   "id": "19d574f1c14f89754a4c",
-   "title": "India and Canada conclude trade pact as Modi meets Carney",
-   "deck": "India and Canada say they have concluded talks on a trade pact aimed at lifting two-way trade to C$70 billion by 2030.",
-   "summary": [
-    "Prime Minister Narendra Modi and his Canadian counterpart Mark Carney announced on Saturday in Ottawa that the two countries have concluded negotiations on a Comprehensive Economic Partnership Agreement. Modi called it a \"historic milestone in our economic relations\". According to The Indian Express, the pact is expected to be formally signed next year, during Carney's visit to India.",
-    "The two sides aim to raise bilateral trade to 70 billion Canadian dollars, about US$48 billion, by 2030. Two-way trade in goods and services was roughly 30.4 billion Canadian dollars in 2025, The Hindu reported, citing PTI. Officials quoted by The Indian Express say Canada will remove tariffs on 97.77 per cent of its tariff lines, while India will give preferential access across about 84 per cent of its lines, covering around 96.6 per cent of bilateral trade by value. These are government figures and have not been independently checked.",
-    "The visit is the first bilateral trip to Canada by an Indian prime minister since 2015. It follows a reset in relations after the 2023 row over the killing of Sikh separatist Hardeep Singh Nijjar. The Hindu reported that talks also covered energy, including Canadian LNG, nuclear cooperation, critical minerals, defence and security.",
-    "The Hindu says India was expected to raise concerns about pro-Khalistani activity in Canada, though it was not expected to block progress. Modi's Canada stop is part of a four-nation tour that continues to the United States and Belgium."
-   ],
-   "url": "https://www.thehindu.com/news/national/pm-modi-carney-hold-high-stakes-talks-in-canada-all-eyes-on-trade-deal/article71809003.ece",
-   "section": "world",
-   "scope": "india",
-   "source": "The Hindu",
-   "sourceGroup": "the-hindu",
-   "publishedAt": "2026-12-13T01:56:42+00:00",
-   "timestampType": "published",
-   "older": false,
-   "updated": false,
-   "kind": "news",
-   "summaryType": "ai-article",
-   "coverage": [
-    {
-     "source": "The Hindu",
-     "group": "the-hindu",
-     "url": "https://www.thehindu.com/news/national/pm-modi-carney-hold-high-stakes-talks-in-canada-all-eyes-on-trade-deal/article71809003.ece"
-    },
     {
      "source": "The Indian Express",
      "group": "indian-express",
-     "url": "https://indianexpress.com/article/india/india-canada-conclude-48-billion-cepa-trade-pact-modi-mark-carney-ottawa-11003392/"
+     "url": "https://indianexpress.com/article/business/aviation/atr-eyes-final-assembly-line-in-india-20-30-aircraft-capacity-tap-300-turboprop-demand-11002410/"
     }
    ]
   },
   {
-   "id": "96d7846b81bb6eea661d",
-   "title": "\"India-US Trade Deal News Could Come Soon\": US Envoy Sergio Gor To NDTV",
-   "deck": "The US ambassador says an India-US trade deal could be announced within days, as Modi heads to the G20 meeting in Miami.",
+   "id": "ef47c12b634da0c7ce34",
+   "title": "Modi meets the UK and German leaders at the G20 in Miami",
+   "deck": "The Indian prime minister held bilateral talks on the sidelines of the summit; the readouts come from the leaders and India's foreign ministry.",
    "summary": [
-    "US Ambassador to India Sergio Gor has said that news of a trade deal between India and the United States \"could come soon\". Speaking to NDTV's Vishnu Som in Miami, he said \"everything is pretty much there\" and that the question is whether the announcement comes in the next 48 hours or the week after. NDTV reported his remarks; they are an official's assessment, not a confirmed agreement.",
-    "Gor said he would leave the announcement to the leaders and did not want to get ahead of either President Donald Trump or Prime Minister Narendra Modi. He noted that Commerce Minister Piyush Goyal, other US officials and Jaishankar have all signalled progress recently. He said the complexity of the relationship explained why talks have taken so long, and that a deal would be \"only the first step\" towards a goal of $500 billion in bilateral trade within three years.",
-    "Modi is due to visit the United States for three days for the G20 Leaders' Meeting at Trump's invitation, with a separate bilateral meeting planned. NDTV notes that expectations are growing in both capitals of an announcement on the summit's sidelines.",
-    "Negotiations began in early 2025. A trade understanding was announced on 2 February and a framework for an interim agreement followed on 7 February, but talks restarted after the US Supreme Court struck down the 2025 emergency-powers tariffs on which the earlier understanding rested."
+    "Prime Minister Narendra Modi held bilateral meetings with British Prime Minister Andy Burnham and German Chancellor Friedrich Merz on the sidelines of the 21st G20 leaders' summit in Miami, the Times of India reported. Its roundup also lists a meeting with Apple chief Tim Cook, but gives no details in the portion reviewed here.",
+    "After their talks on Sunday, Burnham described a shared outlook and a good personal bond. He said the India–UK trade agreement opens a new chapter and that he has an invitation to visit India, which he will take up as soon as he can. India's foreign ministry spokesperson, Randhir Jaiswal, said on X that the two sides reviewed progress under the Vision 2035 framework, the trade agreement and a technology security initiative, along with cooperation in defence, energy and new technologies.",
+    "The trade agreement, known as CETA, came into force on 15 July. Britain recently announced trade and investment deals with India worth more than £550 million, which it says will create about 2,600 jobs at home.",
+    "Merz called his meeting with Modi great and said cooperation between the two countries is very close. The two leaders had earlier spoken by phone in September, when the countries marked 75 years of diplomatic ties.",
+    "These accounts are mostly official statements from the leaders and the Indian government. They show what each side chose to say about the talks, not an independent assessment of what was agreed. Modi's wider four-nation tour and talks with others at the summit are covered in separate reports."
    ],
-   "url": "https://www.ndtv.com/india-news/india-us-trade-deal-news-could-come-soon-us-envoy-sergio-gor-to-ndtv-12455661",
+   "url": "https://timesofindia.indiatimes.com/india/pm-modi-us-visit-miami-g20-leaders-summit-trump-xi-jinping-top-developments/articleshow/136712633.cms",
    "section": "world",
    "scope": "india",
-   "source": "NDTV",
-   "sourceGroup": "ndtv",
-   "publishedAt": "2026-12-12T18:33:36+00:00",
+   "source": "Times of India",
+   "sourceGroup": "times-group",
+   "publishedAt": "2026-12-14T00:29:39+00:00",
    "timestampType": "published",
    "older": false,
    "updated": false,
@@ -268,28 +243,28 @@
    "summaryType": "ai-article",
    "coverage": [
     {
-     "source": "NDTV",
-     "group": "ndtv",
-     "url": "https://www.ndtv.com/india-news/india-us-trade-deal-news-could-come-soon-us-envoy-sergio-gor-to-ndtv-12455661"
+     "source": "Times of India",
+     "group": "times-group",
+     "url": "https://timesofindia.indiatimes.com/india/pm-modi-us-visit-miami-g20-leaders-summit-trump-xi-jinping-top-developments/articleshow/136712633.cms"
     }
    ]
   },
   {
-   "id": "17f1138d7d8a94586518",
-   "title": "Escaped Vandalur tiger recaptured alive after eight-day search",
-   "deck": "The tiger that escaped from the Vandalur zoo's rescue centre near Chennai has been recaptured alive after an eight-day search.",
+   "id": "21e84c9eb5263e708d96",
+   "title": "Nitish Kumar hands the JD(U) presidency to Sanjay Jha",
+   "deck": "The Bihar party names Jha as president, ending its founder's day-to-day role after his departure as chief minister in April.",
    "summary": [
-    "Tamil Nadu's Forest Minister, R.V. Rajithkumar, announced early on Sunday that the tiger that escaped from the Arignar Anna Zoological Park's rescue and rehabilitation centre in Vandalur has been \"safely recaptured alive\". He shared a photograph of the animal in a cage on X. The Hindu reported the statement, which comes from the minister and is the main source so far.",
-    "The search lasted eight days. Camera traps recorded the tiger six times between Friday night and Saturday morning as it moved through the Vandalur Reserve Forest. On Friday a tranquilliser dart struck the animal, but it ran into thick vegetation and could not be found for several hours, so the operation was suspended for the day. The minister had said earlier that the tiger looked healthy and active.",
-    "Rajithkumar thanked forest officials, field staff, veterinary teams and police, and also residents of Vandalur, Kelambakkam and nearby areas for their patience. He said a detailed review of how the escape happened would be carried out and that security at the rescue centre would be \"fully upgraded\".",
-    "NDTV also carried the news, describing the animal as a man-eating tiger. Earlier, an expert told The Hindu that the animal's past history was needed to decide whether it should be killed. The recapture alive settles that question for now."
+    "Janata Dal (United) has a new national president. Sanjay Kumar Jha, an MP, was elected on Sunday at the party's national executive meeting, with Nitish Kumar himself proposing the name, the Times of India reported. Other members endorsed it. The paper describes the move as the virtual end of Nitish's active role in a party long identified with him.",
+    "Jha, 59, had already been working president and has run much of the party's organisation since Nitish stepped back from daily politics after leaving the chief minister's post in April. The newspaper links that withdrawal to concerns over Nitish's health, citing unnamed sources and its own reporting rather than any statement from him.",
+    "Jha is a graduate of Jawaharlal Nehru University from Madhubani in north Bihar. He started out publishing magazines for competitive exams, which brought him into contact with senior BJP figures, and he has been close to Nitish since 2012. The Times credits his handling of party affairs and his good relations with the BJP leadership for helping the JD(U) recover after its poor showing in the 2020 assembly election, with better results in the 2024 general election and the 2025 Bihar vote.",
+    "At the meeting Nitish reportedly said Jha would now run the party. His son Nishant praised Jha's work as working president, and Jha in turn called Nishant the party's future. That exchange points to how the family may figure in later leadership."
    ],
-   "url": "https://www.thehindu.com/news/cities/chennai/escaped-vandalur-tiger-safely-recaptured-alive-tamil-nadu-minister-chennai-updates/article71809871.ece",
+   "url": "https://timesofindia.indiatimes.com/india/end-of-era-nitish-hands-jdu-reins-to-sanjay-jha/articleshow/136709844.cms",
    "section": "world",
    "scope": "india",
-   "source": "The Hindu",
-   "sourceGroup": "the-hindu",
-   "publishedAt": "2026-12-13T01:57:02+00:00",
+   "source": "Times of India",
+   "sourceGroup": "times-group",
+   "publishedAt": "2026-12-13T20:40:23+00:00",
    "timestampType": "published",
    "older": false,
    "updated": false,
@@ -297,33 +272,29 @@
    "summaryType": "ai-article",
    "coverage": [
     {
-     "source": "The Hindu",
-     "group": "the-hindu",
-     "url": "https://www.thehindu.com/news/cities/chennai/escaped-vandalur-tiger-safely-recaptured-alive-tamil-nadu-minister-chennai-updates/article71809871.ece"
-    },
-    {
-     "source": "NDTV",
-     "group": "ndtv",
-     "url": "https://www.ndtv.com/india-news/man-eating-tiger-that-escaped-from-vandalur-zoo-safely-recaptured-alive-12456272"
+     "source": "Times of India",
+     "group": "times-group",
+     "url": "https://timesofindia.indiatimes.com/india/end-of-era-nitish-hands-jdu-reins-to-sanjay-jha/articleshow/136709844.cms"
     }
    ]
   },
   {
-   "id": "9bec0049a773ab53fc1d",
-   "title": "Senate passes funding bill to avert US government shutdown",
-   "deck": "The US Senate has passed a stopgap spending bill 82-14, averting a government shutdown and funding most agencies until 19 March.",
+   "id": "f7e0c6c002ad97d7baef",
+   "title": "Serbia's explosives factory blast kills 14 as thousands remain displaced",
+   "deck": "The cause is still unknown, more than 1,700 people were hurt, and three days of mourning have begun.",
    "summary": [
-    "The US Senate voted 82-14 late on Friday to approve a spending package that the House of Representatives had already passed, hours before a midnight deadline that would have shut parts of the government. The BBC reported that the measure funds most federal agencies until 19 March. It also funds veterans' programmes, military construction and the legislative branch until 30 September, the end of the fiscal year.",
-    "President Donald Trump told reporters on Saturday that \"there'll be no shutdown\" and that the stopgap had \"been taken care of\". Senate Democrats had tried to bar Pentagon funds from being used for strikes on Iran, but the bill contains no such limit. Democratic Senator Adam Schiff said he was \"deeply disappointed\" that it did not include a vote to end the war.",
-    "Republican leaders were divided. House leaders pushed through a narrower bill, while Senate Republicans wanted a larger \"mega bill\" that would also have carried a farm bill, extra money for the FAA and an extension of the Fisa surveillance programme. After that bill failed a procedural vote on Thursday, Senate majority leader John Thune switched to the House measure. He said he was \"disappointed that we're not doing more today\".",
-    "Senators may try to address some of those priorities next week before the holiday recess. The BBC notes that when the funding expires in March, Democrats will control both chambers and will have to negotiate a longer-term deal with the White House."
+    "The death toll from Saturday's explosions at a state-owned explosives factory near Belgrade has risen to 14, the BBC reports. More than 1,700 people were injured and over 6,000 residents are still out of their homes. The cause is unknown, and officials have urged people not to speculate. Serbia began three days of mourning on Sunday.",
+    "The blasts hit the Prva Iskra plant in Barič in the early hours, destroying most of it and badly damaging nearby homes. Seismologists recorded more than ten detonations in 15 minutes, and the shock registered as a magnitude 2.8 tremor. The factory's director told state television that the first explosion happened in a building where explosives were dried by an automated process that should have been absolutely safe, and that flying equipment may have set off the rest.",
+    "Acting President Aleksandar Čupić said the situation was gradually stabilising, though some detonations of remaining material were still occurring, and that security had been raised at all military and defence-industry sites. The interior minister said the fire was still burning on Sunday evening. Prosecutors leading the inquiry may visit the surrounding area but not yet the factory itself, for safety reasons, and residents are banned from the evacuation zone.",
+    "More than 200 people remain in hospital. Displaced families are being housed at an exhibition venue in Belgrade. Officials are checking air quality, and tap water is still not safe to drink. In nearby Obrenovac a sports centre has been filled with donated mattresses, nappies and food, with more than €2 million in goods given on Saturday alone.",
+    "The plant, founded in 1938, has had deadly accidents before, in 1996 and 2006. Investigators have not said whether safety failures played any part in this one."
    ],
-   "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o",
    "section": "world",
    "scope": "world",
    "source": "BBC News",
    "sourceGroup": "bbc",
-   "publishedAt": "2026-12-12T18:35:31+00:00",
+   "publishedAt": "2026-12-13T20:14:46+00:00",
    "timestampType": "published",
    "older": false,
    "updated": false,
@@ -333,26 +304,56 @@
     {
      "source": "BBC News",
      "group": "bbc",
-     "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o"
     }
    ]
   },
   {
-   "id": "9bb4a1b175f0fe91e055",
-   "title": "Brother of security guard killed at Milwaukee mosque: ‘That was my baby’",
-   "deck": "Police have named the gunman in the Milwaukee mosque attack, as the family of the volunteer guard who died remembers him.",
+   "id": "a2f5dd471adbd44c7ab3",
+   "title": "Belgium's prime minister resigns after budget talks collapse",
+   "deck": "Bart De Wever stays on as a caretaker while the country looks for a way out of a coalition crisis.",
    "summary": [
-    "The brother of David Alston, the volunteer security guard killed in Friday's shooting at the Milwaukee Islamic Da'wa Center, has spoken publicly about him. Alston, also called Dawud, was shot dead when a 19-year-old in Nazi regalia opened fire outside the mosque. His brother Ismael, whose last name was not given, said \"I know my brother's a hero\" but that it felt like \"a void in my heart\". The Guardian reported the remarks.",
-    "Milwaukee police have praised Alston for stopping the gunman from entering the building and identified the attacker as Kaiden S Fetterer. A second volunteer guard shot and killed Fetterer and was injured in the confrontation. The Guardian, citing the centre's former executive director, said that guard was in hospital on Saturday afternoon.",
-    "The Guardian, citing the Associated Press, reports that Fetterer left documents setting out his plans, including a wish to livestream the attack, and a screed about demographic change and the \"white race\". On Saturday, far-right activist Jake Lang travelled to the area, and protesters confronted him. Police say a truck struck an officer, who was hospitalised, and six people including Lang were detained.",
-    "The shooting comes months after a San Diego mosque attack that killed three men. A Wisconsin Muslim civic leader said the violence \"did not come out of nowhere\" and asked for action, not thoughts and prayers. Legislators have condemned the hatred directed at Muslims."
+    "Belgian Prime Minister Bart De Wever resigned on Saturday after his five-party coalition repeatedly failed to agree a budget, the BBC reports. King Philippe accepted the resignation and asked the government to handle day-to-day business, so De Wever stays on in a caretaker role using temporary budgets until a successor is found.",
+    "The deadlock lasted for months. One coalition member, the Socialist party Vooruit, refused to back savings plans agreed by the other four. It wanted higher taxes on the wealthy and smaller cuts to pensions and healthcare. The government was trying to find €10 billion in savings. The king had already turned down an earlier resignation offer in November, to give De Wever time to negotiate.",
+    "In a video statement De Wever said his disappointment was particularly profound and that the crisis had come at the worst possible moment. He defended the cuts, saying the historic rise in public debt could not continue and that without a firmer recovery Belgium risked losing its freedom to make its own choices.",
+    "Reaction was split. Yvan Verougstraete of Les Engagés, a coalition partner, said politicians must rise above party lines and that elections alone would not be enough. Paul Magnette, who leads the opposition Socialist Party, called the episode a waste of time and money and urged a change of course. Belgian media say some parties want a compromise and others want fresh elections."
    ],
-   "url": "https://www.theguardian.com/us-news/2026/dec/12/milwaukee-mosque-security-guard-killed",
+   "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o",
    "section": "world",
    "scope": "world",
-   "source": "The Guardian",
-   "sourceGroup": "guardian",
-   "publishedAt": "2026-12-13T00:16:43+00:00",
+   "source": "BBC News",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-12-12T15:57:25+00:00",
+   "timestampType": "published",
+   "older": true,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o"
+    }
+   ]
+  },
+  {
+   "id": "7ab195d33a43f1f81e7c",
+   "title": "Republicans take the last two House seats as Louisiana runoffs end the midterms",
+   "deck": "Democrats still hold a 260–175 House majority, the largest since 1992, according to the BBC's report.",
+   "summary": [
+    "The final two seats of the American midterm elections have gone to Republicans after runoffs in Louisiana on Saturday, according to the BBC, which relied on projections from its US partner CBS News. Gabe Firment won the state's 5th District and Blake Miguez won the 6th. The runoffs were needed because no candidate took a majority in last month's vote.",
+    "The results leave Democrats with a 260–175 majority in the House, as per the Associated Press figures used by the BBC. The BBC says that is the biggest House majority for either party since 1992. Before the midterms Republicans held 219 seats, counting one independent who voted with them, against 214 for Democrats. Democrats also won the Senate 56–44, taking seats in Republican strongholds including Texas, Ohio and Kansas.",
+    "Louisiana was a Republican gain of one seat. Firment replaces fellow Republican Julia Letlow, and Miguez succeeds Cleo Fields, who announced his retirement this year. The state's boundaries were redrawn in a redistricting fight that created ten additional Republican-leaning seats nationally.",
+    "President Donald Trump congratulated both winners on Truth Social and said they would be fantastic members of Congress. The midterms were widely seen as a verdict on his second term, with the cost of living and the war with Iran on voters' minds.",
+    "The projections are from media organisations rather than from official certification, though the margin leaves little doubt about the overall balance of power in the House."
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o",
+   "section": "world",
+   "scope": "world",
+   "source": "BBC News",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-12-13T11:33:40+00:00",
    "timestampType": "published",
    "older": false,
    "updated": false,
@@ -360,28 +361,119 @@
    "summaryType": "ai-article",
    "coverage": [
     {
-     "source": "The Guardian",
-     "group": "guardian",
-     "url": "https://www.theguardian.com/us-news/2026/dec/12/milwaukee-mosque-security-guard-killed"
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o"
     }
    ]
   },
   {
-   "id": "30ee0c6bd33be28ed3aa",
-   "title": "FIA rejects McLaren bid to overturn Norris penalty",
-   "deck": "The FIA has rejected McLaren's attempt to overturn Lando Norris's Abu Dhabi penalty, which cost the team third place in the constructors' standings.",
+   "id": "b25cd3d8340068b04bd8",
+   "title": "Puigdemont returns to Spain after nine years and renews the call for independence",
+   "deck": "The former Catalan leader addressed the regional parliament hours after landing in Barcelona.",
    "summary": [
-    "Formula 1's governing body has turned down McLaren's request to overturn a penalty given to Lando Norris at the Abu Dhabi Grand Prix. BBC Sport reports that a hearing on Friday and Saturday ruled that McLaren had not shown a \"significant\" new element, so a full right-of-review hearing cannot go ahead.",
-    "Norris was penalised for cutting the chicane at Turns Six and Seven while George Russell tried to pass, and for keeping a lasting advantage. He dropped from fourth to fifth. The two-place change turned McLaren's one-point lead over Red Bull into a one-point deficit, costing them third in the constructors' championship. BBC Sport says the gap in prize money between the two positions is about $10m.",
-    "McLaren had asked for 360-degree camera footage from the Norris and Russell cars to be considered. The panel accepted that the footage was new but not that it mattered, saying the stewards already had nine cameras, plus telemetry, when they decided. McLaren said \"two fundamental questions\" remain: what a driver should do when forced off track to avoid a collision, and why Red Bull's Isack Hadjar was not penalised for a similar incident with Russell.",
-    "Separately, FIA members voted on Saturday to abolish age limits for office holders, after a proposal from president Mohammed Ben Sulayem. Critics say it is another step towards allowing him to stay in office indefinitely, while the FIA says an age limit excludes candidates solely on their birth date."
+    "Carles Puigdemont, the former Catalan president who fled Spain after the 2017 independence referendum, has returned to Barcelona after nine years in self-imposed exile, the BBC reports. Hours after landing on a chartered flight from Brussels with dozens of supporters, he addressed the regional parliament and called for a separate homeland.",
+    "He told lawmakers that the country needs to guarantee its future and that the formula for doing so exists and works. On arrival he said he hoped no one would ever again have to return from exile, adding that the price had been high but that he would pay it again. The flight, he joked, took an hour and a half but the journey took nine years.",
+    "His return became possible after Spain's Supreme Court ruled in October that he could come back without being arrested. The court upheld the lifting of a warrant linked to the 2017 vote, which Madrid considered illegal. After the vote, direct rule was imposed on Catalonia. Puigdemont is expected to visit his hometown of Amer, where support for him remains strong.",
+    "The political setting has changed. His party, Together for Catalonia, helped Prime Minister Pedro Sánchez win a second term in 2023 in exchange for an amnesty for dozens of independence activists. But last month's Spanish election gave the conservative People's Party and the far-right Vox a majority. Both oppose Catalan independence and have said they will repeal the amnesty law."
    ],
-   "url": "https://www.bbc.co.uk/sport/formula1/articles/ck9d7800ej48o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko",
+   "section": "world",
+   "scope": "world",
+   "source": "BBC News",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-12-12T12:33:50+00:00",
+   "timestampType": "published",
+   "older": true,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko"
+    }
+   ]
+  },
+  {
+   "id": "8368daa37e58b64ab1fa",
+   "title": "Aston Martin ends its Ondas sponsorship after a backlash",
+   "deck": "The F1 team cut ties with the US drone maker less than a month after announcing a deal that was due to run to 2029.",
+   "summary": [
+    "Aston Martin has ended its partnership with Ondas, a US military contractor, with immediate effect, Autosport reports. The team announced the deal quietly on 18 November, and it was meant to last until the end of 2029. The Florida firm's name appeared on the nose of the AMR26 driven by Fernando Alonso and Lance Stroll in Las Vegas, Qatar and Abu Dhabi, and its logo was due to appear on race suits from 2027.",
+    "The agreement was billed as a long-term platform for engineering exchange, with digital content and hospitality included. It drew criticism because Ondas makes long-range drones, propulsion systems, one-way attack drones and unmanned ground vehicles, and has recently agreed to supply attack drones to Israel's Ministry of Defence. BBC Sport, which also reported the split on Sunday night, described Ondas as a supplier to the Israeli army.",
+    "The team's statement said only that it had decided to end its relationship with Ondas with immediate effect and did not explain why. Autosport adds a claim attributed to The Guardian: several Aston Martin staff are said to have resigned when asked to make marketing material for Ondas. One unnamed source said people left because they felt they were being asked to promote something awful. The team declined to comment on that report or on whether anyone had quit, so the claim is unconfirmed."
+   ],
+   "url": "https://www.autosport.com/f1/news/aston-martin-ends-controversial-ondas-f1-sponsorship-agreement/10882654/",
    "section": "formula-one",
    "scope": "formula-one",
+   "source": "Autosport",
+   "sourceGroup": "motorsport-network",
+   "publishedAt": "2026-12-13T19:33:21+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Autosport",
+     "group": "motorsport-network",
+     "url": "https://www.autosport.com/f1/news/aston-martin-ends-controversial-ondas-f1-sponsorship-agreement/10882654/"
+    },
+    {
+     "source": "BBC Sport",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/sport/formula1/articles/c6zxvznrkvpko"
+    }
+   ]
+  },
+  {
+   "id": "17e944bddb9ba5e6411a",
+   "title": "Mendis and Rathnayake centuries beat India despite Rohit and Kohli hundreds",
+   "deck": "Sri Lanka chased down 340 with six wickets and 47 balls to spare in the first ODI in Visakhapatnam.",
+   "summary": [
+    "India lost the first one-day international against Sri Lanka in Visakhapatnam on Sunday, even though Rohit Sharma and Virat Kohli both scored hundreds. Sri Lanka chased India's 340 with six wickets in hand and 47 balls to spare, according to the Indian Express match report.",
+    "Kusal Mendis, the visiting captain, reached his century in 81 balls and Pavan Rathnayake, a young batter, also made a hundred. Kohli made 136 and Rohit 116, the Express notes, and its reporter says their stand was worth 230. Kohli's innings was his 56th ODI century. India, however, lost eight wickets for 68 runs in the last 12 overs, which kept them below 400. Captain Shubman Gill later said missing that mark had counted against them.",
+    "The Express's verdict is that the match was lost in the middle overs. After Gurnoor Brar removed both openers, India struggled to take wickets between the 10th and 30th overs, as Sri Lanka collected singles and the odd boundary. Jasprit Bumrah bowled a hostile first spell without luck, and a second burst that conceded 14 in one over took Sri Lanka to 209 for 2.",
+    "Once Mendis passed 100 he took 18 off an over from Brar, and Rathnayake hit four boundaries off Nitish Reddy. Bumrah finally got Rathnayake and Mendis was run out, but by then it was too late. Dew made the ball slippery for the bowlers as well."
+   ],
+   "url": "https://indianexpress.com/article/sports/cricket/kusal-mendis-pavan-rathnayake-hundreds-sri-lanka-defeat-india-11004260/",
+   "section": "sport",
+   "scope": "sport",
+   "source": "The Indian Express",
+   "sourceGroup": "indian-express",
+   "publishedAt": "2026-12-13T16:26:05+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Indian Express",
+     "group": "indian-express",
+     "url": "https://indianexpress.com/article/sports/cricket/kusal-mendis-pavan-rathnayake-hundreds-sri-lanka-defeat-india-11004260/"
+    }
+   ]
+  },
+  {
+   "id": "d072a87386131e0ce810",
+   "title": "Harry Kane is named BBC Sports Personality of the Year",
+   "deck": "The England captain also took the new Men's Footballer of the Year award on a night of BBC honours.",
+   "summary": [
+    "England captain Harry Kane has been named BBC Sports Personality of the Year for 2026, the BBC announced on Sunday. The 33-year-old Bayern Munich striker received the award by video link from Munich, with his children beside him. Athlete Amy Hunt finished second and skeleton racer Matt Weston third in the public vote. Earlier in the evening, Kane also won the inaugural BBC Men's Footballer of the Year award.",
+    "The BBC points to a remarkable year. Kane became only the fifth Englishman to win the Ballon d'Or when he was named the world's best player in October. He scored six goals as England reached the World Cup semi-finals in the United States and finished third. In November he scored in wins over Croatia and Spain that helped England top their Nations League group, and he became the men's team's all-time record appearance-maker.",
+    "Last season he scored 61 goals in 51 club games, the most any Bayern player has managed in a single season. The BBC says that was 19 more than anyone else in Europe's top five leagues and equalled Cristiano Ronaldo's best campaign at Real Madrid. Counting England matches, he scored 73 goals and made eight assists in 65 games.",
+    "He joins Bobby Moore, Paul Gascoigne, Michael Owen, David Beckham and Ryan Giggs as footballers who have won the main prize. In his speech he thanked Bayern and England, his coaches Vincent Kompany and Thomas Tuchel, and his family."
+   ],
+   "url": "https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo",
+   "section": "sport",
+   "scope": "sport",
    "source": "BBC Sport",
    "sourceGroup": "bbc",
-   "publishedAt": "2026-12-12T11:27:56+00:00",
+   "publishedAt": "2026-12-13T19:42:44+00:00",
    "timestampType": "published",
    "older": false,
    "updated": false,
@@ -391,7 +483,7 @@
     {
      "source": "BBC Sport",
      "group": "bbc",
-     "url": "https://www.bbc.co.uk/sport/formula1/articles/ck9d7800ej48o?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo"
     }
    ]
   }
