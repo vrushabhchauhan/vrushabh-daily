@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "date": "2026-12-14",
- "generatedAt": "2026-12-14T02:11:16.909087+00:00",
+ "date": "2026-12-15",
+ "generatedAt": "2026-12-15T02:09:06.635261+00:00",
  "timezone": "Asia/Kolkata",
  "windowHours": 48,
  "primaryWindowHours": 24,
@@ -9,22 +9,22 @@
  "localLimit": 1,
  "stories": [
   {
-   "id": "9f93271e06bc05c5c87e",
-   "title": "IndiGo cancels 269 flights as a global Microsoft outage hits its systems",
-   "deck": "The airline scrapped up to an eighth of its Monday schedule after a worldwide Azure disruption affected its booking systems.",
+   "id": "76639dc6ff45076177cc",
+   "title": "Oracle says its AI build-out is fully funded through 2030, but cash is flowing out fast",
+   "deck": "The cloud company beat revenue forecasts and finished its Abilene campus early, yet it burned $24.4 billion of free cash in one quarter.",
    "summary": [
-    "IndiGo, India's largest airline, cancelled 269 flights scheduled for Monday 14 December after a global outage at Microsoft hit parts of its technology. Reuters, quoted by The Indian Express, put the figure at as much as 12 per cent of the airline's daily operations. The Times of India published the airline's own cancellation list, which shows how widely the disruption was felt.",
-    "Delhi was hit hardest, with 90 cancelled flights. Mumbai had 53, Kolkata 46, Hyderabad 43 and Bengaluru 42. Chennai lost 38. Busy trunk routes such as Delhi–Mumbai, Delhi–Bengaluru and Delhi–Hyderabad were affected, as were links to smaller cities. IndiGo said it was trimming its schedule on purpose, to limit confusion for travellers while its systems recovered.",
-    "In a post on X, the airline blamed technical problems arising from what it called the global Microsoft service outage. It said it had been working with the provider of its reservation system and that its services were gradually stabilising, although some issues remained. The airline has not given a cause for the outage itself, and neither report says when Microsoft's services were fully restored.",
-    "Passengers whose flights were cancelled on the day can either take a full refund or move to another flight on the same route at no charge. IndiGo said it was contacting them using the details given at booking and would keep updating its list of cancelled flights online. It urged everyone to check their flight status on its website or app before leaving for the airport.",
-    "Readers should treat the 269 figure as the number cancelled for Monday as reported so far. The airline says its list will keep changing, so the final count may differ, and the airline's earlier statement mentioned a lower figure of more than 230. The Times of India and The Indian Express both attribute the main details to the airline's own statements."
+    "Oracle used its second-quarter results on Monday to tell investors that its huge artificial-intelligence spending plans are paid for. The company said it is fully funded for its fiscal 2027 to 2030 investment cycle, not counting the refinancing of existing debt. It also said its gigawatt-scale data-centre campus in Abilene, Texas, was finished ahead of schedule.",
+    "The headline numbers were solid. Revenue rose 38 per cent to $22.1 billion, above the $21.3 billion analysts expected. Net income fell 19 per cent to just under $5 billion, mainly because the same quarter a year earlier included a one-off $2.7 billion gain from selling its stake in the chip company Ampere.",
+    "The figure that worries sceptics is the money going out. Oracle reported negative free cash flow of $24.4 billion for the quarter, which it blamed on faster data-centre construction. Its backlog of contracted but unrecognised cloud revenue stands at $638 billion, up $115 billion on a year ago, though some analysts had hoped for $689 billion.",
+    "To limit its own cash spending, Oracle says it will defer about $110 billion of upfront costs. That includes $40 billion of customer prepayments, $45 billion of hardware supplied by customers and $25 billion of vendor financing. The chief financial officer said one vendor arrangement is a $15.7 billion facility, but she did not name the vendor.",
+    "Co-chief executive Clay Magouyrk said construction is going \"incredibly well\" and that the company always planned for setbacks. Investors are waiting to see: the shares are still trading near their 52-week low, as doubts about OpenAI's ability to pay for its commitments linger."
    ],
-   "url": "https://indianexpress.com/article/india/indigo-flights-cancelled-delayed-global-microsoft-azure-outage-refund-rescheduling-11004561/",
+   "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
    "section": "technology",
    "scope": "technology",
-   "source": "The Indian Express",
-   "sourceGroup": "indian-express",
-   "publishedAt": "2026-12-14T01:42:48+00:00",
+   "source": "TechCrunch",
+   "sourceGroup": "techcrunch",
+   "publishedAt": "2026-12-15T00:46:47+00:00",
    "timestampType": "published",
    "older": false,
    "updated": false,
@@ -32,151 +32,419 @@
    "summaryType": "ai-article",
    "coverage": [
     {
-     "source": "The Indian Express",
+     "source": "TechCrunch",
+     "group": "techcrunch",
+     "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/"
+    }
+   ]
+  },
+  {
+   "id": "29af788cd2ea3f59e35a",
+   "title": "OpenAI's Skydive lets ChatGPT drive a Mac much faster than before",
+   "deck": "The new desktop mode watches the screen live and listens by voice, and OpenAI says it finishes tasks in a fraction of the time.",
+   "summary": [
+    "OpenAI has begun rolling out Skydive, a faster way for ChatGPT to operate a computer on the user's behalf. It runs on a new model the company calls GPT-6.1 Terra and is built into the ChatGPT app for macOS. OpenAI says it can click through apps, edit files and work in a browser at about 17 times the speed of the earlier feature.",
+    "The speed-up comes from a change in how the model sees the screen. Older systems studied a series of screenshots. Skydive instead receives a live video feed of the display and processes the user's voice directly, which OpenAI says helps it respond quickly and follow context. In OpenAI's own tests on a benchmark of desktop tasks, a job that took about 11 minutes with the old setup took about two minutes.",
+    "Skydive can also show its work. It can draw, circle or write text on top of the screen, for example marking where to click in a photo-editing tool. Users can watch it, give instructions, change its cursor speed and stop it at any time with an on-screen button or by pressing escape twice.",
+    "OpenAI says the images, video and audio Skydive captures are not stored. It may keep a transcript, a text summary of what was on screen or a log of actions if its safeguards flag something unsafe."
+   ],
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+   "section": "technology",
+   "scope": "technology",
+   "source": "The Verge",
+   "sourceGroup": "the-verge",
+   "publishedAt": "2026-12-14T19:00:00+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Verge",
+     "group": "the-verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+    }
+   ]
+  },
+  {
+   "id": "8525ee1aac513bea4fc3",
+   "title": "Kodiak removes the safety driver and runs daily driverless freight for Ikea in Texas",
+   "deck": "Five trucks now make a nightly trip between Dallas and Houston with no human on board, after four years of supervised testing.",
+   "summary": [
+    "Kodiak AI, an autonomous trucking company, has taken the human safety driver out of its long-haul trucks on public roads. It now runs daily driverless freight for the furniture retailer Ikea between Dallas and Houston in Texas. The first run took place on 5 December, according to The Verge, and TechCrunch also reports the trucks are carrying goods daily with nobody behind the wheel.",
+    "The launch follows four years of supervised testing. In that time the two companies logged 800,000 miles and nearly 1,400 loads together. Kodiak is starting small, with five driverless trucks each making a single trip a night. They run alongside roughly 30 trucks that still carry safety drivers for customers such as Werner, J.B. Hunt and Roehl Transport.",
+    "Chief executive Don Burnette said the company wanted a continuous commercial operation rather than a one-off demonstration. He declined to set firm dates for expanding the driverless fleet. He said the runs are overnight because that trades heavy daytime traffic for more active construction zones, not because night driving is easier.",
+    "The Verge says the move helps Kodiak narrow the gap with rivals such as Aurora and Gatik, which are better funded. Details beyond the opening section of the report were not available to this edition, so safety records and cost figures are not covered here."
+   ],
+   "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
+   "section": "technology",
+   "scope": "technology",
+   "source": "The Verge",
+   "sourceGroup": "the-verge",
+   "publishedAt": "2026-12-14T22:00:00+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Verge",
+     "group": "the-verge",
+     "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas"
+    },
+    {
+     "source": "TechCrunch",
+     "group": "techcrunch",
+     "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/"
+    }
+   ]
+  },
+  {
+   "id": "5216e4db3e27d822e4b1",
+   "title": "Rivian's driver-assist push unlocks $250 million from Uber",
+   "deck": "Hands-off navigation reaches early-access owners next week, and the company is treating it as the road to robotaxis in 2028.",
+   "summary": [
+    "Rivian is making measurable progress on its driver-assistance system, TechCrunch's transportation editor reported after attending the company's autonomy event in Palo Alto. A hands-off feature called Point to Point goes to early-access customers next week, with a wider release planned for mid-2027. Drivers will enter an address and the vehicle handles turns, traffic lights and complex junctions on the way. The reporter described a 30-minute demo ride as smooth but cautious.",
+    "Rivian dropped its rules-based approach five years ago for a single large AI model trained on data from customers' vehicles and expert-driven test cars. The company sees driver assistance and robotaxis as one path rather than two. Uber has agreed to invest up to $1.25 billion in Rivian through 2031, tied to autonomy milestones, and successful Point to Point testing has already released $250 million.",
+    "Rivian also showed the D2, a purpose-built robotaxi based on its R2 SUV. It is due to debut commercially on Uber's network in 2028, with San Francisco and Miami among the first cities. In-car, the company said it will add OpenAI's GPT-Live voice model and Anthropic's Claude to its assistant.",
+    "Whether Rivian can bridge the gap from hands-off driving to truly driverless cars remains open, the report notes."
+   ],
+   "url": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/",
+   "section": "technology",
+   "scope": "technology",
+   "source": "TechCrunch",
+   "sourceGroup": "techcrunch",
+   "publishedAt": "2026-12-13T17:05:00+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "TechCrunch",
+     "group": "techcrunch",
+     "url": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/"
+    }
+   ]
+  },
+  {
+   "id": "8fce47d8d416b93d6901",
+   "title": "Anthropic's chief says even its makers 'don't know how' AI models work",
+   "deck": "Dario Amodei compared building AI to growing a plant, and said the odds of human extinction are far below 10 per cent.",
+   "summary": [
+    "Dario Amodei, the head of Anthropic, has admitted that the industry does not fully understand its own technology. In an interview on CBS's 60 Minutes, shown on Sunday, he said vast amounts of data go into AI models and they learn in a self-organising way, so \"we don't know how they work\". He added that it is \"a little bit more like growing a plant than it is like designing a bridge\".",
+    "He also addressed fears about existential risk. An Anthropic researcher, Evan Hubinger, warned in September of a greater than 10 per cent chance that AI could kill all humans within a decade. Amodei said his own view is that the chance is \"much lower than that\", and that probabilities are not the right way to think about it. Asked whether the company considers any model too dangerous to release, he said no.",
+    "The comments came as Amodei attended the G20 summit in Florida, where he met Australia's prime minister Anthony Albanese alongside other technology leaders. Albanese said humans must stay in control of the technology, following a wave of cyber-attacks on major Australian firms.",
+    "Anthropic, founded in 2021, listed on the stock market in November. BBC says its shares are more than 40 per cent above the IPO price, valuing it at almost $1.6 trillion."
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo",
+   "section": "technology",
+   "scope": "technology",
+   "source": "BBC News",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-12-14T04:45:19+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo"
+    }
+   ]
+  },
+  {
+   "id": "a5bba939614b94076d09",
+   "title": "Fission start-up Antares raises $465 million as AI power demand grows",
+   "deck": "The $4 billion-valued company plans small reactors for the US military and has raised $935 million in under five months.",
+   "summary": [
+    "Antares Nuclear announced on Monday that it has raised a $465 million Series D round at a post-money valuation of $4 billion. Paradigm led the round, which mixes equity and debt; the company would not give the split. It follows a $470 million Series C announced in July, so Antares has now raised $935 million in less than five months.",
+    "Antares is building small modular reactors that would generate between 100 kilowatts and one megawatt, the top figure being enough for roughly 750 homes. It aims to produce electricity from a reactor at Idaho National Laboratory next year and to deploy its first commercial-scale unit at a military base in 2028. Military customers are an early target because, as TechCrunch notes, ordinary electricity markets give start-ups few ways to stand out beyond reliability.",
+    "The company is one of a wave of nuclear start-ups trying to revive an industry that had stalled in the United States. TechCrunch counts more than $4.6 billion raised by fission start-ups in the past year.",
+    "The driving force is artificial intelligence. Investors see nuclear power as a possible supplier for data centres that are struggling to find electricity, and the report says data-centre demand could be four times today's level by 2035. Much of the investor excitement therefore depends on that demand continuing."
+   ],
+   "url": "https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/",
+   "section": "technology",
+   "scope": "technology",
+   "source": "TechCrunch",
+   "sourceGroup": "techcrunch",
+   "publishedAt": "2026-12-14T19:13:47+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "TechCrunch",
+     "group": "techcrunch",
+     "url": "https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/"
+    }
+   ]
+  },
+  {
+   "id": "5ef6a29d04a32e9d82f0",
+   "title": "UltraTech Cement commits Rs 13,779 crore to add 30 million tonnes of capacity",
+   "deck": "India's largest cement maker expects demand to rise by more than a third in four years and plans new plants by FY31.",
+   "summary": [
+    "UltraTech Cement, part of the Aditya Birla group, said on Monday that its board has approved Rs 13,779 crore of investment to add 30 million tonnes a year of grey cement capacity. The plan mixes new greenfield plants with expansion at existing sites, and capacity will come on stream in phases between FY29 and FY31.",
+    "The new money sits on top of an expansion already under way. A separate 32.8 million tonne programme, which includes its subsidiary India Cements, is due for completion by FY28. Once both are finished, UltraTech's Indian grey cement capacity will rise from 204.7 million tonnes to 267.5 million tonnes, and its global capacity will reach 272.9 million tonnes.",
+    "The company's reasoning is demand. It estimates India's cement consumption was about 463 million tonnes in FY26 and will pass 620 million tonnes by FY30, growth of 7 to 8 per cent a year, driven by housing, infrastructure and industrial building. Chairman Kumar Mangalam Birla said demand is set to rise by more than a third over four years.",
+    "UltraTech says it is adding capacity at under $50 a tonne, with this round costing about Rs 4,593 a tonne. Its plants ran at about 90 per cent utilisation in the fourth quarter of FY26."
+   ],
+   "url": "https://indianexpress.com/article/business/ultratech-cement-rs-13779-crore-investment-expand-capacity-11005663/",
+   "section": "business",
+   "scope": "business",
+   "source": "Indian Express",
+   "sourceGroup": "indian-express",
+   "publishedAt": "2026-12-14T16:12:08+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Indian Express",
      "group": "indian-express",
-     "url": "https://indianexpress.com/article/india/indigo-flights-cancelled-delayed-global-microsoft-azure-outage-refund-rescheduling-11004561/"
+     "url": "https://indianexpress.com/article/business/ultratech-cement-rs-13779-crore-investment-expand-capacity-11005663/"
+    }
+   ]
+  },
+  {
+   "id": "2aef2d7acee983495894",
+   "title": "AJ Bell is the latest UK firm to report a suspected cyber-attack",
+   "deck": "Customer assets are said to be safe, but a run of breaches at investment platforms, airlines and retailers is raising concern.",
+   "summary": [
+    "The UK investment platform AJ Bell says it suffered a security incident that began on Friday, and that information about a \"small number\" of customers was accessible to an unauthorised third party. It is contacting those affected. The firm says customer assets and investments remain secure, but it has not said what data was seen or whether the attack is linked to others.",
+    "The incident follows an attack on a rival, Hargreaves Lansdown, last week. That firm said customers' money was safe but that some personal details, including names, dates of birth and National Insurance numbers, had been accessed. On Monday the fashion retailer New Look also said it was investigating a cyber incident and had paused its website and app as a precaution, though its stores stayed open.",
+    "The BBC lists other recent cases. A breach at the payment provider Apexx exposed data on about 500,000 Ryanair passengers and 75,000 Jet2 customers, plus about 100 Virgin Atlantic passengers, though Ryanair said no payment details were taken.",
+    "Experts quoted by the BBC say assurance that money is safe is only the first part of the story. Phil Cotter of SmartSearch said stolen names, addresses and dates of birth can be sold and reused months or years later for loan fraud or impersonation, and that affected people should treat it as a long-term change in risk."
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o",
+   "section": "business",
+   "scope": "business",
+   "source": "BBC News",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-12-14T13:05:23+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o"
+    }
+   ]
+  },
+  {
+   "id": "86ee426e920130991f2c",
+   "title": "Woolworths cyber-attack is now costing Australian suppliers tens of millions",
+   "deck": "Poultry producer Ingham's warns of a hit of up to $20 million as shelf gaps persist at the supermarket chain.",
+   "summary": [
+    "Ingham's, one of Australia's largest poultry producers, has warned that supply-chain disruption from the cyber-attack on Woolworths will cost it up to $20 million before Christmas. In a statement to the stock exchange on Tuesday it blamed lower sales to the supermarket chain and more wasted product, made worse by high seasonal stock and the short shelf life of chicken. It said the full impact is uncertain and depends on how long the disruption lasts.",
+    "The Guardian says the case shows how far the fallout is spreading. Back-to-back attacks on Woolworths, Australia's biggest supermarket group, exposed millions of customer records, shut down online ordering and crippled internal systems. The attack began on 8 December. The Guardian reports the chain is losing an estimated $30 million a day, and its share price has fallen by double digits, wiping more than $5 billion off its value over five trading days.",
+    "Woolworths said on Tuesday that stores are still facing \"gaps in supply\", with some low on fruit, vegetables and milk. The worst effects are in South East Queensland and Adelaide, where distribution centres are still affected.",
+    "Not every region has felt the strain. The shire president of Esperance in Western Australia told the Guardian there had been some impact but less than the media suggested, and smaller chains were filling the gap."
+   ],
+   "url": "https://www.theguardian.com/business/2026/dec/15/inghams-chicken-australia-woolworths-cyber-attack-supply-chain-costs",
+   "section": "business",
+   "scope": "business",
+   "source": "The Guardian",
+   "sourceGroup": "guardian",
+   "publishedAt": "2026-12-15T00:58:30+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Guardian",
+     "group": "guardian",
+     "url": "https://www.theguardian.com/business/2026/dec/15/inghams-chicken-australia-woolworths-cyber-attack-supply-chain-costs"
+    }
+   ]
+  },
+  {
+   "id": "e7861c7cb8b414cd6eb2",
+   "title": "India and the US announce 'substantial conclusion' of an interim trade deal",
+   "deck": "The leaders' meeting at the G20 in Miami ended with a joint statement, hours after India's commerce secretary said nothing would be signed.",
+   "summary": [
+    "India and the United States on Monday announced that they have reached \"substantial conclusions\" in negotiations on an interim bilateral trade agreement. Commerce minister Piyush Goyal and US Trade Representative Jamieson Greer signed a joint statement in the presence of Prime Minister Narendra Modi and President Donald Trump at the G20 summit in Miami, according to India's foreign ministry. Mr Trump called it a trade deal.",
+    "The signing came as a surprise. Earlier that day Commerce Secretary Rajesh Agrawal had said India was \"very close\" but would not sign on the sidelines of the summit. Both sides now say they will start internal processes to prepare the interim agreement for signature and entry into force. NDTV quotes Mr Agrawal as saying legal scrubbing could take two to three months, and its sources say a US investigation into several countries' trade policies under Section 301 could take as long.",
+    "The deal is described as the first part of a wider bilateral trade agreement, talks on which began in February 2025. Both governments aim to lift annual trade from about $240 billion to $500 billion by 2030. The US embassy says it will expand market access for American products. Mr Modi called it a \"powerful and highly beneficial\" agreement for farmers, fishermen, workers and start-ups."
+   ],
+   "url": "https://www.thehindu.com/news/national/india-us-ink-historic-trade-deal-in-presence-of-pm-modi-president-trump/article71815682.ece",
+   "section": "world",
+   "scope": "world",
+   "source": "The Hindu",
+   "sourceGroup": "the-hindu",
+   "publishedAt": "2026-12-14T21:48:00+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Hindu",
+     "group": "the-hindu",
+     "url": "https://www.thehindu.com/news/national/india-us-ink-historic-trade-deal-in-presence-of-pm-modi-president-trump/article71815682.ece"
+    },
+    {
+     "source": "NDTV",
+     "group": "ndtv",
+     "url": "https://www.ndtv.com/india-news/narendra-modi-donald-trump-us-india-trade-deal-in-final-stages-announcement-likely-soon-ministry-12464260"
+    }
+   ]
+  },
+  {
+   "id": "9d05ebcec3cc1ee34104",
+   "title": "Putin tells G20 the Ukraine war is 'not an invasion' as leaders urge him to stop",
+   "deck": "Speaking by video link to a summit hosted by Trump in Florida, the Russian president also attacked Western sanctions.",
+   "summary": [
+    "Russian president Vladimir Putin denied on Monday that his country invaded Ukraine, in a defiant video address to the G20 summit at Donald Trump's Doral golf resort in Miami. \"It's not an invasion of Russian troops,\" he said, arguing the war was about respecting the self-determination of certain peoples. He also questioned the legitimacy of Ukraine's government, attacked Western sanctions and boasted of Russia's economy, while saying Russia was \"ready to work towards settling\" the conflict.",
+    "Moments earlier, British prime minister Andy Burnham condemned the \"illegal invasion\" and said only Mr Putin could end the killing and bring a permanent ceasefire. Canada's Mark Carney, Italy's Giorgia Meloni, Australia's Anthony Albanese and European Commission president Ursula von der Leyen delivered similar messages. \"You can end it any day. Why not today?\" von der Leyen said.",
+    "The BBC says it was the first time in years Mr Putin could address so many leaders who now see Russia as hostile. Earlier, Russia confirmed it would observe ceasefires over Christmas and the New Year, which would give Ukraine six days of respite if kept. Mr Trump called the war \"ridiculous\" and said both sides want a deal, though the Ukrainian president Volodymyr Zelensky was not invited.",
+    "The two-day summit, which Washington says aims to return the G20 to economic growth, has been dominated by Mr Trump's branding. A gold statue of him stands at the golf course entrance, and a dinner is planned at Mar-a-Lago."
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo",
+   "section": "world",
+   "scope": "world",
+   "source": "BBC News",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-12-15T00:57:29+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo"
+    }
+   ]
+  },
+  {
+   "id": "abbc8622e0b99eb78919",
+   "title": "Israel's new government approves a state inquiry into the 7 October attack",
+   "deck": "Prime Minister Gadi Eisenkot's cabinet voted unanimously, over objections from Benjamin Netanyahu, who called it a 'whitewash'.",
+   "summary": [
+    "Israel's new cabinet has unanimously approved a state commission of inquiry into the Hamas-led attack of 7 October 2023, the highest form of investigation under Israeli law. Prime Minister Gadi Eisenkot said the government was \"taking responsibility for our past\". Reports say about 1,200 people were killed and 251 taken hostage in the attack, the deadliest in the country's history.",
+    "The five-member commission will examine political and security failures in the period from August 2014, when the previous war with Hamas ended, to 26 January 2026, when the last dead hostage was returned under the October 2025 ceasefire. It will look at the security doctrine, force readiness, conduct during the attack and decisions on war aims and hostages. An interim report is due within one year and a full report within two.",
+    "State commissions can compel testimony, so former prime minister Benjamin Netanyahu, who lost power, is expected to be called, as is Mr Eisenkot, a former army chief of staff who served in the war cabinet. Mr Netanyahu had opposed such a body, arguing it would be biased against him, and called it a \"political whitewash commission whose conclusions are predetermined\".",
+    "Bereaved families, former hostages and survivors' groups welcomed the decision. Polls suggest up to 70 per cent of Israelis support an inquiry, and it was a key promise of Mr Eisenkot's election campaign. Gil Dickmann, whose cousin was killed in captivity, said every day of delay had cost lives."
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o",
+   "section": "world",
+   "scope": "world",
+   "source": "BBC News",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-12-14T16:03:02+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o"
+    }
+   ]
+  },
+  {
+   "id": "3b8a4affad3f6ce0e636",
+   "title": "Earthquake in China's Gansu province kills 61 as rescuers battle freezing weather",
+   "deck": "A magnitude 5.8 quake near Baiyin damaged more than 6,300 homes, and up to 44 people are believed to be trapped.",
+   "summary": [
+    "At least 61 people have died and more than 100 have been injured after a magnitude 5.8 earthquake struck Gansu province in north-west China, state media report. The quake hit Huining county, in Baiyin city, at 05:13 local time on Monday at a depth of 10 kilometres. Of the dead, 59 were in Gansu and two in the neighbouring region of Ningxia. State broadcaster CCTV later put the number injured at 121.",
+    "Thousands of homes in the rural area were damaged or collapsed. Xinhua says more than 6,300 houses were damaged or destroyed, and CCTV says as many as 44 people may still be trapped. Hundreds of emergency workers have been sent, but snow and icy roads are slowing the search. One resident told AFP her whole house collapsed except a steel shed in the yard, where her family will now live.",
+    "The cold adds to the danger for people left without shelter. Temperatures were below zero on Monday and overnight lows could reach minus 14 degrees Celsius by Saturday. Relief teams are sending housing units, tents, stoves and clothing, and the provincial government has set aside 20 million yuan, about $3 million, for rescue and relief.",
+    "President Xi Jinping, who is in the United States for the G20 summit, called for \"all-out search and rescue efforts\" to minimise casualties. All figures come from Chinese state media and may change."
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro",
+   "section": "world",
+   "scope": "world",
+   "source": "BBC News",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-12-14T15:03:43+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro"
+    }
+   ]
+  },
+  {
+   "id": "218404b350094251164a",
+   "title": "More than 50 miners trapped after explosion at Bengal coal mine",
+   "deck": "Toxic gas and a damaged ventilation fan have slowed rescuers at the Chinakuri colliery near Asansol, where families are protesting over delays.",
+   "summary": [
+    "Rescuers in West Bengal are racing to reach more than 50 workers trapped underground after a coal mine explosion near Asansol in Paschim Bardhaman district. The blast happened at about 7 pm on Sunday at the Chinakuri No. 3 colliery, shortly after the second shift went below ground, according to Eastern Coalfields Limited. West Bengal Chief Minister Suvendu Adhikari said 58 workers remained trapped on Monday. Five had been brought out, one of whom had died.",
+    "The cause has not been established, but early findings suggest a build-up of methane, a flammable gas found in coal mines. Rescue teams that entered the mine had to return after a ventilation fan was damaged and thick fumes cut visibility. The fan was repaired early on Monday but was not strong enough to clear deeper sections, so officials are pumping in fresh air to bring dangerous gases down.",
+    "The Indian Air Force has flown in a specialist rescue team, national and state disaster response forces are on site, and the coal ministry has set up an expert panel. The Times of India reports Coal India said a ventilation leakage had been rectified as operations continued.",
+    "Relatives have waited outside the mine and many say they are getting little information. By Monday afternoon a large crowd protested against alleged delays, and police used batons to disperse people and restricted gatherings. The mine is run by a private company under an agreement with ECL."
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo",
+   "section": "world",
+   "scope": "world",
+   "source": "BBC News",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-12-14T06:57:45+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo"
     },
     {
      "source": "Times of India",
      "group": "times-group",
-     "url": "https://timesofindia.indiatimes.com/india/indigo-cancels-269-flights-delhi-route-worst-affected-see-full-list-of-flight-cancellations/articleshow/136713334.cms"
+     "url": "https://timesofindia.indiatimes.com/india/asansol-mine-rescue-coal-india-says-ventilation-leakage-rectified-amid-ongoing-operation/articleshow/136739863.cms"
     }
    ]
   },
   {
-   "id": "147ee710fd9342b7d31e",
-   "title": "Anthropic asks nearly half a million Claude users what they want from AI",
-   "deck": "Its own survey found safer development was the most common request, though the sample is made up of the company's own users.",
+   "id": "bca21dd5f43e443ac589",
+   "title": "Vasseur resigns as Ferrari team principal after a frustrating 2026",
+   "deck": "CEO Benedetto Vigna takes over on an interim basis while the team looks for a successor before the 2027 season.",
    "summary": [
-    "Anthropic has published the results of a survey that asked 490,074 users of Claude and Claude Code how AI has affected their lives and what they want from the company. Anthropic calls it the largest qualitative study of its kind. TechCrunch, which reported the findings on Sunday, stresses that the sample is not representative, because everyone surveyed already uses Anthropic's products and chose to take a 15-minute interview.",
-    "Asked what Anthropic should change, 32 per cent said it should build AI more safely and 27 per cent said access should be improved. Answers varied with national wealth. People in richer countries were more likely to ask for safety, while people in poorer ones more often said AI was too expensive. Responses came from 180 countries.",
-    "Views on pace differed by region. According to the company, calls to slow or pause development were more common in North America, Western Europe and Oceania, and calls to speed up were more common in Central and East Asia. In North America 5.9 per cent wanted a slowdown against 4.0 per cent who wanted faster progress. In East Asia the split was 2.3 per cent against 8.0 per cent.",
-    "On money and work, respondents were mostly positive about the effect on themselves but described the effect on people around them as negative more than 80 per cent of the time. Manual and service workers reported the biggest net benefit. Software and IT staff saw a much smaller gain, and people in media, design and the arts reported more harm than good, especially if self-employed.",
-    "People most wanted AI to change education and learning, work and the economy, and government and politics. They were least keen on change in work and jobs, friendships and social life, and the arts. Many also said they worried about relying on AI too much."
+    "Frederic Vasseur has resigned as Ferrari's Formula 1 team principal with immediate effect, the team announced on Monday. Chief executive Benedetto Vigna will take responsibility for the team on an interim basis, and Ferrari says it will consider internal and external candidates and name a successor before the 2027 season. Vasseur cited \"personal reasons\" after four years in charge and said he decided after the final race in Abu Dhabi.",
+    "The BBC says it ended a season in which Ferrari improved but fell short of its hopes. Their chassis was often the best in the field, but their engine lacked power against Mercedes and later Red Bull and McLaren, and the team finished fourth fastest overall, although Autosport notes a strong first half secured second place in the standings. Lewis Hamilton won at Barcelona and Charles Leclerc at Silverstone. There were also driver-management problems, including a first-lap clash in Mexico and a collision in Las Vegas.",
+    "The timing leaves questions. Both outlets present the decision as Vasseur's own, but the BBC says there will inevitably be doubt about whether Ferrari's leaders, chairman John Elkann, Vigna and Piero Ferrari, pushed him.",
+    "The BBC suggests Christian Horner will be linked but is not a natural fit, since he wants full control and Hamilton is no fan. Other names mentioned are Ferrari's endurance chief Antonello Coletta and McLaren's Andrea Stella, who recently extended his contract."
    ],
-   "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-   "section": "technology",
-   "scope": "technology",
-   "source": "TechCrunch",
-   "sourceGroup": "techcrunch",
-   "publishedAt": "2026-12-13T19:33:17+00:00",
-   "timestampType": "published",
-   "older": false,
-   "updated": false,
-   "kind": "news",
-   "summaryType": "ai-article",
-   "coverage": [
-    {
-     "source": "TechCrunch",
-     "group": "techcrunch",
-     "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
-    }
-   ]
-  },
-  {
-   "id": "fc7346e1d133e05a00a1",
-   "title": "Former OpenAI and Anthropic safety staff turn to lawmakers",
-   "deck": "Two ex-employees have joined the advocacy group Encode, arguing that frontier AI labs cannot be trusted to slow down on their own.",
-   "summary": [
-    "Two former safety employees of leading AI labs have announced that they will push for new laws instead of trying to change their old employers from inside. Gavin Weinberg, who worked at Anthropic, and Jasmine Wang, formerly at OpenAI, have joined Encode, a nonprofit that campaigns for responsible AI development. TechCrunch reported the moves on Saturday, based on interviews with both.",
-    "Weinberg says the labs are locked in a race and are not doing enough to get out of it. He argues that only policy can solve that collective problem. Wang says she was recently fired from OpenAI under what she calls suspicious circumstances; that is her account, and OpenAI's side is not given in the report.",
-    "Encode is co-sponsoring a California bill, SB 27, called the Keeping Human Control of AI Act. As described by TechCrunch, it would give the state escalating powers to force a slowdown, including limits on the computing power used for frontier research and a waiting period after a model's weights are changed before that model can be used to advance AI development. The length of that wait has not been settled.",
-    "A central worry for both is recursive self-improvement, where AI systems help build better AI. Weinberg says that when he joined Anthropic in February, Claude handled about 1 per cent of research and development, and by August about 26 per cent. He also cites a November estimate from the evaluation group METR that AI was behind roughly 80 per cent of the recent speed-up in Anthropic's model progress, a figure METR itself calls highly uncertain."
-   ],
-   "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-   "section": "technology",
-   "scope": "technology",
-   "source": "TechCrunch",
-   "sourceGroup": "techcrunch",
-   "publishedAt": "2026-12-12T18:00:00+00:00",
-   "timestampType": "published",
-   "older": true,
-   "updated": false,
-   "kind": "news",
-   "summaryType": "ai-article",
-   "coverage": [
-    {
-     "source": "TechCrunch",
-     "group": "techcrunch",
-     "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
-    }
-   ]
-  },
-  {
-   "id": "b653e8db96ca948b9bd0",
-   "title": "A small Washington group says the Megaspeed chip case is 'the tip of the iceberg'",
-   "deck": "C4ADS, which helped trace the Singapore firm's ownership, says Nvidia chips are reaching China through several hidden routes.",
-   "summary": [
-    "When Nvidia chief Jensen Huang was questioned in Congress this month about Megaspeed, a Singapore-based company at the centre of a chip-diversion scandal, many people first knew the name from New York Times reporting. TechCrunch has now profiled a little-known supporter of that research: C4ADS, a Washington nonprofit that traces illicit trade networks, from wildlife trafficking to North Korean finance to AI chip smuggling.",
-    "Its executive director, Varun Vira, says what the public has seen so far is only a small part of the problem. He notes that the Times, not C4ADS, uncovered the espionage angles. What his group added was an understanding of how ownership is hidden. Chinese firms, he says, set up cutouts in Southeast Asia that appear to be Singaporean or Malaysian companies.",
-    "A C4ADS report from early September describes three routes for restricted Nvidia chips. The first is direct purchases by universities and research bodies, where it found records of at least 56 chips worth $1.7 million. The second is transshipment: 50 shipments worth about $13.4 million moved through Vietnam, India and Malaysia to Hong Kong and China between 2023 and 2025. The third hides the real buyer behind firms in friendlier countries.",
-    "Megaspeed falls in that third group. The report notes $4.6 billion in Nvidia imports from 2022 to 2025 and a murky ownership history. It does not claim that $4.6 billion of chips reached China. Megaspeed denies wrongdoing, and Nvidia says it has found no evidence of illicit transfers."
-   ],
-   "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
-   "section": "technology",
-   "scope": "technology",
-   "source": "TechCrunch",
-   "sourceGroup": "techcrunch",
-   "publishedAt": "2026-12-13T18:46:34+00:00",
-   "timestampType": "published",
-   "older": false,
-   "updated": false,
-   "kind": "news",
-   "summaryType": "ai-article",
-   "coverage": [
-    {
-     "source": "TechCrunch",
-     "group": "techcrunch",
-     "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/"
-    }
-   ]
-  },
-  {
-   "id": "7d9bd49f7a3238b9e721",
-   "title": "Apple's 2027 could bring smart glasses and a record run of iPhones, report says",
-   "deck": "Bloomberg's Mark Gurman describes a crowded roadmap for the iPhone's 20th year; none of it is confirmed by Apple.",
-   "summary": [
-    "Apple is preparing what could be the busiest product year in its history, according to Mark Gurman of Bloomberg, whose newsletter TechCrunch summarised on Sunday. Apple has not confirmed any of the plans, so everything here should be read as a report about intentions that can still change.",
-    "The iPhone's 20th anniversary is the centrepiece. Gurman says Apple intends to release more iPhones in a single calendar year than ever before. The iPhone 18 and 18e are expected early in the year, as cheaper companions to the iPhone 18 Pro that is already on sale, followed by an iPhone Air 2. In the autumn, three more devices are expected: the iPhone 20 Pro, the iPhone 20 Pro Max and a second-generation iPhone Duo. Names could still change.",
-    "The report also expects Apple's first smart glasses, most likely shown at its developers' conference in 2027. TechCrunch points out that Apple will need to deal convincingly with privacy worries about camera-equipped wearables.",
-    "Other items on the reported list include refreshed MacBook Air, MacBook Neo, iPad Air and MacBook Pro models, a new M7 family of chips, a full redesign of the Apple Watch range, a robotic version of the HomeView smart-home device and AirPods fitted with cameras.",
-    "The thread running through all of it, according to the report, is Siri. Apple is said to be pushing its AI features hard and to be preparing new servers to improve how Apple Intelligence performs."
-   ],
-   "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-   "section": "technology",
-   "scope": "technology",
-   "source": "TechCrunch",
-   "sourceGroup": "techcrunch",
-   "publishedAt": "2026-12-13T21:51:05+00:00",
-   "timestampType": "published",
-   "older": false,
-   "updated": false,
-   "kind": "news",
-   "summaryType": "ai-article",
-   "coverage": [
-    {
-     "source": "TechCrunch",
-     "group": "techcrunch",
-     "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/"
-    }
-   ]
-  },
-  {
-   "id": "767ee64ee5e32685bb50",
-   "title": "Should India's bank customers worry about their money?",
-   "deck": "BBC reporting finds regulators and lenders stepping up cyber defences, while scams aimed at customers cause the bigger losses.",
-   "summary": [
-    "A BBC report asks whether India's bank customers have reason to fear for their savings as cyber-attacks and scams rise around the world. Its answer is mixed. Banks are spending more on defence and the regulator has tightened its rules, but fraud is still growing in value.",
-    "Last month, India's Computer Emergency Response Team and the Indian Cybercrime Coordination Centre warned banks, finance companies and fintech firms that AI-powered attacks could hit payment systems at machine speed by exploiting security gaps. They said fraudsters had in some cases used such gaps to make unauthorised transfers worth tens of millions of rupees. Earlier this month Standard Chartered suspended online and mobile banking in parts of Africa and Asia, including India, after spotting what it called unusual but limited activity, though it did not call it a cyber-attack.",
-    "The Reserve Bank of India tightened its technology-risk rules this year, requiring faster breach reporting and better fraud monitoring. Governor Sanjay Malhotra said last week that the banks are alert. A PwC survey cited by the BBC found 96 per cent of Indian security and finance leaders expect cyber budgets to rise in 2027.",
-    "Bankers say recent breaches at non-bank lenders show that a bank is only as safe as the systems linked to it. Even so, their bigger worry is customers being tricked by fake messages, bogus officials and fake QR codes."
-   ],
-   "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o",
-   "section": "business",
-   "scope": "business",
-   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o",
+   "section": "formula-one",
+   "scope": "formula-one",
+   "source": "BBC Sport",
    "sourceGroup": "bbc",
-   "publishedAt": "2026-12-13T23:34:11+00:00",
+   "publishedAt": "2026-12-14T10:08:00+00:00",
    "timestampType": "published",
    "older": false,
    "updated": false,
@@ -184,233 +452,33 @@
    "summaryType": "ai-article",
    "coverage": [
     {
-     "source": "BBC News",
+     "source": "BBC Sport",
      "group": "bbc",
-     "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o"
-    }
-   ]
-  },
-  {
-   "id": "47c8bd0cf1fd1a64597d",
-   "title": "ATR weighs an Indian assembly line for up to 30 turboprops a year",
-   "deck": "The Airbus–Leonardo venture sees demand for about 300 regional aircraft in India, but wants government support first.",
-   "summary": [
-    "ATR, the turboprop maker owned equally by Airbus and Leonardo, is considering a final assembly line in India that could build 20 to 30 aircraft a year. New chief executive Vittorio Lorenzo Della Bella told The Indian Express that the company is in advanced talks with several Indian partners and could have a plan within months. He sees demand for about 300 turboprops in India over roughly ten years.",
-    "A turboprop uses its engine to turn propellers that pull the plane along. It burns less fuel than a jet and can use short runways, which suits regional hops of 45 to 90 minutes. ATR builds its planes only in Toulouse, so an Indian line would be its second in the world.",
-    "Della Bella says the aim is a wider ecosystem, with local component supply, maintenance and repair work, and eventually assembly. He declined to name partners, a location or an investment figure. The visit, which included a meeting with Civil Aviation Minister K Rammohan Naidu, was his first overseas trip as chief executive.",
-    "The company says the line will not depend on a minimum order from any Indian airline. However, it wants the regional market to be ready first. It suggested continued route subsidies, lower airport and navigation charges and taxes on regional flights, and reserved slots at big airports for regional aircraft that connect smaller towns."
-   ],
-   "url": "https://indianexpress.com/article/business/aviation/atr-eyes-final-assembly-line-in-india-20-30-aircraft-capacity-tap-300-turboprop-demand-11002410/",
-   "section": "business",
-   "scope": "business",
-   "source": "The Indian Express",
-   "sourceGroup": "indian-express",
-   "publishedAt": "2026-12-12T04:01:34+00:00",
-   "timestampType": "published",
-   "older": true,
-   "updated": false,
-   "kind": "news",
-   "summaryType": "ai-article",
-   "coverage": [
+     "url": "https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o"
+    },
     {
-     "source": "The Indian Express",
-     "group": "indian-express",
-     "url": "https://indianexpress.com/article/business/aviation/atr-eyes-final-assembly-line-in-india-20-30-aircraft-capacity-tap-300-turboprop-demand-11002410/"
+     "source": "Autosport",
+     "group": "motorsport-network",
+     "url": "https://www.autosport.com/f1/news/fred-vasseur-resigns-from-ferrari-f1-team-principal-role/10882695/"
     }
    ]
   },
   {
-   "id": "ef47c12b634da0c7ce34",
-   "title": "Modi meets the UK and German leaders at the G20 in Miami",
-   "deck": "The Indian prime minister held bilateral talks on the sidelines of the summit; the readouts come from the leaders and India's foreign ministry.",
+   "id": "37e70ce1eea337c6d377",
+   "title": "Antonelli's title year in numbers: records at 19 and a championship at 20",
+   "deck": "Autosport's statistical review shows the Mercedes driver took ten wins and 18 podiums from 23 races in 2026.",
    "summary": [
-    "Prime Minister Narendra Modi held bilateral meetings with British Prime Minister Andy Burnham and German Chancellor Friedrich Merz on the sidelines of the 21st G20 leaders' summit in Miami, the Times of India reported. Its roundup also lists a meeting with Apple chief Tim Cook, but gives no details in the portion reviewed here.",
-    "After their talks on Sunday, Burnham described a shared outlook and a good personal bond. He said the India–UK trade agreement opens a new chapter and that he has an invitation to visit India, which he will take up as soon as he can. India's foreign ministry spokesperson, Randhir Jaiswal, said on X that the two sides reviewed progress under the Vision 2035 framework, the trade agreement and a technology security initiative, along with cooperation in defence, energy and new technologies.",
-    "The trade agreement, known as CETA, came into force on 15 July. Britain recently announced trade and investment deals with India worth more than £550 million, which it says will create about 2,600 jobs at home.",
-    "Merz called his meeting with Modi great and said cooperation between the two countries is very close. The two leaders had earlier spoken by phone in September, when the countries marked 75 years of diplomatic ties.",
-    "These accounts are mostly official statements from the leaders and the Indian government. They show what each side chose to say about the talks, not an independent assessment of what was agreed. Modi's wider four-nation tour and talks with others at the summit are covered in separate reports."
+    "Kimi Antonelli's first Formula 1 championship will be remembered partly for the records, according to a statistical review by Autosport. He became the youngest pole-sitter at the Chinese Grand Prix, aged 19 years and six months, beating Sebastian Vettel's 2008 mark by about two years. He won that race too and set the fastest lap, making him the youngest to score a hat-trick.",
+    "The records kept coming. He became the youngest championship leader after winning in Japan, the youngest to complete a grand chelem, meaning pole, fastest lap and leading every lap, and the youngest Monaco winner. That Monaco win was his fifth in a row, after China, Japan, Miami and Canada. He then clinched the title at the Mexico City race aged 20 years and two months, with an unassailable lead of 380 points to Max Verstappen's 261, beating Vettel's record age of 23.",
+    "Over the season he won ten of 23 races, took seven poles and nine fastest laps, and stood on the podium 18 times, a total only Verstappen's 2023 season has beaten.",
+    "The review also shows weak spots. Six of his seven poles came in the first half of the year, and a qualifying crash in Baku left him 16th on the grid. He edged team-mate George Russell 15 to 14 in qualifying across the season."
    ],
-   "url": "https://timesofindia.indiatimes.com/india/pm-modi-us-visit-miami-g20-leaders-summit-trump-xi-jinping-top-developments/articleshow/136712633.cms",
-   "section": "world",
-   "scope": "india",
-   "source": "Times of India",
-   "sourceGroup": "times-group",
-   "publishedAt": "2026-12-14T00:29:39+00:00",
-   "timestampType": "published",
-   "older": false,
-   "updated": false,
-   "kind": "news",
-   "summaryType": "ai-article",
-   "coverage": [
-    {
-     "source": "Times of India",
-     "group": "times-group",
-     "url": "https://timesofindia.indiatimes.com/india/pm-modi-us-visit-miami-g20-leaders-summit-trump-xi-jinping-top-developments/articleshow/136712633.cms"
-    }
-   ]
-  },
-  {
-   "id": "21e84c9eb5263e708d96",
-   "title": "Nitish Kumar hands the JD(U) presidency to Sanjay Jha",
-   "deck": "The Bihar party names Jha as president, ending its founder's day-to-day role after his departure as chief minister in April.",
-   "summary": [
-    "Janata Dal (United) has a new national president. Sanjay Kumar Jha, an MP, was elected on Sunday at the party's national executive meeting, with Nitish Kumar himself proposing the name, the Times of India reported. Other members endorsed it. The paper describes the move as the virtual end of Nitish's active role in a party long identified with him.",
-    "Jha, 59, had already been working president and has run much of the party's organisation since Nitish stepped back from daily politics after leaving the chief minister's post in April. The newspaper links that withdrawal to concerns over Nitish's health, citing unnamed sources and its own reporting rather than any statement from him.",
-    "Jha is a graduate of Jawaharlal Nehru University from Madhubani in north Bihar. He started out publishing magazines for competitive exams, which brought him into contact with senior BJP figures, and he has been close to Nitish since 2012. The Times credits his handling of party affairs and his good relations with the BJP leadership for helping the JD(U) recover after its poor showing in the 2020 assembly election, with better results in the 2024 general election and the 2025 Bihar vote.",
-    "At the meeting Nitish reportedly said Jha would now run the party. His son Nishant praised Jha's work as working president, and Jha in turn called Nishant the party's future. That exchange points to how the family may figure in later leadership."
-   ],
-   "url": "https://timesofindia.indiatimes.com/india/end-of-era-nitish-hands-jdu-reins-to-sanjay-jha/articleshow/136709844.cms",
-   "section": "world",
-   "scope": "india",
-   "source": "Times of India",
-   "sourceGroup": "times-group",
-   "publishedAt": "2026-12-13T20:40:23+00:00",
-   "timestampType": "published",
-   "older": false,
-   "updated": false,
-   "kind": "news",
-   "summaryType": "ai-article",
-   "coverage": [
-    {
-     "source": "Times of India",
-     "group": "times-group",
-     "url": "https://timesofindia.indiatimes.com/india/end-of-era-nitish-hands-jdu-reins-to-sanjay-jha/articleshow/136709844.cms"
-    }
-   ]
-  },
-  {
-   "id": "f7e0c6c002ad97d7baef",
-   "title": "Serbia's explosives factory blast kills 14 as thousands remain displaced",
-   "deck": "The cause is still unknown, more than 1,700 people were hurt, and three days of mourning have begun.",
-   "summary": [
-    "The death toll from Saturday's explosions at a state-owned explosives factory near Belgrade has risen to 14, the BBC reports. More than 1,700 people were injured and over 6,000 residents are still out of their homes. The cause is unknown, and officials have urged people not to speculate. Serbia began three days of mourning on Sunday.",
-    "The blasts hit the Prva Iskra plant in Barič in the early hours, destroying most of it and badly damaging nearby homes. Seismologists recorded more than ten detonations in 15 minutes, and the shock registered as a magnitude 2.8 tremor. The factory's director told state television that the first explosion happened in a building where explosives were dried by an automated process that should have been absolutely safe, and that flying equipment may have set off the rest.",
-    "Acting President Aleksandar Čupić said the situation was gradually stabilising, though some detonations of remaining material were still occurring, and that security had been raised at all military and defence-industry sites. The interior minister said the fire was still burning on Sunday evening. Prosecutors leading the inquiry may visit the surrounding area but not yet the factory itself, for safety reasons, and residents are banned from the evacuation zone.",
-    "More than 200 people remain in hospital. Displaced families are being housed at an exhibition venue in Belgrade. Officials are checking air quality, and tap water is still not safe to drink. In nearby Obrenovac a sports centre has been filled with donated mattresses, nappies and food, with more than €2 million in goods given on Saturday alone.",
-    "The plant, founded in 1938, has had deadly accidents before, in 1996 and 2006. Investigators have not said whether safety failures played any part in this one."
-   ],
-   "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o",
-   "section": "world",
-   "scope": "world",
-   "source": "BBC News",
-   "sourceGroup": "bbc",
-   "publishedAt": "2026-12-13T20:14:46+00:00",
-   "timestampType": "published",
-   "older": false,
-   "updated": false,
-   "kind": "news",
-   "summaryType": "ai-article",
-   "coverage": [
-    {
-     "source": "BBC News",
-     "group": "bbc",
-     "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o"
-    }
-   ]
-  },
-  {
-   "id": "a2f5dd471adbd44c7ab3",
-   "title": "Belgium's prime minister resigns after budget talks collapse",
-   "deck": "Bart De Wever stays on as a caretaker while the country looks for a way out of a coalition crisis.",
-   "summary": [
-    "Belgian Prime Minister Bart De Wever resigned on Saturday after his five-party coalition repeatedly failed to agree a budget, the BBC reports. King Philippe accepted the resignation and asked the government to handle day-to-day business, so De Wever stays on in a caretaker role using temporary budgets until a successor is found.",
-    "The deadlock lasted for months. One coalition member, the Socialist party Vooruit, refused to back savings plans agreed by the other four. It wanted higher taxes on the wealthy and smaller cuts to pensions and healthcare. The government was trying to find €10 billion in savings. The king had already turned down an earlier resignation offer in November, to give De Wever time to negotiate.",
-    "In a video statement De Wever said his disappointment was particularly profound and that the crisis had come at the worst possible moment. He defended the cuts, saying the historic rise in public debt could not continue and that without a firmer recovery Belgium risked losing its freedom to make its own choices.",
-    "Reaction was split. Yvan Verougstraete of Les Engagés, a coalition partner, said politicians must rise above party lines and that elections alone would not be enough. Paul Magnette, who leads the opposition Socialist Party, called the episode a waste of time and money and urged a change of course. Belgian media say some parties want a compromise and others want fresh elections."
-   ],
-   "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o",
-   "section": "world",
-   "scope": "world",
-   "source": "BBC News",
-   "sourceGroup": "bbc",
-   "publishedAt": "2026-12-12T15:57:25+00:00",
-   "timestampType": "published",
-   "older": true,
-   "updated": false,
-   "kind": "news",
-   "summaryType": "ai-article",
-   "coverage": [
-    {
-     "source": "BBC News",
-     "group": "bbc",
-     "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o"
-    }
-   ]
-  },
-  {
-   "id": "7ab195d33a43f1f81e7c",
-   "title": "Republicans take the last two House seats as Louisiana runoffs end the midterms",
-   "deck": "Democrats still hold a 260–175 House majority, the largest since 1992, according to the BBC's report.",
-   "summary": [
-    "The final two seats of the American midterm elections have gone to Republicans after runoffs in Louisiana on Saturday, according to the BBC, which relied on projections from its US partner CBS News. Gabe Firment won the state's 5th District and Blake Miguez won the 6th. The runoffs were needed because no candidate took a majority in last month's vote.",
-    "The results leave Democrats with a 260–175 majority in the House, as per the Associated Press figures used by the BBC. The BBC says that is the biggest House majority for either party since 1992. Before the midterms Republicans held 219 seats, counting one independent who voted with them, against 214 for Democrats. Democrats also won the Senate 56–44, taking seats in Republican strongholds including Texas, Ohio and Kansas.",
-    "Louisiana was a Republican gain of one seat. Firment replaces fellow Republican Julia Letlow, and Miguez succeeds Cleo Fields, who announced his retirement this year. The state's boundaries were redrawn in a redistricting fight that created ten additional Republican-leaning seats nationally.",
-    "President Donald Trump congratulated both winners on Truth Social and said they would be fantastic members of Congress. The midterms were widely seen as a verdict on his second term, with the cost of living and the war with Iran on voters' minds.",
-    "The projections are from media organisations rather than from official certification, though the margin leaves little doubt about the overall balance of power in the House."
-   ],
-   "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o",
-   "section": "world",
-   "scope": "world",
-   "source": "BBC News",
-   "sourceGroup": "bbc",
-   "publishedAt": "2026-12-13T11:33:40+00:00",
-   "timestampType": "published",
-   "older": false,
-   "updated": false,
-   "kind": "news",
-   "summaryType": "ai-article",
-   "coverage": [
-    {
-     "source": "BBC News",
-     "group": "bbc",
-     "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o"
-    }
-   ]
-  },
-  {
-   "id": "b25cd3d8340068b04bd8",
-   "title": "Puigdemont returns to Spain after nine years and renews the call for independence",
-   "deck": "The former Catalan leader addressed the regional parliament hours after landing in Barcelona.",
-   "summary": [
-    "Carles Puigdemont, the former Catalan president who fled Spain after the 2017 independence referendum, has returned to Barcelona after nine years in self-imposed exile, the BBC reports. Hours after landing on a chartered flight from Brussels with dozens of supporters, he addressed the regional parliament and called for a separate homeland.",
-    "He told lawmakers that the country needs to guarantee its future and that the formula for doing so exists and works. On arrival he said he hoped no one would ever again have to return from exile, adding that the price had been high but that he would pay it again. The flight, he joked, took an hour and a half but the journey took nine years.",
-    "His return became possible after Spain's Supreme Court ruled in October that he could come back without being arrested. The court upheld the lifting of a warrant linked to the 2017 vote, which Madrid considered illegal. After the vote, direct rule was imposed on Catalonia. Puigdemont is expected to visit his hometown of Amer, where support for him remains strong.",
-    "The political setting has changed. His party, Together for Catalonia, helped Prime Minister Pedro Sánchez win a second term in 2023 in exchange for an amnesty for dozens of independence activists. But last month's Spanish election gave the conservative People's Party and the far-right Vox a majority. Both oppose Catalan independence and have said they will repeal the amnesty law."
-   ],
-   "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko",
-   "section": "world",
-   "scope": "world",
-   "source": "BBC News",
-   "sourceGroup": "bbc",
-   "publishedAt": "2026-12-12T12:33:50+00:00",
-   "timestampType": "published",
-   "older": true,
-   "updated": false,
-   "kind": "news",
-   "summaryType": "ai-article",
-   "coverage": [
-    {
-     "source": "BBC News",
-     "group": "bbc",
-     "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko"
-    }
-   ]
-  },
-  {
-   "id": "8368daa37e58b64ab1fa",
-   "title": "Aston Martin ends its Ondas sponsorship after a backlash",
-   "deck": "The F1 team cut ties with the US drone maker less than a month after announcing a deal that was due to run to 2029.",
-   "summary": [
-    "Aston Martin has ended its partnership with Ondas, a US military contractor, with immediate effect, Autosport reports. The team announced the deal quietly on 18 November, and it was meant to last until the end of 2029. The Florida firm's name appeared on the nose of the AMR26 driven by Fernando Alonso and Lance Stroll in Las Vegas, Qatar and Abu Dhabi, and its logo was due to appear on race suits from 2027.",
-    "The agreement was billed as a long-term platform for engineering exchange, with digital content and hospitality included. It drew criticism because Ondas makes long-range drones, propulsion systems, one-way attack drones and unmanned ground vehicles, and has recently agreed to supply attack drones to Israel's Ministry of Defence. BBC Sport, which also reported the split on Sunday night, described Ondas as a supplier to the Israeli army.",
-    "The team's statement said only that it had decided to end its relationship with Ondas with immediate effect and did not explain why. Autosport adds a claim attributed to The Guardian: several Aston Martin staff are said to have resigned when asked to make marketing material for Ondas. One unnamed source said people left because they felt they were being asked to promote something awful. The team declined to comment on that report or on whether anyone had quit, so the claim is unconfirmed."
-   ],
-   "url": "https://www.autosport.com/f1/news/aston-martin-ends-controversial-ondas-f1-sponsorship-agreement/10882654/",
+   "url": "https://www.autosport.com/f1/news/kimi-antonellis-record-breaking-f1-campaign-in-numbers/10882685/",
    "section": "formula-one",
    "scope": "formula-one",
    "source": "Autosport",
    "sourceGroup": "motorsport-network",
-   "publishedAt": "2026-12-13T19:33:21+00:00",
+   "publishedAt": "2026-12-14T08:11:25+00:00",
    "timestampType": "published",
    "older": false,
    "updated": false,
@@ -420,70 +488,7 @@
     {
      "source": "Autosport",
      "group": "motorsport-network",
-     "url": "https://www.autosport.com/f1/news/aston-martin-ends-controversial-ondas-f1-sponsorship-agreement/10882654/"
-    },
-    {
-     "source": "BBC Sport",
-     "group": "bbc",
-     "url": "https://www.bbc.co.uk/sport/formula1/articles/c6zxvznrkvpko"
-    }
-   ]
-  },
-  {
-   "id": "17e944bddb9ba5e6411a",
-   "title": "Mendis and Rathnayake centuries beat India despite Rohit and Kohli hundreds",
-   "deck": "Sri Lanka chased down 340 with six wickets and 47 balls to spare in the first ODI in Visakhapatnam.",
-   "summary": [
-    "India lost the first one-day international against Sri Lanka in Visakhapatnam on Sunday, even though Rohit Sharma and Virat Kohli both scored hundreds. Sri Lanka chased India's 340 with six wickets in hand and 47 balls to spare, according to the Indian Express match report.",
-    "Kusal Mendis, the visiting captain, reached his century in 81 balls and Pavan Rathnayake, a young batter, also made a hundred. Kohli made 136 and Rohit 116, the Express notes, and its reporter says their stand was worth 230. Kohli's innings was his 56th ODI century. India, however, lost eight wickets for 68 runs in the last 12 overs, which kept them below 400. Captain Shubman Gill later said missing that mark had counted against them.",
-    "The Express's verdict is that the match was lost in the middle overs. After Gurnoor Brar removed both openers, India struggled to take wickets between the 10th and 30th overs, as Sri Lanka collected singles and the odd boundary. Jasprit Bumrah bowled a hostile first spell without luck, and a second burst that conceded 14 in one over took Sri Lanka to 209 for 2.",
-    "Once Mendis passed 100 he took 18 off an over from Brar, and Rathnayake hit four boundaries off Nitish Reddy. Bumrah finally got Rathnayake and Mendis was run out, but by then it was too late. Dew made the ball slippery for the bowlers as well."
-   ],
-   "url": "https://indianexpress.com/article/sports/cricket/kusal-mendis-pavan-rathnayake-hundreds-sri-lanka-defeat-india-11004260/",
-   "section": "sport",
-   "scope": "sport",
-   "source": "The Indian Express",
-   "sourceGroup": "indian-express",
-   "publishedAt": "2026-12-13T16:26:05+00:00",
-   "timestampType": "published",
-   "older": false,
-   "updated": false,
-   "kind": "news",
-   "summaryType": "ai-article",
-   "coverage": [
-    {
-     "source": "The Indian Express",
-     "group": "indian-express",
-     "url": "https://indianexpress.com/article/sports/cricket/kusal-mendis-pavan-rathnayake-hundreds-sri-lanka-defeat-india-11004260/"
-    }
-   ]
-  },
-  {
-   "id": "d072a87386131e0ce810",
-   "title": "Harry Kane is named BBC Sports Personality of the Year",
-   "deck": "The England captain also took the new Men's Footballer of the Year award on a night of BBC honours.",
-   "summary": [
-    "England captain Harry Kane has been named BBC Sports Personality of the Year for 2026, the BBC announced on Sunday. The 33-year-old Bayern Munich striker received the award by video link from Munich, with his children beside him. Athlete Amy Hunt finished second and skeleton racer Matt Weston third in the public vote. Earlier in the evening, Kane also won the inaugural BBC Men's Footballer of the Year award.",
-    "The BBC points to a remarkable year. Kane became only the fifth Englishman to win the Ballon d'Or when he was named the world's best player in October. He scored six goals as England reached the World Cup semi-finals in the United States and finished third. In November he scored in wins over Croatia and Spain that helped England top their Nations League group, and he became the men's team's all-time record appearance-maker.",
-    "Last season he scored 61 goals in 51 club games, the most any Bayern player has managed in a single season. The BBC says that was 19 more than anyone else in Europe's top five leagues and equalled Cristiano Ronaldo's best campaign at Real Madrid. Counting England matches, he scored 73 goals and made eight assists in 65 games.",
-    "He joins Bobby Moore, Paul Gascoigne, Michael Owen, David Beckham and Ryan Giggs as footballers who have won the main prize. In his speech he thanked Bayern and England, his coaches Vincent Kompany and Thomas Tuchel, and his family."
-   ],
-   "url": "https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo",
-   "section": "sport",
-   "scope": "sport",
-   "source": "BBC Sport",
-   "sourceGroup": "bbc",
-   "publishedAt": "2026-12-13T19:42:44+00:00",
-   "timestampType": "published",
-   "older": false,
-   "updated": false,
-   "kind": "news",
-   "summaryType": "ai-article",
-   "coverage": [
-    {
-     "source": "BBC Sport",
-     "group": "bbc",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo"
+     "url": "https://www.autosport.com/f1/news/kimi-antonellis-record-breaking-f1-campaign-in-numbers/10882685/"
     }
    ]
   }
@@ -493,103 +498,103 @@
    "name": "Indian Express",
    "section": "world",
    "status": "ok",
-   "count": 0
+   "count": 60
   },
   {
    "name": "NDTV",
    "section": "world",
    "status": "ok",
-   "count": 0
+   "count": 20
   },
   {
    "name": "The Hindu",
    "section": "world",
    "status": "ok",
-   "count": 0
+   "count": 60
   },
   {
    "name": "Times of India",
    "section": "world",
    "status": "ok",
-   "count": 0
+   "count": 10
   },
   {
    "name": "BBC News",
    "section": "world",
    "status": "ok",
-   "count": 0
+   "count": 14
   },
   {
    "name": "The Guardian",
    "section": "world",
    "status": "ok",
-   "count": 0
+   "count": 35
   },
   {
    "name": "TechCrunch",
    "section": "technology",
    "status": "ok",
-   "count": 0
+   "count": 17
   },
   {
    "name": "The Verge",
    "section": "technology",
    "status": "ok",
-   "count": 0
+   "count": 10
   },
   {
    "name": "BBC News",
    "section": "technology",
    "status": "ok",
-   "count": 0
+   "count": 5
   },
   {
    "name": "Indian Express",
    "section": "business",
    "status": "ok",
-   "count": 0
+   "count": 6
   },
   {
    "name": "BBC News",
    "section": "business",
    "status": "ok",
-   "count": 0
+   "count": 19
   },
   {
    "name": "Economic Times",
    "section": "business",
    "status": "ok",
-   "count": 0
+   "count": 19
   },
   {
    "name": "BBC Sport",
    "section": "formula-one",
    "status": "ok",
-   "count": 0
+   "count": 2
   },
   {
    "name": "Autosport",
    "section": "formula-one",
    "status": "ok",
-   "count": 0
+   "count": 5
   },
   {
    "name": "BBC Sport",
    "section": "sport",
    "status": "ok",
-   "count": 0
+   "count": 49
   },
   {
    "name": "Indian Express",
    "section": "sport",
    "status": "ok",
-   "count": 0
+   "count": 43
   },
   {
    "name": "Gadgets 360",
    "section": "deals",
    "status": "ok",
-   "count": 0
+   "count": 5
   },
   {
    "name": "Indian Express",
