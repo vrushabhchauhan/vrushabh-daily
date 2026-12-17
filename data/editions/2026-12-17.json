@@ -1,0 +1,687 @@
+{
+ "schemaVersion": 1,
+ "date": "2026-12-17",
+ "generatedAt": "2026-12-17T02:12:27.522062+00:00",
+ "timezone": "Asia/Kolkata",
+ "windowHours": 48,
+ "primaryWindowHours": 24,
+ "summaryMode": "original-articles",
+ "localLimit": 1,
+ "stories": [
+  {
+   "id": "fce018add9fc19c063c2",
+   "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+   "deck": "Four state attorneys general have asked a federal court to stop leading AI developers from training and releasing \"high-risk\" systems until independent experts confirm they are safe.",
+   "summary": [
+    "Attorneys general from Kentucky, New Hampshire, New Mexico and Rhode Island filed a joint federal complaint on Wednesday against some of the world's most powerful AI developers. The defendants are Anthropic, Alphabet, Meta, OpenAI and SpaceX, along with the Chinese firms Alibaba, DeepSeek, Moonshot AI and Z.ai. The states want a judge to halt development and release of what they call \"high-risk AI\" until its safety has been independently verified.",
+    "The legal approach is deliberately old-fashioned. Rather than waiting for Congress or state legislatures to pass AI-specific laws, the attorneys general rely on long-standing doctrines: negligence, public nuisance, the rule on \"abnormally dangerous\" or \"ultrahazardous\" activities, and the federal law protecting children's online privacy. New Mexico's attorney general, Raúl Torrez, told reporters the states are \"not creating new law\" and need not wait for a catastrophe to occur before asking a court to act. This is the official position of the states, set out in their complaint, and it has yet to be tested in court.",
+    "The remedies they seek are specific. They want independent oversight, at least 10 per cent of each company's computing power set aside for safety research, strict liability for harm caused by high-risk systems, and stronger controls to stop models escaping their training environments. The complaint says this has happened several times since July. The suit does not ask for money damages and does not target everyday commercial AI tools.",
+    "Anthropic said it agrees that AI needs strong government oversight but disagrees with the claims in the suit. The BBC said it had approached the other companies for comment, and no response from them is reported. Rhode Island's attorney general, Peter Neronha, said the AI race poses an immediate danger to the state and its people.",
+    "The case lands in a charged political climate. President Donald Trump has dismissed AI safety fears as a hoax, while Democrats campaigned on tougher regulation in last month's midterm elections. The companies named have themselves publicly warned of serious risks from advanced AI, a point the states lean on heavily in their filing."
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o",
+   "section": "technology",
+   "scope": "technology",
+   "source": "BBC News",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-12-17T01:19:32+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o"
+    },
+    {
+     "source": "TechCrunch",
+     "group": "techcrunch",
+     "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
+    }
+   ]
+  },
+  {
+   "id": "8518ed88916f0a01ca12",
+   "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+   "deck": "Sworn statements filed in the states' AI lawsuit say safety commitments were loosened or reframed around product launches. The companies have not accepted the characterisation, and the claims are unproven.",
+   "summary": [
+    "Newly public sworn statements from former employees of Anthropic and OpenAI allege that commercial pressure shaped how both companies handled AI safety. The statements were filed on Wednesday as part of the lawsuit brought by four state attorneys general. These are allegations by individuals who have left the companies. They have not been tested in court.",
+    "Mrinank Sharma, a former Anthropic researcher, says the company revised its security policy about a week before launching Claude Opus 4 in May 2025. He alleges the change dropped sophisticated insiders, including those compromised by nation-states, from the threats it had to defend against, and that the decision to launch felt like it was made on \"vibes\". He also cites an internal message from chief executive Dario Amodei saying security was held together with \"bobby pins and duct tape\". Sharma adds that Anthropic changed its Responsible Scaling Policy again in February.",
+    "At OpenAI, two former staff, Jasmine Wang and Tomek Korbak, both say they were fired in October. Wang alleges that teams launching a model were allowed to approve their own safety cases, and that there was pressure to shorten the time outside experts had to examine models. Korbak alleges that safety researchers were often asked to justify launch decisions after they had been made, including by presenting evidence of misbehaviour in a more positive light.",
+    "OpenAI did not respond to TechCrunch's request for comment. Anthropic pointed to an earlier statement in which it said it agrees AI needs strong oversight but disagrees with the lawsuit. It did not address the individual statements. Both companies say they have invested heavily in safety. The filings raise a broader question that regulators now have to answer: whether firms can be trusted to decide for themselves what level of risk is acceptable."
+   ],
+   "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+   "section": "technology",
+   "scope": "technology",
+   "source": "TechCrunch",
+   "sourceGroup": "techcrunch",
+   "publishedAt": "2026-12-17T00:21:58+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "TechCrunch",
+     "group": "techcrunch",
+     "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+    }
+   ]
+  },
+  {
+   "id": "c4216e1eab126aa1a110",
+   "title": "Google launches Titanium, its first dedicated frontier cyber model",
+   "deck": "Google has released a dedicated cyber-security model to a small group of partners and says early testers used it to find more than 100 previously unknown software flaws in two days.",
+   "summary": [
+    "Google has launched Titanium, which it describes as its first dedicated frontier AI model for cyber security. Access is limited to a small circle of partner organisations. Google calls the model state-of-the-art and says it beats rival cyber models from OpenAI and Anthropic on several benchmarks, including WebExploitBench, SRE Bench and SEC-bench Pro. These are Google's own claims and have not been independently checked.",
+    "The company says Titanium is built for seven kinds of security work: finding vulnerabilities, exploiting them, penetration testing, patching bugs, reverse-engineering malware, helping security operations teams, and AI red teaming. After sharing the model with five researchers and research groups, Google says they used it to uncover more than 100 zero-day vulnerabilities in critical internet systems within 48 hours. A zero-day is a flaw that the software's maker does not yet know about.",
+    "Titanium follows Gemini 4 Carbon, Google's latest general frontier model, released in late October, which already showed strong skills at finding and fixing flaws. It joins a growing field of cyber-focused models from rivals. Security is one area where generative AI is earning real revenue, partly because the same technology is also making attackers faster. Recent weeks have brought several incidents involving AI-assisted hacking tools, and officials fear automated attacks may be about to increase."
+   ],
+   "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+   "section": "technology",
+   "scope": "technology",
+   "source": "TechCrunch",
+   "sourceGroup": "techcrunch",
+   "publishedAt": "2026-12-16T22:01:11+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "TechCrunch",
+     "group": "techcrunch",
+     "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
+    }
+   ]
+  },
+  {
+   "id": "237c3e6073d12d69219c",
+   "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+   "deck": "Nvidia's chief executive reportedly told a closed House hearing of more encounters with foreign nationals than he had previously acknowledged, deepening a scandal that touches chip export controls.",
+   "summary": [
+    "Nvidia chief executive Jensen Huang admitted in a classified House Intelligence Committee hearing last week to sexual relations with more foreign nationals than he had previously acknowledged, according to the BBC. The New York Times first reported it, and Reuters and other outlets followed. A source familiar with the proceedings told the BBC the reporting was accurate. The timing of the relationships is unclear.",
+    "Huang resigned in November after revelations of an affair with Alice Huang, an executive at the Singapore data-centre firm Megaspeed and no relation. Some US officials accuse her of links to Chinese intelligence, which Beijing denies. Megaspeed, a major Nvidia customer, is under investigation in the United States and Singapore over suspected smuggling of Nvidia chips to China. Huang was reinstated weeks later after President Donald Trump pressed the board.",
+    "Earlier this month Huang told the House Foreign Affairs Committee he had no other affairs with foreign nationals after January 2023. His spokesperson says that testimony remains accurate and that none of his other congressional testimony contradicts it. The reported admission came in answer to a question from Republican Representative Elise Stefanik about how many countries his partners came from. The Times said he acknowledged at least one encounter in Taiwan.",
+    "Pressure is building on several fronts. Commerce Secretary Howard Lutnick is due before the Senate banking committee on Thursday to answer questions about what his department knew about chips reaching China. The New York attorney general, Letitia James, has also opened an investigation and subpoenaed the company last month, according to reports the BBC confirmed. Huang has said he believes some chips reached China, but not through Nvidia or its direct customers."
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo",
+   "section": "technology",
+   "scope": "technology",
+   "source": "BBC News",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-12-17T00:18:13+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo"
+    },
+    {
+     "source": "TechCrunch",
+     "group": "techcrunch",
+     "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/"
+    }
+   ]
+  },
+  {
+   "id": "210cef58d6b553de63c7",
+   "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+   "deck": "Google will pay the largest penalty the US consumer regulator has imposed under its children's privacy law and will let schools switch off AI features in Search.",
+   "summary": [
+    "Google has agreed to pay a record $1 billion to the US Federal Trade Commission to settle allegations that it pushed its AI tools onto children without parental consent. It is the largest penalty ever imposed under the Children's Online Privacy Protection Act, passed in 1998. The previous record was a settlement with TikTok last summer.",
+    "The FTC's consumer protection chief, Christopher Mufarrige, called the deal historic and said Google had embedded AI so deeply into Search that parents could not turn it off. \"Parents, not technology companies, get to decide when and how their children interact with powerful new technologies,\" he said. Those are the regulator's allegations as announced with the settlement.",
+    "Google also reversed a policy announced last month. At that point it said schools that banned AI would lose access to Google Search. That drew an outcry from schools, parents and about 1,000 of Google's own employees who signed a petition. Under the settlement, schools and parents will be able to choose a version of Search without AI Overviews, AI Mode and Lens. A mock-up shows it looking much like Google Search from a few years ago. Google says the controls will arrive globally in the coming months."
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo",
+   "section": "technology",
+   "scope": "technology",
+   "source": "BBC News",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-12-16T21:15:58+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo"
+    }
+   ]
+  },
+  {
+   "id": "c414574a156a19413572",
+   "title": "Meta's Muse can now make images and videos, so brace for holiday AI slop",
+   "deck": "Meta has added image and video creation to its Muse assistant and begun rolling Muse out to its smart glasses in the United States as a beta feature.",
+   "summary": [
+    "Meta has added image and video generation to Muse, its consumer AI agent, with chief executive Mark Zuckerberg announcing two new models, Muse Video 2 and Muse Image 2, from Meta's Superintelligence Labs. Users can describe a scene and Muse produces it, then edit it through follow-up prompts, such as swapping steam for confetti. Meta is pitching the tools as a creative studio for small businesses making ads and for creators.",
+    "The video model produces clips of up to 30 seconds, though Meta says it can chain several into a longer story. The company claims Muse can keep characters and settings consistent across scenes if given an image or video as a reference. Those claims come from Meta's own promotional material. Content is built to be shared easily across Meta's apps and messaging services, which TechCrunch notes will probably mean a flood of low-quality AI material over the holidays.",
+    "Separately, Meta has begun rolling Muse out to its AI glasses in the US as a beta. Users can wake the glasses using their Muse's name, set reminders for things they see while shopping, add an event from a flyer to a calendar, and continue a task on a phone. Some features are missing for now, including Live AI, autocapture, navigation and some music integrations, and only one assistant, Muse or Meta AI, can be active at a time."
+   ],
+   "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+   "section": "technology",
+   "scope": "technology",
+   "source": "TechCrunch",
+   "sourceGroup": "techcrunch",
+   "publishedAt": "2026-12-17T01:09:22+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "TechCrunch",
+     "group": "techcrunch",
+     "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
+    },
+    {
+     "source": "The Verge",
+     "group": "the-verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse"
+    }
+   ]
+  },
+  {
+   "id": "9320e06b9b19d0ff696a",
+   "title": "Tesla kicks off regulatory push to bring robotaxi service to California",
+   "deck": "Tesla has applied for a permit to test driverless cars on California roads, the second of several approvals it needs before it can run a commercial robotaxi service.",
+   "summary": [
+    "Tesla has applied to the California Department of Motor Vehicles for a permit to test driverless vehicles on public roads. Bloomberg first reported the application, and the DMV confirmed it to TechCrunch. The agency said it is the only driverless testing application it is currently reviewing, and it declined to comment further on a pending application.",
+    "The step matters because Tesla today holds only a permit to test automated vehicles with a human behind the wheel. A driverless testing permit would let it remove the human safety monitor during tests. After that, it would have to win a deployment permit from the DMV, the status already held by Waymo, Zoox, Nuro and Mercedes-Benz for its hands-off, eyes-off highway driving system. Deployment permits set where and when a company may operate.",
+    "That is why the service in San Francisco looks different from what Tesla may eventually want. Customers can hail a car through a dedicated Tesla robotaxi app, but none of the vehicles are driverless. The new application suggests the company wants to change that, though the process involves two regulators and is likely to take a long time."
+   ],
+   "url": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/",
+   "section": "technology",
+   "scope": "technology",
+   "source": "TechCrunch",
+   "sourceGroup": "techcrunch",
+   "publishedAt": "2026-12-16T22:30:49+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "TechCrunch",
+     "group": "techcrunch",
+     "url": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/"
+    }
+   ]
+  },
+  {
+   "id": "0089c32502ed78a0b07e",
+   "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+   "deck": "Cyera, which sells software to monitor and approve the actions of AI agents, has raised $1 billion at a $20 billion valuation, up from $12 billion in June.",
+   "summary": [
+    "Cyera, a New York cybersecurity company, has raised $1 billion in a funding round that values it at $20 billion. The announcement came on Wednesday. In June the company said it was worth $12 billion, so the valuation has risen by two-thirds in about six months.",
+    "The round was led by Cyberstarts, an Israeli venture firm focused on cyber security, and included Goldman Sachs, Accel, Sequoia and Blackstone among others, according to the company's announcement as reported by TechCrunch. Cyera says it will spend the money on international expansion and on its go-to-market strategy.",
+    "The pitch is about control. As companies let AI agents act on their behalf, they worry about what those agents can see and do. Cyera sells a platform called Omni that monitors and approves agent actions in real time, deciding \"whether an agent should be allowed to act on a given piece of data\", in the company's words. A newer addition, Agent Guardian, gives companies visibility into agent activity and the ability to intervene while it runs.",
+    "Cyera was founded in 2021 by former members of Unit 8200, Israel's signals-intelligence agency, and had a development centre in Israel as of last summer. The size of the round reflects how much investor money is flowing towards AI security, a field that has grown alongside concern about agents and automated attacks. The valuation is the company's own announced figure, and nothing here has been independently audited."
+   ],
+   "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+   "section": "technology",
+   "scope": "technology",
+   "source": "TechCrunch",
+   "sourceGroup": "techcrunch",
+   "publishedAt": "2026-12-16T19:13:34+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "TechCrunch",
+     "group": "techcrunch",
+     "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"
+    }
+   ]
+  },
+  {
+   "id": "6b09dccf4dd5616f43a8",
+   "title": "Ramp's valuation nearly doubles in 6 months with $3B raise",
+   "deck": "The corporate-spending platform is raising $3 billion at a $78 billion valuation, its third round of the year, as it pushes deeper into AI tools for finance teams.",
+   "summary": [
+    "Ramp, the expense-management company, is raising a $3 billion primary financing round at a $78 billion valuation. A primary round means the company is issuing new shares and receiving fresh capital, rather than existing holders selling. Ramp says most large investors bought extra shares to keep their stakes from being diluted. It is also preparing an employee tender this month so staff can sell shares to investors, a person familiar with the matter told TechCrunch.",
+    "This is the company's third raise this year. Two months ago it raised $1.85 billion at a $60 billion valuation, and in June it raised $750 million at $44 billion. Coatue Management led the latest round, with Thrive Capital, Founders Fund and TPG also taking part.",
+    "The new money will go towards its AI products. They include Router, which matches each task to the most suitable AI model by performance and cost, Glass, a shared workspace for building prototypes, and Inspect, a coding agent that Ramp says wrote 74 per cent of its internal pull requests last month. Ramp also publishes data on how businesses spend on AI. Earlier this month it reported that spending on AI is trending up while overall token spending is flat, partly because of price cuts."
+   ],
+   "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+   "section": "business",
+   "scope": "business",
+   "source": "TechCrunch",
+   "sourceGroup": "techcrunch",
+   "publishedAt": "2026-12-16T15:54:58+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "TechCrunch",
+     "group": "techcrunch",
+     "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/"
+    }
+   ]
+  },
+  {
+   "id": "6d41dc156fca3ef76470",
+   "title": "Australia cyber-attacks: what we know so far about the wave of data breaches",
+   "deck": "A wave of breaches has hit more than 30 Australian organisations, exposing personal data on a huge scale and leaving Woolworths' online shopping offline into next year.",
+   "summary": [
+    "A run of cyber-attacks over recent weeks has hit more than 30 Australian businesses and organisations, along with several government bodies, and has exposed the personal data of tens of millions of people, according to the Guardian's running summary. The list includes Woolworths, Big W, Bunnings, Australia Post, NAB, Dan Murphy's, Chemist Warehouse and DoorDash, as well as the federal attorney general's department, the Queensland justice department and the NSW police website.",
+    "Woolworths told the public on 4 December that its customer database had been hacked, affecting up to 14 million people, including members of its Everyday Rewards scheme. Three days later, records said to hold emails and phone numbers of millions of its customers appeared on the dark web, with a seller asking between US$100,000 and US$200,000. Woolworths said the data had not been verified. On 8 December it took its online shopping offline after a second attack, and the BBC reports that its hacked websites will stay down until next year.",
+    "The federal government has urged people to protect themselves in what it calls a new era of constant breaches, and a parliamentary inquiry is weighing up the response. Details of who is responsible, and whether the incidents are linked, are still being established, and the figures above come from company statements and press reports."
+   ],
+   "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update",
+   "section": "world",
+   "scope": "world",
+   "source": "The Guardian",
+   "sourceGroup": "guardian",
+   "publishedAt": "2026-12-17T00:48:04+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Guardian",
+     "group": "guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update"
+    },
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo"
+    }
+   ]
+  },
+  {
+   "id": "6df61f07764b75926992",
+   "title": "Interest rate vote on knife-edge ahead of decision",
+   "deck": "The Bank of England decides on interest rates at midday. Most analysts expect a rise to 4.25 per cent, but the vote is expected to be close and a hike is not certain.",
+   "summary": [
+    "The Bank of England will announce its interest rate decision at midday on Thursday, and the outcome is expected to be tight. Most analysts and traders expect a pre-Christmas rise in the base rate from 4 per cent to 4.25 per cent. But this week's data showing steady inflation and prices rising faster than wages mean an increase is not certain. The decision is expected to split the rate-setters either way.",
+    "The Bank raised rates in November for the first time in more than three years, taking them from 3.75 per cent to 4 per cent. Governor Andrew Bailey has laid the groundwork for one more rise in the near term. Paul Dales, chief economist at Capital Economics, said a rise to 4.25 per cent was \"more likely than not\" even though inflation held at 3.6 per cent in November, adding that it could be the last hike, with rates possibly falling again by the end of 2027.",
+    "For households the effects cut both ways. Moneyfacts says average easy-access savings pay 2.72 per cent, below inflation, with under a third paying above 3.6 per cent. Average two-year and five-year fixed mortgages are about 5.95 per cent and 5.94 per cent. UK Finance estimates a quarter-point rise would add about £30.72 a month for tracker mortgage holders and £14.28 for those on standard variable rates. The article was published before the decision, so the result is not reported here."
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+   "section": "business",
+   "scope": "business",
+   "source": "BBC News",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-12-17T00:07:29+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": "6df0def291940bbcead4",
+   "title": "Beyond FTA, India and EU deepen defence, tech, research ties",
+   "deck": "On the day it signed its trade pact with the European Union, India also agreed deeper ties on research, technology, clean energy and maritime security.",
+   "summary": [
+    "India and the European Union signed the legal documents completing their free trade agreement in Brussels on Wednesday, ending talks that began 25 years ago. Commerce Minister Piyush Goyal said the deal was the third in six days, after India announced the substantial completion of talks with Canada on 12 December and the first tranche of a trade agreement with the United States on 14 December. Goyal said the three cover 30 countries accounting for about half of global GDP. Those figures are the minister's own.",
+    "The agreement was not the only outcome. External Affairs Minister S Jaishankar listed several others. Indian researchers, universities and companies will be associated with Horizon Europe, one of the world's largest research programmes. The India-EU Trade and Technology Council will be upgraded, and a partnership platform on climate support will help finance industrial decarbonisation projects in India. The EU naval mission Atalanta and the Indian Navy also agreed an operational framework to improve safety for seafarers and shipping.",
+    "Times of India headlines also point to two related items: officials working on ways to handle the EU's carbon border tax, which affects Indian exports, and a separate India-Belgium mobility pact. The reports reviewed here do not set out how the trade terms will phase in."
+   ],
+   "url": "https://indianexpress.com/article/business/beyond-fta-india-and-eu-deepen-defence-tech-research-ties-11009145/",
+   "section": "world",
+   "scope": "india",
+   "source": "Indian Express",
+   "sourceGroup": "indian-express",
+   "publishedAt": "2026-12-16T22:33:40+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Indian Express",
+     "group": "indian-express",
+     "url": "https://indianexpress.com/article/business/beyond-fta-india-and-eu-deepen-defence-tech-research-ties-11009145/"
+    },
+    {
+     "source": "NDTV",
+     "group": "ndtv",
+     "url": "https://www.ndtv.com/india-news/in-6-days-india-seals-3-major-trade-pacts-covering-50-of-global-gdp-12475511"
+    }
+   ]
+  },
+  {
+   "id": "8037c6e999a1710d7741",
+   "title": "Bengal mine explosion HIGHLIGHTS: 18 dead; 60-61 believed to be inside during blast; PM Modi announces ₹2 lakh ex-gratia",
+   "deck": "The death toll in the Chinakuri coal mine explosion has reached 18, with about 40 workers still believed trapped and families angry at the lack of information.",
+   "summary": [
+    "The toll from the explosion at the Chinakuri No. 3 colliery in West Bengal's Paschim Bardhaman district rose to 18 on Wednesday, after rescuers found 10 more bodies inside the underground mine, officials said. Only eight bodies have been recovered so far, and seven were sent to Burdwan Medical College and Hospital for identification and post-mortems. Around 40 workers are still believed to be trapped.",
+    "The blast happened on Sunday evening at the mine, which belongs to Eastern Coalfields Limited. Chief Minister Suvendu Adhikari told the state Assembly that one worker had died and 57 were trapped, and that a build-up of methane gas was the likely cause. That is an early assessment rather than a finding of an investigation. Rescue work picked up after midnight on Tuesday when the Army joined the NDRF, the SDRF, police, fire services and rescue teams from several coal companies. The government has also asked for help from Australian professor Arnold Dix, who advised on the 2023 Silkyara tunnel rescue in Uttarakhand.",
+    "Tensions rose outside the site as relatives confronted the district magistrate, demanding to know who was dead or missing, and pressing to see the recovered bodies and to be given a list of the dead. Families alleged that 15 trapped workers had no lamp numbers recorded, and an altercation broke out with security forces. The district magistrate said the government would communicate the information that needs to be made public."
+   ],
+   "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-death-toll-live-updates-december-16-2026/article71820747.ece",
+   "section": "world",
+   "scope": "india",
+   "source": "The Hindu",
+   "sourceGroup": "the-hindu",
+   "publishedAt": "2026-12-16T21:07:30+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Hindu",
+     "group": "the-hindu",
+     "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-death-toll-live-updates-december-16-2026/article71820747.ece"
+    }
+   ]
+  },
+  {
+   "id": "39a1a23cb4c159513d5e",
+   "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+   "deck": "Israel says artillery fire \"inadvertently\" hit a UN position in the Golan Heights, killing four Nepalese soldiers and wounding 12 more.",
+   "summary": [
+    "Four Nepalese peacekeepers were killed on Wednesday when Israeli artillery fire struck their position in the Mount Hermon area of southern Syria, a UN official confirmed. The UN secretary general said 12 other Nepalese members of the UN Disengagement Observer Force, known as UNDOF, were wounded. Some of the injured were taken to hospitals in Israel.",
+    "The Israeli military described the strike as inadvertent and said it regretted the \"unintended hit\" on the UN facility. Israel's government expressed deep regret to Nepal and announced an investigation. The Israeli public broadcaster Kan, citing military sources, reported that an artillery battery was supposed to fire a single shell over UNDOF position 12A into an open area as part of an exercise, but the shell fell short. That account is not independently confirmed.",
+    "The incident adds to tension in an area Israel moved into after the fall of Bashar al-Assad two years ago, entering the demilitarised buffer zone and the summit of Mount Hermon. Israel has said it will keep a security zone in Syria indefinitely. UNDOF was created after a 1974 disengagement agreement to monitor the buffer zone and had 952 military personnel as of June, most from Nepal, Uruguay, India, Fiji and Kazakhstan."
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no",
+   "section": "world",
+   "scope": "world",
+   "source": "BBC News",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-12-17T01:00:52+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no"
+    }
+   ]
+  },
+  {
+   "id": "fd95c5444f8706df871c",
+   "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+   "deck": "Russia and Ukraine have exchanged 2,004 prisoners of war over two days in Belarus in the biggest swap of the war, attended by two US envoys.",
+   "summary": [
+    "Russia and Ukraine exchanged a further 502 prisoners each on Wednesday, bringing the total over two days to 2,004 in what is the largest swap since Russia's full-scale invasion began in February 2022. The exchange took place in Belarus in the presence of US special envoys Steve Witkoff and Jared Kushner. Ukraine said those freed on its side ranged in age from 21 to 63.",
+    "Kushner said 3,404 people would be exchanged in total, although that figure has not been reached yet. The Russian news agency Tass reported that 700 more servicemen would be swapped by the end of the year. Kushner called the day a great breakthrough, and Witkoff said it was \"a pretty amazing day\". The two envoys later crossed into Ukraine with the freed prisoners and met Ukraine's negotiating team at the border.",
+    "Kushner also mentioned three planned 48-hour ceasefires, on 24 and 25 December, at New Year and at Orthodox Christmas in January, which both sides have said they will observe. They would give about six days of calm if they hold. But the Kremlin has shown no sign of dropping its maximalist demands, and Russian strikes continue. Nine people were killed across Ukraine on Tuesday, and one more died in Kharkiv on Wednesday."
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o",
+   "section": "world",
+   "scope": "world",
+   "source": "BBC News",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-12-16T14:22:58+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o"
+    }
+   ]
+  },
+  {
+   "id": "ec9d82e2b7acb28dfe30",
+   "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
+   "deck": "The US Supreme Court will hear the Justice Department's argument that a federal law shields Donald Trump from the $83 million defamation verdict won by writer E Jean Carroll.",
+   "summary": [
+    "The US Supreme Court has agreed to review the $83 million defamation judgement that writer E Jean Carroll won against President Donald Trump in 2024. The court said on Wednesday it will consider a petition from the Justice Department. The department argues that the Westfall Act, which protects federal employees from personal liability for actions taken as part of their job, means the government rather than Trump should have been the defendant.",
+    "The department says Trump was a federal employee when he said in 2019 that Carroll had invented her allegations of sexual abuse, and that he was speaking in that role. A justice department spokesperson said it was pleased the court took the case. The jury's $83 million award rested on Carroll's complaint that Trump defamed her by saying she made up the claims to boost sales of a book.",
+    "The review does not reopen a separate verdict. In 2023 a New York jury unanimously found Trump liable for sexually abusing Carroll in a Bergdorf Goodman dressing room in the mid-1990s and for defaming her afterwards. The Supreme Court previously rejected his appeals, so that verdict is final, and he paid the amount plus interest in July. Trump has repeatedly denied wrongdoing and says he has never met Carroll.",
+    "A spokesman for Trump's personal legal team called the cases \"hoaxes\" and a \"Democrat-funded travesty\" and said Trump is fighting to ensure that future presidents are not subject to the weaponisation of the legal system. The case will turn on whether remarks made as president, about a matter predating his time in office, can count as part of the job."
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo",
+   "section": "world",
+   "scope": "world",
+   "source": "BBC News",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-12-16T21:50:42+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo"
+    }
+   ]
+  },
+  {
+   "id": "68a039227ec0706594dd",
+   "title": "Ferrari reveals name and launch date for 2027 F1 car",
+   "deck": "Ferrari will unveil the SF-27 at Maranello on 17 February and run it for five laps the same day, even as the team searches for a new boss.",
+   "summary": [
+    "Ferrari has named its 2027 Formula 1 car the SF-27 and will launch it at its Maranello base on Wednesday 17 February. Chief executive Benedetto Vigna revealed the details at Ferrari's annual Christmas lunch with selected media, including Autosport. The car will then join the other ten teams at F1's second mass launch event in Milan the following night.",
+    "It will make its first run on launch day, with a shakedown at Ferrari's Fiorano circuit. Under the rules, the run is limited to 15 kilometres, about five laps, shared by Charles Leclerc and Lewis Hamilton. The SF-27 was designed under technical director Loic Serra and aims to improve on this year's SF-26, which won two races, one for each driver.",
+    "Ferrari finished second to Mercedes in the 2026 championship. It had a strong chassis but lacked power-unit performance, and its competitiveness faded over the last four races.",
+    "The bigger question is who will be in charge by February. Ferrari announced the surprise resignation of team principal Fred Vasseur on Monday, and Vigna is the interim boss. He declined to name a successor but promised an announcement before the season starts. \"We don't need big names, we need leadership,\" he said, describing it as a mix of willingness to improve and \"confident humility\". F1's Milan event has already sold out after 370,000 pre-registrations, and Williams has said it will show its new livery on 8 February in London."
+   ],
+   "url": "https://www.autosport.com/f1/news/5pm-gmt-ferrari-reveals-name-and-launch-date-for-2027-f1-car/10883314/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "section": "formula-one",
+   "scope": "formula-one",
+   "source": "Autosport",
+   "sourceGroup": "motorsport-network",
+   "publishedAt": "2026-12-16T17:00:02+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Autosport",
+     "group": "motorsport-network",
+     "url": "https://www.autosport.com/f1/news/5pm-gmt-ferrari-reveals-name-and-launch-date-for-2027-f1-car/10883314/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
+    }
+   ]
+  },
+  {
+   "id": "a958db3483b8b1337bfa",
+   "title": "Wolff on why he doesn’t like F1 team orders: 'It puts a shadow onto a championship'",
+   "deck": "The Mercedes team principal explains why he told his drivers to stop racing in Qatar and why he generally avoids imposing team orders.",
+   "summary": [
+    "Mercedes team principal Toto Wolff has described the moment he stepped in during the Qatar Grand Prix, where George Russell and the new world champion, Kimi Antonelli, started on the front row and fought hard early on. By lap four, Wolff pressed the radio button himself and said, \"Enough of the racing.\" Mercedes took a one-two, although Russell finished second after early damage.",
+    "Wolff said the normal protocol is for race engineers to relay messages when drivers are on a straight, but the fight was getting too heated for that. He said he could not recall doing it many other times. The order came even though Mercedes had already clinched both 2026 world titles.",
+    "That freedom has had a cost. Mercedes lost a win to Ferrari's Lewis Hamilton in Barcelona after its own drivers fought each other, though a similar duel in Montreal did not stop them winning. Antonelli also beat Russell in a close battle at Monza. Wolff admitted the drivers sometimes go too far and put the cars at risk, and he said they forget what was agreed when the visor goes down. In those cases, he said, the team must step in. His comments came on the Nu Silver Arrows Radio Show."
+   ],
+   "url": "https://www.autosport.com/f1/news/wolff-on-why-he-doesnt-like-f1-team-orders-it-puts-a-shadow-onto-a-championship/10883181/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "section": "formula-one",
+   "scope": "formula-one",
+   "source": "Autosport",
+   "sourceGroup": "motorsport-network",
+   "publishedAt": "2026-12-16T11:15:09+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Autosport",
+     "group": "motorsport-network",
+     "url": "https://www.autosport.com/f1/news/wolff-on-why-he-doesnt-like-f1-team-orders-it-puts-a-shadow-onto-a-championship/10883181/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
+    }
+   ]
+  },
+  {
+   "id": "454ada14658c9f078a6a",
+   "title": "MI Players List for IPL 2027: Mumbai break bank for Matheesha Pathirana, snap him for Rs 28 crore",
+   "deck": "Mumbai Indians paid Rs 28 crore for Sri Lankan pacer Matheesha Pathirana at the IPL 2027 mini-auction, after trading for Arshdeep Singh and handing Rohit Sharma back the captaincy.",
+   "summary": [
+    "Mumbai Indians made the biggest splash of their IPL 2027 mini-auction by paying Rs 28 crore for Sri Lankan fast bowler Matheesha Pathirana. They entered the auction with nine places to fill and a purse of Rs 30.25 crore, so the Pathirana deal used most of their money. They then added seven other players, including Andhra all-rounder SDNV Prasad and uncapped names such as Krish Bhagat and Divyansh Joshi, each for Rs 30 lakh.",
+    "The auction followed a busy trade window. Mumbai traded captain Hardik Pandya to Punjab Kings in exchange for Arshdeep Singh, India's leading wicket-taker in T20 internationals, at a price of Rs 18 crore. Late last month the five-time champions also announced that Rohit Sharma would be reinstated as captain, as they try to end a seven-year wait for a title next summer.",
+    "Among the players released were Trent Boult, Deepak Chahar and Keshav Maharaj, along with Hardik Pandya through the trade. The retained core includes Jasprit Bumrah, Suryakumar Yadav, Tilak Varma, Quinton de Kock, Will Jacks, Ryan Rickelton, Mitchell Santner, Shardul Thakur and Corbin Bosch.",
+    "The Indian Express also reported separately that the tournament is due to start on 27 March. With Bumrah, Arshdeep Singh and Pathirana all on the roster, Mumbai now have three of the more expensive and better-known fast bowlers in the competition, and Rohit's return gives the batting order a familiar leader."
+   ],
+   "url": "https://indianexpress.com/article/sports/cricket/mi-full-squad-ipl-2027-auction-mumbai-indians-players-list-price-11007191/",
+   "section": "sport",
+   "scope": "sport",
+   "source": "Indian Express",
+   "sourceGroup": "indian-express",
+   "publishedAt": "2026-12-16T07:04:26+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Indian Express",
+     "group": "indian-express",
+     "url": "https://indianexpress.com/article/sports/cricket/mi-full-squad-ipl-2027-auction-mumbai-indians-players-list-price-11007191/"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Indian Express",
+   "section": "world",
+   "status": "ok",
+   "count": 51
+  },
+  {
+   "name": "NDTV",
+   "section": "world",
+   "status": "ok",
+   "count": 19
+  },
+  {
+   "name": "The Hindu",
+   "section": "world",
+   "status": "ok",
+   "count": 60
+  },
+  {
+   "name": "Times of India",
+   "section": "world",
+   "status": "ok",
+   "count": 7
+  },
+  {
+   "name": "BBC News",
+   "section": "world",
+   "status": "ok",
+   "count": 7
+  },
+  {
+   "name": "The Guardian",
+   "section": "world",
+   "status": "ok",
+   "count": 36
+  },
+  {
+   "name": "TechCrunch",
+   "section": "technology",
+   "status": "ok",
+   "count": 14
+  },
+  {
+   "name": "The Verge",
+   "section": "technology",
+   "status": "ok",
+   "count": 10
+  },
+  {
+   "name": "BBC News",
+   "section": "technology",
+   "status": "ok",
+   "count": 5
+  },
+  {
+   "name": "Indian Express",
+   "section": "business",
+   "status": "ok",
+   "count": 15
+  },
+  {
+   "name": "BBC News",
+   "section": "business",
+   "status": "ok",
+   "count": 33
+  },
+  {
+   "name": "Economic Times",
+   "section": "business",
+   "status": "ok",
+   "count": 17
+  },
+  {
+   "name": "BBC Sport",
+   "section": "formula-one",
+   "status": "ok",
+   "count": 1
+  },
+  {
+   "name": "Autosport",
+   "section": "formula-one",
+   "status": "ok",
+   "count": 10
+  },
+  {
+   "name": "BBC Sport",
+   "section": "sport",
+   "status": "ok",
+   "count": 40
+  },
+  {
+   "name": "Indian Express",
+   "section": "sport",
+   "status": "ok",
+   "count": 64
+  },
+  {
+   "name": "Gadgets 360",
+   "section": "deals",
+   "status": "ok",
+   "count": 2
+  },
+  {
+   "name": "Indian Express",
+   "section": "local",
+   "status": "ok",
+   "count": 0
+  }
+ ]
+}
