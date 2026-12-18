@@ -1,0 +1,639 @@
+{
+ "schemaVersion": 1,
+ "date": "2026-12-18",
+ "generatedAt": "2026-12-18T02:30:00+00:00",
+ "timezone": "Asia/Kolkata",
+ "windowHours": 48,
+ "primaryWindowHours": 24,
+ "summaryMode": "original-articles",
+ "localLimit": 1,
+ "stories": [
+  {
+   "id": "f1201b9bb3b6f7d1c093",
+   "title": "Lutnick rejects blame for Nvidia chip smuggling in a stormy Senate hearing",
+   "deck": "The US Commerce Secretary told senators he was not at fault for chips reaching China, as members of both parties questioned whether he should keep his job.",
+   "summary": [
+    "US Commerce Secretary Howard Lutnick spent about three hours before the Senate Banking Committee on Thursday defending his handling of the Megaspeed case, in which advanced Nvidia AI chips are alleged to have reached China. Megaspeed is a Singapore-based company that was added to the US entity list, which restricts exports without a licence, only last month. Lutnick said the department had \"determined recently\" that the firm was smuggling chips. He accepted that smuggling \"happens\" but said he had worked to close loopholes.",
+    "Senators from both parties were not convinced. Republican John Kennedy told him he was hurting the president and the country, while Democrat Andy Kim called on him to resign. Elizabeth Warren said he seemed a liability to national security. Lutnick called the criticism unfair. He rejected reports that he delayed export controls to help business interests tied to his family, calling them \"fake news\", and denied that his former firm Cantor Fitzgerald benefited. These are his own statements, and the committee did not publish evidence to settle the question.",
+    "He also pointed to Treasury Secretary Scott Bessent and trade representative Jamieson Greer, who handle talks with Beijing, as the people who make such decisions. Bessent has said the delay lay with Commerce, and Lutnick called that \"completely wrong\". Asked whether Nvidia chief executive Jensen Huang should be investigated, Lutnick said yes, which appeared to part ways with President Trump's earlier defence of Huang.",
+    "Lutnick said he expected Alice Huang, a Megaspeed executive whom US officials suspect of spying for China, to be indicted \"very soon\". Attorney General Todd Blanche said he had no such knowledge. Committee chairman Tim Scott said Nvidia's board, Bessent and Greer would be asked to testify next. Nvidia shares rose almost 12 per cent on Thursday, though they remain about two-thirds of their level before the scandal began. TechCrunch also reported that Lutnick wants chip makers to add software that could disable export-controlled chips found in banned locations; that detail comes from one report and is unconfirmed here."
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
+   "section": "technology",
+   "scope": "technology",
+   "source": "BBC News",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-12-17T23:22:33+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": true,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o"
+    }
+   ]
+  },
+  {
+   "id": "df932a11ab4479c40805",
+   "title": "One AI hacking tool is behind a surge in cyber-attacks, experts say",
+   "deck": "BBC reporting says an automated framework called Artex has let low-skilled criminals run attacks at a speed defenders struggle to match.",
+   "summary": [
+    "Cyber-attacks have surged since the start of November, hitting government services, retailers, transport firms, banks, medical groups and even security companies. The BBC's cyber correspondent reports that much of the increase appears linked to a new AI hacking tool called Artex. It lets a chatbot act as a persistent hacker that carries out automated attacks with little human supervision.",
+    "A developer using the name Autumn-27 first shared the software online in July, meant to help security teams test their own systems. Criminals downloaded it in their thousands. After attacks on South Korean banks were linked to it, its creator took it offline in October, and the Chinese company he works for has since put it behind a paywall with abuse checks. Working copies and dozens of imitations remain freely available.",
+    "Researchers found one criminal's chat log in which 166 short instructions produced more than 120,000 automated actions. Snehal Antani, chief executive of security firm Horizon3, said jobs that once took skilled hackers days or weeks now take hours.",
+    "The report adds caveats. Victims such as the European Commission call attacks AI-enabled, but that need not mean Artex was used, and some incidents involve no AI. Experts quoted say the methods are not new, only faster and larger in scale. The advice stays familiar: patch systems, use multi-factor authentication and limit access. The head of Britain's National Cyber Security Centre has said AI should eventually favour defenders, but the near term will be a \"bumpy ride\"."
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
+   "section": "technology",
+   "scope": "technology",
+   "source": "BBC News",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-12-18T00:32:48+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o"
+    }
+   ]
+  },
+  {
+   "id": "0a04c4084da55092f447",
+   "title": "EU fines TikTok €1.9bn and orders changes to its 'addictive' design",
+   "deck": "Regulators say features such as infinite scroll breach the Digital Services Act; TikTok says it will appeal.",
+   "summary": [
+    "The European Commission has fined TikTok €1.91bn (about £1.6bn), its largest penalty so far under the Digital Services Act, and told the company to change features it says encourage compulsive use. The Commission found that TikTok did not adequately address risks to users' wellbeing from addictive design, including autoplay, infinite scroll and highly personalised feeds.",
+    "Henna Virkkunen, the commissioner responsible for technology policy, said the app \"functions like a slot machine\" that even minors can use around the clock. It wants the company to submit an action plan by May 2027 that disables key features such as infinite scroll, and it suggested night-time curfews and screen-time breaks for young people.",
+    "TikTok, which has 189 million users in the EU, strongly disagrees. It said the Commission disregarded its proposals, that the decision was not based on objective evidence, and that it was political. It plans to appeal.",
+    "Outside experts see the case as a shift. Social media analyst Matt Navarra said the debate has long been framed as a children's problem, leaving parents and users responsible, whereas the Commission is now treating design as the platform's responsibility. He added that if TikTok rebuilds its feed for Europe, some changes could spread elsewhere because that is easier. The 5Rights Foundation, a child online safety charity, called the decision an important step towards accountability."
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go",
+   "section": "technology",
+   "scope": "technology",
+   "source": "BBC News",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-12-17T14:03:48+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go"
+    }
+   ]
+  },
+  {
+   "id": "5fa57e0215a5ba2c5bcd",
+   "title": "Microsoft and Amazon sign up to Trump's AI accord",
+   "deck": "The two companies join the voluntary White House pact as Microsoft's Brad Smith warns that cyber-attacks will worsen next year.",
+   "summary": [
+    "Microsoft and Amazon have joined the AI safety accord promoted by US President Donald Trump. According to the BBC, Trump said in a social media post on Wednesday that he had agreed to add them to what he calls the White House Accord on Super Intelligence.",
+    "Executives from OpenAI, Anthropic, Nvidia, SpaceXSI, Meta and Google signed in September at a White House summit. The accord is not legally binding. It commits companies to making sure their AI models work as intended, to spotting and fixing problems quickly, and to working with independent auditors. Signatories also pledge that their platforms will not hack or access technical systems in unintended ways. Trump has called it a \"morally binding\" document, and said other companies and countries have shown strong interest.",
+    "Separately, Microsoft president Brad Smith told the BBC that technology firms are \"struggling with cyber-attacks\" and that next year will feel \"10 times this year\". He said even well-resourced companies such as Microsoft are finding it hard to keep up with AI-powered attacks, and he called for stronger global regulation, including tougher safety standards and independent checks. He warned that more urgent action is needed to avoid a \"preventable accident\", citing possible attacks on electricity grids and food and water supplies.",
+    "Some experts, the BBC notes, argue the accord does not go far enough and lets firms define safety on their own terms."
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o",
+   "section": "technology",
+   "scope": "technology",
+   "source": "BBC News",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-12-17T03:28:01+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o"
+    }
+   ]
+  },
+  {
+   "id": "ab30012056656c3ac54e",
+   "title": "Bank of England holds rates at 4% after a split vote",
+   "deck": "Policymakers backed a pause by the narrowest margin, while signalling that a rise early next year remains on the table.",
+   "summary": [
+    "The Bank of England has left interest rates at 4%, but only just. According to the BBC, the Monetary Policy Committee voted 5-4 to hold, surprising many analysts who had expected a rise to 4.25% to bring down prices.",
+    "Governor Andrew Bailey, who sided with the majority, called the current level \"appropriate for the moment\". He said evidence gathered since the Bank's November increase did not make a strong enough case for another rise straight away. He also told broadcasters that policymakers \"can't rule out\" further increases, and the committee warned a move \"as soon as February is possible\".",
+    "Official figures this week showed inflation at 3.6% in the year to November, unchanged from October, helped by cheaper petrol and diesel. The Bank now expects inflation to climb next year but peak at about 4%, below its earlier 4.9% forecast. Bailey said next year's cost of living will depend on energy prices and how far they feed into other goods and services.",
+    "Those favouring a rise argued that higher borrowing costs would put more downward pressure on prices. Committee member Clare Lombardelli said households and businesses faced inflation above target for a substantial period, risking effects on wider price and wage setting.",
+    "Mortgage holders gain no immediate relief: the average two-year fixed deal was 5.95% on Thursday. Sterling fell against the dollar and euro, as the European Central Bank and the US Federal Reserve have both raised rates recently."
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o",
+   "section": "business",
+   "scope": "business",
+   "source": "BBC News",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-12-17T15:34:08+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": true,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o"
+    }
+   ]
+  },
+  {
+   "id": "0089eb05b990bbbfd04f",
+   "title": "US Congress passes ban on Chinese cars until at least 2042",
+   "deck": "The Connected Vehicle Security Act now goes to Donald Trump, who has not said whether he will sign it.",
+   "summary": [
+    "The US Congress has passed a bill that would bar Chinese vehicles from the American market until at least 2042. The Guardian reports the House approved the Connected Vehicle Security Act 405-7 on Thursday, a day after the Senate passed it unanimously. It now goes to President Donald Trump, and the White House has not said whether he will sign it.",
+    "The measure would ban the import, manufacture and sale of vehicles, plus certain automotive software and hardware, linked to China, Russia, Iran or North Korea. China is the main target. The Commerce Department could extend the ban indefinitely on national security grounds, and heavy-duty trucks and buses would be covered by 2032.",
+    "Supporters in both parties cite job losses and data security, since connected cars collect information on drivers. Democratic Senator Elissa Slotkin said subsidised Chinese imports would be \"an extinction-level event\" for the industry. Critics say it will shut out cheap, good-quality electric vehicles just as US firms drop EV models.",
+    "The BBC notes the ban would be largely symbolic because Chinese cars are already effectively blocked by high tariffs, and a Biden-era rule from early 2025 curbed most Chinese carmakers. China's embassy called the move \"typical protectionism\", and its foreign ministry vowed to protect Chinese firms' rights.",
+    "Trump said in September he would accept Chinese firms building cars in America, and he met Xi Jinping this week."
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko",
+   "section": "business",
+   "scope": "business",
+   "source": "BBC News",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-12-17T16:30:26+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko"
+    },
+    {
+     "source": "The Guardian",
+     "group": "guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/18/us-to-ban-chinese-car-sales-2042-trump-bill-connected-vehicle-security-act"
+    }
+   ]
+  },
+  {
+   "id": "47f0e694c7ecb417cd1d",
+   "title": "Poundland bought out of administration, saving 10,500 jobs",
+   "deck": "A little-known Blackburn property investor has stepped in at the last minute to take over the discount chain, which has about 600 stores.",
+   "summary": [
+    "Poundland has been rescued from administration in a late deal that the BBC reports will protect 10,500 jobs. The discount chain, which has about 600 stores across the UK and Ireland, collapsed into administration at the end of last month.",
+    "The buyer is Salim Patel, a Blackburn-based property investor who runs Adhan Group with his brother. Adhan is already landlord to some Poundland stores. Patel formed a separate investment vehicle for the purchase, which covers the UK business and the Dealz stores in Ireland. The UK sale is complete, while the Irish deal is expected to follow in around six weeks, the BBC understands.",
+    "Managing director Barry Williams said the agreement saved the company \"from certain break-up\". Staff and shoppers described relief. One store manager said the new owners had \"come in at the 11th hour\". The Usdaw union called the news \"the best Christmas present\" for members. A supplier, however, said it lost £90,000 under the previous owners and would want a suitable credit line before trading again.",
+    "Business Secretary Jonathan Reynolds said important decisions about the firm's future remained and the government would keep monitoring the process.",
+    "Former owner Gordon Brothers has been accused of pushing the chain into administration by rejecting a solvent offer, which it strongly denies. Its executives will face MPs on the Business Committee on 20 January."
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo",
+   "section": "business",
+   "scope": "business",
+   "source": "BBC News",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-12-17T14:04:59+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo"
+    }
+   ]
+  },
+  {
+   "id": "2afe910293cb843d2347",
+   "title": "Netflix wins US rights to 2030 and 2034 World Cups",
+   "deck": "Fifa has handed the streamer exclusive American coverage, ending Fox's run and moving the tournament behind a paywall.",
+   "summary": [
+    "Netflix has secured the US broadcast rights to the men's World Cups in 2030 and 2034, Fifa and the streaming company confirmed on Thursday. The BBC reports that the tournament will sit behind a paywall in the United States as a result.",
+    "Under the eight-year arrangement, all 104 matches of each tournament will be available to Netflix subscribers in the US and Puerto Rico, in English and Spanish. Netflix had already agreed to show the 2027 and 2031 Women's World Cups there. Fifa president Gianni Infantino described it as a \"landmark agreement\" that will help football grow in the world's biggest sports market.",
+    "Fox has held the English-language rights for the previous three tournaments, and Telemundo the Spanish-language rights. Fox drew record audiences for this year's event, with about 40 million Americans watching the final. Last week it said it was \"disappointed\" and argued that putting the game behind an exclusive paywall \"significantly reduces accessibility\".",
+    "The 2030 tournament will be hosted jointly by Morocco, Portugal and Spain, with Saudi Arabia staging the 2034 edition. In the UK, the BBC and ITV keep their rights, because World Cups are among the events that must be offered to free-to-air broadcasters."
+   ],
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmy9771elvwjo",
+   "section": "business",
+   "scope": "business",
+   "source": "BBC Sport",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-12-17T23:09:32+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC Sport",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cmy9771elvwjo"
+    }
+   ]
+  },
+  {
+   "id": "d1f6fe58c9b91fa51cdc",
+   "title": "Chinakuri mine toll reaches 36 as Centre orders nationwide safety audit",
+   "deck": "Eighteen more bodies were located on Thursday, while the coal minister promised a review of safety at every mine in India.",
+   "summary": [
+    "The death toll from the explosion at the Chinakuri coal mine in West Bengal's Paschim Bardhaman district rose to 36 on Thursday, after rescuers located the bodies of 18 more miners, The Hindu reported. About 60 workers were missing after the blast on Sunday, 13 December.",
+    "Earlier reports this week had put the toll far lower. On Tuesday the state's chief minister, Suvendu Adhikari, said it stood at five, with the Army joining the effort. The Hindu's earlier coverage said the blast hit the Chinakuri No. 3 colliery, owned by Eastern Coalfields Limited, and that the company had not disclosed a cause.",
+    "After meeting victims' families in Asansol, Union Coal Minister G. Kishan Reddy announced a safety audit of all mines nationwide, private ones included, to be carried out by the Director General of Mine Safety. \"We do not want any recurrence of the incident,\" he said, adding that strict action would follow once rescue work ends.",
+    "Officials announced compensation of Rs 99 lakh for each victim's next of kin, plus a job with Coal India for one family member. Reddy said about 70 per cent of the rescue was done. Outside experts cautioned that reintroducing fresh air could trigger another explosion, and one said the work could take three to four days if conditions are ideal. The Hindu also reported that unions and workers allege safety warnings were ignored; those allegations are unproven."
+   ],
+   "url": "https://www.thehindu.com/news/national/west-bengal/union-government-to-conduct-safety-audit-of-all-coal-mines-says-coal-minister-g-kishan-reddy/article71828212.ece",
+   "section": "world",
+   "scope": "india",
+   "source": "The Hindu",
+   "sourceGroup": "the-hindu",
+   "publishedAt": "2026-12-18T02:00:00+05:30",
+   "timestampType": "published",
+   "older": false,
+   "updated": true,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Hindu",
+     "group": "the-hindu",
+     "url": "https://www.thehindu.com/news/national/west-bengal/union-government-to-conduct-safety-audit-of-all-coal-mines-says-coal-minister-g-kishan-reddy/article71828212.ece"
+    }
+   ]
+  },
+  {
+   "id": "a7e08405e7869056d6dc",
+   "title": "Tanker sinks off Djibouti; two Indian sailors among the missing",
+   "deck": "Reports differ on how many crew are unaccounted for after the Lilac was hit in the Gulf of Aden.",
+   "summary": [
+    "A Dominica-flagged tanker, the MT Lilac, sank in the western Gulf of Aden off Djibouti this week, and two Indian seafarers are among those missing, according to India's shipping minister.",
+    "Sarbananda Sonowal said the vessel was struck by an unidentified projectile on 16 December. He said 23 people were on board, 19 were rescued and taken ashore, and four remain missing, including two Indian nationals. He said local authorities and the EU naval force are searching, and that India is coordinating with the agencies involved.",
+    "The BBC gave a different count. Citing Djibouti's finance minister, Ilyas Dawaleh, it reported seven missing and 19 rescued, and said he described a fire of unknown cause after the ship had unloaded at Djibouti. The UK Maritime Trade Operations centre said a tanker was hit by an unknown projectile about 33 nautical miles north-east of the port. Djibouti's navy and French forces are searching. The reasons for the gap between four and seven missing have not been explained.",
+    "No one has claimed responsibility. An analyst at a maritime security firm told AFP the Houthi movement in Yemen was the likely attacker, which is an opinion, not a finding. The BBC noted that Lloyd's List links the ship to a Saudi-owned group, and that the Houthis have threatened Saudi-linked vessels since July."
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o",
+   "section": "world",
+   "scope": "india",
+   "source": "BBC News",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-12-17T11:22:57Z",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o"
+    },
+    {
+     "source": "The Indian Express",
+     "group": "indian-express",
+     "url": "https://indianexpress.com/article/india/indians-missing-tanker-mt-lilac-sinks-gulf-of-aden-djibouti-sarbananda-sonowal-11009932/"
+    }
+   ]
+  },
+  {
+   "id": "9374cdb7d994739d1375",
+   "title": "Congress overrides Trump veto to make Epstein files bill law",
+   "deck": "Lawmakers from both parties rejected the president's veto within a day, the first override of his second term.",
+   "summary": [
+    "The US Congress has overridden Donald Trump's veto of a bill aimed at forcing the release of more government files on the late sex offender Jeffrey Epstein, according to BBC reporting. The vote came less than a day after the veto and made the measure law immediately.",
+    "The House backed the override 415 to 5, and all five opponents were Republicans. In the Senate, 98 senators voted to override, and only Republican Tommy Tuberville of Alabama voted against. Overriding a veto requires two-thirds of both chambers.",
+    "Trump said the bill endangered the privacy of Epstein's victims and exposed officials to legal attack. In a letter, he said it would not add public transparency. He also called the measure unconstitutional on social media and said his administration had already released millions of pages. Asked about the override, he called it unsurprising.",
+    "Under the law, victims, members of Congress and states can sue the justice department over Epstein-related documents they believe were wrongly withheld or redacted. Attorney General Todd Blanche said parts of the statute would have to be fought in court. Three survivors have sued over privacy protections, and another victim has sued Blanche and the department seeking undisclosed documents.",
+    "Republican Senator Thom Tillis said voting against the override would amount to political malpractice. BBC reporting noted the vote also let Republicans signal they were listening to voters after last month's midterm elections."
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
+   "section": "world",
+   "scope": "world",
+   "source": "BBC News",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-12-17T23:57:19+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo"
+    }
+   ]
+  },
+  {
+   "id": "7c629c1e2c6aff4bd48d",
+   "title": "Philippine Senate convicts Vice-President Sara Duterte and bars her from office",
+   "deck": "The verdict over unexplained wealth ends her frontrunner bid for the 2028 presidency.",
+   "summary": [
+    "The Philippine Senate, sitting as an impeachment court, has convicted Vice-President Sara Duterte and removed her from office, according to BBC reporting. She is also barred from holding public office, which sinks her plan to run for president in 2028, when she was seen as the clear frontrunner.",
+    "The conviction rested on a charge that she failed to fully declare her wealth. Prosecutors said she misstated her net worth by millions of pesos over four years. Fifteen senators voted guilty, meeting the two-thirds threshold of the 20 present. Four voted not guilty and one entered a mistrial vote counted as an abstention. Four Duterte allies were not allowed to vote.",
+    "Senator Risa Hontiveros, who voted guilty, said the pattern was clear and not an honest mistake. Allies who voted to acquit, including Senator Bong Go, argued that conviction would override the choice of the 32 million people who voted for her in 2022. Duterte did not attend the verdict and has not commented. Her lawyer said he had not yet discussed next steps with her.",
+    "Philippine law gives no appeal after impeachment. The president would normally nominate a replacement, who needs approval from both chambers of Congress.",
+    "The trial unfolded amid a power struggle with President Ferdinand Marcos, once her election ally. Her father, former president Rodrigo Duterte, is on trial at the International Criminal Court."
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o",
+   "section": "world",
+   "scope": "world",
+   "source": "BBC News",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-12-17T11:20:14+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o"
+    }
+   ]
+  },
+  {
+   "id": "ce45967243c897182a41",
+   "title": "Egypt to train new Gaza police force under Board of Peace deal",
+   "deck": "The agreement is meant to help replace Hamas as the territory's governing authority.",
+   "summary": [
+    "Egypt will train a new civilian police force for Gaza under an agreement with Donald Trump's Board of Peace and a US-backed Palestinian administration, announced on Thursday. BBC and Guardian reporting, the latter drawing on Reuters, describe it as part of plans to replace Hamas as Gaza's governing authority.",
+    "The Board said the deal would help lay foundations for a professional, vetted and impartial force. Recruits, including women, will train at Egyptian institutions under programmes developed with the National Committee for the Administration of Gaza. Its chief, Ali Shaath, said the deal brings the territory closer to restoring public safety.",
+    "Jared Kushner, Trump's envoy, said 300,000 Palestinians had applied. Two Egyptian security sources told Reuters Egypt is expected to train about 3,000 people, and that an earlier group was trained in March before a second round was postponed for reasons related to Israel.",
+    "The Board did not say when the force would deploy or how the wider handover from Hamas would work. The Times of Israel, cited by the BBC, reported training would begin in mid-January with 400 recruits already in Egypt. Others would need exit approval from Israel's new government under Prime Minister Gadi Eisenkot.",
+    "Hamas has said it accepts handing over governance, but links giving up weapons to an Israeli withdrawal, which Israel rejects until Hamas disarms."
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go",
+   "section": "world",
+   "scope": "world",
+   "source": "BBC News",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-12-18T02:02:10+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go"
+    },
+    {
+     "source": "The Guardian",
+     "group": "guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump"
+    }
+   ]
+  },
+  {
+   "id": "09360aeb806b37dae201",
+   "title": "Burnham unveils 10-year plan to abolish House of Lords",
+   "deck": "Buckingham Palace has taken the unusual step of asking for assurances about the proposed replacement.",
+   "summary": [
+    "Prime Minister Andy Burnham has promised to abolish the House of Lords and replace it with a senate of nations and regions as part of a 10-year plan titled Hope for Britain, according to BBC reporting. He said he wants to legislate in this parliament so that the new body is chosen at the next election.",
+    "Burnham told the BBC the senate would be indirectly elected through a list system and would be significantly smaller than the Lords, which has 792 members. He said it would be a mistake to enter the 2030s with half of Parliament unelected.",
+    "Buckingham Palace, which normally avoids commenting on government policy, said it was seeking assurances on how the Upper Chamber's strengths, including experience and legislative scrutiny, would be safeguarded. Burnham said he was confident he could address those concerns. The Lords Speaker, Lord Forsyth, warned the plan sends a wrecking ball into the constitution.",
+    "The 200-page plan also includes extra council housing money funded by cutting carbon capture spending, moving failed water companies into public or not-for-profit ownership, free bus travel for 16 and 17-year-olds from 2028, and a cap on long-distance rail fares.",
+    "Conservative leader Kemi Badenoch called it a Christmas wish list and said it meant higher taxes. The Scottish and Welsh first ministers said they had not been consulted."
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o",
+   "section": "world",
+   "scope": "world",
+   "source": "BBC News",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-12-17T20:47:12+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o"
+    }
+   ]
+  },
+  {
+   "id": "f813f606a0c00b4317aa",
+   "title": "Ferrari seeks 'confident humility' in its next team boss",
+   "deck": "Chief executive Benedetto Vigna says the Scuderia wants leadership rather than famous names to replace the departed Frederic Vasseur.",
+   "summary": [
+    "Ferrari is searching for a new Formula 1 team principal who combines self-belief with modesty, according to chief executive Benedetto Vigna. Speaking at the team's annual Christmas lunch for the media, he said the Italian squad does not need \"big names\" but \"leadership\".",
+    "Ferrari announced on Monday that Frederic Vasseur had resigned. Vigna has taken over running the F1 operation until a successor is found. He said Vasseur cited personal reasons for leaving and that he had not pressed for details. Vasseur's future had been the subject of speculation for months, and in September the team issued a statement saying it backed him.",
+    "Vigna described the ideal candidate as someone with a \"will to progress\" and \"confident humility\", able to trust their own abilities while accepting that nobody knows everything. He added that nationality is irrelevant. He also acknowledged that managing egos is among a leader's hardest tasks, following this year's tensions between drivers Lewis Hamilton and Charles Leclerc, and stressed that the 1,600 people working for the team matter more than the two drivers.",
+    "BBC Sport reports that several names have been linked with the job. Massimo Rivola, a former Ferrari sporting director now leading Aprilia's MotoGP team, is said to be the favourite. Others mentioned include Antonello Coletta, Christian Horner and McLaren's Andrea Stella. These are reported links rather than confirmed approaches.",
+    "Vigna also said Ferrari will launch its 2027 car on 17 February."
+   ],
+   "url": "https://www.bbc.com/sport/formula1/articles/cq1433epmm2zo",
+   "section": "formula-one",
+   "scope": "formula-one",
+   "source": "BBC Sport",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-12-17T11:55:07Z",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC Sport",
+     "group": "bbc",
+     "url": "https://www.bbc.com/sport/formula1/articles/cq1433epmm2zo"
+    }
+   ]
+  },
+  {
+   "id": "fb3573739b0eb0bbc330",
+   "title": "Man City to meet Everton, Liverpool drawn against Palace in League Cup semis",
+   "deck": "The Carabao Cup last four is set, with holders City facing a repeat of the 2016 semi-final.",
+   "summary": [
+    "The semi-final draw for the Carabao Cup, also known as the EFL Cup, has pitted holders Manchester City against Everton, while Liverpool will face Crystal Palace. Both ties are played over two legs.",
+    "City reached the last four by beating League One side Bradford 5-0 on Tuesday. Everton, who have never won the competition and have lost twice in the final, overcame League Two Fleetwood 4-0 on Thursday night. Liverpool, ten-time winners, beat Bournemouth 4-2, and Palace won 1-0 against Sunderland to reach the semi-finals for the first time since 2012.",
+    "The City and Everton meeting repeats the 2016 semi-final, the last time the Merseyside club got this far in a cup competition. City won that tie 4-3 on aggregate and went on to beat Liverpool on penalties in the final after a 1-1 draw. BBC Sport notes the two title rivals could meet again this time.",
+    "Everton manager David Moyes was serving a touchline ban against Fleetwood, so assistant Alan Irvine spoke to the media. Facing City, he said: \"We knew we would end up having a tough task,\" adding that the club believes it can get two good results.",
+    "First legs take place in the week beginning 11 January 2027, with second legs the week of 1 February. The final is at Wembley on Sunday, 21 March."
+   ],
+   "url": "https://www.bbc.com/sport/football/articles/cklyeeld5eg3o",
+   "section": "sport",
+   "scope": "sport",
+   "source": "BBC Sport",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-12-17T22:30:26Z",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC Sport",
+     "group": "bbc",
+     "url": "https://www.bbc.com/sport/football/articles/cklyeeld5eg3o"
+    }
+   ]
+  },
+  {
+   "id": "42028c88beb50683ba10",
+   "title": "Punjab Kings reportedly to take legal action over Marco Jansen's IPL exit",
+   "deck": "The franchise's co-owner says it is considering legal steps after the South African all-rounder announced his retirement from the league.",
+   "summary": [
+    "Indian Premier League side Punjab Kings are reportedly set to take legal action against South African all-rounder Marco Jansen, who pulled out of the 2027 season by announcing his retirement from the IPL after the retention deadline had passed. The Indian Express relays a Cricbuzz report, and the legal steps have not been confirmed independently.",
+    "Co-owner Ness Wadia was quoted as saying the franchise would \"definitely\" look at legal action and had already been considering it. He said he wished Jansen had warned the team sooner, because the late notice caused \"a lot of problems\". Wadia also said, \"no one is bigger than the IPL\". Punjab had retained Jansen after signing him for Rs 7 crore at the 2025 mega auction. Jansen has cited personal and family matters.",
+    "Wadia further claimed the BCCI is banning such players for life. That statement is his understanding as quoted, and the Indian Express did not present it as confirmed. BCCI secretary Devajit Saikia has called players \"retiring\" to join rival leagues unethical and said other boards support the BCCI.",
+    "Separately, 7News in Australia reports that Jansen was in talks with the Pakistan Super League's Hyderabad Kingsmen. The Indian Express says that move has now been blocked by Cricket South Africa, which reportedly denied him a no-objection certificate. These details also rest on reports."
+   ],
+   "url": "https://indianexpress.com/article/sports/cricket/punjab-kings-legal-action-marco-jansen-ipl-retirement-ness-wadia-11010382/",
+   "section": "sport",
+   "scope": "sport",
+   "source": "The Indian Express",
+   "sourceGroup": "indian-express",
+   "publishedAt": "2026-12-17T21:04:58+05:30",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Indian Express",
+     "group": "indian-express",
+     "url": "https://indianexpress.com/article/sports/cricket/punjab-kings-legal-action-marco-jansen-ipl-retirement-ness-wadia-11010382/"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Indian Express",
+   "section": "world",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "NDTV",
+   "section": "world",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "The Hindu",
+   "section": "world",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "Times of India",
+   "section": "world",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "BBC News",
+   "section": "world",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "The Guardian",
+   "section": "world",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "TechCrunch",
+   "section": "technology",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "The Verge",
+   "section": "technology",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "BBC News",
+   "section": "technology",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "Indian Express",
+   "section": "business",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "BBC News",
+   "section": "business",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "Economic Times",
+   "section": "business",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "BBC Sport",
+   "section": "formula-one",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "Autosport",
+   "section": "formula-one",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "BBC Sport",
+   "section": "sport",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "Indian Express",
+   "section": "sport",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "Gadgets 360",
+   "section": "deals",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "Indian Express",
+   "section": "local",
+   "status": "ok",
+   "count": 0
+  }
+ ]
+}
