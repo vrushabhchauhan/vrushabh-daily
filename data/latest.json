@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "date": "2026-12-18",
- "generatedAt": "2026-12-18T02:30:00+00:00",
+ "date": "2026-12-19",
+ "generatedAt": "2026-12-19T02:09:03.747732+00:00",
  "timezone": "Asia/Kolkata",
  "windowHours": 48,
  "primaryWindowHours": 24,
@@ -9,53 +9,53 @@
  "localLimit": 1,
  "stories": [
   {
-   "id": "f1201b9bb3b6f7d1c093",
-   "title": "Lutnick rejects blame for Nvidia chip smuggling in a stormy Senate hearing",
-   "deck": "The US Commerce Secretary told senators he was not at fault for chips reaching China, as members of both parties questioned whether he should keep his job.",
+   "id": "fa60cc525b0186adad5b",
+   "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+   "deck": "Two bank analysts see a trillion-dollar Anthropic, even as the company and regulators talk about slowing the race.",
    "summary": [
-    "US Commerce Secretary Howard Lutnick spent about three hours before the Senate Banking Committee on Thursday defending his handling of the Megaspeed case, in which advanced Nvidia AI chips are alleged to have reached China. Megaspeed is a Singapore-based company that was added to the US entity list, which restricts exports without a licence, only last month. Lutnick said the department had \"determined recently\" that the firm was smuggling chips. He accepted that smuggling \"happens\" but said he had worked to close loopholes.",
-    "Senators from both parties were not convinced. Republican John Kennedy told him he was hurting the president and the country, while Democrat Andy Kim called on him to resign. Elizabeth Warren said he seemed a liability to national security. Lutnick called the criticism unfair. He rejected reports that he delayed export controls to help business interests tied to his family, calling them \"fake news\", and denied that his former firm Cantor Fitzgerald benefited. These are his own statements, and the committee did not publish evidence to settle the question.",
-    "He also pointed to Treasury Secretary Scott Bessent and trade representative Jamieson Greer, who handle talks with Beijing, as the people who make such decisions. Bessent has said the delay lay with Commerce, and Lutnick called that \"completely wrong\". Asked whether Nvidia chief executive Jensen Huang should be investigated, Lutnick said yes, which appeared to part ways with President Trump's earlier defence of Huang.",
-    "Lutnick said he expected Alice Huang, a Megaspeed executive whom US officials suspect of spying for China, to be indicted \"very soon\". Attorney General Todd Blanche said he had no such knowledge. Committee chairman Tim Scott said Nvidia's board, Bessent and Greer would be asked to testify next. Nvidia shares rose almost 12 per cent on Thursday, though they remain about two-thirds of their level before the scandal began. TechCrunch also reported that Lutnick wants chip makers to add software that could disable export-controlled chips found in banned locations; that detail comes from one report and is unconfirmed here."
+    "Two Wall Street research notes published this week open coverage of Anthropic with overweight ratings and project that the maker of Claude could earn more than $1 trillion a year by 2031. JPMorgan, which set a $175 price target, and Wells Fargo, with a $150 target, both worked on Anthropic's recent stock-market listing. TechCrunch, which reported on the notes, points out that the forecasts rest on a loop: sell models, pour the money into more training, and use the resulting systems to speed up the next round of research.",
+    "That thesis sits awkwardly beside Anthropic's own public position. Chief executive Dario Amodei has asked for rules that would pace AI development, and the company says it has delayed pre-training its next frontier model by at least six weeks and is testing a 14-day wait before newly trained models are used to advance AI research. Wells Fargo expects Anthropic to spend about $400 billion a year on computing by 2031, mostly on training and research. JPMorgan estimates roughly 80 percent of this year's compute goes to training and calls the pattern of Claude helping to build its successors a \"research flywheel.\" Anthropic itself has said it plans $900 billion of spending on compute and infrastructure.",
+    "Outside pressure may complicate the bankers' sums. A California bill, SB 27, would let regulators cap the computing used for frontier AI, limit internal use of models to accelerate AI work and require a share of compute to go to safety. On Wednesday, a bipartisan group of four state attorneys general also sued Anthropic and several rivals, asking a court to halt training and release of new systems until their safety is independently established.",
+    "The analyst targets are opinion and forecast, not fact, and none of the proposed limits has yet taken effect. What the episode shows is a gap between how investors reward speed and how safety advocates, and some lawmakers, want that speed constrained. For readers following the sector, the open question is whether voluntary pauses, state law or court action will bind first, and how markets will price that constraint once it becomes real."
    ],
-   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
+   "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
    "section": "technology",
    "scope": "technology",
-   "source": "BBC News",
-   "sourceGroup": "bbc",
-   "publishedAt": "2026-12-17T23:22:33+00:00",
+   "source": "TechCrunch",
+   "sourceGroup": "techcrunch",
+   "publishedAt": "2026-12-18T20:48:26+00:00",
    "timestampType": "published",
    "older": false,
-   "updated": true,
+   "updated": false,
    "kind": "news",
    "summaryType": "ai-article",
    "coverage": [
     {
-     "source": "BBC News",
-     "group": "bbc",
-     "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o"
+     "source": "TechCrunch",
+     "group": "techcrunch",
+     "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/"
     }
    ]
   },
   {
    "id": "df932a11ab4479c40805",
-   "title": "One AI hacking tool is behind a surge in cyber-attacks, experts say",
-   "deck": "BBC reporting says an automated framework called Artex has let low-skilled criminals run attacks at a speed defenders struggle to match.",
+   "title": "We have never seen this many cyber-attacks. This is why they're happening",
+   "deck": "A surge in hacking since November has been linked to AI tools that let low-skilled attackers run automated campaigns.",
    "summary": [
-    "Cyber-attacks have surged since the start of November, hitting government services, retailers, transport firms, banks, medical groups and even security companies. The BBC's cyber correspondent reports that much of the increase appears linked to a new AI hacking tool called Artex. It lets a chatbot act as a persistent hacker that carries out automated attacks with little human supervision.",
-    "A developer using the name Autumn-27 first shared the software online in July, meant to help security teams test their own systems. Criminals downloaded it in their thousands. After attacks on South Korean banks were linked to it, its creator took it offline in October, and the Chinese company he works for has since put it behind a paywall with abuse checks. Working copies and dozens of imitations remain freely available.",
-    "Researchers found one criminal's chat log in which 166 short instructions produced more than 120,000 automated actions. Snehal Antani, chief executive of security firm Horizon3, said jobs that once took skilled hackers days or weeks now take hours.",
-    "The report adds caveats. Victims such as the European Commission call attacks AI-enabled, but that need not mean Artex was used, and some incidents involve no AI. Experts quoted say the methods are not new, only faster and larger in scale. The advice stays familiar: patch systems, use multi-factor authentication and limit access. The head of Britain's National Cyber Security Centre has said AI should eventually favour defenders, but the near term will be a \"bumpy ride\"."
+    "The BBC's cyber correspondent reports an unprecedented global wave of cyber-attacks since the start of November, hitting government services, well-known brands, travel firms, financial and medical organisations and even security companies. Britain's Information Commissioner's Office says it received 3,270 cyber-incident reports in the months up to September, just 49 short of the record for a whole year, and expects 2026 to set a new high. Its cyber director called the numbers a wake-up call.",
+    "The main suspected driver is a tool called Artex, first shared online in July by a developer using the name Autumn-27. It was meant to help security professionals test their own systems, but it lets a user turn a chatbot into a persistent, largely autonomous hacker. After attacks on South Korean banks were linked to it, the creator took it offline in October, and the Chinese company he works for has since put it behind a paywall. Working copies and imitations, now called agentic offensive frameworks, remain freely available. Researchers found one attacker who typed 166 short instructions and triggered more than 120,000 actions.",
+    "The report is careful about limits. Some victims describe attacks as AI-enabled, but that can mean ordinary chatbots used for research or translation, and some recent incidents, such as the fridge and freezer hacks, involved no AI at all. Experts quoted say AI mainly adds speed and scale rather than new techniques, so the advice is familiar: patch quickly, use multi-factor authentication, restrict access and watch for odd automated behaviour.",
+    "The head of the UK's National Cyber Security Centre has said AI should eventually favour defenders, but warns of a bumpy period first. Meanwhile the stolen data now circulating raises the risk of scams and fraud for ordinary people."
    ],
    "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
    "section": "technology",
    "scope": "technology",
    "source": "BBC News",
    "sourceGroup": "bbc",
-   "publishedAt": "2026-12-18T00:32:48+00:00",
+   "publishedAt": "2026-12-18T16:25:48+00:00",
    "timestampType": "published",
    "older": false,
-   "updated": false,
+   "updated": true,
    "kind": "news",
    "summaryType": "ai-article",
    "coverage": [
@@ -63,149 +63,117 @@
      "source": "BBC News",
      "group": "bbc",
      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o"
-    }
-   ]
-  },
-  {
-   "id": "0a04c4084da55092f447",
-   "title": "EU fines TikTok €1.9bn and orders changes to its 'addictive' design",
-   "deck": "Regulators say features such as infinite scroll breach the Digital Services Act; TikTok says it will appeal.",
-   "summary": [
-    "The European Commission has fined TikTok €1.91bn (about £1.6bn), its largest penalty so far under the Digital Services Act, and told the company to change features it says encourage compulsive use. The Commission found that TikTok did not adequately address risks to users' wellbeing from addictive design, including autoplay, infinite scroll and highly personalised feeds.",
-    "Henna Virkkunen, the commissioner responsible for technology policy, said the app \"functions like a slot machine\" that even minors can use around the clock. It wants the company to submit an action plan by May 2027 that disables key features such as infinite scroll, and it suggested night-time curfews and screen-time breaks for young people.",
-    "TikTok, which has 189 million users in the EU, strongly disagrees. It said the Commission disregarded its proposals, that the decision was not based on objective evidence, and that it was political. It plans to appeal.",
-    "Outside experts see the case as a shift. Social media analyst Matt Navarra said the debate has long been framed as a children's problem, leaving parents and users responsible, whereas the Commission is now treating design as the platform's responsibility. He added that if TikTok rebuilds its feed for Europe, some changes could spread elsewhere because that is easier. The 5Rights Foundation, a child online safety charity, called the decision an important step towards accountability."
-   ],
-   "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go",
-   "section": "technology",
-   "scope": "technology",
-   "source": "BBC News",
-   "sourceGroup": "bbc",
-   "publishedAt": "2026-12-17T14:03:48+00:00",
-   "timestampType": "published",
-   "older": false,
-   "updated": false,
-   "kind": "news",
-   "summaryType": "ai-article",
-   "coverage": [
-    {
-     "source": "BBC News",
-     "group": "bbc",
-     "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go"
-    }
-   ]
-  },
-  {
-   "id": "5fa57e0215a5ba2c5bcd",
-   "title": "Microsoft and Amazon sign up to Trump's AI accord",
-   "deck": "The two companies join the voluntary White House pact as Microsoft's Brad Smith warns that cyber-attacks will worsen next year.",
-   "summary": [
-    "Microsoft and Amazon have joined the AI safety accord promoted by US President Donald Trump. According to the BBC, Trump said in a social media post on Wednesday that he had agreed to add them to what he calls the White House Accord on Super Intelligence.",
-    "Executives from OpenAI, Anthropic, Nvidia, SpaceXSI, Meta and Google signed in September at a White House summit. The accord is not legally binding. It commits companies to making sure their AI models work as intended, to spotting and fixing problems quickly, and to working with independent auditors. Signatories also pledge that their platforms will not hack or access technical systems in unintended ways. Trump has called it a \"morally binding\" document, and said other companies and countries have shown strong interest.",
-    "Separately, Microsoft president Brad Smith told the BBC that technology firms are \"struggling with cyber-attacks\" and that next year will feel \"10 times this year\". He said even well-resourced companies such as Microsoft are finding it hard to keep up with AI-powered attacks, and he called for stronger global regulation, including tougher safety standards and independent checks. He warned that more urgent action is needed to avoid a \"preventable accident\", citing possible attacks on electricity grids and food and water supplies.",
-    "Some experts, the BBC notes, argue the accord does not go far enough and lets firms define safety on their own terms."
-   ],
-   "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o",
-   "section": "technology",
-   "scope": "technology",
-   "source": "BBC News",
-   "sourceGroup": "bbc",
-   "publishedAt": "2026-12-17T03:28:01+00:00",
-   "timestampType": "published",
-   "older": false,
-   "updated": false,
-   "kind": "news",
-   "summaryType": "ai-article",
-   "coverage": [
-    {
-     "source": "BBC News",
-     "group": "bbc",
-     "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o"
-    }
-   ]
-  },
-  {
-   "id": "ab30012056656c3ac54e",
-   "title": "Bank of England holds rates at 4% after a split vote",
-   "deck": "Policymakers backed a pause by the narrowest margin, while signalling that a rise early next year remains on the table.",
-   "summary": [
-    "The Bank of England has left interest rates at 4%, but only just. According to the BBC, the Monetary Policy Committee voted 5-4 to hold, surprising many analysts who had expected a rise to 4.25% to bring down prices.",
-    "Governor Andrew Bailey, who sided with the majority, called the current level \"appropriate for the moment\". He said evidence gathered since the Bank's November increase did not make a strong enough case for another rise straight away. He also told broadcasters that policymakers \"can't rule out\" further increases, and the committee warned a move \"as soon as February is possible\".",
-    "Official figures this week showed inflation at 3.6% in the year to November, unchanged from October, helped by cheaper petrol and diesel. The Bank now expects inflation to climb next year but peak at about 4%, below its earlier 4.9% forecast. Bailey said next year's cost of living will depend on energy prices and how far they feed into other goods and services.",
-    "Those favouring a rise argued that higher borrowing costs would put more downward pressure on prices. Committee member Clare Lombardelli said households and businesses faced inflation above target for a substantial period, risking effects on wider price and wage setting.",
-    "Mortgage holders gain no immediate relief: the average two-year fixed deal was 5.95% on Thursday. Sterling fell against the dollar and euro, as the European Central Bank and the US Federal Reserve have both raised rates recently."
-   ],
-   "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o",
-   "section": "business",
-   "scope": "business",
-   "source": "BBC News",
-   "sourceGroup": "bbc",
-   "publishedAt": "2026-12-17T15:34:08+00:00",
-   "timestampType": "published",
-   "older": false,
-   "updated": true,
-   "kind": "news",
-   "summaryType": "ai-article",
-   "coverage": [
-    {
-     "source": "BBC News",
-     "group": "bbc",
-     "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o"
-    }
-   ]
-  },
-  {
-   "id": "0089eb05b990bbbfd04f",
-   "title": "US Congress passes ban on Chinese cars until at least 2042",
-   "deck": "The Connected Vehicle Security Act now goes to Donald Trump, who has not said whether he will sign it.",
-   "summary": [
-    "The US Congress has passed a bill that would bar Chinese vehicles from the American market until at least 2042. The Guardian reports the House approved the Connected Vehicle Security Act 405-7 on Thursday, a day after the Senate passed it unanimously. It now goes to President Donald Trump, and the White House has not said whether he will sign it.",
-    "The measure would ban the import, manufacture and sale of vehicles, plus certain automotive software and hardware, linked to China, Russia, Iran or North Korea. China is the main target. The Commerce Department could extend the ban indefinitely on national security grounds, and heavy-duty trucks and buses would be covered by 2032.",
-    "Supporters in both parties cite job losses and data security, since connected cars collect information on drivers. Democratic Senator Elissa Slotkin said subsidised Chinese imports would be \"an extinction-level event\" for the industry. Critics say it will shut out cheap, good-quality electric vehicles just as US firms drop EV models.",
-    "The BBC notes the ban would be largely symbolic because Chinese cars are already effectively blocked by high tariffs, and a Biden-era rule from early 2025 curbed most Chinese carmakers. China's embassy called the move \"typical protectionism\", and its foreign ministry vowed to protect Chinese firms' rights.",
-    "Trump said in September he would accept Chinese firms building cars in America, and he met Xi Jinping this week."
-   ],
-   "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko",
-   "section": "business",
-   "scope": "business",
-   "source": "BBC News",
-   "sourceGroup": "bbc",
-   "publishedAt": "2026-12-17T16:30:26+00:00",
-   "timestampType": "published",
-   "older": false,
-   "updated": false,
-   "kind": "news",
-   "summaryType": "ai-article",
-   "coverage": [
-    {
-     "source": "BBC News",
-     "group": "bbc",
-     "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko"
     },
     {
-     "source": "The Guardian",
-     "group": "guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/18/us-to-ban-chinese-car-sales-2042-trump-bill-connected-vehicle-security-act"
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
     }
    ]
   },
   {
-   "id": "47f0e694c7ecb417cd1d",
-   "title": "Poundland bought out of administration, saving 10,500 jobs",
-   "deck": "A little-known Blackburn property investor has stepped in at the last minute to take over the discount chain, which has about 600 stores.",
+   "id": "8aba922f1f88c8e1a9f3",
+   "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a security concern",
+   "deck": "A second day of outage has left thousands of US practices without records, prescribing and billing.",
    "summary": [
-    "Poundland has been rescued from administration in a late deal that the BBC reports will protect 10,500 jobs. The discount chain, which has about 600 stores across the UK and Ireland, collapsed into administration at the end of last month.",
-    "The buyer is Salim Patel, a Blackburn-based property investor who runs Adhan Group with his brother. Adhan is already landlord to some Poundland stores. Patel formed a separate investment vehicle for the purchase, which covers the UK business and the Dealz stores in Ireland. The UK sale is complete, while the Irish deal is expected to follow in around six weeks, the BBC understands.",
-    "Managing director Barry Williams said the agreement saved the company \"from certain break-up\". Staff and shoppers described relief. One store manager said the new owners had \"come in at the 11th hour\". The Usdaw union called the news \"the best Christmas present\" for members. A supplier, however, said it lost £90,000 under the previous owners and would want a suitable credit line before trading again.",
-    "Business Secretary Jonathan Reynolds said important decisions about the firm's future remained and the government would keep monitoring the process.",
-    "Former owner Gordon Brothers has been accused of pushing the chain into administration by rejecting a solvent offer, which it strongly denies. Its executives will face MPs on the Business Committee on 20 January."
+    "AdvancedMD, a cloud software provider whose electronic health records are used by about 65,000 practitioners across more than 14,000 US medical practices, was in its second day of a full outage on Friday. According to TechCrunch, e-prescribing, telehealth, patient portals and scheduling are all down along with the records system, and the company has not given a firm restoration time.",
+    "The company's status page shows it began investigating report errors on Wednesday, 16 December, and on Thursday said its systems were temporarily offline over a security concern, with sign-ins paused as a precaution. Its estimates slipped from midday Friday to the end of the business day. In a statement, AdvancedMD called it a technical security concern, said it took the platform offline to protect customers, patients and their information, and is working with outside cybersecurity specialists. It has not said that data was stolen or that an attack took place.",
+    "Clinicians have been swapping workarounds online, including printing schedules, keeping notes in shared documents and switching to temporary tools for billing and prescribing. The data-integration firm Redox has also disconnected from AdvancedMD as a precaution, so some third-party links may stay broken even after the main service returns.",
+    "The incident arrives amid a run of outages and breaches at insurers, banks, government sites and other providers, many of which researchers connect with AI-assisted hacking tools. Companies sometimes shut systems down to limit damage, as Allstate did, and it later confirmed a cyberattack. Long healthcare outages have happened before: Ascension's lasted six weeks in 2024. For patients, the practical risk is delayed prescriptions and appointments until the vendor, and its customers, can safely reconnect."
    ],
-   "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo",
-   "section": "business",
-   "scope": "business",
+   "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+   "section": "technology",
+   "scope": "technology",
+   "source": "TechCrunch",
+   "sourceGroup": "techcrunch",
+   "publishedAt": "2026-12-18T17:04:15+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "TechCrunch",
+     "group": "techcrunch",
+     "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/"
+    }
+   ]
+  },
+  {
+   "id": "536ab1248283decb8eb5",
+   "title": "OpenAI adds live video chat to ChatGPT",
+   "deck": "A new voice model lets ChatGPT use the phone camera and screen to answer questions about what it sees.",
+   "summary": [
+    "OpenAI has added live video understanding to ChatGPT's voice mode. The change comes with a new version of its full-duplex model, GPT-Live-1.2, which handles speech in both directions at once and can now interpret what a phone camera shows. Users can point the camera at a restaurant menu to have it translated, ask what a part inside an appliance does, or get step-by-step help assembling furniture. Sharing the phone screen also works.",
+    "GPT-Live-1.2 becomes the default voice model for ChatGPT Plus, Pro, Business and Enterprise users, and includes video and screen sharing. Free and Go users get a variant called GPT-Live-1.2-Quip as their default voice model. OpenAI says both models improve on intelligence, audio perception and instruction following. The company is also adding 15 new voices, covering English in UK, Indian, Australian and Irish accents, plus Egyptian Arabic, Mandarin, Spanish from Spain and Turkish.",
+    "Developers can reach the new model through an API, and organisations including the visual-assistance app Be My Eyes are testing it. TechCrunch notes the release puts ChatGPT in more direct competition with Google's Gemini Live, which earlier this month gained the ability to take actions such as updating a list. It also suggests such models could matter for OpenAI's planned hardware, should that device include a camera to supply visual context.",
+    "The announcement describes capabilities as the company states them; independent comparisons of accuracy, latency and privacy handling for video input have not yet been published. For Indian users, the added English accent and the broader language list may be the more immediate change."
+   ],
+   "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+   "section": "technology",
+   "scope": "technology",
+   "source": "TechCrunch",
+   "sourceGroup": "techcrunch",
+   "publishedAt": "2026-12-18T16:00:00+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "TechCrunch",
+     "group": "techcrunch",
+     "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+    }
+   ]
+  },
+  {
+   "id": "4f5141162926b6560ce4",
+   "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+   "deck": "The digital-rights group wants a universal off switch for AI summaries and has built its own stopgap.",
+   "summary": [
+    "The Electronic Frontier Foundation is urging Google to let every user switch off AI features in Search, and has released a free browser extension called Just the Links that hides AI-generated summaries on Google and Bing. The group argues that building AI into search is \"self-preferencing from a monopolist,\" because it gives answers inside Google's own pages instead of sending people to the websites that supplied the information.",
+    "The push builds on a settlement this week between Google and the US Federal Trade Commission, valued at $1 billion according to TechCrunch. Under it, Google says schools will be able to disable AI features without losing access to Search. The EFF notes that Google has argued in the past that AI and Search are too deeply integrated to separate, and says the school option undercuts that claim.",
+    "Just the Links works on Chrome, Safari, Firefox, Edge and Chromium-based browsers such as Brave and Vivaldi, and on mobile in Firefox and Safari. The EFF says it blocks the AI overviews entirely and collects or shares no user data. Rivals such as DuckDuckGo and Brave Search already let people turn AI off.",
+    "The group admits the extension is a stopgap, since only users annoyed enough to look for a fix will install it. It wants Google to offer granular controls that need no extra install and work when logged out. Google has not, in the reporting available, responded to the call. Readers should treat the monopoly characterisation as the EFF's position rather than a legal finding."
+   ],
+   "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+   "section": "technology",
+   "scope": "technology",
+   "source": "TechCrunch",
+   "sourceGroup": "techcrunch",
+   "publishedAt": "2026-12-18T22:19:44+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "TechCrunch",
+     "group": "techcrunch",
+     "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
+    }
+   ]
+  },
+  {
+   "id": "aa6cdfdcae523e162844",
+   "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+   "deck": "Anthropic is offering up to $100m in grants for scientists to test AI-generated biology ideas, some of which may be wrong.",
+   "summary": [
+    "Anthropic has published hundreds of potential biological discoveries produced by its Claude model and is inviting scientists to test them with research funding. The company says thousands of Claude agents spent two months analysing public genomic data and produced tens of thousands of candidate findings, including hints that some organisms use DNA in previously unknown ways, a gene active in the human brain that had not been identified, and overlooked genes that might explain sharks' acute sense of smell.",
+    "The results sit in an open catalogue called Claude Conjectures. Each entry states a claim, the supporting evidence, why it might matter and suggestions for follow-up work. Anthropic concedes that some will prove false or may already be known. Its own scientists have begun testing some in laboratories in San Francisco, and it says early evidence supports four, including a previously unknown family of RNA-guided enzymes that can cut DNA.",
+    "Outside academics can apply to investigate individual conjectures. Each accepted project would receive $120,000 in cash, including up to $20,000 for indirect costs, plus $100,000 in Claude credits through the company's AI for Science programme. Reviews of applications are due to start in the first week of January. Chief executive Dario Amodei said on X that AI is now good enough at spotting patterns to produce genuinely good research ideas.",
+    "All of this comes from the company's own announcement, as relayed by the BBC, and none of the biological claims has been independently confirmed yet. The grants are, in effect, a way of outsourcing the checking."
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro",
+   "section": "technology",
+   "scope": "technology",
    "source": "BBC News",
    "sourceGroup": "bbc",
-   "publishedAt": "2026-12-17T14:04:59+00:00",
+   "publishedAt": "2026-12-18T07:06:04+00:00",
    "timestampType": "published",
    "older": false,
    "updated": false,
@@ -215,26 +183,26 @@
     {
      "source": "BBC News",
      "group": "bbc",
-     "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo"
+     "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro"
     }
    ]
   },
   {
-   "id": "2afe910293cb843d2347",
-   "title": "Netflix wins US rights to 2030 and 2034 World Cups",
-   "deck": "Fifa has handed the streamer exclusive American coverage, ending Fox's run and moving the tournament behind a paywall.",
+   "id": "12396c3d4019e89f3045",
+   "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+   "deck": "Japan's central bank lifted its policy rate to 1.5 percent, its third increase of the year.",
    "summary": [
-    "Netflix has secured the US broadcast rights to the men's World Cups in 2030 and 2034, Fifa and the streaming company confirmed on Thursday. The BBC reports that the tournament will sit behind a paywall in the United States as a result.",
-    "Under the eight-year arrangement, all 104 matches of each tournament will be available to Netflix subscribers in the US and Puerto Rico, in English and Spanish. Netflix had already agreed to show the 2027 and 2031 Women's World Cups there. Fifa president Gianni Infantino described it as a \"landmark agreement\" that will help football grow in the world's biggest sports market.",
-    "Fox has held the English-language rights for the previous three tournaments, and Telemundo the Spanish-language rights. Fox drew record audiences for this year's event, with about 40 million Americans watching the final. Last week it said it was \"disappointed\" and argued that putting the game behind an exclusive paywall \"significantly reduces accessibility\".",
-    "The 2030 tournament will be hosted jointly by Morocco, Portugal and Spain, with Saudi Arabia staging the 2034 edition. In the UK, the BBC and ITV keep their rights, because World Cups are among the events that must be offered to free-to-air broadcasters."
+    "The Bank of Japan raised its benchmark interest rate to 1.5 percent from 1.25 percent on Friday, its third increase this year and the first time in 37 years it has tightened three times in a single year. The move was widely expected and was approved by a 7-2 vote of the policy board.",
+    "The bank is gradually leaving behind decades of ultra-low rates introduced after the property and banking crisis of the 1990s. It scrapped negative rates in 2024, when its rate stood at minus 0.1 percent, and has now raised rates seven times since. Inflation reached the bank's 2 percent target in October, but it has since stayed above it, partly because energy prices jumped after the Iran war. Governor Kazuo Ueda told reporters the bank would keep making appropriate decisions based on factors such as wages, that the direction of policy is toward higher rates, and that timing and pace are not fixed.",
+    "In its statement the bank said Japan's economy has recovered moderately, with some weakness partly tied to the Middle East situation, and flagged risks from global AI-related demand and rising energy and semiconductor costs. The decision follows an interest-rate rise by the US Federal Reserve earlier this month, which also signalled more to come next year.",
+    "Japan's rates matter abroad because investors have long borrowed cheaply in yen to buy higher-yielding assets elsewhere. A business professor quoted by the BBC said inflation and the exchange rate both justified a rise, but that it is unclear whether this step will do much to strengthen the yen or tame prices; it will, she said, probably push domestic borrowing rates up."
    ],
-   "url": "https://www.bbc.co.uk/sport/football/articles/cmy9771elvwjo",
+   "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
    "section": "business",
    "scope": "business",
-   "source": "BBC Sport",
+   "source": "BBC News",
    "sourceGroup": "bbc",
-   "publishedAt": "2026-12-17T23:09:32+00:00",
+   "publishedAt": "2026-12-18T08:12:12+00:00",
    "timestampType": "published",
    "older": false,
    "updated": false,
@@ -242,57 +210,144 @@
    "summaryType": "ai-article",
    "coverage": [
     {
-     "source": "BBC Sport",
+     "source": "BBC News",
      "group": "bbc",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cmy9771elvwjo"
+     "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss"
     }
    ]
   },
   {
-   "id": "d1f6fe58c9b91fa51cdc",
-   "title": "Chinakuri mine toll reaches 36 as Centre orders nationwide safety audit",
-   "deck": "Eighteen more bodies were located on Thursday, while the coal minister promised a review of safety at every mine in India.",
+   "id": "2a9623ae8a7737ac59d0",
+   "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
+   "deck": "The competition regulator provisionally finds a bid-rigging cartel affecting more than 1,100 tenders in England and Wales.",
    "summary": [
-    "The death toll from the explosion at the Chinakuri coal mine in West Bengal's Paschim Bardhaman district rose to 36 on Thursday, after rescuers located the bodies of 18 more miners, The Hindu reported. About 60 workers were missing after the blast on Sunday, 13 December.",
-    "Earlier reports this week had put the toll far lower. On Tuesday the state's chief minister, Suvendu Adhikari, said it stood at five, with the Army joining the effort. The Hindu's earlier coverage said the blast hit the Chinakuri No. 3 colliery, owned by Eastern Coalfields Limited, and that the company had not disclosed a cause.",
-    "After meeting victims' families in Asansol, Union Coal Minister G. Kishan Reddy announced a safety audit of all mines nationwide, private ones included, to be carried out by the Director General of Mine Safety. \"We do not want any recurrence of the incident,\" he said, adding that strict action would follow once rescue work ends.",
-    "Officials announced compensation of Rs 99 lakh for each victim's next of kin, plus a job with Coal India for one family member. Reddy said about 70 per cent of the rescue was done. Outside experts cautioned that reintroducing fresh air could trigger another explosion, and one said the work could take three to four days if conditions are ideal. The Hindu also reported that unions and workers allege safety warnings were ignored; those allegations are unproven."
+    "Britain's Competition and Markets Authority says a provisional investigation has found that building firms rigged bids \"on a massive scale,\" affecting more than 1,100 tenders for work on schools, hospitals, care homes, universities, charity premises, shopping centres and housing. The regulator named thirteen firms but stressed that, because the findings are provisional, it should not be assumed they broke the law.",
+    "According to the CMA, the companies agreed among themselves which would win a contract and then inflated prices so customers believed they were getting a fair deal. It says they used encrypted messaging and burner phones to hide their activity, and strengthened their ties with trips abroad, sports events and steakhouse lunches. Examples include £2.9 million of work at St Mary's Hospital in London and £3.5 million of council homes in Bedfordshire, as well as projects for charities including the Samaritans and the British Heart Foundation.",
+    "Juliette Enser, the CMA's executive director for competition enforcement, said the regulator is very concerned that hundreds of schools and other public bodies may have overpaid for essential building work. The case was helped by a new bid-rigging intelligence tool, known as Brit, which flags suspicious bidding patterns.",
+    "If the findings are confirmed, the firms could face fines of up to 10 percent of annual turnover, exclusion from future public tenders and demands to compensate customers. The CMA has previously warned that bid rigging could cost taxpayers up to £3.5 billion a year. The firms have not yet had their final say, and any penalties depend on the investigation's outcome."
    ],
-   "url": "https://www.thehindu.com/news/national/west-bengal/union-government-to-conduct-safety-audit-of-all-coal-mines-says-coal-minister-g-kishan-reddy/article71828212.ece",
+   "url": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
+   "section": "business",
+   "scope": "business",
+   "source": "BBC News",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-12-18T12:20:42+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": "a0675b277021499ff27a",
+   "title": "Government releases climate finance taxonomy framework, adaptation-first in focus",
+   "deck": "India's finance ministry releases a voluntary framework for classifying climate-related investments, with adaptation placed first.",
+   "summary": [
+    "The Ministry of Finance on Thursday released the Framework of India's Climate Finance Taxonomy, a common reference for deciding which economic activities count as contributing to the country's climate goals. It is intended as a voluntary guide for investors and lenders rather than a rulebook, and it explicitly avoids prescribing investment decisions or sector pathways.",
+    "A defining feature is an \"adaptation first\" approach, meaning resilience to physical climate risks sits alongside efforts to cut emissions. Finance Minister Nirmala Sitharaman wrote in the foreword that it should deepen stakeholder engagement and mobilise money for long-term development priorities. Chief Economic Adviser V. Anantha Nageswaran said the framework covers mitigation, adaptation, transition and enabling activities, and the focus on adaptation addresses risks to vulnerable communities, livelihoods and infrastructure.",
+    "Activities will be sorted into two baskets: climate-supportive, further split into Tier 1 and Tier 2, and transition-supportive. The latter covers activities for which no technically and economically feasible low-emission alternative exists in India, with examples such as retrofitting buildings with efficient appliances, using clean coal technologies and upgrading industrial machinery.",
+    "The ministry says the framework aligns with India's national climate pledges and the goal of net zero by 2070, and aims to make investment products easier to compare and cheaper to assess. Policymakers and regulators could also use it to shape schemes and rules, and capacity-building efforts are planned to encourage adoption. Because uptake is voluntary, its real effect will depend on whether banks, funds and companies choose to apply it."
+   ],
+   "url": "https://indianexpress.com/article/business/ministry-finance-climate-finance-taxonomy-framework-11010779/",
+   "section": "business",
+   "scope": "business",
+   "source": "Indian Express",
+   "sourceGroup": "indian-express",
+   "publishedAt": "2026-12-18T03:05:17+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Indian Express",
+     "group": "indian-express",
+     "url": "https://indianexpress.com/article/business/ministry-finance-climate-finance-taxonomy-framework-11010779/"
+    }
+   ]
+  },
+  {
+   "id": "bf60d2a3b729d94dd210",
+   "title": "Don’t deny ration to those off voter rolls: Supreme Court to West Bengal govt",
+   "deck": "The Supreme Court asks West Bengal to rethink denying ration to people removed from voter lists, and tells the Election Commission to add appellate tribunals.",
+   "summary": [
+    "The Supreme Court on Friday asked the West Bengal government to reconsider a policy of denying ration to people whose names were removed from the electoral rolls after the Special Intensive Revision, saying welfare benefits form part of a citizen's fundamental right under Article 21. The bench of Chief Justice Surya Kant and Justices Joymalya Bagchi and V. Mohana was told that the state's public distribution minister had said in the assembly on 15 December that those struck off the rolls would be denied ration.",
+    "Advocate Prashant Bhushan, for the petitioner, argued that in the Bihar revision case the court had already held that welfare benefits cannot be refused for not being on the voter list. The bench agreed on the principle, saying it had no doubt about it, but added that a statement made in the legislature is a policy declaration that cannot be challenged in court unless it actually deprives someone of rights. Solicitor General Tushar Mehta, appearing for Bengal, said the state's reply was ready but he wanted to rework it and asked for time. The court told him to advise the government to revisit its decisions in light of the Bihar ruling.",
+    "Separately, the court told the Election Commission to raise the number of appellate tribunals hearing challenges over deletions. It was told that, at the current pace, clearing the backlog could take around 34 years. The Commission was asked to speak to the Chief Justice of the Calcutta High Court about appointing former judges, with tribunals possibly set up near where they live and parties allowed to appear online.",
+    "The account here follows the Times of India's report of the hearing; the state's formal response has not yet been filed."
+   ],
+   "url": "https://timesofindia.indiatimes.com/india/dont-deny-ration-to-those-off-voter-rolls-supreme-court-to-west-bengal-govt/articleshow/136862896.cms",
+   "section": "world",
+   "scope": "india",
+   "source": "Times of India",
+   "sourceGroup": "times-group",
+   "publishedAt": "2026-12-18T20:39:18+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Times of India",
+     "group": "times-group",
+     "url": "https://timesofindia.indiatimes.com/india/dont-deny-ration-to-those-off-voter-rolls-supreme-court-to-west-bengal-govt/articleshow/136862896.cms"
+    }
+   ]
+  },
+  {
+   "id": "a7c4ce64c8eb90bb34af",
+   "title": "Two Indian companies, their three officials target of U.S. Iran-related sanctions",
+   "deck": "Washington names a shipping agent and a customs broker in new Iran-related sanctions.",
+   "summary": [
+    "The United States has imposed sanctions on two Indian companies and three associated officials for what it says was help in moving Iranian petroleum and petrochemical products. The State Department announced the actions on Friday, describing them as part of Operation Economic Outcast, a government-wide campaign to cut the economic lifelines of the Iranian regime. The report was carried by The Hindu from the PTI news agency.",
+    "Aacen Shipping Agencies, based in Tuticorin, and its principal executive officer G. R. Krishnamurthi were designated for knowingly engaging in a significant transaction involving the purchase, transport or marketing of Iranian petrochemical products, the department said. Mumbai-based customs broker U.M. Khona and Co., with principal executive officers Harsh Jayant Lapsia and Jayant Laxmichand Lapsia, was sanctioned for facilitating the import of several shipments of Iranian-origin petrochemicals into India.",
+    "State Department spokesman Thomas Pigott said the package covered a customs broker, a shipping agent, two vessel management companies and three individuals, and identified one vessel as blocked property. A further eight entities and one individual were sanctioned over the same trade. The actions also reached companies based in Iran, Türkiye, China, Pakistan, Oman and the United Arab Emirates.",
+    "Under the sanctions, any property of the named parties in the US or under US control is blocked and must be reported to the Treasury's Office of Foreign Assets Control, which also issued a general licence allowing U.M. Khona and Co. to wind down existing transactions. The allegations are the US government's; the report does not carry any response from the Indian companies or the Indian government."
+   ],
+   "url": "https://www.thehindu.com/news/national/two-indian-companies-their-three-officials-target-us-iran-related-sanctions/article71833921.ece",
    "section": "world",
    "scope": "india",
    "source": "The Hindu",
    "sourceGroup": "the-hindu",
-   "publishedAt": "2026-12-18T02:00:00+05:30",
+   "publishedAt": "2026-12-19T01:26:23+00:00",
    "timestampType": "published",
    "older": false,
-   "updated": true,
+   "updated": false,
    "kind": "news",
    "summaryType": "ai-article",
    "coverage": [
     {
      "source": "The Hindu",
      "group": "the-hindu",
-     "url": "https://www.thehindu.com/news/national/west-bengal/union-government-to-conduct-safety-audit-of-all-coal-mines-says-coal-minister-g-kishan-reddy/article71828212.ece"
+     "url": "https://www.thehindu.com/news/national/two-indian-companies-their-three-officials-target-us-iran-related-sanctions/article71833921.ece"
     }
    ]
   },
   {
-   "id": "a7e08405e7869056d6dc",
-   "title": "Tanker sinks off Djibouti; two Indian sailors among the missing",
-   "deck": "Reports differ on how many crew are unaccounted for after the Lilac was hit in the Gulf of Aden.",
+   "id": "093acbc8bb46de66371a",
+   "title": "India, US navies sign pact for submarine rescue assistance",
+   "deck": "The two navies agree to help each other if a submarine gets into trouble.",
    "summary": [
-    "A Dominica-flagged tanker, the MT Lilac, sank in the western Gulf of Aden off Djibouti this week, and two Indian seafarers are among those missing, according to India's shipping minister.",
-    "Sarbananda Sonowal said the vessel was struck by an unidentified projectile on 16 December. He said 23 people were on board, 19 were rescued and taken ashore, and four remain missing, including two Indian nationals. He said local authorities and the EU naval force are searching, and that India is coordinating with the agencies involved.",
-    "The BBC gave a different count. Citing Djibouti's finance minister, Ilyas Dawaleh, it reported seven missing and 19 rescued, and said he described a fire of unknown cause after the ship had unloaded at Djibouti. The UK Maritime Trade Operations centre said a tanker was hit by an unknown projectile about 33 nautical miles north-east of the port. Djibouti's navy and French forces are searching. The reasons for the gap between four and seven missing have not been explained.",
-    "No one has claimed responsibility. An analyst at a maritime security firm told AFP the Houthi movement in Yemen was the likely attacker, which is an opinion, not a finding. The BBC noted that Lloyd's List links the ship to a Saudi-owned group, and that the Houthis have threatened Saudi-linked vessels since July."
+    "The Indian Navy and the US Navy on Thursday signed a Memorandum of Arrangement in Washington on mutual submarine rescue support and cooperation. It sets up a framework for each navy to help rescue the crew of the other's submarine in distress, subject to the availability of rescue systems and other operational considerations, according to statements from India's defence and external affairs ministries.",
+    "The arrangement allows access to each other's submarine rescue capabilities for coordinated help during an emergency. It also provides for familiarisation programmes, including access to shore facilities, to make rescue systems, procedures and documents compatible, and for annual table-top exercises to refine agreed procedures. The external affairs ministry said it reflects shared commitment to the safety of submariners and security at sea, and is part of expanding cooperation under the sea, a pillar of the ten-year India-US defence partnership framework for 2025-35.",
+    "India's rescue capability rests on two diving support vessels, INS Nistar and INS Nipun, built by Hindustan Shipyard, and two deep submergence rescue vehicles bought from Britain's James Fisher & Sons in 2018 and 2019. The Indian Express notes that submarine rescue is among the most technically demanding specialisms, held by only about a dozen countries.",
+    "The report adds that US naval ships have been repaired in Indian yards in recent years under a master ship repair agreement. Last month the supply ship USNS Wally Schirra was repaired at L&T's Kattupalli yard near Chennai, the fifth such case. The details here come from official statements, so the agreement's practical reach has yet to be tested."
    ],
-   "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o",
+   "url": "https://indianexpress.com/article/india/india-us-navies-sign-pact-for-submarine-rescue-assistance-11012135/",
    "section": "world",
    "scope": "india",
-   "source": "BBC News",
-   "sourceGroup": "bbc",
-   "publishedAt": "2026-12-17T11:22:57Z",
+   "source": "Indian Express",
+   "sourceGroup": "indian-express",
+   "publishedAt": "2026-12-18T23:57:19+00:00",
    "timestampType": "published",
    "older": false,
    "updated": false,
@@ -300,34 +355,28 @@
    "summaryType": "ai-article",
    "coverage": [
     {
-     "source": "BBC News",
-     "group": "bbc",
-     "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o"
-    },
-    {
-     "source": "The Indian Express",
+     "source": "Indian Express",
      "group": "indian-express",
-     "url": "https://indianexpress.com/article/india/indians-missing-tanker-mt-lilac-sinks-gulf-of-aden-djibouti-sarbananda-sonowal-11009932/"
+     "url": "https://indianexpress.com/article/india/india-us-navies-sign-pact-for-submarine-rescue-assistance-11012135/"
     }
    ]
   },
   {
-   "id": "9374cdb7d994739d1375",
-   "title": "Congress overrides Trump veto to make Epstein files bill law",
-   "deck": "Lawmakers from both parties rejected the president's veto within a day, the first override of his second term.",
+   "id": "fb97bd5ac79b0879f20b",
+   "title": "German states back commission to assess possible ban on far-right AfD",
+   "deck": "Twelve of 16 states back a review of whether the far-right party could be banned, after it won power in Saxony-Anhalt.",
    "summary": [
-    "The US Congress has overridden Donald Trump's veto of a bill aimed at forcing the release of more government files on the late sex offender Jeffrey Epstein, according to BBC reporting. The vote came less than a day after the veto and made the measure law immediately.",
-    "The House backed the override 415 to 5, and all five opponents were Republicans. In the Senate, 98 senators voted to override, and only Republican Tommy Tuberville of Alabama voted against. Overriding a veto requires two-thirds of both chambers.",
-    "Trump said the bill endangered the privacy of Epstein's victims and exposed officials to legal attack. In a letter, he said it would not add public transparency. He also called the measure unconstitutional on social media and said his administration had already released millions of pages. Asked about the override, he called it unsurprising.",
-    "Under the law, victims, members of Congress and states can sue the justice department over Epstein-related documents they believe were wrongly withheld or redacted. Attorney General Todd Blanche said parts of the statute would have to be fought in court. Three survivors have sued over privacy protections, and another victim has sued Blanche and the department seeking undisclosed documents.",
-    "Republican Senator Thom Tillis said voting against the override would amount to political malpractice. BBC reporting noted the vote also let Republicans signal they were listening to voters after last month's midterm elections."
+    "Germany's upper house, the Bundesrat, has voted to set up a working group to examine whether the far-right Alternative for Germany could be banned. Twelve of the 16 states backed the proposal. The vote followed the party taking control of the government in the eastern state of Saxony-Anhalt, where Ulrich Siegmund became state premier after the AfD won 43.8 percent in a September election.",
+    "The group, drawn from the federal government and the states, including Saxony-Anhalt, would carry out what the motion calls an open-minded review of possible legal grounds for a ban and of other measures, such as withdrawing state funding. It must report by 1 November 2027. A ban would ultimately be decided by the Federal Constitutional Court, whose bar is high: the party would have to be found to hold an anti-constitutional stance and pursue it in a militant and aggressive way. Germany has banned parties only twice since the Second World War, in 1952 and 1956.",
+    "Opinion is divided. Bavaria and Saxony-Anhalt voted against. Bavarian premier Markus Söder said you cannot simply ban something you dislike, and Chancellor Friedrich Merz has said he doubts a ban would solve the problem. Interior Minister Alexander Dobrindt, who opposes a ban, offered an alternative of a panel of six judges. Social Democrat leaders largely support a review. Siegmund called the vote an attack on democracy, and AfD co-leader Alice Weidel called it a concerted attack on the opposition.",
+    "Domestic intelligence classifies AfD branches in five states as proven right-wing extremist, though courts have temporarily barred the national agency from applying that label across the party. The AfD currently polls around 28 percent nationally, according to the BBC."
    ],
-   "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
+   "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o",
    "section": "world",
    "scope": "world",
    "source": "BBC News",
    "sourceGroup": "bbc",
-   "publishedAt": "2026-12-17T23:57:19+00:00",
+   "publishedAt": "2026-12-18T15:51:58+00:00",
    "timestampType": "published",
    "older": false,
    "updated": false,
@@ -337,122 +386,55 @@
     {
      "source": "BBC News",
      "group": "bbc",
-     "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo"
+     "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o"
     }
    ]
   },
   {
-   "id": "7c629c1e2c6aff4bd48d",
-   "title": "Philippine Senate convicts Vice-President Sara Duterte and bars her from office",
-   "deck": "The verdict over unexplained wealth ends her frontrunner bid for the 2028 presidency.",
+   "id": "e5a6deb84fd91da3f8e4",
+   "title": "Guardian publishes US government records on RFK Jr’s trip to Samoa",
+   "deck": "The Guardian and AP released state department records from a records lawsuit; the health secretary's department rejects claims he lied.",
    "summary": [
-    "The Philippine Senate, sitting as an impeachment court, has convicted Vice-President Sara Duterte and removed her from office, according to BBC reporting. She is also barred from holding public office, which sinks her plan to run for president in 2028, when she was seen as the clear frontrunner.",
-    "The conviction rested on a charge that she failed to fully declare her wealth. Prosecutors said she misstated her net worth by millions of pesos over four years. Fifteen senators voted guilty, meeting the two-thirds threshold of the 20 present. Four voted not guilty and one entered a mistrial vote counted as an abstention. Four Duterte allies were not allowed to vote.",
-    "Senator Risa Hontiveros, who voted guilty, said the pattern was clear and not an honest mistake. Allies who voted to acquit, including Senator Bong Go, argued that conviction would override the choice of the 32 million people who voted for her in 2022. Duterte did not attend the verdict and has not commented. Her lawyer said he had not yet discussed next steps with her.",
-    "Philippine law gives no appeal after impeachment. The president would normally nominate a replacement, who needs approval from both chambers of Congress.",
-    "The trial unfolded amid a power struggle with President Ferdinand Marcos, once her election ally. Her father, former president Rodrigo Duterte, is on trial at the International Criminal Court."
+    "The Guardian has published US government records about Robert F. Kennedy Jr's 2019 visit to Samoa, obtained with the Associated Press through a freedom-of-information lawsuit. Kennedy travelled there in May and June 2019 while chairing the anti-vaccine group Children's Health Defense. A measles outbreak later that year killed 83 people in Samoa, mostly children under five who had not been vaccinated.",
+    "At confirmation hearings in January 2025, after President Trump chose him to lead the Department of Health and Human Services, Kennedy told senators the trip had nothing to do with vaccines. The Guardian and AP say documents they obtained indicate otherwise, and that his testimony is now the subject of a Senate investigation. The records include his letter to the Samoan prime minister, which uses the words vaccine or vaccination eight times and expresses interest in studying the MMR vaccine, and the prime minister's reply, which said such an assessment would benefit Samoa and invited Kennedy to visit.",
+    "The records, covering July 2018 to the end of 2019, also describe what Children's Health Defense representatives told Samoan officials and the role of a US embassy staffer who helped arrange the visit. The state department released them in batches from January 2026, after the AP and reporter Michelle Smith sued in 2025 over a request first filed in 2023.",
+    "A spokesperson for Kennedy's department has said the visit was unrelated to vaccines and that any claim he lied under oath or to Congress is false and defamatory. This is a disputed matter, and the characterisation of the documents comes from the two news organisations that obtained them; a Senate inquiry is still under way."
    ],
-   "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o",
+   "url": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip",
    "section": "world",
    "scope": "world",
-   "source": "BBC News",
-   "sourceGroup": "bbc",
-   "publishedAt": "2026-12-17T11:20:14+00:00",
+   "source": "The Guardian",
+   "sourceGroup": "guardian",
+   "publishedAt": "2026-12-18T17:58:54+00:00",
    "timestampType": "published",
    "older": false,
    "updated": false,
    "kind": "news",
    "summaryType": "ai-article",
    "coverage": [
-    {
-     "source": "BBC News",
-     "group": "bbc",
-     "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o"
-    }
-   ]
-  },
-  {
-   "id": "ce45967243c897182a41",
-   "title": "Egypt to train new Gaza police force under Board of Peace deal",
-   "deck": "The agreement is meant to help replace Hamas as the territory's governing authority.",
-   "summary": [
-    "Egypt will train a new civilian police force for Gaza under an agreement with Donald Trump's Board of Peace and a US-backed Palestinian administration, announced on Thursday. BBC and Guardian reporting, the latter drawing on Reuters, describe it as part of plans to replace Hamas as Gaza's governing authority.",
-    "The Board said the deal would help lay foundations for a professional, vetted and impartial force. Recruits, including women, will train at Egyptian institutions under programmes developed with the National Committee for the Administration of Gaza. Its chief, Ali Shaath, said the deal brings the territory closer to restoring public safety.",
-    "Jared Kushner, Trump's envoy, said 300,000 Palestinians had applied. Two Egyptian security sources told Reuters Egypt is expected to train about 3,000 people, and that an earlier group was trained in March before a second round was postponed for reasons related to Israel.",
-    "The Board did not say when the force would deploy or how the wider handover from Hamas would work. The Times of Israel, cited by the BBC, reported training would begin in mid-January with 400 recruits already in Egypt. Others would need exit approval from Israel's new government under Prime Minister Gadi Eisenkot.",
-    "Hamas has said it accepts handing over governance, but links giving up weapons to an Israeli withdrawal, which Israel rejects until Hamas disarms."
-   ],
-   "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go",
-   "section": "world",
-   "scope": "world",
-   "source": "BBC News",
-   "sourceGroup": "bbc",
-   "publishedAt": "2026-12-18T02:02:10+00:00",
-   "timestampType": "published",
-   "older": false,
-   "updated": false,
-   "kind": "news",
-   "summaryType": "ai-article",
-   "coverage": [
-    {
-     "source": "BBC News",
-     "group": "bbc",
-     "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go"
-    },
     {
      "source": "The Guardian",
      "group": "guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump"
+     "url": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip"
     }
    ]
   },
   {
-   "id": "09360aeb806b37dae201",
-   "title": "Burnham unveils 10-year plan to abolish House of Lords",
-   "deck": "Buckingham Palace has taken the unusual step of asking for assurances about the proposed replacement.",
+   "id": "44f1ddf31fb0d475d4f4",
+   "title": "Key Ferrari F1 engineer Togninalli departs Maranello",
+   "deck": "A second senior departure at Maranello in days follows the exit of team principal Fred Vasseur.",
    "summary": [
-    "Prime Minister Andy Burnham has promised to abolish the House of Lords and replace it with a senate of nations and regions as part of a 10-year plan titled Hope for Britain, according to BBC reporting. He said he wants to legislate in this parliament so that the new body is chosen at the next election.",
-    "Burnham told the BBC the senate would be indirectly elected through a list system and would be significantly smaller than the Lords, which has 792 members. He said it would be a mistake to enter the 2030s with half of Parliament unelected.",
-    "Buckingham Palace, which normally avoids commenting on government policy, said it was seeking assurances on how the Upper Chamber's strengths, including experience and legislative scrutiny, would be safeguarded. Burnham said he was confident he could address those concerns. The Lords Speaker, Lord Forsyth, warned the plan sends a wrecking ball into the constitution.",
-    "The 200-page plan also includes extra council housing money funded by cutting carbon capture spending, moving failed water companies into public or not-for-profit ownership, free bus travel for 16 and 17-year-olds from 2028, and a cap on long-distance rail fares.",
-    "Conservative leader Kemi Badenoch called it a Christmas wish list and said it meant higher taxes. The Scottish and Welsh first ministers said they had not been consulted."
+    "Ferrari's head of track engineering, Matteo Togninalli, has left the Formula 1 team with immediate effect, Autosport reports. It is the second major departure in a week, after team principal Fred Vasseur's exit was announced on Monday. Ferrari's statement said only that Togninalli had ended his collaboration with the team and thanked him for his contribution over the years.",
+    "Togninalli, 49, joined the Scuderia straight from university in 2003. He began in vehicle dynamics, moved up to race performance engineer, and had spent the last 11 seasons as head of track engineering, a key role linking the car's design to what happens at the circuit. Vasseur left after four seasons in charge, having guided Ferrari to second place in this year's constructors' championship, and said he was stepping away for personal reasons.",
+    "Ferrari chief executive Benedetto Vigna is covering Vasseur's duties on an interim basis while the team looks for a successor. At the team's Christmas lunch he declined to name candidates, though Autosport says Aprilia MotoGP boss Massimo Rivola is understood to be a frontrunner. Vigna said the team doesn't need big names but leadership, which he defined as a will to progress combined with confident humility.",
+    "Neither exit has been fully explained beyond the team's brief statements, and the links between them are speculation. With the new season ahead and Lewis Hamilton in the team, the next appointments will show how Ferrari plans to rebuild its leadership."
    ],
-   "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o",
-   "section": "world",
-   "scope": "world",
-   "source": "BBC News",
-   "sourceGroup": "bbc",
-   "publishedAt": "2026-12-17T20:47:12+00:00",
-   "timestampType": "published",
-   "older": false,
-   "updated": false,
-   "kind": "news",
-   "summaryType": "ai-article",
-   "coverage": [
-    {
-     "source": "BBC News",
-     "group": "bbc",
-     "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o"
-    }
-   ]
-  },
-  {
-   "id": "f813f606a0c00b4317aa",
-   "title": "Ferrari seeks 'confident humility' in its next team boss",
-   "deck": "Chief executive Benedetto Vigna says the Scuderia wants leadership rather than famous names to replace the departed Frederic Vasseur.",
-   "summary": [
-    "Ferrari is searching for a new Formula 1 team principal who combines self-belief with modesty, according to chief executive Benedetto Vigna. Speaking at the team's annual Christmas lunch for the media, he said the Italian squad does not need \"big names\" but \"leadership\".",
-    "Ferrari announced on Monday that Frederic Vasseur had resigned. Vigna has taken over running the F1 operation until a successor is found. He said Vasseur cited personal reasons for leaving and that he had not pressed for details. Vasseur's future had been the subject of speculation for months, and in September the team issued a statement saying it backed him.",
-    "Vigna described the ideal candidate as someone with a \"will to progress\" and \"confident humility\", able to trust their own abilities while accepting that nobody knows everything. He added that nationality is irrelevant. He also acknowledged that managing egos is among a leader's hardest tasks, following this year's tensions between drivers Lewis Hamilton and Charles Leclerc, and stressed that the 1,600 people working for the team matter more than the two drivers.",
-    "BBC Sport reports that several names have been linked with the job. Massimo Rivola, a former Ferrari sporting director now leading Aprilia's MotoGP team, is said to be the favourite. Others mentioned include Antonello Coletta, Christian Horner and McLaren's Andrea Stella. These are reported links rather than confirmed approaches.",
-    "Vigna also said Ferrari will launch its 2027 car on 17 February."
-   ],
-   "url": "https://www.bbc.com/sport/formula1/articles/cq1433epmm2zo",
+   "url": "https://www.autosport.com/f1/news/key-ferrari-f1-engineer-matteo-togninalli-departs-maranello/10883646/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
    "section": "formula-one",
    "scope": "formula-one",
-   "source": "BBC Sport",
-   "sourceGroup": "bbc",
-   "publishedAt": "2026-12-17T11:55:07Z",
+   "source": "Autosport",
+   "sourceGroup": "motorsport-network",
+   "publishedAt": "2026-12-18T09:20:57+00:00",
    "timestampType": "published",
    "older": false,
    "updated": false,
@@ -460,58 +442,28 @@
    "summaryType": "ai-article",
    "coverage": [
     {
-     "source": "BBC Sport",
-     "group": "bbc",
-     "url": "https://www.bbc.com/sport/formula1/articles/cq1433epmm2zo"
+     "source": "Autosport",
+     "group": "motorsport-network",
+     "url": "https://www.autosport.com/f1/news/key-ferrari-f1-engineer-matteo-togninalli-departs-maranello/10883646/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
     }
    ]
   },
   {
-   "id": "fb3573739b0eb0bbc330",
-   "title": "Man City to meet Everton, Liverpool drawn against Palace in League Cup semis",
-   "deck": "The Carabao Cup last four is set, with holders City facing a repeat of the 2016 semi-final.",
+   "id": "edddcbc31f397072423b",
+   "title": "Danish-Icelandic husband-wife duo to coach Sindhu, Ayush & Co",
+   "deck": "Danish husband-and-wife coaches from the French squad will replace Irwansyah from 27 December.",
    "summary": [
-    "The semi-final draw for the Carabao Cup, also known as the EFL Cup, has pitted holders Manchester City against Everton, while Liverpool will face Crystal Palace. Both ties are played over two legs.",
-    "City reached the last four by beating League One side Bradford 5-0 on Tuesday. Everton, who have never won the competition and have lost twice in the final, overcame League Two Fleetwood 4-0 on Thursday night. Liverpool, ten-time winners, beat Bournemouth 4-2, and Palace won 1-0 against Sunderland to reach the semi-finals for the first time since 2012.",
-    "The City and Everton meeting repeats the 2016 semi-final, the last time the Merseyside club got this far in a cup competition. City won that tie 4-3 on aggregate and went on to beat Liverpool on penalties in the final after a 1-1 draw. BBC Sport notes the two title rivals could meet again this time.",
-    "Everton manager David Moyes was serving a touchline ban against Fleetwood, so assistant Alan Irvine spoke to the media. Facing City, he said: \"We knew we would end up having a tough task,\" adding that the club believes it can get two good results.",
-    "First legs take place in the week beginning 11 January 2027, with second legs the week of 1 February. The final is at Wembley on Sunday, 21 March."
+    "India's badminton centre in Bengaluru has picked Danish husband-and-wife coaches Jeppe and Tinna Ludvigsen to work with PV Sindhu, Ayush Shetty and other players training at Vimal Kumar's Centre of Badminton Excellence from 27 December. The Indian Express reports they will replace Indonesian coach Irwansyah, whose contract was due to expire this month and was not renewed after top players asked for a change. Irwansyah had also suffered a shoulder injury that affected his ability to feed shuttles in practice.",
+    "Jeppe, 37, is currently the French head doubles coach. The pair helped France to two golds at this year's World Championships in Delhi, including the men's singles title for Alex Lanier and the mixed doubles for Thom Gicquel and Delphine Delrue. Vimal Kumar said badminton is increasingly about strength and conditioning, and that the Danes had shown they work well with sports science teams. They are known for data-driven training as well as on-court coaching.",
+    "Indian coaches such as Sagar Chopda and Umendra Rana will continue to feature, and the Sports Ministry and Sports Authority of India are completing the contract paperwork. Vimal said the fit will only be clear by March, and that a longer-term aim is to develop doubles pairs in men's, women's and mixed events beyond Satwik-Chirag and Hari-Arjun.",
+    "Irwansyah is credited with smoothing out Sindhu's movement and net play and with helping Ayush, who is aiming to qualify for the Los Angeles Olympics. Ayush reached the Badminton Asia Championship final, but India won only one World Championships medal this year, a women's doubles bronze, and none in men's singles."
    ],
-   "url": "https://www.bbc.com/sport/football/articles/cklyeeld5eg3o",
+   "url": "https://indianexpress.com/article/sports/badminton/tinna-jeppe-ludvigsen-badminton-coach-sindhu-ayush-shetty-11011427/",
    "section": "sport",
    "scope": "sport",
-   "source": "BBC Sport",
-   "sourceGroup": "bbc",
-   "publishedAt": "2026-12-17T22:30:26Z",
-   "timestampType": "published",
-   "older": false,
-   "updated": false,
-   "kind": "news",
-   "summaryType": "ai-article",
-   "coverage": [
-    {
-     "source": "BBC Sport",
-     "group": "bbc",
-     "url": "https://www.bbc.com/sport/football/articles/cklyeeld5eg3o"
-    }
-   ]
-  },
-  {
-   "id": "42028c88beb50683ba10",
-   "title": "Punjab Kings reportedly to take legal action over Marco Jansen's IPL exit",
-   "deck": "The franchise's co-owner says it is considering legal steps after the South African all-rounder announced his retirement from the league.",
-   "summary": [
-    "Indian Premier League side Punjab Kings are reportedly set to take legal action against South African all-rounder Marco Jansen, who pulled out of the 2027 season by announcing his retirement from the IPL after the retention deadline had passed. The Indian Express relays a Cricbuzz report, and the legal steps have not been confirmed independently.",
-    "Co-owner Ness Wadia was quoted as saying the franchise would \"definitely\" look at legal action and had already been considering it. He said he wished Jansen had warned the team sooner, because the late notice caused \"a lot of problems\". Wadia also said, \"no one is bigger than the IPL\". Punjab had retained Jansen after signing him for Rs 7 crore at the 2025 mega auction. Jansen has cited personal and family matters.",
-    "Wadia further claimed the BCCI is banning such players for life. That statement is his understanding as quoted, and the Indian Express did not present it as confirmed. BCCI secretary Devajit Saikia has called players \"retiring\" to join rival leagues unethical and said other boards support the BCCI.",
-    "Separately, 7News in Australia reports that Jansen was in talks with the Pakistan Super League's Hyderabad Kingsmen. The Indian Express says that move has now been blocked by Cricket South Africa, which reportedly denied him a no-objection certificate. These details also rest on reports."
-   ],
-   "url": "https://indianexpress.com/article/sports/cricket/punjab-kings-legal-action-marco-jansen-ipl-retirement-ness-wadia-11010382/",
-   "section": "sport",
-   "scope": "sport",
-   "source": "The Indian Express",
+   "source": "Indian Express",
    "sourceGroup": "indian-express",
-   "publishedAt": "2026-12-17T21:04:58+05:30",
+   "publishedAt": "2026-12-18T09:57:00+00:00",
    "timestampType": "published",
    "older": false,
    "updated": false,
@@ -519,9 +471,9 @@
    "summaryType": "ai-article",
    "coverage": [
     {
-     "source": "The Indian Express",
+     "source": "Indian Express",
      "group": "indian-express",
-     "url": "https://indianexpress.com/article/sports/cricket/punjab-kings-legal-action-marco-jansen-ipl-retirement-ness-wadia-11010382/"
+     "url": "https://indianexpress.com/article/sports/badminton/tinna-jeppe-ludvigsen-badminton-coach-sindhu-ayush-shetty-11011427/"
     }
    ]
   }
@@ -531,103 +483,103 @@
    "name": "Indian Express",
    "section": "world",
    "status": "ok",
-   "count": 0
+   "count": 54
   },
   {
    "name": "NDTV",
    "section": "world",
    "status": "ok",
-   "count": 0
+   "count": 20
   },
   {
    "name": "The Hindu",
    "section": "world",
    "status": "ok",
-   "count": 0
+   "count": 60
   },
   {
    "name": "Times of India",
    "section": "world",
    "status": "ok",
-   "count": 0
+   "count": 19
   },
   {
    "name": "BBC News",
    "section": "world",
    "status": "ok",
-   "count": 0
+   "count": 6
   },
   {
    "name": "The Guardian",
    "section": "world",
    "status": "ok",
-   "count": 0
+   "count": 39
   },
   {
    "name": "TechCrunch",
    "section": "technology",
    "status": "ok",
-   "count": 0
+   "count": 7
   },
   {
    "name": "The Verge",
    "section": "technology",
    "status": "ok",
-   "count": 0
+   "count": 10
   },
   {
    "name": "BBC News",
    "section": "technology",
    "status": "ok",
-   "count": 0
+   "count": 4
   },
   {
    "name": "Indian Express",
    "section": "business",
    "status": "ok",
-   "count": 0
+   "count": 14
   },
   {
    "name": "BBC News",
    "section": "business",
    "status": "ok",
-   "count": 0
+   "count": 28
   },
   {
    "name": "Economic Times",
    "section": "business",
    "status": "ok",
-   "count": 0
+   "count": 21
   },
   {
    "name": "BBC Sport",
    "section": "formula-one",
    "status": "ok",
-   "count": 0
+   "count": 4
   },
   {
    "name": "Autosport",
    "section": "formula-one",
    "status": "ok",
-   "count": 0
+   "count": 13
   },
   {
    "name": "BBC Sport",
    "section": "sport",
    "status": "ok",
-   "count": 0
+   "count": 46
   },
   {
    "name": "Indian Express",
    "section": "sport",
    "status": "ok",
-   "count": 0
+   "count": 39
   },
   {
    "name": "Gadgets 360",
    "section": "deals",
    "status": "ok",
-   "count": 0
+   "count": 2
   },
   {
    "name": "Indian Express",
