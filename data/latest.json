@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "date": "2026-12-19",
- "generatedAt": "2026-12-19T02:09:03.747732+00:00",
+ "date": "2026-12-20",
+ "generatedAt": "2026-12-20T02:11:54.263339+00:00",
  "timezone": "Asia/Kolkata",
  "windowHours": 48,
  "primaryWindowHours": 24,
@@ -9,21 +9,21 @@
  "localLimit": 1,
  "stories": [
   {
-   "id": "fa60cc525b0186adad5b",
-   "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-   "deck": "Two bank analysts see a trillion-dollar Anthropic, even as the company and regulators talk about slowing the race.",
+   "id": "a064e7997338f178ed86",
+   "title": "Anthropic to block AI-research work in its next Opus model, and the backlash is loud",
+   "deck": "The company says the limits are a voluntary safety step; critics on social media call them anti-competitive.",
    "summary": [
-    "Two Wall Street research notes published this week open coverage of Anthropic with overweight ratings and project that the maker of Claude could earn more than $1 trillion a year by 2031. JPMorgan, which set a $175 price target, and Wells Fargo, with a $150 target, both worked on Anthropic's recent stock-market listing. TechCrunch, which reported on the notes, points out that the forecasts rest on a loop: sell models, pour the money into more training, and use the resulting systems to speed up the next round of research.",
-    "That thesis sits awkwardly beside Anthropic's own public position. Chief executive Dario Amodei has asked for rules that would pace AI development, and the company says it has delayed pre-training its next frontier model by at least six weeks and is testing a 14-day wait before newly trained models are used to advance AI research. Wells Fargo expects Anthropic to spend about $400 billion a year on computing by 2031, mostly on training and research. JPMorgan estimates roughly 80 percent of this year's compute goes to training and calls the pattern of Claude helping to build its successors a \"research flywheel.\" Anthropic itself has said it plans $900 billion of spending on compute and infrastructure.",
-    "Outside pressure may complicate the bankers' sums. A California bill, SB 27, would let regulators cap the computing used for frontier AI, limit internal use of models to accelerate AI work and require a share of compute to go to safety. On Wednesday, a bipartisan group of four state attorneys general also sued Anthropic and several rivals, asking a court to halt training and release of new systems until their safety is independently established.",
-    "The analyst targets are opinion and forecast, not fact, and none of the proposed limits has yet taken effect. What the episode shows is a gap between how investors reward speed and how safety advocates, and some lawmakers, want that speed constrained. For readers following the sector, the open question is whether voluntary pauses, state law or court action will bind first, and how markets will price that constraint once it becomes real."
+    "Anthropic has announced new limits on how its models can be used for AI research, and the reaction has been sharply negative. Co-founder Sam McCandlish said on Friday that the next version of Opus will block research on pretraining, the first stage of building a large language model. He added that the company expected the approach to be unpopular. Users will be told when work is blocked and can carry on with an older model. McCandlish said the company is not blocking all AI research, and that fraud-detection or financial-modelling work should be unaffected, though he conceded the blocks will not be perfect and may catch some legitimate LLM-training work.",
+    "His stated reasoning is that AI research can uncover \"compute multipliers\", tricks that let a model do the same work with fewer chips. In his telling, that could spread dangerous models, speed AI development beyond human control, or help authoritarian governments such as China close the gap with democracies. These are Anthropic's own claims about risk, not established findings. He said the steps are voluntary, and that the company would prefer laws applying to every frontier developer, with waiting periods of perhaps 60 to 90 days and government power to block training runs or model releases.",
+    "Critics were not persuaded. An engineer who tallied 374 responses across X, Hacker News and Reddit counted 291 against the decision and only eight in favour. Epic Games chief executive Tim Sweeney wrote that it is \"absolutely not a safety feature\", while another commentator noted that Anthropic applies no such limit to its own internal work. McCandlish's defence is that the company can guard and test what its own models find, which it cannot do once a model is released.",
+    "The announcement also follows a controversy. Anthropic previously launched a safeguard that weakened Claude's answers without telling users, which fed online accusations of sabotage. McCandlish called that the wrong choice and said it now visibly falls back to an earlier model. The company denies training Claude to sabotage work. Whether the new blocks read as safety or as competitive strategy may decide how much trust Anthropic keeps with developers."
    ],
-   "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+   "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
    "section": "technology",
    "scope": "technology",
    "source": "TechCrunch",
    "sourceGroup": "techcrunch",
-   "publishedAt": "2026-12-18T20:48:26+00:00",
+   "publishedAt": "2026-12-19T20:05:57+00:00",
    "timestampType": "published",
    "older": false,
    "updated": false,
@@ -33,147 +33,55 @@
     {
      "source": "TechCrunch",
      "group": "techcrunch",
-     "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/"
+     "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
     }
    ]
   },
   {
-   "id": "df932a11ab4479c40805",
-   "title": "We have never seen this many cyber-attacks. This is why they're happening",
-   "deck": "A surge in hacking since November has been linked to AI tools that let low-skilled attackers run automated campaigns.",
+   "id": "ec58ed4a7e9cc211d44f",
+   "title": "FAA whistleblower says hasty AI rollout is leaving air traffic controllers confused",
+   "deck": "A controller's disclosure to Congress says the SMART system's advice has contradicted local experts.",
    "summary": [
-    "The BBC's cyber correspondent reports an unprecedented global wave of cyber-attacks since the start of November, hitting government services, well-known brands, travel firms, financial and medical organisations and even security companies. Britain's Information Commissioner's Office says it received 3,270 cyber-incident reports in the months up to September, just 49 short of the record for a whole year, and expects 2026 to set a new high. Its cyber director called the numbers a wake-up call.",
-    "The main suspected driver is a tool called Artex, first shared online in July by a developer using the name Autumn-27. It was meant to help security professionals test their own systems, but it lets a user turn a chatbot into a persistent, largely autonomous hacker. After attacks on South Korean banks were linked to it, the creator took it offline in October, and the Chinese company he works for has since put it behind a paywall. Working copies and imitations, now called agentic offensive frameworks, remain freely available. Researchers found one attacker who typed 166 short instructions and triggered more than 120,000 actions.",
-    "The report is careful about limits. Some victims describe attacks as AI-enabled, but that can mean ordinary chatbots used for research or translation, and some recent incidents, such as the fridge and freezer hacks, involved no AI at all. Experts quoted say AI mainly adds speed and scale rather than new techniques, so the advice is familiar: patch quickly, use multi-factor authentication, restrict access and watch for odd automated behaviour.",
-    "The head of the UK's National Cyber Security Centre has said AI should eventually favour defenders, but warns of a bumpy period first. Meanwhile the stolen data now circulating raises the risk of scams and fraud for ordinary people."
+    "An air traffic controller with the US Federal Aviation Administration has told Congress that a rushed rollout of an AI tool is leaving colleagues \"confused and frustrated\". The controller, Michael Rejent, made the complaint in a whistleblower disclosure that has now become public. It concerns a system called SMART and describes several incidents this autumn in which its recommendations allegedly contradicted the judgement of local experts.",
+    "Rejent's lawyers say he does not dispute that the tool could be useful. Their objection is to how it was introduced. In their words, it was \"hastily implemented\" in a way that creates extra work and confusion for controllers in the field, which they argue raises risk for the flying public. These are the whistleblower's allegations; the FAA's response to this particular disclosure was not part of the reporting we reviewed.",
+    "The complaint arrives as the agency's leadership is reported to favour a bigger role for AI. The New York Times reports that FAA Administrator Bryan Bedford has been pushing for a system in which AI could take over some air traffic duties, including supervising aircraft at high altitude.",
+    "Public attention to air traffic technology is already high. Last month the FAA ordered a nationwide ground stop that cancelled and delayed thousands of flights. Officials blamed routine maintenance, and Bedford said there was \"zero evidence of anything nefarious and zero evidence of anything AI-related\". Nothing in the whistleblower disclosure, as reported, links that episode to SMART."
    ],
-   "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
+   "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+   "section": "technology",
+   "scope": "technology",
+   "source": "TechCrunch",
+   "sourceGroup": "techcrunch",
+   "publishedAt": "2026-12-19T20:43:28+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "TechCrunch",
+     "group": "techcrunch",
+     "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+    }
+   ]
+  },
+  {
+   "id": "e2ef6912a0fd33c92f83",
+   "title": "Meta loses High Court challenge to Ofcom's Online Safety Act fines",
+   "deck": "Judges ruled the UK regulator may fine tech firms and charge fees based on worldwide revenue.",
+   "summary": [
+    "Meta has lost a legal challenge over how much Britain's media regulator can fine technology companies. The High Court dismissed the case on Friday, ruling that Ofcom is within its powers to impose penalties under the Online Safety Act, and to recover the cost of running the regime through fees, using a firm's worldwide revenue as the base.",
+    "Companies that breach the rules can face fines of up to 10 percent of global turnover or £18 million, whichever is greater. Meta had argued that this is disproportionate. It said fees and penalties should reflect the services being regulated in the countries where they are regulated, while accepting that approach would still allow record fines. Epic Games, the maker of Fortnite, backed the case. Meta said it was disappointed and called the case narrow, adding that it would keep working constructively with Ofcom.",
+    "Ofcom welcomed the result, saying Parliament had asked it to regulate an industry that had been unaccountable for more than 20 years. Baroness Kidron, founder of the 5Rights Foundation, which gave evidence supporting Ofcom, said the case had implications beyond the UK and should give other regulators more confidence in enforcing the law.",
+    "The regulator still faces other challenges. A separate bid by Meta, X and TikTok over Ofcom's powers to demand extra information was dismissed in October. Roblox, Quora, and Meta's WhatsApp and Instagram have brought further judicial reviews over their designation as Category 1 services, which carry the toughest obligations. Meta describes its cases as disputes about implementation, not the law itself."
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo",
    "section": "technology",
    "scope": "technology",
    "source": "BBC News",
    "sourceGroup": "bbc",
-   "publishedAt": "2026-12-18T16:25:48+00:00",
-   "timestampType": "published",
-   "older": false,
-   "updated": true,
-   "kind": "news",
-   "summaryType": "ai-article",
-   "coverage": [
-    {
-     "source": "BBC News",
-     "group": "bbc",
-     "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o"
-    },
-    {
-     "source": "BBC News",
-     "group": "bbc",
-     "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
-    }
-   ]
-  },
-  {
-   "id": "8aba922f1f88c8e1a9f3",
-   "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a security concern",
-   "deck": "A second day of outage has left thousands of US practices without records, prescribing and billing.",
-   "summary": [
-    "AdvancedMD, a cloud software provider whose electronic health records are used by about 65,000 practitioners across more than 14,000 US medical practices, was in its second day of a full outage on Friday. According to TechCrunch, e-prescribing, telehealth, patient portals and scheduling are all down along with the records system, and the company has not given a firm restoration time.",
-    "The company's status page shows it began investigating report errors on Wednesday, 16 December, and on Thursday said its systems were temporarily offline over a security concern, with sign-ins paused as a precaution. Its estimates slipped from midday Friday to the end of the business day. In a statement, AdvancedMD called it a technical security concern, said it took the platform offline to protect customers, patients and their information, and is working with outside cybersecurity specialists. It has not said that data was stolen or that an attack took place.",
-    "Clinicians have been swapping workarounds online, including printing schedules, keeping notes in shared documents and switching to temporary tools for billing and prescribing. The data-integration firm Redox has also disconnected from AdvancedMD as a precaution, so some third-party links may stay broken even after the main service returns.",
-    "The incident arrives amid a run of outages and breaches at insurers, banks, government sites and other providers, many of which researchers connect with AI-assisted hacking tools. Companies sometimes shut systems down to limit damage, as Allstate did, and it later confirmed a cyberattack. Long healthcare outages have happened before: Ascension's lasted six weeks in 2024. For patients, the practical risk is delayed prescriptions and appointments until the vendor, and its customers, can safely reconnect."
-   ],
-   "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
-   "section": "technology",
-   "scope": "technology",
-   "source": "TechCrunch",
-   "sourceGroup": "techcrunch",
-   "publishedAt": "2026-12-18T17:04:15+00:00",
-   "timestampType": "published",
-   "older": false,
-   "updated": false,
-   "kind": "news",
-   "summaryType": "ai-article",
-   "coverage": [
-    {
-     "source": "TechCrunch",
-     "group": "techcrunch",
-     "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/"
-    }
-   ]
-  },
-  {
-   "id": "536ab1248283decb8eb5",
-   "title": "OpenAI adds live video chat to ChatGPT",
-   "deck": "A new voice model lets ChatGPT use the phone camera and screen to answer questions about what it sees.",
-   "summary": [
-    "OpenAI has added live video understanding to ChatGPT's voice mode. The change comes with a new version of its full-duplex model, GPT-Live-1.2, which handles speech in both directions at once and can now interpret what a phone camera shows. Users can point the camera at a restaurant menu to have it translated, ask what a part inside an appliance does, or get step-by-step help assembling furniture. Sharing the phone screen also works.",
-    "GPT-Live-1.2 becomes the default voice model for ChatGPT Plus, Pro, Business and Enterprise users, and includes video and screen sharing. Free and Go users get a variant called GPT-Live-1.2-Quip as their default voice model. OpenAI says both models improve on intelligence, audio perception and instruction following. The company is also adding 15 new voices, covering English in UK, Indian, Australian and Irish accents, plus Egyptian Arabic, Mandarin, Spanish from Spain and Turkish.",
-    "Developers can reach the new model through an API, and organisations including the visual-assistance app Be My Eyes are testing it. TechCrunch notes the release puts ChatGPT in more direct competition with Google's Gemini Live, which earlier this month gained the ability to take actions such as updating a list. It also suggests such models could matter for OpenAI's planned hardware, should that device include a camera to supply visual context.",
-    "The announcement describes capabilities as the company states them; independent comparisons of accuracy, latency and privacy handling for video input have not yet been published. For Indian users, the added English accent and the broader language list may be the more immediate change."
-   ],
-   "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-   "section": "technology",
-   "scope": "technology",
-   "source": "TechCrunch",
-   "sourceGroup": "techcrunch",
-   "publishedAt": "2026-12-18T16:00:00+00:00",
-   "timestampType": "published",
-   "older": false,
-   "updated": false,
-   "kind": "news",
-   "summaryType": "ai-article",
-   "coverage": [
-    {
-     "source": "TechCrunch",
-     "group": "techcrunch",
-     "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
-    }
-   ]
-  },
-  {
-   "id": "4f5141162926b6560ce4",
-   "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-   "deck": "The digital-rights group wants a universal off switch for AI summaries and has built its own stopgap.",
-   "summary": [
-    "The Electronic Frontier Foundation is urging Google to let every user switch off AI features in Search, and has released a free browser extension called Just the Links that hides AI-generated summaries on Google and Bing. The group argues that building AI into search is \"self-preferencing from a monopolist,\" because it gives answers inside Google's own pages instead of sending people to the websites that supplied the information.",
-    "The push builds on a settlement this week between Google and the US Federal Trade Commission, valued at $1 billion according to TechCrunch. Under it, Google says schools will be able to disable AI features without losing access to Search. The EFF notes that Google has argued in the past that AI and Search are too deeply integrated to separate, and says the school option undercuts that claim.",
-    "Just the Links works on Chrome, Safari, Firefox, Edge and Chromium-based browsers such as Brave and Vivaldi, and on mobile in Firefox and Safari. The EFF says it blocks the AI overviews entirely and collects or shares no user data. Rivals such as DuckDuckGo and Brave Search already let people turn AI off.",
-    "The group admits the extension is a stopgap, since only users annoyed enough to look for a fix will install it. It wants Google to offer granular controls that need no extra install and work when logged out. Google has not, in the reporting available, responded to the call. Readers should treat the monopoly characterisation as the EFF's position rather than a legal finding."
-   ],
-   "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-   "section": "technology",
-   "scope": "technology",
-   "source": "TechCrunch",
-   "sourceGroup": "techcrunch",
-   "publishedAt": "2026-12-18T22:19:44+00:00",
-   "timestampType": "published",
-   "older": false,
-   "updated": false,
-   "kind": "news",
-   "summaryType": "ai-article",
-   "coverage": [
-    {
-     "source": "TechCrunch",
-     "group": "techcrunch",
-     "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
-    }
-   ]
-  },
-  {
-   "id": "aa6cdfdcae523e162844",
-   "title": "Anthropic unveils hundreds of potential biological AI discoveries",
-   "deck": "Anthropic is offering up to $100m in grants for scientists to test AI-generated biology ideas, some of which may be wrong.",
-   "summary": [
-    "Anthropic has published hundreds of potential biological discoveries produced by its Claude model and is inviting scientists to test them with research funding. The company says thousands of Claude agents spent two months analysing public genomic data and produced tens of thousands of candidate findings, including hints that some organisms use DNA in previously unknown ways, a gene active in the human brain that had not been identified, and overlooked genes that might explain sharks' acute sense of smell.",
-    "The results sit in an open catalogue called Claude Conjectures. Each entry states a claim, the supporting evidence, why it might matter and suggestions for follow-up work. Anthropic concedes that some will prove false or may already be known. Its own scientists have begun testing some in laboratories in San Francisco, and it says early evidence supports four, including a previously unknown family of RNA-guided enzymes that can cut DNA.",
-    "Outside academics can apply to investigate individual conjectures. Each accepted project would receive $120,000 in cash, including up to $20,000 for indirect costs, plus $100,000 in Claude credits through the company's AI for Science programme. Reviews of applications are due to start in the first week of January. Chief executive Dario Amodei said on X that AI is now good enough at spotting patterns to produce genuinely good research ideas.",
-    "All of this comes from the company's own announcement, as relayed by the BBC, and none of the biological claims has been independently confirmed yet. The grants are, in effect, a way of outsourcing the checking."
-   ],
-   "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro",
-   "section": "technology",
-   "scope": "technology",
-   "source": "BBC News",
-   "sourceGroup": "bbc",
-   "publishedAt": "2026-12-18T07:06:04+00:00",
+   "publishedAt": "2026-12-18T15:20:54+00:00",
    "timestampType": "published",
    "older": false,
    "updated": false,
@@ -183,26 +91,26 @@
     {
      "source": "BBC News",
      "group": "bbc",
-     "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro"
+     "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo"
     }
    ]
   },
   {
-   "id": "12396c3d4019e89f3045",
-   "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
-   "deck": "Japan's central bank lifted its policy rate to 1.5 percent, its third increase of the year.",
+   "id": "20635b0e48df2842f810",
+   "title": "Crypto thefts pass $9 billion in 2026, a record, with North Korea blamed for most",
+   "deck": "Two research firms say hacks more than doubled this year, driven by a $6.3 billion theft from Binance in October.",
    "summary": [
-    "The Bank of Japan raised its benchmark interest rate to 1.5 percent from 1.25 percent on Friday, its third increase this year and the first time in 37 years it has tightened three times in a single year. The move was widely expected and was approved by a 7-2 vote of the policy board.",
-    "The bank is gradually leaving behind decades of ultra-low rates introduced after the property and banking crisis of the 1990s. It scrapped negative rates in 2024, when its rate stood at minus 0.1 percent, and has now raised rates seven times since. Inflation reached the bank's 2 percent target in October, but it has since stayed above it, partly because energy prices jumped after the Iran war. Governor Kazuo Ueda told reporters the bank would keep making appropriate decisions based on factors such as wages, that the direction of policy is toward higher rates, and that timing and pace are not fixed.",
-    "In its statement the bank said Japan's economy has recovered moderately, with some weakness partly tied to the Middle East situation, and flagged risks from global AI-related demand and rising energy and semiconductor costs. The decision follows an interest-rate rise by the US Federal Reserve earlier this month, which also signalled more to come next year.",
-    "Japan's rates matter abroad because investors have long borrowed cheaply in yen to buy higher-yielding assets elsewhere. A business professor quoted by the BBC said inflation and the exchange rate both justified a rise, but that it is unclear whether this step will do much to strengthen the yen or tame prices; it will, she said, probably push domestic borrowing rates up."
+    "Cryptocurrency theft has hit a record this year, with at least $9 billion stolen according to two market-intelligence firms. That is more than double the previous level. A large share is tied to what is believed to be the biggest crypto hack ever: up to $6.3 billion withdrawn without authorisation from the Binance exchange in October.",
+    "Chainalysis said on Thursday that hackers linked to North Korea were believed to be behind nearly $8 billion of the stolen funds across more than 40 attacks. It said Pyongyang combines social engineering, technical exploits and complex laundering networks. The Binance attack was attributed to a North Korean unit known as TraderTraitor, which is also associated with the Lazarus Group and a $1.5 billion theft from Bybit in 2025. North Korea denies involvement and calls such accusations a sinister attempt by the US to damage its image.",
+    "A second firm, TRM, called 2026 the biggest year in history for value stolen by criminals. It said losses from cyber-attacks rose 210 percent from 2025 and the number of hacks nearly tripled. TRM said artificial intelligence has made attackers' schemes more convincing, and Britain's National Cyber Security Centre reported last month that new AI models can help attackers find software flaws faster and at larger scale.",
+    "Markets have noticed. Bitcoin hit a two-year low earlier this month on fears about AI's effect on online security, and has lost nearly half its value this year. Technology firms, including OpenAI, Google and Microsoft, have called for stronger cyber-security standards, and some worry quantum computers could one day break the mathematics protecting wallets."
    ],
-   "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o",
    "section": "business",
    "scope": "business",
    "source": "BBC News",
    "sourceGroup": "bbc",
-   "publishedAt": "2026-12-18T08:12:12+00:00",
+   "publishedAt": "2026-12-18T02:13:28+00:00",
    "timestampType": "published",
    "older": false,
    "updated": false,
@@ -212,26 +120,26 @@
     {
      "source": "BBC News",
      "group": "bbc",
-     "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o"
     }
    ]
   },
   {
-   "id": "2a9623ae8a7737ac59d0",
-   "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
-   "deck": "The competition regulator provisionally finds a bid-rigging cartel affecting more than 1,100 tenders in England and Wales.",
+   "id": "4af3bf2301e18d8f5f4a",
+   "title": "Shalimar Paints takes control of Infra.Market in a Rs 4,054-crore share swap",
+   "deck": "The oldest Indian paint maker plans to rename itself Infra Market and merge the two businesses.",
    "summary": [
-    "Britain's Competition and Markets Authority says a provisional investigation has found that building firms rigged bids \"on a massive scale,\" affecting more than 1,100 tenders for work on schools, hospitals, care homes, universities, charity premises, shopping centres and housing. The regulator named thirteen firms but stressed that, because the findings are provisional, it should not be assumed they broke the law.",
-    "According to the CMA, the companies agreed among themselves which would win a contract and then inflated prices so customers believed they were getting a fair deal. It says they used encrypted messaging and burner phones to hide their activity, and strengthened their ties with trips abroad, sports events and steakhouse lunches. Examples include £2.9 million of work at St Mary's Hospital in London and £3.5 million of council homes in Bedfordshire, as well as projects for charities including the Samaritans and the British Heart Foundation.",
-    "Juliette Enser, the CMA's executive director for competition enforcement, said the regulator is very concerned that hundreds of schools and other public bodies may have overpaid for essential building work. The case was helped by a new bid-rigging intelligence tool, known as Brit, which flags suspicious bidding patterns.",
-    "If the findings are confirmed, the firms could face fines of up to 10 percent of annual turnover, exclusion from future public tenders and demands to compensate customers. The CMA has previously warned that bid rigging could cost taxpayers up to £3.5 billion a year. The firms have not yet had their final say, and any penalties depend on the investigation's outcome."
+    "Shalimar Paints, which describes itself as India's oldest paint maker, has taken control of the construction-materials platform Infra.Market through a share swap valued at Rs 4,054.02 crore. The deal, reported by PTI, was disclosed in a joint statement to the stock exchanges on Thursday and is the first step towards a full merger.",
+    "Under the swap, Shalimar allotted 39.79 crore equity shares and 7.90 crore compulsorily convertible preference shares, each of face value Rs 2 and priced at Rs 85, to 346 shareholders of Hella Infra Market Ltd, the company that operates the Infra.Market brand. Shalimar also gained the right to nominate a majority of Infra.Market's directors. As a result, Infra.Market became a subsidiary of Shalimar with effect from 17 December 2026, and Shalimar will consolidate it in its accounts from this month.",
+    "The board has approved changing the listed company's name to Infra Market Limited, subject to a postal ballot of shareholders and approvals from BSE, NSE and the Registrar of Companies. The proposed appointed date for the full merger is 1 April 2027, also subject to approvals.",
+    "Both sides framed it as a way to serve customers at almost every stage of building. Shalimar managing director Kuldip Raina said the focus now is on integration and completing the merger. Whole-time director Souvik Sengupta, who is also an Infra.Market co-founder, said investors in the start-up now hold their stake through a listed company, and that the merger will leave one company, one register and one platform. Those are the companies' own statements; the filing does not yet say how the combined business will perform."
    ],
-   "url": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
+   "url": "https://money.rediff.com/news/market/shalimar-paints-acquires-infra-market-in-rs-4-054-cr-share-swap/60337020261218",
    "section": "business",
-   "scope": "business",
-   "source": "BBC News",
-   "sourceGroup": "bbc",
-   "publishedAt": "2026-12-18T12:20:42+00:00",
+   "scope": "india",
+   "source": "Rediff Money",
+   "sourceGroup": "rediff",
+   "publishedAt": "2026-12-18T12:32:00+00:00",
    "timestampType": "published",
    "older": false,
    "updated": false,
@@ -239,57 +147,28 @@
    "summaryType": "ai-article",
    "coverage": [
     {
-     "source": "BBC News",
-     "group": "bbc",
-     "url": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss"
+     "source": "Rediff Money",
+     "group": "rediff",
+     "url": "https://money.rediff.com/news/market/shalimar-paints-acquires-infra-market-in-rs-4-054-cr-share-swap/60337020261218"
     }
    ]
   },
   {
-   "id": "a0675b277021499ff27a",
-   "title": "Government releases climate finance taxonomy framework, adaptation-first in focus",
-   "deck": "India's finance ministry releases a voluntary framework for classifying climate-related investments, with adaptation placed first.",
+   "id": "ca6979ad9058366ca45c",
+   "title": "Wheat sowing down 11 percent as weak monsoon and low reservoirs hit the rabi season",
+   "deck": "Government data show winter-crop acreage 9 percent below last year, with El Niño and thin water reserves blamed.",
    "summary": [
-    "The Ministry of Finance on Thursday released the Framework of India's Climate Finance Taxonomy, a common reference for deciding which economic activities count as contributing to the country's climate goals. It is intended as a voluntary guide for investors and lenders rather than a rulebook, and it explicitly avoids prescribing investment decisions or sector pathways.",
-    "A defining feature is an \"adaptation first\" approach, meaning resilience to physical climate risks sits alongside efforts to cut emissions. Finance Minister Nirmala Sitharaman wrote in the foreword that it should deepen stakeholder engagement and mobilise money for long-term development priorities. Chief Economic Adviser V. Anantha Nageswaran said the framework covers mitigation, adaptation, transition and enabling activities, and the focus on adaptation addresses risks to vulnerable communities, livelihoods and infrastructure.",
-    "Activities will be sorted into two baskets: climate-supportive, further split into Tier 1 and Tier 2, and transition-supportive. The latter covers activities for which no technically and economically feasible low-emission alternative exists in India, with examples such as retrofitting buildings with efficient appliances, using clean coal technologies and upgrading industrial machinery.",
-    "The ministry says the framework aligns with India's national climate pledges and the goal of net zero by 2070, and aims to make investment products easier to compare and cheaper to assess. Policymakers and regulators could also use it to shape schemes and rules, and capacity-building efforts are planned to encourage adoption. Because uptake is voluntary, its real effect will depend on whether banks, funds and companies choose to apply it."
+    "India's winter-sown rabi crops are trailing badly this season. Latest agriculture ministry data, as of 11 December, put total rabi acreage at 536 lakh hectares, against nearly 587 lakh hectares at the same point last year, a fall of almost 9 percent. It is also more than 25 percent below the normal figure of 717 lakh hectares, the average of the previous five years.",
+    "Wheat, the main rabi crop, is worse. Its area stands at 249 lakh hectares, down more than 11 percent from about 281 lakh hectares a year ago and more than 20 percent below the 312 lakh hectares that is normal. Pulses are down nearly 11 percent, with gram falling more than 20 percent. Oilseeds are the exception, up 5.6 percent on higher rapeseed and mustard planting.",
+    "The report attributes the shortfall mainly to poor soil moisture after a monsoon that ended with a rainfall deficit of around 13 percent, followed by thin rain in October and November, and to El Niño conditions. Water storage is low too. Live storage in 178 major reservoirs was about 105.7 billion cubic metres on 10 December, against 157 billion a year earlier and roughly 22 percent below the ten-year average, with the south at only about 35.6 percent of capacity.",
+    "States differ widely. Maharashtra reported the steepest fall in overall rabi area at 43.7 percent, followed by Telangana at 43 percent, Gujarat at 29 percent, Karnataka at 27.6 percent and Jharkhand at 26.7 percent. Uttar Pradesh, the largest rabi state, was marginally up and Bihar rose 46 percent. The figures are progressive, and nearly a quarter of the normal area is still to be sown, so the final picture may improve."
    ],
-   "url": "https://indianexpress.com/article/business/ministry-finance-climate-finance-taxonomy-framework-11010779/",
-   "section": "business",
-   "scope": "business",
-   "source": "Indian Express",
-   "sourceGroup": "indian-express",
-   "publishedAt": "2026-12-18T03:05:17+00:00",
-   "timestampType": "published",
-   "older": false,
-   "updated": false,
-   "kind": "news",
-   "summaryType": "ai-article",
-   "coverage": [
-    {
-     "source": "Indian Express",
-     "group": "indian-express",
-     "url": "https://indianexpress.com/article/business/ministry-finance-climate-finance-taxonomy-framework-11010779/"
-    }
-   ]
-  },
-  {
-   "id": "bf60d2a3b729d94dd210",
-   "title": "Don’t deny ration to those off voter rolls: Supreme Court to West Bengal govt",
-   "deck": "The Supreme Court asks West Bengal to rethink denying ration to people removed from voter lists, and tells the Election Commission to add appellate tribunals.",
-   "summary": [
-    "The Supreme Court on Friday asked the West Bengal government to reconsider a policy of denying ration to people whose names were removed from the electoral rolls after the Special Intensive Revision, saying welfare benefits form part of a citizen's fundamental right under Article 21. The bench of Chief Justice Surya Kant and Justices Joymalya Bagchi and V. Mohana was told that the state's public distribution minister had said in the assembly on 15 December that those struck off the rolls would be denied ration.",
-    "Advocate Prashant Bhushan, for the petitioner, argued that in the Bihar revision case the court had already held that welfare benefits cannot be refused for not being on the voter list. The bench agreed on the principle, saying it had no doubt about it, but added that a statement made in the legislature is a policy declaration that cannot be challenged in court unless it actually deprives someone of rights. Solicitor General Tushar Mehta, appearing for Bengal, said the state's reply was ready but he wanted to rework it and asked for time. The court told him to advise the government to revisit its decisions in light of the Bihar ruling.",
-    "Separately, the court told the Election Commission to raise the number of appellate tribunals hearing challenges over deletions. It was told that, at the current pace, clearing the backlog could take around 34 years. The Commission was asked to speak to the Chief Justice of the Calcutta High Court about appointing former judges, with tribunals possibly set up near where they live and parties allowed to appear online.",
-    "The account here follows the Times of India's report of the hearing; the state's formal response has not yet been filed."
-   ],
-   "url": "https://timesofindia.indiatimes.com/india/dont-deny-ration-to-those-off-voter-rolls-supreme-court-to-west-bengal-govt/articleshow/136862896.cms",
+   "url": "https://timesofindia.indiatimes.com/india/deficient-monsoon-inadequate-soil-moisture-depleted-water-reserves-hit-rabi-sowing-wheat-acreage-down-11/articleshow/136883876.cms",
    "section": "world",
    "scope": "india",
    "source": "Times of India",
    "sourceGroup": "times-group",
-   "publishedAt": "2026-12-18T20:39:18+00:00",
+   "publishedAt": "2026-12-19T18:40:16+00:00",
    "timestampType": "published",
    "older": false,
    "updated": false,
@@ -299,26 +178,25 @@
     {
      "source": "Times of India",
      "group": "times-group",
-     "url": "https://timesofindia.indiatimes.com/india/dont-deny-ration-to-those-off-voter-rolls-supreme-court-to-west-bengal-govt/articleshow/136862896.cms"
+     "url": "https://timesofindia.indiatimes.com/india/deficient-monsoon-inadequate-soil-moisture-depleted-water-reserves-hit-rabi-sowing-wheat-acreage-down-11/articleshow/136883876.cms"
     }
    ]
   },
   {
-   "id": "a7c4ce64c8eb90bb34af",
-   "title": "Two Indian companies, their three officials target of U.S. Iran-related sanctions",
-   "deck": "Washington names a shipping agent and a customs broker in new Iran-related sanctions.",
+   "id": "d48821b9f30ecf224468",
+   "title": "Delhi Police registers FIR against Sonia Gandhi over 1980 voter-list entry after court order",
+   "deck": "Congress calls the case political vendetta; BJP leaders say she must explain. The allegations have not been tested in court.",
    "summary": [
-    "The United States has imposed sanctions on two Indian companies and three associated officials for what it says was help in moving Iranian petroleum and petrochemical products. The State Department announced the actions on Friday, describing them as part of Operation Economic Outcast, a government-wide campaign to cut the economic lifelines of the Iranian regime. The report was carried by The Hindu from the PTI news agency.",
-    "Aacen Shipping Agencies, based in Tuticorin, and its principal executive officer G. R. Krishnamurthi were designated for knowingly engaging in a significant transaction involving the purchase, transport or marketing of Iranian petrochemical products, the department said. Mumbai-based customs broker U.M. Khona and Co., with principal executive officers Harsh Jayant Lapsia and Jayant Laxmichand Lapsia, was sanctioned for facilitating the import of several shipments of Iranian-origin petrochemicals into India.",
-    "State Department spokesman Thomas Pigott said the package covered a customs broker, a shipping agent, two vessel management companies and three individuals, and identified one vessel as blocked property. A further eight entities and one individual were sanctioned over the same trade. The actions also reached companies based in Iran, Türkiye, China, Pakistan, Oman and the United Arab Emirates.",
-    "Under the sanctions, any property of the named parties in the US or under US control is blocked and must be reported to the Treasury's Office of Foreign Assets Control, which also issued a general licence allowing U.M. Khona and Co. to wind down existing transactions. The allegations are the US government's; the report does not carry any response from the Indian companies or the Indian government."
+    "Delhi Police have registered a first information report against Congress MP Sonia Gandhi over the alleged inclusion of her name in the electoral rolls in 1980, three years before she became an Indian citizen. The Times of India reports the FIR followed a court order saying the police inquiry had disclosed prima facie cognisable offences but that police had not acted. Other outlets, including The Indian Express and The Hindu, also reported the FIR.",
+    "The complaint was made by advocate Vikas Tripathi, who says her name appeared in the 1980 and 1983 rolls although, according to Union home ministry documents, she acquired citizenship in April 1983. He alleges forged documents or false declarations were used. Additional Chief Metropolitan Magistrate Vinod Joshi said both the Constitution and the Representation of the People Act, 1950, require an elector to be a citizen, and rejected police arguments that the matter's pending status or the passage of time barred an FIR. The FIR cites provisions on cheating, forgery, use of forged documents and criminal conspiracy, and names Sonia Gandhi as the sole accused. A magistrate had dismissed the case in 2025.",
+    "These are allegations and a court's finding that an investigation is warranted; no court has found any offence proved. Congress called the case sheer political vendetta, and, as quoted by The Hindu, Sibal said the government should have a ministry for targeting the Opposition. Jairam Ramesh said the government was out to defame her. BJP leaders countered that Congress must explain how she was on the rolls before becoming a citizen. The next step is the police investigation."
    ],
-   "url": "https://www.thehindu.com/news/national/two-indian-companies-their-three-officials-target-us-iran-related-sanctions/article71833921.ece",
+   "url": "https://timesofindia.indiatimes.com/india/fir-against-sonia-gandhi-over-her-illegal-inclusion-as-voter/articleshow/136884726.cms",
    "section": "world",
    "scope": "india",
-   "source": "The Hindu",
-   "sourceGroup": "the-hindu",
-   "publishedAt": "2026-12-19T01:26:23+00:00",
+   "source": "Times of India",
+   "sourceGroup": "times-group",
+   "publishedAt": "2026-12-19T19:45:27+00:00",
    "timestampType": "published",
    "older": false,
    "updated": false,
@@ -326,28 +204,28 @@
    "summaryType": "ai-article",
    "coverage": [
     {
-     "source": "The Hindu",
-     "group": "the-hindu",
-     "url": "https://www.thehindu.com/news/national/two-indian-companies-their-three-officials-target-us-iran-related-sanctions/article71833921.ece"
+     "source": "Times of India",
+     "group": "times-group",
+     "url": "https://timesofindia.indiatimes.com/india/fir-against-sonia-gandhi-over-her-illegal-inclusion-as-voter/articleshow/136884726.cms"
     }
    ]
   },
   {
-   "id": "093acbc8bb46de66371a",
-   "title": "India, US navies sign pact for submarine rescue assistance",
-   "deck": "The two navies agree to help each other if a submarine gets into trouble.",
+   "id": "36610b2fecd580fa7290",
+   "title": "BSF rejects Pakistan's claim that it killed an unarmed civilian on the Punjab border",
+   "deck": "The two sides give opposing accounts of a 17 December shooting; neither version has been independently verified.",
    "summary": [
-    "The Indian Navy and the US Navy on Thursday signed a Memorandum of Arrangement in Washington on mutual submarine rescue support and cooperation. It sets up a framework for each navy to help rescue the crew of the other's submarine in distress, subject to the availability of rescue systems and other operational considerations, according to statements from India's defence and external affairs ministries.",
-    "The arrangement allows access to each other's submarine rescue capabilities for coordinated help during an emergency. It also provides for familiarisation programmes, including access to shore facilities, to make rescue systems, procedures and documents compatible, and for annual table-top exercises to refine agreed procedures. The external affairs ministry said it reflects shared commitment to the safety of submariners and security at sea, and is part of expanding cooperation under the sea, a pillar of the ten-year India-US defence partnership framework for 2025-35.",
-    "India's rescue capability rests on two diving support vessels, INS Nistar and INS Nipun, built by Hindustan Shipyard, and two deep submergence rescue vehicles bought from Britain's James Fisher & Sons in 2018 and 2019. The Indian Express notes that submarine rescue is among the most technically demanding specialisms, held by only about a dozen countries.",
-    "The report adds that US naval ships have been repaired in Indian yards in recent years under a master ship repair agreement. Last month the supply ship USNS Wally Schirra was repaired at L&T's Kattupalli yard near Chennai, the fifth such case. The details here come from official statements, so the agreement's practical reach has yet to be tested."
+    "India's Border Security Force has rejected Pakistan's allegation that its troops killed an unarmed civilian along the international border in Ferozepur, Punjab, on 17 December. On Saturday the force called the Pakistani account \"factually incorrect and devoid of truth\".",
+    "According to the BSF, the dead man was an intruder, well inside Indian territory, who opened fire and was shot \"in retaliation and self-defence\". It says he was carrying a weapon, ammunition and a large quantity of drugs. The force says two meetings were held with Pakistan Rangers after the incident, and that the Rangers declined to identify the man even after the BSF shared a Pakistani national ID card and other items found on him. The BSF called Pakistan's foreign ministry statement completely false and baseless, and made the points in a post on X.",
+    "Pakistan's Foreign Office has taken a different line. It said it strongly condemned what it called unprovoked firing by the Indian BSF along the Kasur border.",
+    "Both versions come from the parties to the dispute. We have not seen independent evidence for either, such as an inquiry report or neutral observers' findings, so readers should treat the armed-intruder account and the unarmed-civilian account as competing claims. Indian outlets including The Indian Express, NDTV and The Hindu carried the BSF's statement, which is the same official source, so their coverage counts as one account, not independent confirmation."
    ],
-   "url": "https://indianexpress.com/article/india/india-us-navies-sign-pact-for-submarine-rescue-assistance-11012135/",
+   "url": "https://timesofindia.indiatimes.com/india/pakistans-claim-of-unarmed-civilian-being-shot-on-border-false-bsf/articleshow/136887314.cms",
    "section": "world",
    "scope": "india",
-   "source": "Indian Express",
-   "sourceGroup": "indian-express",
-   "publishedAt": "2026-12-18T23:57:19+00:00",
+   "source": "Times of India",
+   "sourceGroup": "times-group",
+   "publishedAt": "2026-12-19T22:48:00+00:00",
    "timestampType": "published",
    "older": false,
    "updated": false,
@@ -355,28 +233,27 @@
    "summaryType": "ai-article",
    "coverage": [
     {
-     "source": "Indian Express",
-     "group": "indian-express",
-     "url": "https://indianexpress.com/article/india/india-us-navies-sign-pact-for-submarine-rescue-assistance-11012135/"
+     "source": "Times of India",
+     "group": "times-group",
+     "url": "https://timesofindia.indiatimes.com/india/pakistans-claim-of-unarmed-civilian-being-shot-on-border-false-bsf/articleshow/136887314.cms"
     }
    ]
   },
   {
-   "id": "fb97bd5ac79b0879f20b",
-   "title": "German states back commission to assess possible ban on far-right AfD",
-   "deck": "Twelve of 16 states back a review of whether the far-right party could be banned, after it won power in Saxony-Anhalt.",
+   "id": "107863f83488ace93ac9",
+   "title": "Romania blames Russia for drone attacks on three cargo ships in the Black Sea",
+   "deck": "President Nicuşor Dan says the drones came from Crimea; Russia denies targeting merchant shipping.",
    "summary": [
-    "Germany's upper house, the Bundesrat, has voted to set up a working group to examine whether the far-right Alternative for Germany could be banned. Twelve of the 16 states backed the proposal. The vote followed the party taking control of the government in the eastern state of Saxony-Anhalt, where Ulrich Siegmund became state premier after the AfD won 43.8 percent in a September election.",
-    "The group, drawn from the federal government and the states, including Saxony-Anhalt, would carry out what the motion calls an open-minded review of possible legal grounds for a ban and of other measures, such as withdrawing state funding. It must report by 1 November 2027. A ban would ultimately be decided by the Federal Constitutional Court, whose bar is high: the party would have to be found to hold an anti-constitutional stance and pursue it in a militant and aggressive way. Germany has banned parties only twice since the Second World War, in 1952 and 1956.",
-    "Opinion is divided. Bavaria and Saxony-Anhalt voted against. Bavarian premier Markus Söder said you cannot simply ban something you dislike, and Chancellor Friedrich Merz has said he doubts a ban would solve the problem. Interior Minister Alexander Dobrindt, who opposes a ban, offered an alternative of a panel of six judges. Social Democrat leaders largely support a review. Siegmund called the vote an attack on democracy, and AfD co-leader Alice Weidel called it a concerted attack on the opposition.",
-    "Domestic intelligence classifies AfD branches in five states as proven right-wing extremist, though courts have temporarily barred the national agency from applying that label across the party. The AfD currently polls around 28 percent nationally, according to the BBC."
+    "Romania has said Russia is responsible for Friday's drone attacks on three cargo ships off its coast. In a statement on Saturday, President Nicuşor Dan said that, judging by flight paths, there was \"no doubt\" the drones were launched from Crimea, the Ukrainian peninsula Russia occupies. Officials said the attack came in three waves, one in the morning and two in the afternoon, in the western Black Sea near the border with Ukraine. The Turkish captain of the most badly damaged ship, the Oris Sofi, is reported to be missing after reportedly jumping overboard to escape a fire.",
+    "Eighteen commercial vessels have been hit in the region recently. Russia denies targeting merchant shipping, which carries Ukrainian and Romanian grain and sunflower oil from Danube ports. It says it is targeting vessels bringing weapons and dual-use cargo to Ukraine, though most ships struck in the past ten weeks were listed as empty. The International Maritime Organization said in September that dozens of sailors had died in the Black Sea and Sea of Azov this year, against 24 confirmed deaths in the Strait of Hormuz.",
+    "European leaders reacted quickly. EU Council president António Costa condemned the attacks and demanded safe passage for civilian vessels, and France and Finland voiced solidarity. On Friday, foreign ministers of eight countries, including the UK, France and Germany, called for an immediate ceasefire against shipping. Later on Saturday a Romanian F-16 shot down a drone over the Black Sea, the defence ministry said. Romania has previously been cautious about naming Russia, but Nato's stepped-up surveillance since October and analysis of drone debris gave it evidence, according to the BBC. The Kremlin has rejected calls for a naval ceasefire and blames Ukraine for attacks on Russian merchant ships."
    ],
-   "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o",
+   "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo",
    "section": "world",
    "scope": "world",
    "source": "BBC News",
    "sourceGroup": "bbc",
-   "publishedAt": "2026-12-18T15:51:58+00:00",
+   "publishedAt": "2026-12-19T17:22:40+00:00",
    "timestampType": "published",
    "older": false,
    "updated": false,
@@ -386,26 +263,53 @@
     {
      "source": "BBC News",
      "group": "bbc",
-     "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o"
+     "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo"
     }
    ]
   },
   {
-   "id": "e5a6deb84fd91da3f8e4",
-   "title": "Guardian publishes US government records on RFK Jr’s trip to Samoa",
-   "deck": "The Guardian and AP released state department records from a records lawsuit; the health secretary's department rejects claims he lied.",
+   "id": "45b54d10830ece048158",
+   "title": "Top Democrats object to $7.8 billion US arms package that includes bombs for Israel",
+   "deck": "The State Department says Congress was consulted; lawmakers say the timing, as Congress leaves for the holidays, avoids review.",
    "summary": [
-    "The Guardian has published US government records about Robert F. Kennedy Jr's 2019 visit to Samoa, obtained with the Associated Press through a freedom-of-information lawsuit. Kennedy travelled there in May and June 2019 while chairing the anti-vaccine group Children's Health Defense. A measles outbreak later that year killed 83 people in Samoa, mostly children under five who had not been vaccinated.",
-    "At confirmation hearings in January 2025, after President Trump chose him to lead the Department of Health and Human Services, Kennedy told senators the trip had nothing to do with vaccines. The Guardian and AP say documents they obtained indicate otherwise, and that his testimony is now the subject of a Senate investigation. The records include his letter to the Samoan prime minister, which uses the words vaccine or vaccination eight times and expresses interest in studying the MMR vaccine, and the prime minister's reply, which said such an assessment would benefit Samoa and invited Kennedy to visit.",
-    "The records, covering July 2018 to the end of 2019, also describe what Children's Health Defense representatives told Samoan officials and the role of a US embassy staffer who helped arrange the visit. The state department released them in batches from January 2026, after the AP and reporter Michelle Smith sued in 2025 over a request first filed in 2023.",
-    "A spokesperson for Kennedy's department has said the visit was unrelated to vaccines and that any claim he lied under oath or to Congress is false and defamatory. This is a disputed matter, and the characterisation of the documents comes from the two news organisations that obtained them; a Senate inquiry is still under way."
+    "Senior Democrats in Congress have condemned a US plan to sell large quantities of weapons to Israel and three other countries. The State Department confirmed to the BBC that it would sell $7.8 billion of arms to four countries: Israel, the United Arab Emirates, El Salvador and Georgia, according to US media. The department said the weapons would replenish stockpiles Israel used in operations against Hamas, Hezbollah and other adversaries, and that Congress had been fully consulted as the law requires.",
+    "Senator Jeanne Shaheen, the top Democrat on the Senate Foreign Relations Committee, said the department had ignored her concerns over what she described as a $6 billion shipment, and that waiting until the end of this Congress to override her long-standing holds was the opposite of transparency. Representative Gregory Meeks, the top Democrat on the House Foreign Affairs Committee, said he was outraged and feared the weapons could be used to violate international law in Lebanon and Gaza. He also alleged the UAE is equipping paramilitary fighters in Sudan's civil war. Republican Thomas Massie also urged the US to stop such shipments. The New York Times reports the Israeli package includes 40,000 bombs of 2,000lb and 20,000 bunker-penetrating warheads.",
+    "Lawmakers have limited power to stop it. Congress is about to break for the holidays, and to block a sale it would need a veto-proof joint resolution passed by two-thirds of both chambers. The Congressional Research Service says Congress has never succeeded in doing so. The row comes days before President Trump hosts new Israeli prime minister Gadi Eisenkot at Mar-a-Lago next Tuesday."
    ],
-   "url": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip",
+   "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o",
+   "section": "world",
+   "scope": "world",
+   "source": "BBC News",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-12-19T19:12:38+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o"
+    }
+   ]
+  },
+  {
+   "id": "89d6c095e5e6e49df51d",
+   "title": "Trump tells South Korea's president US troops could leave unless the trade deficit shrinks",
+   "deck": "At Mar-a-Lago he also said he expects to meet Kim Jong-un 'sometime next year'.",
+   "summary": [
+    "President Donald Trump has warned South Korea that he could withdraw American troops unless Seoul reduces the US trade deficit and shoulders more of the cost of its defence. He spoke at his Mar-a-Lago estate during a meeting with South Korean president Lee Jae Myung. Trump has threatened this since his first term, but the Guardian reports his comments were more explicit, appearing to use the troops as leverage in trade talks.",
+    "\"We can't do business with a country that's going to have deficits and we take care of their military,\" Trump said, adding that if a deal could not be worked out, \"we'll have to leave\". Asked what that would mean for deterrence against North Korea, he replied that South Korea would have to think about it, and that it \"can pay us\". Lee said his government was moving towards a defence-spending target of 3.5 percent of GDP. About 28,500 US troops are stationed in South Korea. Congress has restricted Trump's ability to cut troop levels in its annual defence policy bill, so major reductions could need its approval.",
+    "Trump also said he expected a meeting with North Korean leader Kim Jong-un \"sometime next year\", without saying where. It would be their first face-to-face encounter in more than seven years, since the 2019 meeting at the demilitarised zone. Kim has shown little interest in direct talks, saying they can resume only if Washington accepts North Korea's nuclear status and drops what he calls hostile policy. In August Trump ordered the Pentagon to scale back joint exercises with South Korea."
+   ],
+   "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
    "section": "world",
    "scope": "world",
    "source": "The Guardian",
    "sourceGroup": "guardian",
-   "publishedAt": "2026-12-18T17:58:54+00:00",
+   "publishedAt": "2026-12-19T01:17:07+00:00",
    "timestampType": "published",
    "older": false,
    "updated": false,
@@ -415,26 +319,54 @@
     {
      "source": "The Guardian",
      "group": "guardian",
-     "url": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip"
+     "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced"
     }
    ]
   },
   {
-   "id": "44f1ddf31fb0d475d4f4",
-   "title": "Key Ferrari F1 engineer Togninalli departs Maranello",
-   "deck": "A second senior departure at Maranello in days follows the exit of team principal Fred Vasseur.",
+   "id": "1cb18d0a228e570803a8",
+   "title": "At least 12 dead in Ecuador as El Niño rains flood the coast",
+   "deck": "Rescuers search San Vicente after flash floods; the toll since August is now at least 74.",
    "summary": [
-    "Ferrari's head of track engineering, Matteo Togninalli, has left the Formula 1 team with immediate effect, Autosport reports. It is the second major departure in a week, after team principal Fred Vasseur's exit was announced on Monday. Ferrari's statement said only that Togninalli had ended his collaboration with the team and thanked him for his contribution over the years.",
-    "Togninalli, 49, joined the Scuderia straight from university in 2003. He began in vehicle dynamics, moved up to race performance engineer, and had spent the last 11 seasons as head of track engineering, a key role linking the car's design to what happens at the circuit. Vasseur left after four seasons in charge, having guided Ferrari to second place in this year's constructors' championship, and said he was stepping away for personal reasons.",
-    "Ferrari chief executive Benedetto Vigna is covering Vasseur's duties on an interim basis while the team looks for a successor. At the team's Christmas lunch he declined to name candidates, though Autosport says Aprilia MotoGP boss Massimo Rivola is understood to be a frontrunner. Vigna said the team doesn't need big names but leadership, which he defined as a will to progress combined with confident humility.",
-    "Neither exit has been fully explained beyond the team's brief statements, and the links between them are speculation. With the new season ahead and Lewis Hamilton in the team, the next appointments will show how Ferrari plans to rebuild its leadership."
+    "Ecuador is searching for survivors after heavy rain, fuelled by a particularly strong El Niño, hit its Pacific coast. President Daniel Noboa said firefighters, police and military personnel were working in San Vicente, a coastal town in the western province of Manabí. At least nine people died there on Friday after hours of rain, overflowing streams and a flash flood that swept away several homes. Three more people died in the nearby port city of Manta. Noboa did not say how many people are missing.",
+    "The government is also providing money and humanitarian aid in other provinces, including Esmeraldas, Los Ríos, El Oro and Santa Elena, and in the Galápagos Islands. Evacuations were continuing early on Saturday, with soldiers helping residents leave high-risk areas.",
+    "According to Ecuador's risk management agency, rain has killed at least 74 people in the country since August, injured more than 80 and affected about 142,000. On 13 December Ecuador declared a 90-day nationwide state of emergency after all 24 provinces were affected. Authorities have counted more than 3,200 adverse weather events, including floods, landslides and erosion, and classes remain suspended across much of the country.",
+    "El Niño begins with a warming of the tropical Pacific and alters rainfall, temperature and storms around the world, adding to the heat from fossil-fuel-driven global warming. The Guardian separately reports a landslide killed 21 people in Peru this week as the phenomenon causes havoc across Latin America. The same conditions are being linked to India's weak monsoon and a drop in this winter's crop sowing."
    ],
-   "url": "https://www.autosport.com/f1/news/key-ferrari-f1-engineer-matteo-togninalli-departs-maranello/10883646/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "url": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
+   "section": "world",
+   "scope": "world",
+   "source": "The Guardian",
+   "sourceGroup": "guardian",
+   "publishedAt": "2026-12-19T18:33:08+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Guardian",
+     "group": "guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino"
+    }
+   ]
+  },
+  {
+   "id": "8e63a2ccbb3f712d396b",
+   "title": "Cadillac opens GM's F1 engine factory for the 2030 V8 era",
+   "deck": "The new US plant will build Cadillac's own power units; Ferrari supplies engines until the V8 rules arrive.",
+   "summary": [
+    "General Motors has opened the factory that will build Cadillac's own Formula 1 engines. The plant, in North Carolina, belongs to GM Performance Power Units, a joint venture between GM and TWG, the majority shareholder in the Cadillac F1 team. Autosport reports it will produce the team's works V8 engines for the 2030 regulations, when Formula 1 is due to return to V8 power.",
+    "The company's statement said the investment strengthens Cadillac's foundation in F1 and positions it to put a world-class, American-made V8 in its race car for the 2030 season. The facility already has an engine dynamometer for testing. As it ramps up to become a full engine supplier, GM Performance Power Units will grow from 325 to 350 staff by January.",
+    "The opening follows a change of plan. Cadillac made its F1 debut in 2026 as a customer of Ferrari and has dropped an earlier idea of producing its own V6 hybrid unit. Instead it will extend the Ferrari supply deal until 2029 to bridge the gap to the new engine cycle. The facility's opening comes at a time of turnover at the team, with Autosport also reporting this week that senior figures have left as part of an overhaul."
+   ],
+   "url": "https://www.autosport.com/f1/news/cadillac-opens-factory-for-f1-2030-v8-engines/10883874/",
    "section": "formula-one",
    "scope": "formula-one",
    "source": "Autosport",
    "sourceGroup": "motorsport-network",
-   "publishedAt": "2026-12-18T09:20:57+00:00",
+   "publishedAt": "2026-12-19T08:18:07+00:00",
    "timestampType": "published",
    "older": false,
    "updated": false,
@@ -444,26 +376,26 @@
     {
      "source": "Autosport",
      "group": "motorsport-network",
-     "url": "https://www.autosport.com/f1/news/key-ferrari-f1-engineer-matteo-togninalli-departs-maranello/10883646/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
+     "url": "https://www.autosport.com/f1/news/cadillac-opens-factory-for-f1-2030-v8-engines/10883874/"
     }
    ]
   },
   {
-   "id": "edddcbc31f397072423b",
-   "title": "Danish-Icelandic husband-wife duo to coach Sindhu, Ayush & Co",
-   "deck": "Danish husband-and-wife coaches from the French squad will replace Irwansyah from 27 December.",
+   "id": "69b6c26638cf6bd4b558",
+   "title": "Gill and Kohli hit centuries as India beat Sri Lanka by nine wickets to win the series 2-1",
+   "deck": "Shubman Gill struck his 12th ODI hundred and Virat Kohli his 57th in a chase at Ahmedabad.",
    "summary": [
-    "India's badminton centre in Bengaluru has picked Danish husband-and-wife coaches Jeppe and Tinna Ludvigsen to work with PV Sindhu, Ayush Shetty and other players training at Vimal Kumar's Centre of Badminton Excellence from 27 December. The Indian Express reports they will replace Indonesian coach Irwansyah, whose contract was due to expire this month and was not renewed after top players asked for a change. Irwansyah had also suffered a shoulder injury that affected his ability to feed shuttles in practice.",
-    "Jeppe, 37, is currently the French head doubles coach. The pair helped France to two golds at this year's World Championships in Delhi, including the men's singles title for Alex Lanier and the mixed doubles for Thom Gicquel and Delphine Delrue. Vimal Kumar said badminton is increasingly about strength and conditioning, and that the Danes had shown they work well with sports science teams. They are known for data-driven training as well as on-court coaching.",
-    "Indian coaches such as Sagar Chopda and Umendra Rana will continue to feature, and the Sports Ministry and Sports Authority of India are completing the contract paperwork. Vimal said the fit will only be clear by March, and that a longer-term aim is to develop doubles pairs in men's, women's and mixed events beyond Satwik-Chirag and Hari-Arjun.",
-    "Irwansyah is credited with smoothing out Sindhu's movement and net play and with helping Ayush, who is aiming to qualify for the Los Angeles Olympics. Ayush reached the Badminton Asia Championship final, but India won only one World Championships medal this year, a women's doubles bronze, and none in men's singles."
+    "India won the deciding third one-day international against Sri Lanka by nine wickets in Ahmedabad on Saturday, taking the series 2-1. The chase was built on centuries from Shubman Gill and Virat Kohli. It was Gill's 12th ODI hundred and Kohli's 57th, and the pair batted without letting the Sri Lankan bowlers settle.",
+    "India elected to bowl, and Sri Lanka posted 311 for five. Captain Kusal Mendis played the anchor's role with 108 off 113 balls, a second hundred of the series, helped by being dropped on 55 by Rohit Sharma. Opener Pathum Nissanka made 63 and Dasun Shanaka struck an unbeaten 79 with five fours and four sixes. India's bowlers had been strong early, but conceded 113 runs in the last ten overs.",
+    "Gill, in his role as captain, brought on spin as early as the seventh over, and Ravindra Jadeja made the first breakthrough. Jasprit Bumrah took two for 63, including a double-wicket maiden that removed Nissanka and Pavan Rathnayake in the space of three balls. Mohammed Siraj went wicketless for 87 runs, and India dropped two straightforward catches. Sri Lanka had been seeking to avoid a first series defeat to India at home, according to the Indian Express report.",
+    "After the match Gill was critical of India's \"below-average\" fielding and hinted at a core group of around 20 players for the next World Cup, according to a separate Indian Express report."
    ],
-   "url": "https://indianexpress.com/article/sports/badminton/tinna-jeppe-ludvigsen-badminton-coach-sindhu-ayush-shetty-11011427/",
+   "url": "https://indianexpress.com/article/sports/cricket/shubman-gill-virat-kohli-tons-india-defeat-sri-lanka-9-wickets-11013061/",
    "section": "sport",
    "scope": "sport",
    "source": "Indian Express",
    "sourceGroup": "indian-express",
-   "publishedAt": "2026-12-18T09:57:00+00:00",
+   "publishedAt": "2026-12-19T15:57:30+00:00",
    "timestampType": "published",
    "older": false,
    "updated": false,
@@ -473,7 +405,7 @@
     {
      "source": "Indian Express",
      "group": "indian-express",
-     "url": "https://indianexpress.com/article/sports/badminton/tinna-jeppe-ludvigsen-badminton-coach-sindhu-ayush-shetty-11011427/"
+     "url": "https://indianexpress.com/article/sports/cricket/shubman-gill-virat-kohli-tons-india-defeat-sri-lanka-9-wickets-11013061/"
     }
    ]
   }
@@ -483,103 +415,103 @@
    "name": "Indian Express",
    "section": "world",
    "status": "ok",
-   "count": 54
+   "count": 0
   },
   {
    "name": "NDTV",
    "section": "world",
    "status": "ok",
-   "count": 20
+   "count": 0
   },
   {
    "name": "The Hindu",
    "section": "world",
    "status": "ok",
-   "count": 60
+   "count": 0
   },
   {
    "name": "Times of India",
    "section": "world",
    "status": "ok",
-   "count": 19
+   "count": 0
   },
   {
    "name": "BBC News",
    "section": "world",
    "status": "ok",
-   "count": 6
+   "count": 0
   },
   {
    "name": "The Guardian",
    "section": "world",
    "status": "ok",
-   "count": 39
+   "count": 0
   },
   {
    "name": "TechCrunch",
    "section": "technology",
    "status": "ok",
-   "count": 7
+   "count": 0
   },
   {
    "name": "The Verge",
    "section": "technology",
    "status": "ok",
-   "count": 10
+   "count": 0
   },
   {
    "name": "BBC News",
    "section": "technology",
    "status": "ok",
-   "count": 4
+   "count": 0
   },
   {
    "name": "Indian Express",
    "section": "business",
    "status": "ok",
-   "count": 14
+   "count": 0
   },
   {
    "name": "BBC News",
    "section": "business",
    "status": "ok",
-   "count": 28
+   "count": 0
   },
   {
    "name": "Economic Times",
    "section": "business",
    "status": "ok",
-   "count": 21
+   "count": 0
   },
   {
    "name": "BBC Sport",
    "section": "formula-one",
    "status": "ok",
-   "count": 4
+   "count": 0
   },
   {
    "name": "Autosport",
    "section": "formula-one",
    "status": "ok",
-   "count": 13
+   "count": 0
   },
   {
    "name": "BBC Sport",
    "section": "sport",
    "status": "ok",
-   "count": 46
+   "count": 0
   },
   {
    "name": "Indian Express",
    "section": "sport",
    "status": "ok",
-   "count": 39
+   "count": 0
   },
   {
    "name": "Gadgets 360",
    "section": "deals",
    "status": "ok",
-   "count": 2
+   "count": 0
   },
   {
    "name": "Indian Express",
