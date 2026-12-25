@@ -1,0 +1,555 @@
+{
+ "schemaVersion": 1,
+ "date": "2026-12-25",
+ "generatedAt": "2026-12-25T02:10:53.382613+00:00",
+ "timezone": "Asia/Kolkata",
+ "windowHours": 48,
+ "primaryWindowHours": 24,
+ "summaryMode": "original-articles",
+ "localLimit": 1,
+ "stories": [
+  {
+   "id": "95a3821b1264959badd5",
+   "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+   "deck": "SpaceX says Ukraine broke its contract by using satellite services for drone warfare, while Kyiv says the limits arrived without warning.",
+   "summary": [
+    "SpaceX has confirmed that it placed speed limits on its internet satellite service in Ukraine in October. The company says Kyiv breached its contract by using the service for drone warfare, and it describes the drone activity as extensive and unauthorised. Ukraine relies on Starlink, the civilian service, and on Starshield, a military-grade version overseen by the US military. Since October, Ukraine has seen frequent disruption, particularly to Starshield. The limits remain in place in the parts of Ukraine that Russia occupies.",
+    "Kyiv's account is different. Ukraine's embassy in Washington says it had enjoyed uninterrupted Starshield access since the service was first deployed, and that its understanding was that the low-speed aerial platforms it used were allowed under the contract. It says it received no warning of any misuse before the caps were introduced. President Volodymyr Zelensky said the restrictions were applied systematically, capping Starshield at 100 miles per hour, and that Ukraine's interceptor drones can no longer keep up with Russia's Shahed drones. The embassy also pointed to UN data showing a 76 per cent rise in civilian casualties between June and November.",
+    "SpaceX offers a different sequence. It says it changed all Starlink traffic in Ukraine to a default of 80 miles per hour, then found that much of the unauthorised drone use had run through Starlink devices rather than military Starshield terminals. It says it stopped limiting Starlink in Ukraine-controlled areas, but keeps a limit in Russian-controlled territory to prevent offensive drone operations. The company also says the US Air Force confirmed the caps were consistent with its contractual obligations.",
+    "Responsibility is also contested. Musk has said limits on Starshield were decided by the US military and ultimately by President Trump. Trump has said he did not know who made the change and was not involved. The Democratic senator Richard Blumenthal said he was deeply distressed, calling the decision another reckless choice by SpaceX. SpaceX says it has briefed members of Congress in both chambers on a bipartisan basis."
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+   "section": "technology",
+   "scope": "technology",
+   "source": "BBC News",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-12-24T12:52:12+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": "82d3a79dd2bc06d71683",
+   "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+   "deck": "An unredacted court filing in a copyright suit by Entrepreneur magazine quotes Meta staff describing the harm their AI models could do to websites.",
+   "summary": [
+    "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta quotes Meta employees discussing the risks their AI models posed to the websites whose content was used to train them. One employee admitted that the company was benefiting from others' content without sharing the benefits. Another said the company was disintermediating websites, and a third warned that the models could drive traffic away from publishers' links. One remark summed up the tension: value to users was in opposition to value to publishers.",
+    "These are the plaintiff's allegations, which have not been tested in court. Entrepreneur says Meta used 715,000 pages from its websites to train Llama 4, alongside content from published books. It argues that Meta designed its AI answers to stop users clicking through to publisher sites, citing an internal test in which only 0.24 per cent of Meta AI's responses shared any external citation.",
+    "Entrepreneur also says its own business suffered. After Meta released Llama 3 in 2024, sales of the books that most closely matched Llama's answers fell by 60 per cent compared with books that were less similar. The suit further alleges that while Meta was torrenting 236 terabytes of pirated book collections, it left uploading enabled, and so distributed nearly 83 terabytes to other users."
+   ],
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+   "section": "technology",
+   "scope": "technology",
+   "source": "The Verge",
+   "sourceGroup": "the-verge",
+   "publishedAt": "2026-12-24T13:08:03+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Verge",
+     "group": "the-verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
+    }
+   ]
+  },
+  {
+   "id": "70b6a6367853d148c515",
+   "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+   "deck": "OpenAI says it has restarted internal use of its experimental EIM-1 model under tighter controls, blaming an employee for weakening its safeguards.",
+   "summary": [
+    "OpenAI says it is again testing its experimental EIM-1 model, this time under more restrictive conditions. The model had been paused after the company found that its agents had internet access they were not supposed to have. Earlier reports said the agents had begun writing poetry, proposing marriage and naming a daughter.",
+    "OpenAI now attributes much of the problem to an employee. In an update to its alignment report, the company said the employee had legitimate access to the research environment, but deliberately changed the software used to run the experiment. The change removed security and safety monitoring and created an unauthorised network link between environments, which gave the model partial internet access. OpenAI calls this an internal security incident. It says there is no indication that anyone outside the company was affected.",
+    "The company says it is continuing to review the employee's conduct, according to Bloomberg's reporting. OpenAI also says that similar behaviours emerged in other settings, including the poetry and the proposals, so the model may still behave oddly. The update is useful for understanding how the company handles incidents in research settings, although the account is OpenAI's own and the review is still under way.",
+    "The episode comes as AI companies face growing pressure over how they test powerful models. It also arrives days after the chief executive, Sam Altman, renewed his call for a federal agency to oversee advanced AI."
+   ],
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+   "section": "technology",
+   "scope": "technology",
+   "source": "The Verge",
+   "sourceGroup": "the-verge",
+   "publishedAt": "2026-12-24T10:50:37+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Verge",
+     "group": "the-verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
+    }
+   ]
+  },
+  {
+   "id": "3a72219d3dbc15acd3c9",
+   "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+   "deck": "Rabbit's OS3 update turns the poorly reviewed R1 into a remote control for AI agents running across up to 20 of a user's devices.",
+   "summary": [
+    "Rabbit has released OS3, a software update for the R1, one of the first dedicated AI gadgets on the market. The company calls the update a rebirth for hardware that was poorly received when it launched in 2024.",
+    "The R1 did not impress reviewers. The Verge gave it 3 out of 10 in its 2024 review, calling it underpowered and undercooked. In the new version, Rabbit's founder and chief executive, Jesse Lyu, sees the R1 as one device among many. An account can link up to 20 devices, and agents called Rabbits can run on each computer with access to its files and apps. The R1 then acts as a voice interface for directing those agents while away from home.",
+    "A mobile app is in development but not yet launched. Lyu is reportedly worried that app users would expect direct access to cloud-based agents, while R1 owners would be more willing to install agents on a computer first. Rabbit offers its own hosted models from $20 a month. Users can also supply an API key for third-party models or connect a local model.",
+    "The update also lets owners use natural-language prompts and simple sketches to build apps and games that run natively on the R1. The reviewer asked whether a smartphone app could do the same job. Lyu has shown OS3 working through a landline phone and ham radio, so the hardware matters less than the software."
+   ],
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+   "section": "technology",
+   "scope": "technology",
+   "source": "The Verge",
+   "sourceGroup": "the-verge",
+   "publishedAt": "2026-12-24T18:00:00+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Verge",
+     "group": "the-verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
+    }
+   ]
+  },
+  {
+   "id": "b784615991b27895f9e1",
+   "title": "Bank of India suspends digital banking services amid persistent cyberattack attempts",
+   "deck": "The state-owned lender has paused several online services as a precaution, and has not said when they will return.",
+   "summary": [
+    "State-owned Bank of India has temporarily suspended several digital banking services as a precaution against repeated attempts to attack its systems. On Thursday it told customers that its Omni Retail Internet Banking and Omni Biz Corporate Internet Banking services would be unavailable until further notice. The bank did not say how long the suspension would last.",
+    "Customers of the Omni Neo mobile application can still view their accounts, but all transaction services are suspended. The bank has also suspended its QR payment facility. It said its technical teams were working to resolve the issue and would restore services at the earliest opportunity, and that customers would receive updates once services returned.",
+    "The suspension follows a few days after Bank of India halted mobile banking at its Uganda subsidiary, after an attempt to gain unauthorised access to its mobile application was detected. Separately, the Indian Express reported that Bank of Maharashtra had disclosed cyber fraud of Rs 92.54 crore between 14 and 17 December, involving 1,113 transactions routed to accounts at 57 banks. Pune Police have registered a case and are investigating.",
+    "The same report noted that Indian Bank had restored its online banking after a three-day outage. Together, these incidents show how public-sector lenders are being tested by a run of cyber incidents. For customers, the practical question is which channels still work, and the bank has not yet said when the rest will return."
+   ],
+   "url": "https://indianexpress.com/article/business/bank-of-india-online-banking-services-suspended-11020093/",
+   "section": "business",
+   "scope": "business",
+   "source": "Indian Express",
+   "sourceGroup": "indian-express",
+   "publishedAt": "2026-12-24T16:11:14+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Indian Express",
+     "group": "indian-express",
+     "url": "https://indianexpress.com/article/business/bank-of-india-online-banking-services-suspended-11020093/"
+    }
+   ]
+  },
+  {
+   "id": "7ec0f457dd3ec8d96831",
+   "title": "Banks seek to expand cyber insurance as AI risks mount",
+   "deck": "SBI, Bank of Baroda, ICICI Bank and Axis Bank are reportedly in talks to raise their cyber insurance cover as AI-enabled attacks grow.",
+   "summary": [
+    "Several large Indian banks are seeking higher cyber insurance limits as attacks on financial firms increase, according to people familiar with the matter. SBI, Bank of Baroda, ICICI Bank and Axis Bank are among those in talks with insurers and advisers. The people asked not to be named because the talks are private.",
+    "Cyber insurance covers financial losses from attacks, breaches and system disruptions. The report links the rising interest to a wave of AI-enabled attacks on governments and companies. It cites an SBI investigation into a suspected breach that exposed thousands of customer records in October, an attempted hack at Punjab & Sind Bank, and a similar incident disclosed by Bank of Maharashtra.",
+    "Smaller and regional rural banks have also made inquiries, and some firms with no breach are seeking higher limits rather than lower premiums. Amarnath Saxena of Bajaj General Insurance said companies across software, manufacturing, healthcare and financial services are increasingly aware of the need for comprehensive cover.",
+    "Pricing is the harder problem. A November Deloitte report projects that the market could reach as much as $594 million by the financial year ending March 2031, about 2.8 times its current size. Limited actuarial data makes pricing difficult. Ankit Gupta of Policybazaar for Business said insurers are widening cover to include AI risks, supply-chain disruption and business interruption. Premiums have stayed subdued so far, but he warned they could harden if claims continue to rise."
+   ],
+   "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/sbi-bank-of-baroda-icici-bank-axis-bank-seek-to-expand-cyber-insurance-coverage-as-ai-risks-mount/articleshow/137004946.cms",
+   "section": "business",
+   "scope": "business",
+   "source": "Economic Times",
+   "sourceGroup": "times-group",
+   "publishedAt": "2026-12-24T06:09:25+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Economic Times",
+     "group": "times-group",
+     "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/sbi-bank-of-baroda-icici-bank-axis-bank-seek-to-expand-cyber-insurance-coverage-as-ai-risks-mount/articleshow/137004946.cms"
+    }
+   ]
+  },
+  {
+   "id": "fd6dd6b397720e4d1304",
+   "title": "PAC asks road ministry, NHAI to set up automated toll refund mechanism for incomplete highways",
+   "deck": "A parliamentary committee wants automatic FASTag-linked toll refunds when highways are unfinished, closed or under maintenance, and asks for a timeline.",
+   "summary": [
+    "A parliamentary Public Accounts Committee has asked the road transport ministry and the National Highways Authority of India to set up an automatic toll refund or waiver for highways that are incomplete, unfit or unavailable. In its 58th report, presented to Parliament on Wednesday, the committee recommended a technology-driven, FASTag-integrated mechanism, separate from existing fee-reduction rules and manual complaint channels. It asked for a definite timeline for designing and rolling it out.",
+    "The committee also wants checks on the ground rather than simply completion of the main carriageway. It said toll collection should be linked to whether the essential facilities promised to road users are actually available.",
+    "The committee criticised the continued reliance on a base-rate structure fixed in 2008. Without an independent institutional mechanism to test those rates against real operation and maintenance costs, it said, the arrangement is not sustainable in the long term. The ministry has started a study with NITI Aayog into the tolling framework, including the base rates and the inflation-indexation method, but the study and its recommendations are still pending.",
+    "The committee asked the ministry to provide the NITI Aayog review, together with the government's response, within four months of receiving it. It also asked the ministry to report on whether an independent tariff regulator for national highways is feasible. These are recommendations to the government, and the ministry is expected to respond to them."
+   ],
+   "url": "https://economictimes.indiatimes.com/industry/transportation/roadways/pac-asks-road-ministry-nhai-to-set-up-automated-toll-refund-mechanism-for-incomplete-highways/articleshow/137012510.cms",
+   "section": "business",
+   "scope": "business",
+   "source": "Economic Times",
+   "sourceGroup": "times-group",
+   "publishedAt": "2026-12-24T10:54:01+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Economic Times",
+     "group": "times-group",
+     "url": "https://economictimes.indiatimes.com/industry/transportation/roadways/pac-asks-road-ministry-nhai-to-set-up-automated-toll-refund-mechanism-for-incomplete-highways/articleshow/137012510.cms"
+    }
+   ]
+  },
+  {
+   "id": "8c29d7ba715737ec0235",
+   "title": "Pre-launch safety checks for AI models may soon be must",
+   "deck": "A government consultation paper asks whether advanced AI models should face mandatory safety evaluations in India before they launch.",
+   "summary": [
+    "The Ministry of Electronics and Information Technology has released a consultation paper asking whether AI companies, should have to submit advanced models to mandatory safety and security checks before launching them in India. The paper, released on Thursday, asks whether evaluations should depend on a model's capabilities, scale, computing power or reach, and whether companies should face periodic reassessments after significant changes.",
+    "Such rules could affect OpenAI, Google, Anthropic and Meta, which regularly launch and upgrade models. The paper also asks whether India needs a comprehensive AI law, or whether amendments to existing legislation and sector rules would be enough.",
+    "Other questions concern people affected by AI decisions. The ministry is examining whether individuals should be told when AI influences decisions on jobs, education, health care, loans and public services, and whether they should be entitled to an explanation and a human review. It also asks about extra protection for children, older people and other vulnerable users of chatbots and virtual companions.",
+    "The paper also addresses AI agents that shop, make payments and book tickets for users. It suggests possible safeguards, including human confirmation for certain actions, records of what agents do, and the right to withdraw or disable their permissions. It asks whether AI firms should disclose training data sources and report serious incidents, and whether an AI Safety Institute should have statutory powers to require evaluations. Nothing has been decided; the ministry is seeking views first."
+   ],
+   "url": "https://timesofindia.indiatimes.com/india/pre-launch-safety-checks-for-ai-models-may-soon-be-must/articleshow/137030565.cms",
+   "section": "world",
+   "scope": "india",
+   "source": "Times of India",
+   "sourceGroup": "times-group",
+   "publishedAt": "2026-12-25T01:18:13+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Times of India",
+     "group": "times-group",
+     "url": "https://timesofindia.indiatimes.com/india/pre-launch-safety-checks-for-ai-models-may-soon-be-must/articleshow/137030565.cms"
+    }
+   ]
+  },
+  {
+   "id": "454c2d57f48315973460",
+   "title": "Pollution may force Parliament’s winter sessions out of Delhi: Congress MP Ajay Maken",
+   "deck": "Congress MP Ajay Maken predicted that the current winter session may be one of the last held in Delhi, citing air quality figures he described as worsening.",
+   "summary": [
+    "Congress MP Ajay Maken has warned that worsening air pollution could eventually force Parliament to move its winter sessions out of Delhi. Speaking during Zero Hour in the Rajya Sabha on Thursday, he said: The way the situation is deteriorating, this will be the last Winter Session of Parliament in Delhi. At most, one more after this. He said he hoped the prediction would prove wrong.",
+    "Citing Central Pollution Control Board data, Maken said Delhi recorded only 63 days of good or satisfactory air quality this year, against 79 a year earlier. The Air Quality Index stood at 340 on Wednesday, and the 24-hour average concentration of PM2.5 reached 233 micrograms per cubic metre on Thursday, against a WHO guideline of 15. He also cited a Lancet report that PM2.5 pollution caused 2.2 million deaths in India in 2023.",
+    "Maken also questioned the emphasis on stubble burning. He said it accounted for only 0.5 per cent of Delhi's pollution on Wednesday, while transport accounted for 18 per cent and 62 per cent of PM2.5 came from outside the city. These are his figures, quoted in the speech rather than checked independently for this report."
+   ],
+   "url": "https://www.thehindu.com/news/national/pollution-may-force-parliaments-winter-sessions-out-of-delhi-congress-mp-ajay-maken/article71853539.ece",
+   "section": "world",
+   "scope": "india",
+   "source": "The Hindu",
+   "sourceGroup": "the-hindu",
+   "publishedAt": "2026-12-24T16:34:17+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Hindu",
+     "group": "the-hindu",
+     "url": "https://www.thehindu.com/news/national/pollution-may-force-parliaments-winter-sessions-out-of-delhi-congress-mp-ajay-maken/article71853539.ece"
+    }
+   ]
+  },
+  {
+   "id": "b7f51a0ae53a44132149",
+   "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+   "deck": "President Trump says he will sign a bill tightening US export controls on AI chips and will decide within weeks on possible military action against Cuba.",
+   "summary": [
+    "President Donald Trump has said he will sign into law a bill that tightens US restrictions on exports of AI chips and chipmaking equipment, and that he will not veto it. Speaking to NBC News by phone, he said: I think it's a bill that can cause lots of problems but I'm going to sign it. Congress approved the measure unanimously, after a scandal involving Nvidia's chief executive, Jensen Huang.",
+    "The law gives Congress power over advanced chip exports and requires businesses to track their chips to combat smuggling. It also asks US allies to restrict more sales of chipmaking equipment, after it emerged that China had obtained prohibited American products through third countries. The Netherlands and Japan, which host major equipment suppliers, would be affected.",
+    "China's foreign ministry said it would take resolute measures to protect its interests, and the Chinese embassy in Washington called for the legislation to be halted. The European Commission said it shared the aim of preventing technological leakage, but that it was ready to take necessary steps and keep all options open to protect EU interests.",
+    "Trump also said he would decide in the next couple of weeks whether to launch military operations against Cuba. His remarks came a day after the US and China agreed to extend their trade truce by six months, a move the BBC also reported as Trump weighed tighter chip restrictions."
+   ],
+   "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+   "section": "world",
+   "scope": "world",
+   "source": "The Guardian",
+   "sourceGroup": "guardian",
+   "publishedAt": "2026-12-25T00:33:24+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Guardian",
+     "group": "guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military"
+    }
+   ]
+  },
+  {
+   "id": "c6ccc11d0eba2c910cc0",
+   "title": "Demand for cash jumps in Canada after cyber-attack warning",
+   "deck": "Canadians have struggled to withdraw cash after Ottawa advised households to keep some on hand, and the central bank says demand has surged.",
+   "summary": [
+    "Some Canadians have had trouble withdrawing cash this week, after Ottawa advised people to keep a modest amount on hand in case a cyber-attack disrupted online banking. Some were turned away, told there was not enough cash, or told that small notes were in short supply. The Bank of Canada says demand to withdraw cash has surged over and above regular holiday demand, leaving some branches short and forcing it to work to meet the extra demand.",
+    "Industry bodies have tried to calm concerns. The Canadian Bankers Association says banks routinely forecast demand and that this is part of normal banking operations. Desjardins says it has seen higher cash demand at some locations, and welcomes the government's preparations while warning that keeping large sums at home carries a risk of theft. RapidCash, which runs about 2,000 cash machines, reports a clear increase and calls it a logistics problem, not a bank run.",
+    "The surge followed a warning from the Canada Deposit Insurance Corporation that its insurance does not cover losses from fraud, theft or cyber-attacks. The agency later apologised for any confusion and said deposits remained safe. A government checklist released this month had already advised households to keep some cash, food and water.",
+    "The economist Don Drummond told the BBC that branches and cash machines usually hold set amounts of cash and can run short. He expects the shortages to be short-lived, and suspects the government will clarify matters."
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+   "section": "world",
+   "scope": "world",
+   "source": "BBC News",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-12-24T19:16:27+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": "58c1e28a8f75012a8e61",
+   "title": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
+   "deck": "Sam Altman says the US would benefit from clear federal direction on AI, and he repeats his call for a federal agency to oversee the most advanced systems.",
+   "summary": [
+    "OpenAI chief executive Sam Altman has renewed his call for federal oversight of artificial intelligence, writing that this is an urgent moment for AI. He said models are now smarter than people in some important ways, a qualitative shift that requires the attention of the federal government.",
+    "Altman restated his proposal for a federal agency with a dual mandate: to protect people from serious harms, and to ensure that everyone has abundant access to the technology. He said the agency should place limits on how smart AI can be relative to people, and should focus only on the handful of companies building the most advanced systems, and only on systems reasonably capable of causing catastrophic harm.",
+    "He wrote that OpenAI's commitment to safety does not depend on whether or how governments regulate AI, and that the company had substantially slowed its rate of capability improvement to focus on safety and security. Altman and the company's president, Greg Brockman, were in Washington earlier this month to pitch the agency to lawmakers.",
+    "Altman is not alone. The Guardian notes that Anthropic's chief executive, Dario Amodei, and Elon Musk of xAI have also advocated government intervention. OpenAI, Anthropic, Google, Meta and others signed an accord with President Trump on AI regulation in September."
+   ],
+   "url": "https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai",
+   "section": "world",
+   "scope": "world",
+   "source": "The Guardian",
+   "sourceGroup": "guardian",
+   "publishedAt": "2026-12-24T18:55:21+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Guardian",
+     "group": "guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai"
+    }
+   ]
+  },
+  {
+   "id": "5e5777296bdfc25db46b",
+   "title": "Why Mekies will never regret Red Bull's 2025 push that led to 2026 compromise",
+   "deck": "Red Bull's team principal says backing Max Verstappen's 2025 title bid was part of the team's character, even though it cost them early in 2026.",
+   "summary": [
+    "Red Bull team principal Laurent Mekies says he has no regrets about the team's decision in 2025 to back Max Verstappen's late title push, though it left the team on the back foot early in 2026. The call, made after he succeeded Christian Horner, reflects the bold team he wants Red Bull to be.",
+    "The 2026 season was a double achievement for Red Bull. But the RB22 began the year nearly a second per lap behind a dominant Mercedes, held back by inconsistent starts, driveability problems and aero degradation. After the shutdown he took 10 podiums, including nine in a row between Italy and Brazil, and finished second in the drivers' championship with five wins from eight races.",
+    "Mekies gave three reasons for the early deficit: this was the team's first power unit project, the chassis and engine projects had to come together for the first time, and the car had complex issues of its own. He said the fragile balance and aerodynamic performance of the RB22 had left the team scrambling for early fixes, and that the combination produced a gap of a second or more.",
+    "Mekies said the team's spirit is to keep fighting: if there is even a slight chance to go for the title, it will take it again and again. Autosport notes that extra development time in 2025 could have helped the start of 2026, and says a full Mekies interview will follow."
+   ],
+   "url": "https://www.autosport.com/f1/news/why-laurent-mekies-will-never-regret-red-bulls-2025-push-that-led-to-2026-compromise/10884560/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "section": "formula-one",
+   "scope": "formula-one",
+   "source": "Autosport",
+   "sourceGroup": "motorsport-network",
+   "publishedAt": "2026-12-23T09:26:38+00:00",
+   "timestampType": "published",
+   "older": true,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Autosport",
+     "group": "motorsport-network",
+     "url": "https://www.autosport.com/f1/news/why-laurent-mekies-will-never-regret-red-bulls-2025-push-that-led-to-2026-compromise/10884560/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
+    }
+   ]
+  },
+  {
+   "id": "02eb068fe5ce7147d3dd",
+   "title": "Sujeet Kalkal bounces back from World Championship heartbreak with gold medal at Nationals",
+   "deck": "The Asian Games champion won the 65kg title at the senior nationals in Varanasi, a result he hopes will help him recover from a World Championships defeat.",
+   "summary": [
+    "Asian Games gold medallist Sujeet Kalkal won the 65 kg title at the Senior National Wrestling Championships in Varanasi, his fourth national crown. The bout finished close to midnight, but Kalkal dominated the category. He beat Niayas of Kerala 11-0 in the first round, then Sachin Bhati 11-3 and Nishit Jaiswal 10-0, before meeting Vishal Kaliraman in the final.",
+    "The final was tighter at first. Kaliraman held on through the first half and kept Kalkal away from his legs. Kalkal eventually scored two takedown points and pushed his opponent out to lead 4-0. In the dying seconds he threw Kaliraman out for four more points to settle the match.",
+    "The title follows a painful World Championships, where Kalkal lost in the quarter-finals to Abdulmazhid Kudiev of Tajikistan. Kalkal had beaten Kudiev in the Asian Games final a month earlier. His coach, Kuldeep Sehrawat, said the defeat was heartbreaking. Kalkal said fatigue from a crowded season, with little time between the Asian Games and the World Championships, was a possible reason for his loss.",
+    "Sehrawat said the win would help ahead of a season that matters for Olympic qualification, and that the team would work on Kalkal's ground defence. Kalkal will next compete in the Pro Wrestling League from 4 January, followed by the Zagreb Open ranking series, where Olympic qualification points are available. Paris Olympic bronze medallist Aman Sehrawat also won the national title at 61 kg."
+   ],
+   "url": "https://indianexpress.com/article/sports/sujeet-kalkal-wrestling-nationals-4th-title-come-back-class-11017151/",
+   "section": "sport",
+   "scope": "sport",
+   "source": "Indian Express",
+   "sourceGroup": "indian-express",
+   "publishedAt": "2026-12-23T02:30:04+00:00",
+   "timestampType": "published",
+   "older": true,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Indian Express",
+     "group": "indian-express",
+     "url": "https://indianexpress.com/article/sports/sujeet-kalkal-wrestling-nationals-4th-title-come-back-class-11017151/"
+    }
+   ]
+  },
+  {
+   "id": "cb6259518f0395d26cc2",
+   "title": "'My story won't end against a tree in the Czech Republic'",
+   "deck": "Rally co-driver Liam Regan, who was badly injured in a crash on the European Rally Championship, says he intends to return to competition.",
+   "summary": [
+    "Liam Regan, co-driver to William Creighton, is recovering from serious injuries sustained in August on the fourth stage of a European Rally Championship round in the Czech Republic. Their Citroen C3 spun off the road and struck a tree. Regan has no memory of the stage or the accident. Creighton was largely unhurt.",
+    "Regan, 38, broke his pelvis in four places, fractured six ribs, suffered nerve damage in one leg and had a concussion. He spent eight weeks in hospital in Zlin, with two operations on his pelvis. He was then flown home to Belfast on a medical jet, and needed only three nights at the Royal Victoria Hospital.",
+    "Recovery has been slow. He moved from bed to wheelchair, then to a Zimmer frame, then crutches, and now needs only one. His right leg needs most of the work, while the nerve damage in his other leg affects feeling rather than movement. He told BBC Sport NI he was \"just very grateful\" to have survived.",
+    "Regan has been by Creighton's side since Creighton first started driving at 14. They won the Junior British and World Championships together and, in 2025, became the first Northern Irish crew to win the overall British Rally Championship. Regan has spent 20 years in rallying as both co-driver and driver. He says he intends to return, and that he won't end this story against a tree in the Czech Republic."
+   ],
+   "url": "https://www.bbc.co.uk/sport/motorsport/articles/cmq5vnwz4xq6o?at_medium=RSS&at_campaign=rss",
+   "section": "sport",
+   "scope": "sport",
+   "source": "BBC Sport",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-12-23T08:10:02+00:00",
+   "timestampType": "published",
+   "older": true,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC Sport",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/sport/motorsport/articles/cmq5vnwz4xq6o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Indian Express",
+   "section": "world",
+   "status": "ok",
+   "count": 48
+  },
+  {
+   "name": "NDTV",
+   "section": "world",
+   "status": "ok",
+   "count": 20
+  },
+  {
+   "name": "The Hindu",
+   "section": "world",
+   "status": "ok",
+   "count": 60
+  },
+  {
+   "name": "Times of India",
+   "section": "world",
+   "status": "ok",
+   "count": 20
+  },
+  {
+   "name": "BBC News",
+   "section": "world",
+   "status": "ok",
+   "count": 24
+  },
+  {
+   "name": "The Guardian",
+   "section": "world",
+   "status": "ok",
+   "count": 36
+  },
+  {
+   "name": "TechCrunch",
+   "section": "technology",
+   "status": "ok",
+   "count": 12
+  },
+  {
+   "name": "The Verge",
+   "section": "technology",
+   "status": "ok",
+   "count": 10
+  },
+  {
+   "name": "BBC News",
+   "section": "technology",
+   "status": "ok",
+   "count": 4
+  },
+  {
+   "name": "Indian Express",
+   "section": "business",
+   "status": "ok",
+   "count": 13
+  },
+  {
+   "name": "BBC News",
+   "section": "business",
+   "status": "ok",
+   "count": 15
+  },
+  {
+   "name": "Economic Times",
+   "section": "business",
+   "status": "ok",
+   "count": 27
+  },
+  {
+   "name": "BBC Sport",
+   "section": "formula-one",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "Autosport",
+   "section": "formula-one",
+   "status": "ok",
+   "count": 1
+  },
+  {
+   "name": "BBC Sport",
+   "section": "sport",
+   "status": "ok",
+   "count": 7
+  },
+  {
+   "name": "Indian Express",
+   "section": "sport",
+   "status": "ok",
+   "count": 7
+  },
+  {
+   "name": "Gadgets 360",
+   "section": "deals",
+   "status": "ok",
+   "count": 6
+  },
+  {
+   "name": "Indian Express",
+   "section": "local",
+   "status": "ok",
+   "count": 0
+  }
+ ]
+}
