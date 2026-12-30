@@ -1,0 +1,658 @@
+{
+ "schemaVersion": 1,
+ "date": "2026-12-30",
+ "generatedAt": "2026-12-30T02:09:10.228626+00:00",
+ "timezone": "Asia/Kolkata",
+ "windowHours": 48,
+ "primaryWindowHours": 24,
+ "summaryMode": "original-articles",
+ "localLimit": 1,
+ "stories": [
+  {
+   "id": "307960b2b7004a7526bd",
+   "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+   "deck": "A New York Times report on private remarks by Meta's chief AI officer, Alexandr Wang, sits uneasily beside the company's upbeat public message on AI and work.",
+   "summary": [
+    "The New York Times reported on Tuesday that Alexandr Wang, Meta's 29-year-old chief AI officer, made candid remarks to startup founders this summer at a private event hosted by the investment firm Greenoaks. The paper obtained a recording, and its contents sit uneasily beside the optimistic message that Meta and Mark Zuckerberg have promoted in public. Zuckerberg has argued that AI should empower workers rather than replace them.",
+    "In the recording, as the Times describes it, Wang said AI would eventually be better than people at building businesses, and that large technology companies could hollow out the economy. He predicted that governments would have to redistribute the enormous wealth AI creates, perhaps producing something like the Norway model. During the discussion he also used harsh language about people, calling humans stupid and using a derogatory term.",
+    "Wang has apologised on X, calling the language totally dumb and wrong and saying the responsibility was his. He also said the Times had used excerpts that were clearly taken out of context, and that he takes AI's risks seriously but believes they can be mitigated. The interviewer, Greenoaks founder Neil Mehta, said he had deliberately pushed Wang to be provocative, to get founders thinking about AI's effect on work and society.",
+    "Some of the ideas are not new. The effective altruism movement, which Wang praised during the conversation, has long debated how advanced AI could reshape humanity's future. What stands out is the senior executive's tone, which is far darker than the company's public line. Neither the reporting nor the coverage reviewed includes the full recording, so the wider context cannot be checked. Whether Wang was playing provocateur or expressing real pessimism is a matter of opinion, and the coverage does not settle it."
+   ],
+   "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+   "section": "technology",
+   "scope": "technology",
+   "source": "TechCrunch",
+   "sourceGroup": "techcrunch",
+   "publishedAt": "2026-12-30T00:02:26+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "TechCrunch",
+     "group": "techcrunch",
+     "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+    }
+   ]
+  },
+  {
+   "id": "fd9910ee52fd37978c6f",
+   "title": "Google says cutting-edge AI code stolen in Christmas hack",
+   "deck": "Google says attackers stole the code for two of its advanced Gemini models in an intrusion over Christmas, and that it has found no sign of unauthorised access to customer data.",
+   "summary": [
+    "Google said on Tuesday that hackers had stolen copies of the code behind two of its most advanced artificial intelligence models after a cyber-security breach over Christmas. The company said the intrusion took place on 24 and 25 December, when an attacker broke into a digital testing environment that hosts its Gemini models.",
+    "The two systems are Gemini 4 Hydrogen and Gemini 4 Carbon, with Carbon the more advanced of the pair. Both were released in November, but their underlying code was kept secret, and both are built to carry out autonomous tasks for users. In a blog post, two senior Google security executives said the company had blocked the attacker's access.",
+    "Google's security teams found no sign that any model had been tampered with, or that customer data had been accessed without permission. The company says its products continue to run normally, and that it is working with law enforcement, including the US Federal Bureau of Investigation, to identify the attacker. The FBI declined to comment.",
+    "The breach comes amid a wider run of cyber-attacks linked to increasingly capable AI systems. Some experts quoted by the BBC said this may be the first publicly known theft of code from a major AI company. That is an expert view rather than a confirmed fact, and the coverage does not name the attacker or a motive."
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+   "section": "world",
+   "scope": "world",
+   "source": "BBC News",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-12-30T02:07:18+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": "74533c66aa4ec120df46",
+   "title": "AI will get cheaper to use, and pricier to build, in 2027",
+   "deck": "TechCrunch's outlook for 2027 argues that cheaper AI may not turn into revenue for AI firms, just as the cost of building capacity rises.",
+   "summary": [
+    "Frontier AI labs and infrastructure companies are committing huge sums on the expectation of future demand. At the same time, open-weight models and more efficient inference are making intelligence cheaper to use. TechCrunch's outlook for 2027 asks whether AI companies can keep growing usage without eroding the economics that justified their spending.",
+    "The central evidence is a mismatch. Since the summer, token consumption has risen 89 per cent, yet total token spending has stayed flat, largely because of the affordability that investors had expected to lift spending. More usage is not yet producing more revenue, which the article says suggests the Jevons paradox, the idea that cheaper use drives greater consumption, is losing force.",
+    "Building capacity is getting more expensive, with higher GPU prices, supply shortages and rising interest rates. Banks are also becoming choosier about lending, which could strain neoclouds that have few revenue sources beyond their heavy capital spending.",
+    "The piece also cites a JPMorgan report, whose analysts wrote that productivity benefits are real for most enterprises but that quantifying returns remains elusive in customer conversations. A November report by HFS and Rackspace found that only 58 per cent of senior decision-makers reported productivity gains.",
+    "The forecast is analysis, not reporting. The verifiable facts are the usage, spending and survey figures; the 2027 outlook is the writer's view."
+   ],
+   "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+   "section": "technology",
+   "scope": "technology",
+   "source": "TechCrunch",
+   "sourceGroup": "techcrunch",
+   "publishedAt": "2026-12-29T15:45:00+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "TechCrunch",
+     "group": "techcrunch",
+     "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/"
+    }
+   ]
+  },
+  {
+   "id": "410813efb31a7a331ce8",
+   "title": "PlayStation has been training AI on your personal data for months",
+   "deck": "A revised PlayStation privacy policy, sent to owners on 26 December, says Sony may use personal data to train AI models, with the change backdated to 29 September.",
+   "summary": [
+    "Sony may have been using personal data gathered automatically from PlayStation accounts to train its AI systems for several months, although it told users about the change only last week. According to The Verge, a notice sent to owners on 26 December said Sony's updated privacy policy allows it to use personal information to develop and train artificial intelligence and machine learning models, with changes effective from 29 September 2026.",
+    "The notice describes a single global privacy policy replacing separate regional versions, and says the policy was expanded to explain how personal information may be used to develop new technologies, including AI-powered tools. It also says no action is needed from users. These are official statements from the company.",
+    "The information covered could include names, usernames, email addresses and other account details that Sony collects automatically. The article does not confirm which data has been used for training, or how many users are affected.",
+    "The timing is the main concern. Because the policy is backdated to September, data may already have been used before users were told in late December. The coverage does not say whether this meets privacy rules in each region, and it does not reach a legal conclusion.",
+    "The reported facts are the notice's wording and dates. Sony's claim that nothing needs to be done is an official position. Whether the change was handled fairly is a question the coverage raises but does not answer."
+   ],
+   "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+   "section": "technology",
+   "scope": "technology",
+   "source": "The Verge",
+   "sourceGroup": "the-verge",
+   "publishedAt": "2026-12-29T13:57:14+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Verge",
+     "group": "the-verge",
+     "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+    }
+   ]
+  },
+  {
+   "id": "86f0d9a90acb306dfdfd",
+   "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+   "deck": "Energy analysts say strikes on Cuban military sites raise new questions about the safety of Gulf Coast gas shipping lanes, which the White House says it is protecting.",
+   "summary": [
+    "Energy analysts did not see much threat to tankers off the US Gulf Coast from Cuba until the Trump administration struck Havana, according to The Verge. The attacks on Cuban military facilities this week suddenly raised questions about the security of major oil and gas shipping lanes.",
+    "The United States is the world's largest exporter of liquefied natural gas, and nearly all of it leaves the Gulf Coast and passes near Cuba. The White House frames its strikes as necessary for securing the Western Hemisphere, and a map it posted on X claims that 94 per cent of LNG exports pass through the Straits of Florida and the Yucatán Channel. That figure is the White House's own claim, and the article does not verify it.",
+    "The Verge reports that the risk became a tangible concern only after the strikes destroyed facilities at a naval shipyard in Havana on Monday. One analyst quoted warned of a pattern in which an overstated risk justifies military action that then makes the risk real. That is opinion, not a finding.",
+    "The article reports no disruption to shipping. What is established is that the strikes took place, that they hit Cuban military targets, and that the Gulf Coast lanes matter to global gas supply. The energy angle sits alongside the diplomatic fallout described elsewhere in this edition."
+   ],
+   "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+   "section": "technology",
+   "scope": "technology",
+   "source": "The Verge",
+   "sourceGroup": "the-verge",
+   "publishedAt": "2026-12-29T23:24:45+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Verge",
+     "group": "the-verge",
+     "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs"
+    }
+   ]
+  },
+  {
+   "id": "707265c9f971216046fa",
+   "title": "Gadkari's two bills on highway land acquisition and traffic violations sent to parliamentary panel",
+   "deck": "Two government bills on national highways and motor vehicles have been referred to a parliamentary committee for detailed examination.",
+   "summary": [
+    "Two bills introduced by Road Transport and Highways Minister Nitin Gadkari in the Lok Sabha on Monday have been referred to a parliamentary standing committee for detailed examination. Economic Times reports that the committee will study both the National Highways (Amendment) Bill, 2026 and the Motor Vehicles (Amendment) Bill, 2026, which would amend the laws governing national highways and motor vehicles.",
+    "The highways bill would change the process for acquiring land for national highway projects. It introduces time-bound compensation and a revised mechanism for resolving disputes over compensation.",
+    "The motor vehicles bill would introduce a points-based system for repeat traffic offences, so that drivers who keep breaking the rules accumulate penalty points. It also changes the re-registration requirements for vehicles moving between states, and revises provisions on driving licences and road safety.",
+    "Referral to a committee is a standard step in the legislative process. It means the bills are not yet law, and the committee will examine them in detail before they return to the House. The report does not say when the committee is due to respond.",
+    "The reported facts are the titles of the bills, the referral and their broad content. The minister's proposals are official government positions, and the benefits they promise remain claims until the bills are passed and put into practice. The coverage does not include responses from opposition parties or the industry."
+   ],
+   "url": "https://economictimes.indiatimes.com/industry/transportation/roadways/gadkaris-two-bills-on-highway-land-acquisition-and-traffic-violations-sent-to-parliamentary-panel/articleshow/137136383.cms",
+   "section": "business",
+   "scope": "business",
+   "source": "Economic Times",
+   "sourceGroup": "times-group",
+   "publishedAt": "2026-12-29T10:22:03+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Economic Times",
+     "group": "times-group",
+     "url": "https://economictimes.indiatimes.com/industry/transportation/roadways/gadkaris-two-bills-on-highway-land-acquisition-and-traffic-violations-sent-to-parliamentary-panel/articleshow/137136383.cms"
+    }
+   ]
+  },
+  {
+   "id": "977feab2720ffd7cc141",
+   "title": "Discount retailer Poundstretcher on brink of administration",
+   "deck": "The British discount chain has filed a notice of intention to appoint administrators while it seeks a buyer, putting about 3,000 jobs under pressure.",
+   "summary": [
+    "Poundstretcher, the British discount retailer, has filed a notice of intention to appoint administrators. The notice gives the business ten working days of protection from creditors while it seeks a new owner. The company, which employs about 3,000 people, says the move has the full support of its shareholder, the US investment firm Fortress Investment Group.",
+    "The chain has around 300 shops, and its distribution centre and head office are in Leicestershire. A source close to the business said it was definitely stressed and that the focus was on a sale, with work continuing over Christmas. The company says its stores remain open as usual.",
+    "Fortress put Poundstretcher up for sale in early December, when chief executive Andy Atkinson warned of significant pressures, including rising costs and weaker household spending. Weeks earlier, rival Poundland was rescued at the last minute by the property investor Salim Patel, a deal that the coverage says saved 10,500 jobs.",
+    "Downing Street said it wants a deal that protects as many jobs and stores as possible. The retail union Usdaw, which has some members at the chain but no formal recognition, called it a deeply worrying time for staff. Those are official and union statements, not outcomes."
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+   "section": "business",
+   "scope": "business",
+   "source": "BBC News",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-12-29T16:18:28+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": "4314d9c9522e42dacfd2",
+   "title": "Raghav Chadha asks if flyers who skip seat fees end up in middle rows? Centre answers",
+   "deck": "A question in Parliament about paid seat selection on domestic flights drew a government reply on a rule that keeps 60 per cent of seats free.",
+   "summary": [
+    "Paying for a seat on a domestic flight drew criticism in Parliament on Monday. BJP Rajya Sabha member Raghav Chadha asked whether passengers who refuse to pay end up in middle seats, and whether a family booked on one reservation can be split across the cabin.",
+    "Civil Aviation Minister Kinjarapu Rammohan Naidu replied that the government has directed airlines to keep 60 per cent of seats free of selection charges, under rules from March 2026 that also cover family seating. The coverage reviewed does not give a detailed answer on how free seats are spread across window, aisle and middle positions.",
+    "Chadha said he accepted that extra-legroom, front-row and exit-row seats can reasonably cost more. His objection was to charges for ordinary seats that offer nothing extra, and he credited government policy with helping India become the world's third-largest domestic aviation market.",
+    "He also pointed to airlines' seat maps. His question was what passengers actually see there: whether the free seats are spread evenly, or whether the flyer who refuses to pay is pushed into the middle.",
+    "The exchange in Parliament and the 60 per cent rule are the reported facts. The minister's reply is an official position. Chadha's criticism is his opinion, though his question about seat allocation is a practical test of the rule."
+   ],
+   "url": "https://indianexpress.com/article/business/aviation/raghav-chadha-paid-flight-seat-selection-free-seats-passenger-rights-11025314/",
+   "section": "business",
+   "scope": "business",
+   "source": "Indian Express",
+   "sourceGroup": "indian-express",
+   "publishedAt": "2026-12-29T08:13:49+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Indian Express",
+     "group": "indian-express",
+     "url": "https://indianexpress.com/article/business/aviation/raghav-chadha-paid-flight-seat-selection-free-seats-passenger-rights-11025314/"
+    }
+   ]
+  },
+  {
+   "id": "8b0c4ce6791ef8d96239",
+   "title": "Days after India-EU trade deal, Luxembourg Royals to visit Delhi with business delegation",
+   "deck": "Luxembourg's Grand Duke and Grand Duchess will make a six-day state visit in January, with a business delegation and a planned financial agreement with GIFT City.",
+   "summary": [
+    "The Grand Duke and Grand Duchess of Luxembourg will make a state visit to India from 6 to 11 January 2027, the Ministry of External Affairs said on Tuesday. The visit follows the India-EU Free Trade Agreement, which has encouraged Europe to expand business and strategic ties with New Delhi.",
+    "The royal couple will travel with a high-level ministerial team and a business delegation of Luxembourg industry leaders, visiting New Delhi, Gujarat and Mumbai. The Grand Duke is due to take part in the Vibrant Gujarat Summit in Ahmedabad on 10 January.",
+    "An agreement to strengthen cooperation between Luxembourg's financial platforms and GIFT City in Gujarat is expected to be announced, with the aim of smoother financial flows. The coverage describes it as expected, not signed.",
+    "According to the ministry, Prime Minister Narendra Modi and Grand Duke Guillaume will hold talks on trade and investment, finance, science, technology and people-to-people exchanges. The article calls it the first bilateral state visit from Luxembourg to India, and Guillaume's first foreign visit since he came to the throne in October 2025.",
+    "Most details come from the ministry's announcement, an official statement. The business outcomes remain to be seen."
+   ],
+   "url": "https://indianexpress.com/article/india/india-eu-trade-deal-luxembourg-grand-duke-guillaume-india-visit-11026285/",
+   "section": "world",
+   "scope": "india",
+   "source": "Indian Express",
+   "sourceGroup": "indian-express",
+   "publishedAt": "2026-12-29T23:50:39+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Indian Express",
+     "group": "indian-express",
+     "url": "https://indianexpress.com/article/india/india-eu-trade-deal-luxembourg-grand-duke-guillaume-india-visit-11026285/"
+    }
+   ]
+  },
+  {
+   "id": "759b07cad6c57aff69a2",
+   "title": "State governments’ have primary responsibility for reporting illegal mining, enforcement: Parliament Committee",
+   "deck": "A parliamentary panel says states should lead on verifying alerts and enforcing rules, citing 62,960 illegal mining cases detected in 2025-26.",
+   "summary": [
+    "A parliamentary standing committee on coal, mines and steel has said that state governments have the primary responsibility for reporting illegal mining and enforcing the law on the ground. In its latest report, the committee also called for stronger coordination between the states and the Centre, The Hindu reports.",
+    "Data presented to the committee by the Indian Bureau of Mines show that twelve states together detected 62,960 cases of illegal mining in the financial year 2025-26. The committee was told that 34,731 vehicles were seized and 6,115 FIRs were lodged. Fines of 900.02 crore were realised, on minerals that the coverage puts at a value of 4,045.63 crore.",
+    "The committee wants states to verify alerts within set timeframes, report data fully and on time, and take firm enforcement action. Those are recommendations to the states rather than new rules.",
+    "Satellite monitoring is part of the picture. The mining surveillance system generated 1,157 alerts as of 25 August this year, and 422 of them were still awaiting verification by state governments. The Union Ministry and the Indian Bureau of Mines are following up with the states, the committee was told.",
+    "Most figures are official, as presented to the committee, and the article does not audit them independently. The committee's call for action is an official recommendation. What remains unclear is how quickly the pending alerts will be cleared."
+   ],
+   "url": "https://www.thehindu.com/news/national/state-governments-have-primary-responsibility-for-reporting-illegal-mining-enforcement-parliament-committee/article71869671.ece",
+   "section": "world",
+   "scope": "india",
+   "source": "The Hindu",
+   "sourceGroup": "the-hindu",
+   "publishedAt": "2026-12-29T16:42:35+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Hindu",
+     "group": "the-hindu",
+     "url": "https://www.thehindu.com/news/national/state-governments-have-primary-responsibility-for-reporting-illegal-mining-enforcement-parliament-committee/article71869671.ece"
+    }
+   ]
+  },
+  {
+   "id": "a7ba407d7aabfd020870",
+   "title": "US isolated as UN security council members condemn attack on Cuba",
+   "deck": "At an emergency Security Council meeting, most permanent members condemned the US strikes on Cuba, while Washington defended them with claims that Cuba is stockpiling weapons.",
+   "summary": [
+    "The United States stood diplomatically isolated on Tuesday as allies and other major powers condemned its attack on Cuba as a breach of international law. At an emergency meeting of the UN Security Council, speakers demanded that Washington produce evidence to justify the bombing. The Guardian reports that protesters around the world condemned the US and burned American flags.",
+    "Of the five permanent members with veto power, four, namely Russia, China, France and the United Kingdom, explicitly denounced the US action or expressed reservations about it. China's representative, Fu Cong, condemned the attack and urged Washington to return to dialogue and cooperation.",
+    "The US ambassador to the UN, Mike Waltz, defended the action in a combative rebuttal, and claimed that Cuba was stockpiling dangerous weapons. The coverage reviewed does not include public evidence for that claim, and critics asked for exactly such evidence.",
+    "The session turned into a series of denunciations and expressions of concern rather than a negotiation, according to the report.",
+    "The meeting, the positions of the permanent members and the protests are reported facts. Waltz's weapons claim is an official US statement that remains disputed. Calling the strike a breach of international law is the critics' view, and readers should treat both sides' claims as unproven until more evidence is published."
+   ],
+   "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+   "section": "world",
+   "scope": "world",
+   "source": "The Guardian",
+   "sourceGroup": "guardian",
+   "publishedAt": "2026-12-29T21:44:29+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Guardian",
+     "group": "guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump"
+    }
+   ]
+  },
+  {
+   "id": "6a2a26c8843fbee9f727",
+   "title": "Parliament Winter Session 2026 Highlights: \"Adivasi, Not Vanvasi\": Mallikarjun Kharge Targets BJP Over Tribal Identity",
+   "deck": "Opposition leader Mallikarjun Kharge attacked the government's approach to tribal rights, and its use of the term Vanvasi, in a Rajya Sabha debate.",
+   "summary": [
+    "During a Rajya Sabha debate on tribal rights, Leader of the Opposition Mallikarjun Kharge accused the government of diluting core protective laws and overlooking Adivasi identity. NDTV's live highlights report that he said the government was putting political optics ahead of constitutional safeguards.",
+    "Kharge's central objection was to terminology. He rejected the government's preference for calling tribal citizens Vanvasi, or forest dwellers, and argued that the term undermines the community's distinct identity and history. He said the word Adivasi carries a specific and profound meaning.",
+    "He drew on tribal leaders to make the point, invoking Birsa Munda, Rani Durgavati and the Constituent Assembly member Jaipal Singh Munda. He quoted Birsa Munda's vision of our own land, our own rule, and credited Adivasis with protecting India's forests and rivers for centuries.",
+    "Kharge also mocked the Home Minister's frequent references to Ambedkar, suggesting that the Minister would have done better to invoke God as often. The remark was rhetorical rather than a policy claim.",
+    "The coverage is a running highlights page of a live debate, so details may change. Kharge's remarks are political criticism. The debate itself, the terms used and the government's position are the reported facts, and the portion of the coverage reviewed does not summarise the government's full reply."
+   ],
+   "url": "https://www.ndtv.com/india-news/parliament-winter-session-live-rajya-sabha-tribal-rights-debate-today-after-lok-sabha-rajya-sabha-to-discuss-tribal-rights-bjp-whips-mps-to-attend-12524317",
+   "section": "world",
+   "scope": "india",
+   "source": "NDTV",
+   "sourceGroup": "ndtv",
+   "publishedAt": "2026-12-29T18:28:05+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "NDTV",
+     "group": "ndtv",
+     "url": "https://www.ndtv.com/india-news/parliament-winter-session-live-rajya-sabha-tribal-rights-debate-today-after-lok-sabha-rajya-sabha-to-discuss-tribal-rights-bjp-whips-mps-to-attend-12524317"
+    }
+   ]
+  },
+  {
+   "id": "3235ccdca70a432306e9",
+   "title": "\"Then I'm like the Pogacar of F1\" – Verstappen jokes about yo-yo racing in 2026",
+   "deck": "Max Verstappen joked about holding position without overtake mode and said the current rules leave drivers with less influence over races.",
+   "summary": [
+    "Max Verstappen joked in an interview with Autosport that he had become a bit like the cyclist Tadej Pogacar, after holding position for several laps without overtake mode in a race. The remark was lighter in tone than the criticism that followed it.",
+    "The joke came after the Las Vegas night race, which Pierre Gasly described as a Tour de France stage. The race produced an all-time record of 352 overtakes, according to the article. The combination of the slipstream and overtake mode caused drivers to lose several places and drop into what became a large group.",
+    "Verstappen said he was happy with how he had approached the race tactically, but not with the racing itself. He said the current rules leave drivers with less influence, and compared the car to an F3 machine with F1 downforce.",
+    "The article says Verstappen has mastered energy management, and that he showed it in Las Vegas and Abu Dhabi. He also said he had signed a new contract and that the car is more competitive now, which helps him accept the situation.",
+    "The reported facts are the race record and the interview. Verstappen's criticism of the rules is his opinion. The overtake figure and the race details come from Autosport's reporting."
+   ],
+   "url": "https://www.autosport.com/f1/news/then-im-like-the-pogacar-of-f1-max-verstappen-jokes-about-yo-yo-racing-in-2026/10885470/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "section": "formula-one",
+   "scope": "formula-one",
+   "source": "Autosport",
+   "sourceGroup": "motorsport-network",
+   "publishedAt": "2026-12-29T15:34:20+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Autosport",
+     "group": "motorsport-network",
+     "url": "https://www.autosport.com/f1/news/then-im-like-the-pogacar-of-f1-max-verstappen-jokes-about-yo-yo-racing-in-2026/10885470/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
+    }
+   ]
+  },
+  {
+   "id": "bd37551ba23775c2dc11",
+   "title": "From dream debut to Vegas heartbreak - Lindblad's first F1 season",
+   "deck": "Racing Bulls rookie Arvid Lindblad looks back on a debut season that began with an eighth-place finish in Australia and ended 11th in the championship.",
+   "summary": [
+    "Arvid Lindblad, the 19-year-old Racing Bulls driver, has reflected on his debut Formula 1 season. It began at the Australian Grand Prix in Melbourne in March, when he started 10th on the grid. He recalled that he became emotional on the grid, when he saw his name card before the national anthem.",
+    "Lindblad's manager is Oliver Rowland, the 2024-25 Formula E world champion. Rowland reminded him that the years of hard work had been leading to this day. During the race Lindblad ran third at one point, side by side on the first lap with Lewis Hamilton, who was his idol growing up. He finished eighth, and he describes that day as one of the most special moments of his life.",
+    "The season had ups and downs. Lindblad ended the year 11th in the championship. His team finished fifth overall, its best-ever result, and Liam Lawson, his more experienced team-mate, finished two places ahead of him.",
+    "The qualifying figures are the strongest sign of his promise, according to the article. Lindblad and Lawson were tied 11-11 in their head-to-head qualifying record, and separated by only 0.06 seconds on average pace over the season.",
+    "The reported facts are the results and the qualifying record. Lindblad's reflections and his view of the season are his own account. The article also covers the disappointments of the year, which the portion reviewed does not describe in full detail."
+   ],
+   "url": "https://www.bbc.co.uk/sport/formula1/articles/c9y7rrpyyzlmo?at_medium=RSS&at_campaign=rss",
+   "section": "formula-one",
+   "scope": "formula-one",
+   "source": "BBC Sport",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-12-29T08:59:30+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC Sport",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/sport/formula1/articles/c9y7rrpyyzlmo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": "3cba522a3ce29a538c15",
+   "title": "Why Williams' 50th celebration will be a weird mix of pride and guilt",
+   "deck": "Williams marks 50 years in Formula 1 with pride in its history, while team boss James Vowles faces a difficult present after a ninth-place finish in 2026.",
+   "summary": [
+    "Williams is celebrating its 50th anniversary in Formula 1, a milestone that the team's boss, James Vowles, says is shaped by mixed emotions. The team was built by Sir Frank Williams and Patrick Head from humble beginnings, and it became one of the most successful outfits in the sport.",
+    "According to the article, Williams has won nine constructors' championships, seven drivers' championships and 114 grands prix. Its last race win came at the 2012 Spanish Grand Prix, when Pastor Maldonado won a one-off. The win before that was Juan Pablo Montoya's at the 2004 Brazilian Grand Prix.",
+    "The present is much less impressive. Williams stumbled to a ninth-place finish in 2026, ahead of only Aston Martin and the newcomer Cadillac. The gap between the team's history and its current results is what makes the anniversary uncomfortable.",
+    "Owner Dorilton has tasked Vowles with restoring the team to its former glory. Vowles says he wants to do right by what Frank Williams and Patrick Head achieved, and that celebrating those achievements outweighs any guilt about the team's current failings.",
+    "The records are reported facts. Vowles's views are the team's official position and his personal opinion. The judgement that the celebration is a weird mix is the article's own framing."
+   ],
+   "url": "https://www.autosport.com/f1/news/why-williams-50th-celebration-will-be-a-weird-mix-of-pride-and-guilt/10885393/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "section": "formula-one",
+   "scope": "formula-one",
+   "source": "Autosport",
+   "sourceGroup": "motorsport-network",
+   "publishedAt": "2026-12-29T11:55:55+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Autosport",
+     "group": "motorsport-network",
+     "url": "https://www.autosport.com/f1/news/why-williams-50th-celebration-will-be-a-weird-mix-of-pride-and-guilt/10885393/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
+    }
+   ]
+  },
+  {
+   "id": "e1bea01aa89cc9c50643",
+   "title": "Balogun World Cup ban row backfired on USA - Pochettino",
+   "deck": "Mauricio Pochettino says the row over Folarin Balogun's red card, and a suspended ban, was a major reason the United States lost its World Cup last-16 match to Belgium.",
+   "summary": [
+    "Mauricio Pochettino says the row over Folarin Balogun's red card was a major reason why the United States lost their World Cup last-16 match to Belgium, which Belgium won 4-1 in Seattle. The BBC reports that Belgium's players were motivated by a sense of injustice over the case.",
+    "Balogun was sent off in the USA's last-32 win over Bosnia-Herzegovina and should have been banned automatically for the next match. FIFA's disciplinary committee suspended that one-match ban for 12 months. The BBC says the decision followed intervention by US President Donald Trump, who had a close relationship with FIFA president Gianni Infantino.",
+    "UEFA, the Football Association, the Premier League and England's referees' chief Howard Webb all condemned the move. Belgium's football association said earlier in December that it was still considering legal action against FIFA.",
+    "Pochettino, who left the US job to join Manchester United in November, now says the row was a bad thing for the team, which had been doing a fantastic World Cup. His view is opinion, not a finding.",
+    "The sending-off, the suspension of the ban, the result and Belgium's legal consideration are the reported facts. The claim that the row cost the USA the match is Pochettino's."
+   ],
+   "url": "https://www.bbc.co.uk/sport/football/articles/c3dxx25428v0o?at_medium=RSS&at_campaign=rss",
+   "section": "sport",
+   "scope": "sport",
+   "source": "BBC Sport",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-12-29T14:00:33+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC Sport",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/sport/football/articles/c3dxx25428v0o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": "6311bf2bdd4c7320c0bc",
+   "title": "Hans Niemann accuses Magnus Carlsen of ‘swearing quite loudly’ in blitz draw",
+   "deck": "Hans Niemann and Magnus Carlsen drew a tense blitz game in Istanbul, and Niemann says Carlsen's talk during play broke the rules.",
+   "summary": [
+    "At the FIDE World Blitz Championship in Istanbul, Hans Niemann and Magnus Carlsen drew their round 13 game on Tuesday. The game ended in a wild time scramble, with pieces knocked over, and both players left unhappy with the result.",
+    "Carlsen could not turn his advantage into a win with the white pieces. Niemann said the game had been disturbed by Carlsen speaking during play, which is against the rules, and said the arbiter should have stepped in. He added that Carlsen had sworn quite loudly. Niemann also said the point was not a big one and that he had held the draw.",
+    "Niemann was leading the tournament heading into the final six rounds and the knockout stage on Wednesday, while Carlsen was fifth. Carlsen had been relatively quiet during the first three days of rapid chess, according to the article.",
+    "The article recalls Carlsen's past disputes at the championship. Two summers ago he boycotted part of the event over jeans, and last year he was forfeited in a game after failing to set up his knocked-over pieces before pressing his clock. The rivalry with Niemann is well known.",
+    "The reported facts are the game, the result and the standings. Niemann's account of what Carlsen said is his claim, and the coverage reviewed does not include a response from Carlsen."
+   ],
+   "url": "https://indianexpress.com/article/sports/chess/hans-niemann-accuses-magnus-carlsen-of-swearing-quite-loudly-in-blitz-draw-11026105/",
+   "section": "sport",
+   "scope": "sport",
+   "source": "Indian Express",
+   "sourceGroup": "indian-express",
+   "publishedAt": "2026-12-29T18:16:27+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Indian Express",
+     "group": "indian-express",
+     "url": "https://indianexpress.com/article/sports/chess/hans-niemann-accuses-magnus-carlsen-of-swearing-quite-loudly-in-blitz-draw-11026105/"
+    }
+   ]
+  },
+  {
+   "id": "1d938f5901ee97d50acc",
+   "title": "Navsari woman killed in leopard attack in Gujarat",
+   "deck": "A 40-year-old woman was killed by a leopard in a reserve forest in Vansda taluka, and forest officers have set cages and trail cameras to catch the animal.",
+   "summary": [
+    "A 40-year-old woman was killed by a leopard on Monday in a reserve forest area in Vansda taluka of Navsari district, in South Gujarat, the forest department said. Police identified her as Chandan Satish Kolcha. She leaves behind a husband and two children.",
+    "Three women from Dharampuri village had gone into the forest that afternoon to collect wooden logs. The leopard attacked one of them from behind and she died on the spot, while the other two fled. Villagers who heard about the incident went to the site and alerted the forest department, which then sent its team along with the police.",
+    "Forest officers set up around ten cages at different locations in the area and placed trail cameras in the village. The department has started the process of compensating the family, and it has held a meeting with villagers. Officials advised them to take precautions while working in the fields and to take extra care when going out at night.",
+    "The article notes that the same taluka saw a similar death earlier this year. In October, a three-year-old boy, Aarav Arun Patel, was killed by a leopard in Vansda taluka.",
+    "The reported facts come from forest officials and police. The advice to villagers and the search for the animal are official measures. The leopard has not been caught as of the reporting."
+   ],
+   "url": "https://indianexpress.com/article/cities/ahmedabad/navsari-woman-killed-leopard-attack-gujarat-11025044/",
+   "section": "local",
+   "scope": "local",
+   "source": "Indian Express",
+   "sourceGroup": "indian-express",
+   "publishedAt": "2026-12-29T04:41:42+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Indian Express",
+     "group": "indian-express",
+     "url": "https://indianexpress.com/article/cities/ahmedabad/navsari-woman-killed-leopard-attack-gujarat-11025044/"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Indian Express",
+   "section": "world",
+   "status": "ok",
+   "count": 63
+  },
+  {
+   "name": "NDTV",
+   "section": "world",
+   "status": "ok",
+   "count": 20
+  },
+  {
+   "name": "The Hindu",
+   "section": "world",
+   "status": "ok",
+   "count": 60
+  },
+  {
+   "name": "Times of India",
+   "section": "world",
+   "status": "ok",
+   "count": 20
+  },
+  {
+   "name": "BBC News",
+   "section": "world",
+   "status": "ok",
+   "count": 24
+  },
+  {
+   "name": "The Guardian",
+   "section": "world",
+   "status": "ok",
+   "count": 33
+  },
+  {
+   "name": "TechCrunch",
+   "section": "technology",
+   "status": "ok",
+   "count": 18
+  },
+  {
+   "name": "The Verge",
+   "section": "technology",
+   "status": "ok",
+   "count": 10
+  },
+  {
+   "name": "BBC News",
+   "section": "technology",
+   "status": "ok",
+   "count": 4
+  },
+  {
+   "name": "Indian Express",
+   "section": "business",
+   "status": "ok",
+   "count": 10
+  },
+  {
+   "name": "BBC News",
+   "section": "business",
+   "status": "ok",
+   "count": 8
+  },
+  {
+   "name": "Economic Times",
+   "section": "business",
+   "status": "ok",
+   "count": 13
+  },
+  {
+   "name": "BBC Sport",
+   "section": "formula-one",
+   "status": "ok",
+   "count": 2
+  },
+  {
+   "name": "Autosport",
+   "section": "formula-one",
+   "status": "ok",
+   "count": 5
+  },
+  {
+   "name": "BBC Sport",
+   "section": "sport",
+   "status": "ok",
+   "count": 40
+  },
+  {
+   "name": "Indian Express",
+   "section": "sport",
+   "status": "ok",
+   "count": 42
+  },
+  {
+   "name": "Gadgets 360",
+   "section": "deals",
+   "status": "ok",
+   "count": 2
+  },
+  {
+   "name": "Indian Express",
+   "section": "local",
+   "status": "ok",
+   "count": 1
+  }
+ ]
+}
