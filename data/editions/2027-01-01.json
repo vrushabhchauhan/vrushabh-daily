@@ -1,0 +1,593 @@
+{
+ "schemaVersion": 1,
+ "date": "2027-01-01",
+ "generatedAt": "2027-01-01T02:09:07.896376+00:00",
+ "timezone": "Asia/Kolkata",
+ "windowHours": 48,
+ "primaryWindowHours": 24,
+ "summaryMode": "original-articles",
+ "localLimit": 1,
+ "stories": [
+  {
+   "id": "90e2470f6cb98fd66da0",
+   "title": "Trump signs legislation to ban Chinese cars from US market",
+   "deck": "A new federal law keeps Chinese-made cars and related technology out of the United States until at least 2042, and Beijing has protested.",
+   "summary": [
+    "President Donald Trump has signed a law that bars Chinese-made cars from being sold in the United States until at least 2042, according to the White House. The measure, called the Connected Vehicle Security Act, passed Congress on 17 December with backing from both Republicans and Democrats. It prohibits the import, manufacture and sale of Chinese motor vehicles and related technology, and it lets the Commerce Department extend the ban indefinitely. Lawmakers raised concerns about national security and jobs.",
+    "The ban lands on top of existing high tariffs, which the BBC says already effectively kept Chinese cars out of the American market. Its reach is wider than China alone. The law also covers vehicles from North Korea, Iran and Russia, and it extends the existing restrictions on Chinese heavy-duty trucks and buses to 2032. The BBC describes it as one of the most significant actions by Washington on the motor industry in decades.",
+    "Beijing reacted sharply. A Chinese Foreign Ministry spokesperson, Mao Ning, said the United States had broken the rules of a market economy and had turned trade issues into weapons, and said China would defend its legitimate rights. The move also comes at a delicate moment, because Trump and Chinese leader Xi Jinping have recently spoken publicly about cooperation between the world's two largest economies.",
+    "On the same day, Trump signed a proclamation imposing tariffs on imports of refined copper. From 1 January they will be 15 percent and will double to 30 percent a year later. The BBC reports that copper prices on the Shanghai Futures Exchange rose by nearly 9 percent in early Asian trading on Thursday. The copper measure follows a national security probe that began in February 2025, and the Commerce Department has said it will propose more tariffs on copper derivatives in the coming weeks.",
+    "Tariffs remain central to his trade policy. The US Supreme Court struck down his sweeping April 2025 levies in February 2026, and he responded by raising global tariffs to 15 percent."
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+   "section": "business",
+   "scope": "world",
+   "source": "BBC News",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-12-31T07:20:23+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "BBC News",
+     "group": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": "1b8c5ced9b3e87c516f7",
+   "title": "The government squeezes in one more startup stake before 2027",
+   "deck": "The FAA has secured a warrant over up to 10 percent of an AI air-traffic software company, and it paid nothing up front.",
+   "summary": [
+    "The Federal Aviation Administration said on Thursday that it has secured a warrant in Air Space Intelligence, a Boston company whose AI software helps manage air traffic. The warrant covers up to 10 percent of the company, according to The Wall Street Journal, which first reported the arrangement. It cost the agency nothing up front, and the FAA is not obliged to use it. FAA Administrator Bryan Bedford said taxpayers should share in that future value.",
+    "The company, which now goes by ASI, was founded in 2018 and is venture-backed. Andreessen Horowitz led its Series B in 2023, and in October Spark Capital led a $325 million Series C at a $3 billion valuation. TechCrunch reports that several investors have ties to the administration, including an Andreessen Horowitz co-founder on a presidential science council.",
+    "The FAA is already a major customer, having awarded ASI a 12-year contract worth roughly $875 million in June. A veteran air-traffic controller has filed a whistleblower complaint alleging that one of the systems was rolled out too quickly.",
+    "The deal adds to a growing list of stakes. An independent tracker counts roughly 30 in private firms, while the libertarian Cato Institute counts 44 including public companies and proposed deals.",
+    "Some investors are sceptical. Steve Jurvetson of Future Ventures told TechCrunch that government does poorly at picking winners and does better as a guaranteed customer, as NASA was for early SpaceX. These are opinions, not findings."
+   ],
+   "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+   "section": "technology",
+   "scope": "technology",
+   "source": "TechCrunch",
+   "sourceGroup": "techcrunch",
+   "publishedAt": "2027-01-01T00:27:13+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "TechCrunch",
+     "group": "techcrunch",
+     "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/"
+    }
+   ]
+  },
+  {
+   "id": "0a9da094656c9387d1cc",
+   "title": "AI is coming up with math that even experts find strange",
+   "deck": "A New York Times report says AI agents produced a new method in mathematics that leading mathematicians are still trying to understand.",
+   "summary": [
+    "AI may now be generating ideas of its own. According to a New York Times report, which TechCrunch summarised, OpenAI set its AI agents loose this autumn to look for breakthroughs in mathematics and computer science. The work began with a question about the logic circuits in computer chips. The same technique was then applied to a major problem in algebra and, finally, to the Riemann hypothesis, one of the best-known unsolved problems in mathematics.",
+    "The Times calls the approach \"tensor geometry\", a blend of two mathematical methods. These are claims as reported by the newspaper and have not been independently confirmed here. Top mathematicians say they do not yet fully understand the method, and Oxford number theorist James Maynard, once a sceptic, says it looks strange to him.",
+    "There is also a dispute over credit. An Anthropic researcher announced a proof of the Riemann hypothesis three weeks earlier, using a different route with the company's Claude software. On the same day, a proof by Stanford researcher Alessandro Masullo appeared, which a Stanford professor described as entirely free of AI.",
+    "Not everyone is convinced. Steven Johnson, who works on Google's AI research tool, told the Times that most ideas are remixes of older ones. UCLA mathematician Terence Tao has compared recent AI models to a clever student who has memorised everything for an exam without grasping the concepts. TechCrunch's view is that humans still set the big questions."
+   ],
+   "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+   "section": "technology",
+   "scope": "technology",
+   "source": "TechCrunch",
+   "sourceGroup": "techcrunch",
+   "publishedAt": "2026-12-31T19:27:58+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "TechCrunch",
+     "group": "techcrunch",
+     "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+    }
+   ]
+  },
+  {
+   "id": "f6cbd15ca35f112ea15e",
+   "title": "The next wave of fusion power startups promises to do it cheaper and faster",
+   "deck": "A new cohort of fusion companies says manufacturing-first designs and AI-driven experiments can shorten the path to power.",
+   "summary": [
+    "Fusion companies had a strong 2026, with the best-funded startups reaching blistering temperatures and manufacturing milestones, TechCrunch reports. A newer group is now preparing to follow them. Some of its founders come from the leading firms, and many are trying to move faster and cheaper than the incumbents. Their shared idea is to design reactors that can be built and maintained at scale from the start.",
+    "Starforge, co-founded by Ana Koller, formerly diagnostic systems lead at Commonwealth Fusion Systems, plans spherical tokamaks that could generate 250 megawatts of electricity. Its manifesto argues that its first reactor should serve as the technology demonstrator, the first-of-a-kind machine and the first product in one. That would skip the expensive demonstration devices that many rivals build first.",
+    "Europa Fusion, founded by Nantas Nardelli, a former head of machine learning at Pacific Fusion, intends to use AI to run a plasma-physics lab. The lab would build pulsed-power modules, assemble them into machines that fire more shots each day, and run them autonomously. Cambridge Heavy Industries, which recently emerged from stealth, has built a desktop-scale device that can carry out 50 to 80 experiments a day, with AI refining the design from the results.",
+    "The common thread is many cheap experiments, iterated quickly. If that works, it could make it far cheaper to test new concepts. None of these companies has yet built a power plant, so their claims about speed and cost remain untested."
+   ],
+   "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
+   "section": "technology",
+   "scope": "technology",
+   "source": "TechCrunch",
+   "sourceGroup": "techcrunch",
+   "publishedAt": "2026-12-31T16:10:00+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "TechCrunch",
+     "group": "techcrunch",
+     "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/"
+    }
+   ]
+  },
+  {
+   "id": "dff3dab105f1bc8e1790",
+   "title": "The 2026 unicorn class, from AI labs to rockets and quantum computers",
+   "deck": "TechCrunch's list of new US billion-dollar startups counts 183 companies, and most of them are tied to artificial intelligence.",
+   "summary": [
+    "TechCrunch has compiled a list of venture-backed US startups that first reached valuations of at least $1 billion in 2026. Using Crunchbase and PitchBook data, it counts 183 companies, grouped by the month in which each crossed that threshold or raised money at that level. The valuations are estimates drawn from funding rounds, not audited figures.",
+    "Most of the companies are tied to artificial intelligence, whether they build models, chips and data centres or apply AI to drug discovery, defence, manufacturing, insurance and law. The list also reaches well beyond software. It includes rocket makers, satellite companies, nuclear power developers, quantum computing firms and even genetically engineered military dogs.",
+    "Among the December entries, Atom Computing, a quantum company, is valued at $5.9 billion after raising a $355 million Series D. Blue Origin, the space company founded by Jeff Bezos, is listed at more than $140 billion after raising over $10 billion in its first external Series A, co-led by Coatue and Bezos.",
+    "Discovery Loop, an AI science startup co-founded by former Google chief scientist Jeff Dean, is listed at about $10 billion. Taken together, the list shows how steadily investors kept backing AI companies through the year."
+   ],
+   "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+   "section": "technology",
+   "scope": "technology",
+   "source": "TechCrunch",
+   "sourceGroup": "techcrunch",
+   "publishedAt": "2026-12-31T16:00:00+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "TechCrunch",
+     "group": "techcrunch",
+     "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/"
+    }
+   ]
+  },
+  {
+   "id": "34c9f6034f0eee03a4c5",
+   "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+   "deck": "Recent shutdowns and pivots, from a bankrupt chatbot platform to a short-lived Indian vibe-coding startup, show how many AI bets are failing.",
+   "summary": [
+    "Character.ai filed for bankruptcy in October, just five years after it was founded. OpenAI-backed note-taking app Mem has said it will close in January. Rocket, an Indian vibe-coding startup that competed with Lovable and Replit, announced in November that it would shut down at the end of December. Investors backed out of a planned funding round, and the company had only a couple of months of runway left, a spokesperson told TechCrunch.",
+    "Anything, a vibe-coding startup that raised $11 million at a $100 million valuation just over a year ago, is dropping its AI app builder. Both of its services are scheduled to go offline on 4 January 2027, and the company has not explained why. The AI dating app Sitch is also planning to close.",
+    "Bigger companies have also pulled back. TechCrunch's list highlights Apple's repeatedly delayed Siri AI and OpenAI's messy \"super app\" launch. Google, Microsoft and OpenAI have also had to abandon or rethink some of their ambitious AI bets.",
+    "A 2025 report from S&P Global Market Intelligence, cited by TechCrunch, found that 42 percent of companies abandon most of their AI initiatives before they reach production. The reasons range from insufficient funding and technical difficulty to weak user demand. The list is less a scorecard of flops than a record of what the industry might learn from them."
+   ],
+   "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+   "section": "technology",
+   "scope": "technology",
+   "source": "TechCrunch",
+   "sourceGroup": "techcrunch",
+   "publishedAt": "2026-12-31T18:30:00+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "TechCrunch",
+     "group": "techcrunch",
+     "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
+    }
+   ]
+  },
+  {
+   "id": "382131b26924c4786cb9",
+   "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
+   "deck": "The Theranos founder is asking a federal judge to overturn her conviction, but no ruling has been made yet.",
+   "summary": [
+    "Elizabeth Holmes, the founder of Theranos, is serving a sentence of roughly 11 years in Texas for defrauding investors. Her new legal team has asked a federal judge to throw out her conviction or, at the least, to hold a hearing on newly obtained evidence, TechCrunch reports.",
+    "Her lawyers point to more than 28 million files of laboratory data. They argue that the data shows Theranos's tests could produce accurate results, and that the government had described the material as lost or destroyed. John Carreyrou, whose Wall Street Journal reporting exposed the company, has publicly dismissed that argument.",
+    "At a hearing on Tuesday, Judge Edward Davila made no ruling. A prosecutor described Holmes's claims as a repackaged version of old arguments, and a federal appeals court rejected her appeal last year. Her partner, Billy Evans, told reporters outside the courthouse that the new evidence is groundbreaking.",
+    "The next status conference is set for 9 February, and her expected release date remains in February 2030. Holmes will therefore begin 2027 still in prison while the case continues. The claims are those of her legal team and remain unproven."
+   ],
+   "url": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/",
+   "section": "technology",
+   "scope": "technology",
+   "source": "TechCrunch",
+   "sourceGroup": "techcrunch",
+   "publishedAt": "2026-12-31T18:13:23+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "TechCrunch",
+     "group": "techcrunch",
+     "url": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/"
+    }
+   ]
+  },
+  {
+   "id": "890ea8612ee1917bc67b",
+   "title": "Cyberattacks put India’s banking system on edge as RBI flags emerging risks",
+   "deck": "A run of cyber incidents at Indian lenders has prompted the central bank to warn that AI, cloud dependence and fintech links are creating new risks.",
+   "summary": [
+    "ICICI Bank became the latest Indian lender to face trouble when its digital banking services were disrupted on Thursday and some customers could not reach their accounts. A bank spokesperson attributed the problem to an internal technical issue and said teams were working to restore services quickly. The episode adds to a run of incidents across the sector over the past month.",
+    "The largest case involves Bank of Maharashtra. Cybercriminals allegedly compromised its internal payment verification system and pushed through 1,113 unauthorised transactions across 57 banks between 14 and 17 December, taking Rs 92.54 crore. Kotak Mahindra Bank temporarily suspended some digital services after spotting suspicious activity in parts of its cloud infrastructure. Bank of India and Saraswat Co-operative Bank also suspended services temporarily, and HDFC Bank reported a glitch that affected merchants' transaction checks.",
+    "In its Financial Stability Report, released on 30 December, the Reserve Bank of India warned that rapid AI adoption, heavy reliance on a few cloud providers, fintech platforms and application programming interfaces, and advances in quantum computing could create new vulnerabilities. The Indian Express reports that the central bank argues that cybersecurity can no longer be treated merely as an IT issue.",
+    "Banks increasingly use AI for credit checks, customer service, fraud detection and payments. The same tools can help criminals find weaknesses, impersonate customers and staff, and get past security controls."
+   ],
+   "url": "https://indianexpress.com/article/business/cyberattacks-india-banking-system-reserve-bank-of-india-risks-11028750/",
+   "section": "business",
+   "scope": "business",
+   "source": "Indian Express",
+   "sourceGroup": "indian-express",
+   "publishedAt": "2026-12-31T16:22:22+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Indian Express",
+     "group": "indian-express",
+     "url": "https://indianexpress.com/article/business/cyberattacks-india-banking-system-reserve-bank-of-india-risks-11028750/"
+    }
+   ]
+  },
+  {
+   "id": "305440b8d786a5611f90",
+   "title": "Avalanche buries Gurez village in north Kashmir as rescue work continues",
+   "deck": "Reports give different death tolls for the 27 December avalanche that buried houses in Gund Gul Sheikh, so the figures should be read with care.",
+   "summary": [
+    "An avalanche on 27 December buried houses in Gund Gul Sheikh, a remote village in the Gurez valley along the Line of Control in north Kashmir, about 150 kilometres north of Srinagar. The Times of India reports that officials said 31 people had died and 25 remained missing. NDTV's live coverage reports that more than 65 people died in the avalanche, though it says it is not clear exactly when it happened.",
+    "The figures differ, and this edition has not been able to reconcile them. The Times of India also reports that at least 60 people died in avalanche and snow-related incidents across Jammu and Kashmir and Ladakh since 26 December. Before the avalanche, a local source quoted by the Times of India had flagged that five villages, including Gund Gul Sheikh, were completely out of contact.",
+    "Rescue operations continued amid heavy snowfall, communication blackouts and sub-zero temperatures. Twenty National Disaster Response Force personnel were flown from Srinagar to Sonarwein to support the effort. The chief minister's office said Omar Abdullah was closely monitoring the situation. An adviser to the chief minister said rescue was the government's first priority, with compensation and rehabilitation to follow.",
+    "NDTV also warned of a high-danger avalanche risk above 2,200 metres in Bandipora, Baramulla, Ganderbal and Kupwara over the following 24 hours. Its headline also mentions a call from Prime Minister Narendra Modi to Omar Abdullah and the Lieutenant Governors."
+   ],
+   "url": "https://www.ndtv.com/india-news/jammu-kashmir-avalanche-live-updates-gurez-bandipora-gund-gul-sheikh-village-loc-heavy-snowfall-rescue-operations-for-people-buried-under-snow-weather-12534076",
+   "section": "world",
+   "scope": "india",
+   "source": "NDTV",
+   "sourceGroup": "ndtv",
+   "publishedAt": "2027-01-01T02:03:26+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "NDTV",
+     "group": "ndtv",
+     "url": "https://www.ndtv.com/india-news/jammu-kashmir-avalanche-live-updates-gurez-bandipora-gund-gul-sheikh-village-loc-heavy-snowfall-rescue-operations-for-people-buried-under-snow-weather-12534076"
+    },
+    {
+     "source": "Times of India",
+     "group": "times-group",
+     "url": "https://timesofindia.indiatimes.com/india/31-dead-as-december-27-avalanche-buries-gurez-village-along-loc-jk-ladakh-snow-toll-60/articleshow/137209517.cms"
+    }
+   ]
+  },
+  {
+   "id": "d968299bfc95c0e538d9",
+   "title": "Jaipur police probe NGO linked to US couple accused of child sexual abuse",
+   "deck": "Police allege that a foundation registered in Alwar was a front that helped an American couple secure Indian visas, and the case is under investigation.",
+   "summary": [
+    "Jaipur police arrested James Brady McKneely, 39, and his wife Shelby McKneely, 32, on 26 December. They are accused of grooming children and recording child sexual abuse material. Investigators believe the alleged operation goes back several years and involves children in India and abroad. The Indian Express reports that police have seized and are analysing large volumes of digital data from devices belonging to the couple.",
+    "The inquiry has turned to Pearls of Wisdom Foundation, an NGO registered in Alwar. Police allege that it was a front to help the couple obtain a visa. An official told the Express that the organisation had no on-ground operations and no website, and had been used to secure visas. The foundation was incorporated in 2022, and a man listed as one of its directors is being questioned over his association with the couple.",
+    "According to the Express, James McKneely had difficulty obtaining a visa after the Covid-19 pandemic, and the NGO came up as a route to one. Officials said the NGO link appeared under the 'special remarks' section of their visa records. A police official said James's passport was issued in 2026 and carries only one tourist visa.",
+    "These are allegations that investigators are still examining. The article does not report any court finding, and the case should be read as an ongoing police inquiry rather than an established fact."
+   ],
+   "url": "https://indianexpress.com/article/india/jaipur-police-us-couple-arrest-child-abuse-case-ngo-probe-11028854/",
+   "section": "world",
+   "scope": "india",
+   "source": "Indian Express",
+   "sourceGroup": "indian-express",
+   "publishedAt": "2027-01-01T01:30:28+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Indian Express",
+     "group": "indian-express",
+     "url": "https://indianexpress.com/article/india/jaipur-police-us-couple-arrest-child-abuse-case-ngo-probe-11028854/"
+    }
+   ]
+  },
+  {
+   "id": "6b22340fbec0d0804688",
+   "title": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
+   "deck": "Trump has asked officials to examine whether a 1954 law could be used against people who support Cuba's government, and free-speech experts say it would not survive a court challenge.",
+   "summary": [
+    "On Thursday, President Donald Trump directed his attorney general to determine whether people and organisations involved with Cuba's communist government could be prosecuted under the Communist Control Act of 1954. The law was signed by President Dwight Eisenhower at the height of the Red Scare. It opens the door to federal prosecution of people affiliated with the Communist Party who try to overthrow the US government, with penalties of up to five years in prison.",
+    "The order follows US strikes on a Cuban naval shipyard earlier this week and criticism of those strikes from several groups, including the Democratic Socialists of America. Trump said on Truth Social that he wanted to stop extremist or seditious groups from conspiring with the Cuban regime.",
+    "The act has rarely been used in the past 70 years, and courts have repeatedly limited it. In 1961 the Supreme Court ruled that official members of New York's Communist Party could still qualify for state unemployment benefits. In 1973, Communist Party members in Arizona successfully challenged the act in federal court after being denied a place on the ballot.",
+    "Free-speech advocates were blunt. Nico Perrino, of the group Fire, said the act is unconstitutional on its face and that punishing people for praising Cuba's government would be unconstitutional. These are the views of critics and legal experts, not rulings. The directive asks for a determination, not an immediate prosecution."
+   ],
+   "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
+   "section": "world",
+   "scope": "world",
+   "source": "The Guardian",
+   "sourceGroup": "guardian",
+   "publishedAt": "2027-01-01T01:02:27+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Guardian",
+     "group": "guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law"
+    }
+   ]
+  },
+  {
+   "id": "2cc1f1ec2eca3d28de9e",
+   "title": "Howard government considered forcing Queensland to introduce daylight saving, cabinet papers show",
+   "deck": "Newly released 2006 cabinet papers show ministers weighed federal law to standardise daylight saving, but they chose negotiation instead.",
+   "summary": [
+    "Newly released cabinet papers show that the Howard government considered using federal law to force holdout states, including Queensland, to adopt daylight saving time. The documents were released by the National Archives of Australia. Queensland, Western Australia and the Northern Territory do not observe daylight saving, and ministers were concerned about the inconsistent way it was applied across the country.",
+    "Lawyers advised that the Commonwealth had the constitutional power to impose daylight saving nationally, but recommended cooperative negotiations with premiers instead. Ministers also looked at a more radical option: standardising time zones across the eastern and central states, with South Australia moving forward by an hour and Tasmania, Victoria and New South Wales by half an hour during summer.",
+    "The papers show that Senate president Paul Calvert had written to John Howard calling inconsistent time zones a significant handicap for economic development. Up to five different time zones were possible, depending on how daylight saving was applied, and the start dates were spread across October.",
+    "The government did not take the federal route. States keep their own daylight-saving arrangements, which now begin on the first Sunday of October and end on the first Sunday of April. The papers also record concerns about families, including children's sleep and their safety when travelling to school in the dark. Queensland's then premier, Peter Beattie, had pledged not to change the rules."
+   ],
+   "url": "https://www.theguardian.com/australia-news/2027/jan/01/howard-government-considered-forcing-queensland-to-introduce-daylight-saving-cabinet-papers-show",
+   "section": "world",
+   "scope": "world",
+   "source": "The Guardian",
+   "sourceGroup": "guardian",
+   "publishedAt": "2026-12-31T13:05:50+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Guardian",
+     "group": "guardian",
+     "url": "https://www.theguardian.com/australia-news/2027/jan/01/howard-government-considered-forcing-queensland-to-introduce-daylight-saving-cabinet-papers-show"
+    }
+   ]
+  },
+  {
+   "id": "b7a8ebb1a76e555ee074",
+   "title": "What made California storms bad enough to postpone the Rose Parade",
+   "deck": "A record-breaking El Niño and warm coastal waters are feeding storms that have forced organisers to postpone the Pasadena parade.",
+   "summary": [
+    "Officials have postponed the Rose Parade in Pasadena, which has taken place almost every 1 January since 1890, as a series of storms batters California through New Year's Day. Parade organisers decided on Wednesday that holding the parade on the day was not a safe or viable option.",
+    "The National Weather Service has warned of extreme rainfall that could bring life-threatening flash flooding to coastal southern California. According to The Verge, the system has been intensified by a record-breaking El Niño, which, together with climate change, has raised sea levels and warmed the waters off the California coast.",
+    "Warmer ocean water can produce heavier rain. The conditions have also allowed a river of water vapour in the atmosphere to draw more moisture from the Pacific. As successive storms saturate the ground, the risk of flash floods and landslides rises, particularly in areas scarred by wildfires, where burn scars repel water rather than absorbing it.",
+    "The National Weather Service has also warned that the system could produce tornadoes. The storms are expected to continue through New Year's Day, according to The Verge."
+   ],
+   "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
+   "section": "world",
+   "scope": "world",
+   "source": "The Verge",
+   "sourceGroup": "the-verge",
+   "publishedAt": "2026-12-31T19:24:54+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Verge",
+     "group": "the-verge",
+     "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year"
+    }
+   ]
+  },
+  {
+   "id": "933ce25ee6df6ff84e70",
+   "title": "Perez warns Cadillac cannot trade immediate progress for long-term plans",
+   "deck": "Sergio Perez, who has committed to Cadillac until the end of 2029, says the team must improve now rather than wait for its new factory.",
+   "summary": [
+    "Sergio Perez has warned that Cadillac cannot sacrifice immediate progress for its long-term ambitions in Formula 1. The US-owned team, a partnership between TWG Motorsports and General Motors, is building a large factory in Fishers, near Indianapolis, and is preparing to design and build its own power units in Charlotte, North Carolina. For now most of the car design work is done at Silverstone in the UK, and the powertrain is bought in from Ferrari.",
+    "Perez, who recently signed a contract that he says will be his last, told Autosport that the team had thought too much about the long term. He said long-term plans do not guarantee that a team will get there. He believes the team culture now understands this, but that change must start immediately.",
+    "Cadillac got two cars onto the grid for the season, a remarkable feat given its entry was approved only in March 2025. However, it suffered persistent reliability problems, especially with the brakes, and struggled to add performance through development. Last summer it replaced team boss Graeme Lowdon with former Alpine executive Marcin Budkowski, a move Autosport reads as a push for faster progress.",
+    "Perez insisted that money is not the problem. The project, he said, has all the funding it needs, and the challenge is to build the right culture and put the right people in the right roles. He said the coming year is crucial to the team's prospects."
+   ],
+   "url": "https://www.autosport.com/f1/news/we-are-against-time-why-cadillac-had-to-stop-thinking-long-term/10885764/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "section": "formula-one",
+   "scope": "formula-one",
+   "source": "Autosport",
+   "sourceGroup": "motorsport-network",
+   "publishedAt": "2026-12-31T16:30:04+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Autosport",
+     "group": "motorsport-network",
+     "url": "https://www.autosport.com/f1/news/we-are-against-time-why-cadillac-had-to-stop-thinking-long-term/10885764/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
+    }
+   ]
+  },
+  {
+   "id": "96752eaf7657db3d0298",
+   "title": "How Red Bull Ford made big engine gains without ADUO upgrades",
+   "deck": "Ford's racing chief says the new partnership's engine progressed quickly, helped by a surprise ranking after the first ADUO period in Monaco.",
+   "summary": [
+    "When the results of the first ADUO period surfaced in Monaco, they surprised the Formula 1 paddock. ADUO stands for Additional Development and Upgrade Opportunities. Red Bull, not Mercedes, had been ranked highest by the FIA, partly because only the internal combustion engine was assessed rather than the whole power unit. Toto Wolff later acknowledged that Mercedes still had the best overall power unit.",
+    "Autosport reports that FIA single-seater director Nikolas Tombazis said the ADUO system must be viewed alongside the engine freeze, which takes effect midway through 2028. Meanwhile, Red Bull Ford Powertrains has impressed rivals as a newcomer. The project is led by Ben Hodgkinson, and Wolff had once said Red Bull faced a climb as steep as Mount Everest with its own engine.",
+    "Ford Racing's global director, Mark Rushbrook, told Autosport that the challenge was massive and that the aim had been to be competitive from the start of the season. He said the partners had tried to find every bit of performance available in the car and the power unit, and that the approach had worked.",
+    "Isack Hadjar recalled that, on his first laps in Barcelona with Red Bull's power unit, he thought it would be a very long year. Rushbrook said that, after more than four years of development, the true picture only emerges on track, which is exactly what Barcelona showed."
+   ],
+   "url": "https://www.autosport.com/f1/news/how-red-bull-made-major-strides-with-its-f1-engine-without-aduo-upgrades/10885705/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "section": "formula-one",
+   "scope": "formula-one",
+   "source": "Autosport",
+   "sourceGroup": "motorsport-network",
+   "publishedAt": "2026-12-31T12:00:03+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Autosport",
+     "group": "motorsport-network",
+     "url": "https://www.autosport.com/f1/news/how-red-bull-made-major-strides-with-its-f1-engine-without-aduo-upgrades/10885705/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
+    }
+   ]
+  },
+  {
+   "id": "3d698d1ef277d846ec90",
+   "title": "Agarkar on how Shubman Gill became India’s ODI captain",
+   "deck": "Former chief selector Ajit Agarkar says Gill's ODI numbers, including his form since taking over the captaincy, made the case for the job.",
+   "summary": [
+    "Shubman Gill finished 2026 with an average of 96.50 in 16 ODI innings in the calendar year, according to the Indian Express. He scored four centuries and six half-centuries. One of those hundreds became a double century, which made him only the second male cricketer after Rohit Sharma to have more than one double century in ODI cricket.",
+    "Ajit Agarkar, who was chairman of selectors when Gill was made ODI captain, told JioStar that Gill's prolific form in the format went a long way towards his appointment. \"His numbers tell you the story,\" Agarkar said, adding that Gill stands above several of the best batters in the world in the one-day format.",
+    "As ODI captain, Gill averages just over 80 in 19 innings. Since becoming Test captain he averages just over 70 in 20 innings. He took over from Rohit Sharma in both formats, and Rohit remains his opening partner in ODIs.",
+    "Agarkar said selectors valued the fact that Gill picks himself first as a player, and that his form had held up despite the extra responsibility, at a time when India's one-day results have been indifferent. He said he was not surprised to see Gill at No. 1."
+   ],
+   "url": "https://indianexpress.com/article/sports/cricket/shubman-gill-india-odi-captain-ajit-agarkar-numbers-runs-11028418/",
+   "section": "sport",
+   "scope": "sport",
+   "source": "Indian Express",
+   "sourceGroup": "indian-express",
+   "publishedAt": "2026-12-31T14:26:34+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Indian Express",
+     "group": "indian-express",
+     "url": "https://indianexpress.com/article/sports/cricket/shubman-gill-india-odi-captain-ajit-agarkar-numbers-runs-11028418/"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Indian Express",
+   "section": "world",
+   "status": "ok",
+   "count": 60
+  },
+  {
+   "name": "NDTV",
+   "section": "world",
+   "status": "ok",
+   "count": 19
+  },
+  {
+   "name": "The Hindu",
+   "section": "world",
+   "status": "ok",
+   "count": 60
+  },
+  {
+   "name": "Times of India",
+   "section": "world",
+   "status": "ok",
+   "count": 20
+  },
+  {
+   "name": "BBC News",
+   "section": "world",
+   "status": "ok",
+   "count": 37
+  },
+  {
+   "name": "The Guardian",
+   "section": "world",
+   "status": "ok",
+   "count": 39
+  },
+  {
+   "name": "TechCrunch",
+   "section": "technology",
+   "status": "ok",
+   "count": 11
+  },
+  {
+   "name": "The Verge",
+   "section": "technology",
+   "status": "ok",
+   "count": 10
+  },
+  {
+   "name": "BBC News",
+   "section": "technology",
+   "status": "ok",
+   "count": 5
+  },
+  {
+   "name": "Indian Express",
+   "section": "business",
+   "status": "ok",
+   "count": 10
+  },
+  {
+   "name": "BBC News",
+   "section": "business",
+   "status": "ok",
+   "count": 15
+  },
+  {
+   "name": "Economic Times",
+   "section": "business",
+   "status": "ok",
+   "count": 17
+  },
+  {
+   "name": "BBC Sport",
+   "section": "formula-one",
+   "status": "ok",
+   "count": 1
+  },
+  {
+   "name": "Autosport",
+   "section": "formula-one",
+   "status": "ok",
+   "count": 3
+  },
+  {
+   "name": "BBC Sport",
+   "section": "sport",
+   "status": "ok",
+   "count": 43
+  },
+  {
+   "name": "Indian Express",
+   "section": "sport",
+   "status": "ok",
+   "count": 25
+  },
+  {
+   "name": "Gadgets 360",
+   "section": "deals",
+   "status": "ok",
+   "count": 0
+  },
+  {
+   "name": "Indian Express",
+   "section": "local",
+   "status": "ok",
+   "count": 0
+  }
+ ]
+}

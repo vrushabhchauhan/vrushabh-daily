@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "date": "2026-12-31",
- "generatedAt": "2026-12-31T07:49:29.638169+05:30",
+ "date": "2027-01-01",
+ "generatedAt": "2027-01-01T02:09:07.896376+00:00",
  "timezone": "Asia/Kolkata",
  "windowHours": 48,
  "primaryWindowHours": 24,
@@ -9,22 +9,22 @@
  "localLimit": 1,
  "stories": [
   {
-   "id": "8fc32d8966601f43d36d",
-   "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-   "deck": "Google says hackers copied code for two of its newest Gemini models, and the FBI is reportedly involved, but how much was taken is still unclear.",
+   "id": "90e2470f6cb98fd66da0",
+   "title": "Trump signs legislation to ban Chinese cars from US market",
+   "deck": "A new federal law keeps Chinese-made cars and related technology out of the United States until at least 2042, and Beijing has protested.",
    "summary": [
-    "Google has disclosed that hackers broke into a standalone cloud testing environment and copied code for two of its newest artificial intelligence models, Gemini 4 Hydrogen and Gemini 4 Carbon. In a blog post published on Tuesday, the company said the intrusion took place on 24 and 25 December and exploited a vulnerability linked to an employee's credentials. Google says its security teams blocked the attacker's access.",
-    "The company says there are no signs that any model was tampered with, that an insider was involved, or that customer, user or training data was accessed. Google is working with law enforcement to identify the attacker. The Financial Times, cited by The Verge, reports that the FBI is involved, although the bureau declined to comment to the BBC. Google has not said exactly what was copied, and online speculation that the core numerical settings of a model, known as weights, were stolen has not been confirmed.",
-    "Gemini 4 Hydrogen and Carbon were both released in November. Google presents Hydrogen as a workhorse for Search and everyday tasks, and Carbon as the model with its strongest cybersecurity capabilities to date. The company says it has seen a number of attempts to access, distil or extract code from AI models, both at Google and at other firms.",
-    "Analysts quoted by the BBC say the theft could help competitors understand how Google's models are built. Jake Moore of the cybersecurity firm Eset cautioned against treating the breach as proof of weak security, noting that large AI companies face unusually high attack volumes. These are expert opinions, not findings from the investigation.",
-    "The breach lands as Washington scrutinises the AI industry. The House Energy and Commerce Committee's incoming chairman, Frank Pallone, has announced a hearing in February, and executives from OpenAI, Google and Anthropic have been summoned to testify. For now the public facts are limited: copies of code were taken, Google says it has seen no sign that customer data was accessed, and the investigation is continuing."
+    "President Donald Trump has signed a law that bars Chinese-made cars from being sold in the United States until at least 2042, according to the White House. The measure, called the Connected Vehicle Security Act, passed Congress on 17 December with backing from both Republicans and Democrats. It prohibits the import, manufacture and sale of Chinese motor vehicles and related technology, and it lets the Commerce Department extend the ban indefinitely. Lawmakers raised concerns about national security and jobs.",
+    "The ban lands on top of existing high tariffs, which the BBC says already effectively kept Chinese cars out of the American market. Its reach is wider than China alone. The law also covers vehicles from North Korea, Iran and Russia, and it extends the existing restrictions on Chinese heavy-duty trucks and buses to 2032. The BBC describes it as one of the most significant actions by Washington on the motor industry in decades.",
+    "Beijing reacted sharply. A Chinese Foreign Ministry spokesperson, Mao Ning, said the United States had broken the rules of a market economy and had turned trade issues into weapons, and said China would defend its legitimate rights. The move also comes at a delicate moment, because Trump and Chinese leader Xi Jinping have recently spoken publicly about cooperation between the world's two largest economies.",
+    "On the same day, Trump signed a proclamation imposing tariffs on imports of refined copper. From 1 January they will be 15 percent and will double to 30 percent a year later. The BBC reports that copper prices on the Shanghai Futures Exchange rose by nearly 9 percent in early Asian trading on Thursday. The copper measure follows a national security probe that began in February 2025, and the Commerce Department has said it will propose more tariffs on copper derivatives in the coming weeks.",
+    "Tariffs remain central to his trade policy. The US Supreme Court struck down his sweeping April 2025 levies in February 2026, and he responded by raising global tariffs to 15 percent."
    ],
-   "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-   "section": "technology",
-   "scope": "technology",
-   "source": "The Verge",
-   "sourceGroup": "the-verge",
-   "publishedAt": "2026-12-30T14:28:47+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+   "section": "business",
+   "scope": "world",
+   "source": "BBC News",
+   "sourceGroup": "bbc",
+   "publishedAt": "2026-12-31T07:20:23+00:00",
    "timestampType": "published",
    "older": false,
    "updated": false,
@@ -32,72 +32,58 @@
    "summaryType": "ai-article",
    "coverage": [
     {
-     "source": "The Verge",
-     "group": "the-verge",
-     "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
-    },
-    {
      "source": "BBC News",
      "group": "bbc",
-     "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo"
+     "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
     }
    ]
   },
   {
-   "id": "ef8a9aa3bfc1d2d27fe5",
-   "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-   "deck": "Update: Meta's chief AI officer, Alexandr Wang, has apologised for leaked remarks in which he calls humans 'stupid' and says AI will outdo people at business.",
+   "id": "1b8c5ced9b3e87c516f7",
+   "title": "The government squeezes in one more startup stake before 2027",
+   "deck": "The FAA has secured a warrant over up to 10 percent of an AI air-traffic software company, and it paid nothing up front.",
    "summary": [
-    "Alexandr Wang, Meta's chief AI officer, has apologised after a recording of his remarks at a private event was published. The New York Times obtained the audio and reported it on Tuesday. The 45-minute recording was made at a retreat for Silicon Valley start-up founders last summer, hosted by the investment firm Greenoaks. On it, Wang says AI will become better than people at making money and building businesses, and he calls humans 'stupid', using an offensive slur about human intelligence.",
-    "Wang goes further. He suggests that a small number of AI companies could end up controlling the global economy, describing them as a 'siphon' that would hollow out human society and the economy. He also questions whether capitalism will remain relevant in an AI-driven world. TechCrunch, which reports the same recording, says Wang said governments would redistribute the enormous wealth AI creates.",
-    "Wang has apologised on X, calling his language 'totally dumb and wrong'. In a statement sent to the BBC through Meta, Wang said he had been asked to 'explore provocative scenarios' about AI's future, and that the excerpts were 'clearly taken out of context'.",
-    "Mark Zuckerberg has argued that AI should empower workers rather than replace them. Wang, who became the company's first chief AI officer in 2025 after Meta bought a 49% stake in his data company, Scale AI, in a deal worth $14.3bn, now leads Meta Superintelligence Labs. Coverage relies on excerpts from the recording, not the full audio."
+    "The Federal Aviation Administration said on Thursday that it has secured a warrant in Air Space Intelligence, a Boston company whose AI software helps manage air traffic. The warrant covers up to 10 percent of the company, according to The Wall Street Journal, which first reported the arrangement. It cost the agency nothing up front, and the FAA is not obliged to use it. FAA Administrator Bryan Bedford said taxpayers should share in that future value.",
+    "The company, which now goes by ASI, was founded in 2018 and is venture-backed. Andreessen Horowitz led its Series B in 2023, and in October Spark Capital led a $325 million Series C at a $3 billion valuation. TechCrunch reports that several investors have ties to the administration, including an Andreessen Horowitz co-founder on a presidential science council.",
+    "The FAA is already a major customer, having awarded ASI a 12-year contract worth roughly $875 million in June. A veteran air-traffic controller has filed a whistleblower complaint alleging that one of the systems was rolled out too quickly.",
+    "The deal adds to a growing list of stakes. An independent tracker counts roughly 30 in private firms, while the libertarian Cato Institute counts 44 including public companies and proposed deals.",
+    "Some investors are sceptical. Steve Jurvetson of Future Ventures told TechCrunch that government does poorly at picking winners and does better as a guaranteed customer, as NASA was for early SpaceX. These are opinions, not findings."
    ],
-   "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo",
-   "section": "world",
-   "scope": "world",
-   "source": "BBC News",
-   "sourceGroup": "bbc",
-   "publishedAt": "2026-12-30T15:32:19+00:00",
+   "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+   "section": "technology",
+   "scope": "technology",
+   "source": "TechCrunch",
+   "sourceGroup": "techcrunch",
+   "publishedAt": "2027-01-01T00:27:13+00:00",
    "timestampType": "published",
    "older": false,
-   "updated": true,
+   "updated": false,
    "kind": "news",
    "summaryType": "ai-article",
    "coverage": [
-    {
-     "source": "BBC News",
-     "group": "bbc",
-     "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo"
-    },
-    {
-     "source": "BBC News",
-     "group": "bbc",
-     "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss"
-    },
     {
      "source": "TechCrunch",
      "group": "techcrunch",
-     "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+     "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/"
     }
    ]
   },
   {
-   "id": "fd4cbb07c8b8900e55bc",
-   "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-   "deck": "Snap has agreed to pay up to $500m to settle claims that Snapchat was designed to be addictive for young users, with new teen safeguards due from February.",
+   "id": "0a9da094656c9387d1cc",
+   "title": "AI is coming up with math that even experts find strange",
+   "deck": "A New York Times report says AI agents produced a new method in mathematics that leading mathematicians are still trying to understand.",
    "summary": [
-    "Snap Inc, the parent company of Snapchat, has agreed to pay up to $500m to settle allegations that its platform was deliberately designed to be addictive for young people. The deal follows an investigation involving 38 US attorneys general into the app's effects on children, including mental health risks and online exploitation. Snap expects to pay $350m at first, rising to $500m if more states join, and the payments will be spread over eight years. The settlement still needs court approval.",
-    "Under the agreement, Snap will set a daily time limit of 90 minutes for some American teenagers. That limit falls to one hour if rivals such as TikTok agree to similar terms. The company will also introduce night-time restrictions and stronger parental controls, giving parents more visibility into their children's friend lists and group chats.",
-    "The rules will apply to users aged 13 to 17 in participating states, and Snap hopes to extend them nationwide as more states sign up. The changes will roll out over time rather than all at once, and the agreement takes effect on 1 February 2027.",
-    "The settlement follows a similar move by Meta in August, when it agreed to a deal worth up to $18bn with US states and territories over teen harms on Instagram and Facebook. California's attorney general, Rob Bonta, will receive $49m from the Snap deal. He called it a further step but said the work was not finished."
+    "AI may now be generating ideas of its own. According to a New York Times report, which TechCrunch summarised, OpenAI set its AI agents loose this autumn to look for breakthroughs in mathematics and computer science. The work began with a question about the logic circuits in computer chips. The same technique was then applied to a major problem in algebra and, finally, to the Riemann hypothesis, one of the best-known unsolved problems in mathematics.",
+    "The Times calls the approach \"tensor geometry\", a blend of two mathematical methods. These are claims as reported by the newspaper and have not been independently confirmed here. Top mathematicians say they do not yet fully understand the method, and Oxford number theorist James Maynard, once a sceptic, says it looks strange to him.",
+    "There is also a dispute over credit. An Anthropic researcher announced a proof of the Riemann hypothesis three weeks earlier, using a different route with the company's Claude software. On the same day, a proof by Stanford researcher Alessandro Masullo appeared, which a Stanford professor described as entirely free of AI.",
+    "Not everyone is convinced. Steven Johnson, who works on Google's AI research tool, told the Times that most ideas are remixes of older ones. UCLA mathematician Terence Tao has compared recent AI models to a clever student who has memorised everything for an exam without grasping the concepts. TechCrunch's view is that humans still set the big questions."
    ],
-   "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo",
-   "section": "world",
-   "scope": "world",
-   "source": "BBC News",
-   "sourceGroup": "bbc",
-   "publishedAt": "2026-12-30T18:02:06+00:00",
+   "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+   "section": "technology",
+   "scope": "technology",
+   "source": "TechCrunch",
+   "sourceGroup": "techcrunch",
+   "publishedAt": "2026-12-31T19:27:58+00:00",
    "timestampType": "published",
    "older": false,
    "updated": false,
@@ -105,28 +91,294 @@
    "summaryType": "ai-article",
    "coverage": [
     {
-     "source": "BBC News",
-     "group": "bbc",
-     "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo"
+     "source": "TechCrunch",
+     "group": "techcrunch",
+     "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
     }
    ]
   },
   {
-   "id": "222bf6488e27452ecea4",
-   "title": "Trump signs ban on prediction market gambling involving war and death",
-   "deck": "President Trump has signed the Death Bets Act, which bars federally regulated prediction markets from offering contracts expected to resolve mainly on someone's death.",
+   "id": "f6cbd15ca35f112ea15e",
+   "title": "The next wave of fusion power startups promises to do it cheaper and faster",
+   "deck": "A new cohort of fusion companies says manufacturing-first designs and AI-driven experiments can shorten the path to power.",
    "summary": [
-    "President Donald Trump has signed the Death Bets Act, a law that tightens the rules on the contracts federally regulated prediction markets can offer. The White House announced the signing on Tuesday night. The law widens existing restrictions to cover any contract that, at the time it is listed, is reasonably expected to resolve mainly on the death of an individual. Platforms such as Kalshi and Polymarket are affected.",
-    "The bill passed the Senate unanimously in November. Its Senate sponsors, Democrat Adam Schiff and Republican John Curtis, have also introduced a separate bill to ban sports betting and casino-style contracts. A recent report from the Commodity Futures Trading Commission said that through September, sports wagers and parlays made up about 86 per cent of prediction-market trading volume this year.",
-    "The law arrives amid a run of controversies. A US soldier was convicted of wire fraud over Polymarket bets on the capture of Nicolás Maduro, although he was acquitted of unlawful use of confidential government information. This week, the analytics firm BETINT flagged 61 new Polymarket accounts that placed well-timed wagers linked to the US strike on Cuba. These are the firm's findings.",
-    "Kalshi has already cited the new law in a Supreme Court filing, arguing that it undercuts states that want to regulate sports wagers instead of leaving that to the federal regulator, according to Politico as cited by The Verge. Kalshi's own website already bans 'violent' markets related to war, death and kidnapping."
+    "Fusion companies had a strong 2026, with the best-funded startups reaching blistering temperatures and manufacturing milestones, TechCrunch reports. A newer group is now preparing to follow them. Some of its founders come from the leading firms, and many are trying to move faster and cheaper than the incumbents. Their shared idea is to design reactors that can be built and maintained at scale from the start.",
+    "Starforge, co-founded by Ana Koller, formerly diagnostic systems lead at Commonwealth Fusion Systems, plans spherical tokamaks that could generate 250 megawatts of electricity. Its manifesto argues that its first reactor should serve as the technology demonstrator, the first-of-a-kind machine and the first product in one. That would skip the expensive demonstration devices that many rivals build first.",
+    "Europa Fusion, founded by Nantas Nardelli, a former head of machine learning at Pacific Fusion, intends to use AI to run a plasma-physics lab. The lab would build pulsed-power modules, assemble them into machines that fire more shots each day, and run them autonomously. Cambridge Heavy Industries, which recently emerged from stealth, has built a desktop-scale device that can carry out 50 to 80 experiments a day, with AI refining the design from the results.",
+    "The common thread is many cheap experiments, iterated quickly. If that works, it could make it far cheaper to test new concepts. None of these companies has yet built a power plant, so their claims about speed and cost remain untested."
    ],
-   "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+   "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
    "section": "technology",
    "scope": "technology",
+   "source": "TechCrunch",
+   "sourceGroup": "techcrunch",
+   "publishedAt": "2026-12-31T16:10:00+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "TechCrunch",
+     "group": "techcrunch",
+     "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/"
+    }
+   ]
+  },
+  {
+   "id": "dff3dab105f1bc8e1790",
+   "title": "The 2026 unicorn class, from AI labs to rockets and quantum computers",
+   "deck": "TechCrunch's list of new US billion-dollar startups counts 183 companies, and most of them are tied to artificial intelligence.",
+   "summary": [
+    "TechCrunch has compiled a list of venture-backed US startups that first reached valuations of at least $1 billion in 2026. Using Crunchbase and PitchBook data, it counts 183 companies, grouped by the month in which each crossed that threshold or raised money at that level. The valuations are estimates drawn from funding rounds, not audited figures.",
+    "Most of the companies are tied to artificial intelligence, whether they build models, chips and data centres or apply AI to drug discovery, defence, manufacturing, insurance and law. The list also reaches well beyond software. It includes rocket makers, satellite companies, nuclear power developers, quantum computing firms and even genetically engineered military dogs.",
+    "Among the December entries, Atom Computing, a quantum company, is valued at $5.9 billion after raising a $355 million Series D. Blue Origin, the space company founded by Jeff Bezos, is listed at more than $140 billion after raising over $10 billion in its first external Series A, co-led by Coatue and Bezos.",
+    "Discovery Loop, an AI science startup co-founded by former Google chief scientist Jeff Dean, is listed at about $10 billion. Taken together, the list shows how steadily investors kept backing AI companies through the year."
+   ],
+   "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+   "section": "technology",
+   "scope": "technology",
+   "source": "TechCrunch",
+   "sourceGroup": "techcrunch",
+   "publishedAt": "2026-12-31T16:00:00+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "TechCrunch",
+     "group": "techcrunch",
+     "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/"
+    }
+   ]
+  },
+  {
+   "id": "34c9f6034f0eee03a4c5",
+   "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+   "deck": "Recent shutdowns and pivots, from a bankrupt chatbot platform to a short-lived Indian vibe-coding startup, show how many AI bets are failing.",
+   "summary": [
+    "Character.ai filed for bankruptcy in October, just five years after it was founded. OpenAI-backed note-taking app Mem has said it will close in January. Rocket, an Indian vibe-coding startup that competed with Lovable and Replit, announced in November that it would shut down at the end of December. Investors backed out of a planned funding round, and the company had only a couple of months of runway left, a spokesperson told TechCrunch.",
+    "Anything, a vibe-coding startup that raised $11 million at a $100 million valuation just over a year ago, is dropping its AI app builder. Both of its services are scheduled to go offline on 4 January 2027, and the company has not explained why. The AI dating app Sitch is also planning to close.",
+    "Bigger companies have also pulled back. TechCrunch's list highlights Apple's repeatedly delayed Siri AI and OpenAI's messy \"super app\" launch. Google, Microsoft and OpenAI have also had to abandon or rethink some of their ambitious AI bets.",
+    "A 2025 report from S&P Global Market Intelligence, cited by TechCrunch, found that 42 percent of companies abandon most of their AI initiatives before they reach production. The reasons range from insufficient funding and technical difficulty to weak user demand. The list is less a scorecard of flops than a record of what the industry might learn from them."
+   ],
+   "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+   "section": "technology",
+   "scope": "technology",
+   "source": "TechCrunch",
+   "sourceGroup": "techcrunch",
+   "publishedAt": "2026-12-31T18:30:00+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "TechCrunch",
+     "group": "techcrunch",
+     "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
+    }
+   ]
+  },
+  {
+   "id": "382131b26924c4786cb9",
+   "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
+   "deck": "The Theranos founder is asking a federal judge to overturn her conviction, but no ruling has been made yet.",
+   "summary": [
+    "Elizabeth Holmes, the founder of Theranos, is serving a sentence of roughly 11 years in Texas for defrauding investors. Her new legal team has asked a federal judge to throw out her conviction or, at the least, to hold a hearing on newly obtained evidence, TechCrunch reports.",
+    "Her lawyers point to more than 28 million files of laboratory data. They argue that the data shows Theranos's tests could produce accurate results, and that the government had described the material as lost or destroyed. John Carreyrou, whose Wall Street Journal reporting exposed the company, has publicly dismissed that argument.",
+    "At a hearing on Tuesday, Judge Edward Davila made no ruling. A prosecutor described Holmes's claims as a repackaged version of old arguments, and a federal appeals court rejected her appeal last year. Her partner, Billy Evans, told reporters outside the courthouse that the new evidence is groundbreaking.",
+    "The next status conference is set for 9 February, and her expected release date remains in February 2030. Holmes will therefore begin 2027 still in prison while the case continues. The claims are those of her legal team and remain unproven."
+   ],
+   "url": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/",
+   "section": "technology",
+   "scope": "technology",
+   "source": "TechCrunch",
+   "sourceGroup": "techcrunch",
+   "publishedAt": "2026-12-31T18:13:23+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "TechCrunch",
+     "group": "techcrunch",
+     "url": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/"
+    }
+   ]
+  },
+  {
+   "id": "890ea8612ee1917bc67b",
+   "title": "Cyberattacks put India’s banking system on edge as RBI flags emerging risks",
+   "deck": "A run of cyber incidents at Indian lenders has prompted the central bank to warn that AI, cloud dependence and fintech links are creating new risks.",
+   "summary": [
+    "ICICI Bank became the latest Indian lender to face trouble when its digital banking services were disrupted on Thursday and some customers could not reach their accounts. A bank spokesperson attributed the problem to an internal technical issue and said teams were working to restore services quickly. The episode adds to a run of incidents across the sector over the past month.",
+    "The largest case involves Bank of Maharashtra. Cybercriminals allegedly compromised its internal payment verification system and pushed through 1,113 unauthorised transactions across 57 banks between 14 and 17 December, taking Rs 92.54 crore. Kotak Mahindra Bank temporarily suspended some digital services after spotting suspicious activity in parts of its cloud infrastructure. Bank of India and Saraswat Co-operative Bank also suspended services temporarily, and HDFC Bank reported a glitch that affected merchants' transaction checks.",
+    "In its Financial Stability Report, released on 30 December, the Reserve Bank of India warned that rapid AI adoption, heavy reliance on a few cloud providers, fintech platforms and application programming interfaces, and advances in quantum computing could create new vulnerabilities. The Indian Express reports that the central bank argues that cybersecurity can no longer be treated merely as an IT issue.",
+    "Banks increasingly use AI for credit checks, customer service, fraud detection and payments. The same tools can help criminals find weaknesses, impersonate customers and staff, and get past security controls."
+   ],
+   "url": "https://indianexpress.com/article/business/cyberattacks-india-banking-system-reserve-bank-of-india-risks-11028750/",
+   "section": "business",
+   "scope": "business",
+   "source": "Indian Express",
+   "sourceGroup": "indian-express",
+   "publishedAt": "2026-12-31T16:22:22+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Indian Express",
+     "group": "indian-express",
+     "url": "https://indianexpress.com/article/business/cyberattacks-india-banking-system-reserve-bank-of-india-risks-11028750/"
+    }
+   ]
+  },
+  {
+   "id": "305440b8d786a5611f90",
+   "title": "Avalanche buries Gurez village in north Kashmir as rescue work continues",
+   "deck": "Reports give different death tolls for the 27 December avalanche that buried houses in Gund Gul Sheikh, so the figures should be read with care.",
+   "summary": [
+    "An avalanche on 27 December buried houses in Gund Gul Sheikh, a remote village in the Gurez valley along the Line of Control in north Kashmir, about 150 kilometres north of Srinagar. The Times of India reports that officials said 31 people had died and 25 remained missing. NDTV's live coverage reports that more than 65 people died in the avalanche, though it says it is not clear exactly when it happened.",
+    "The figures differ, and this edition has not been able to reconcile them. The Times of India also reports that at least 60 people died in avalanche and snow-related incidents across Jammu and Kashmir and Ladakh since 26 December. Before the avalanche, a local source quoted by the Times of India had flagged that five villages, including Gund Gul Sheikh, were completely out of contact.",
+    "Rescue operations continued amid heavy snowfall, communication blackouts and sub-zero temperatures. Twenty National Disaster Response Force personnel were flown from Srinagar to Sonarwein to support the effort. The chief minister's office said Omar Abdullah was closely monitoring the situation. An adviser to the chief minister said rescue was the government's first priority, with compensation and rehabilitation to follow.",
+    "NDTV also warned of a high-danger avalanche risk above 2,200 metres in Bandipora, Baramulla, Ganderbal and Kupwara over the following 24 hours. Its headline also mentions a call from Prime Minister Narendra Modi to Omar Abdullah and the Lieutenant Governors."
+   ],
+   "url": "https://www.ndtv.com/india-news/jammu-kashmir-avalanche-live-updates-gurez-bandipora-gund-gul-sheikh-village-loc-heavy-snowfall-rescue-operations-for-people-buried-under-snow-weather-12534076",
+   "section": "world",
+   "scope": "india",
+   "source": "NDTV",
+   "sourceGroup": "ndtv",
+   "publishedAt": "2027-01-01T02:03:26+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "NDTV",
+     "group": "ndtv",
+     "url": "https://www.ndtv.com/india-news/jammu-kashmir-avalanche-live-updates-gurez-bandipora-gund-gul-sheikh-village-loc-heavy-snowfall-rescue-operations-for-people-buried-under-snow-weather-12534076"
+    },
+    {
+     "source": "Times of India",
+     "group": "times-group",
+     "url": "https://timesofindia.indiatimes.com/india/31-dead-as-december-27-avalanche-buries-gurez-village-along-loc-jk-ladakh-snow-toll-60/articleshow/137209517.cms"
+    }
+   ]
+  },
+  {
+   "id": "d968299bfc95c0e538d9",
+   "title": "Jaipur police probe NGO linked to US couple accused of child sexual abuse",
+   "deck": "Police allege that a foundation registered in Alwar was a front that helped an American couple secure Indian visas, and the case is under investigation.",
+   "summary": [
+    "Jaipur police arrested James Brady McKneely, 39, and his wife Shelby McKneely, 32, on 26 December. They are accused of grooming children and recording child sexual abuse material. Investigators believe the alleged operation goes back several years and involves children in India and abroad. The Indian Express reports that police have seized and are analysing large volumes of digital data from devices belonging to the couple.",
+    "The inquiry has turned to Pearls of Wisdom Foundation, an NGO registered in Alwar. Police allege that it was a front to help the couple obtain a visa. An official told the Express that the organisation had no on-ground operations and no website, and had been used to secure visas. The foundation was incorporated in 2022, and a man listed as one of its directors is being questioned over his association with the couple.",
+    "According to the Express, James McKneely had difficulty obtaining a visa after the Covid-19 pandemic, and the NGO came up as a route to one. Officials said the NGO link appeared under the 'special remarks' section of their visa records. A police official said James's passport was issued in 2026 and carries only one tourist visa.",
+    "These are allegations that investigators are still examining. The article does not report any court finding, and the case should be read as an ongoing police inquiry rather than an established fact."
+   ],
+   "url": "https://indianexpress.com/article/india/jaipur-police-us-couple-arrest-child-abuse-case-ngo-probe-11028854/",
+   "section": "world",
+   "scope": "india",
+   "source": "Indian Express",
+   "sourceGroup": "indian-express",
+   "publishedAt": "2027-01-01T01:30:28+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "Indian Express",
+     "group": "indian-express",
+     "url": "https://indianexpress.com/article/india/jaipur-police-us-couple-arrest-child-abuse-case-ngo-probe-11028854/"
+    }
+   ]
+  },
+  {
+   "id": "6b22340fbec0d0804688",
+   "title": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
+   "deck": "Trump has asked officials to examine whether a 1954 law could be used against people who support Cuba's government, and free-speech experts say it would not survive a court challenge.",
+   "summary": [
+    "On Thursday, President Donald Trump directed his attorney general to determine whether people and organisations involved with Cuba's communist government could be prosecuted under the Communist Control Act of 1954. The law was signed by President Dwight Eisenhower at the height of the Red Scare. It opens the door to federal prosecution of people affiliated with the Communist Party who try to overthrow the US government, with penalties of up to five years in prison.",
+    "The order follows US strikes on a Cuban naval shipyard earlier this week and criticism of those strikes from several groups, including the Democratic Socialists of America. Trump said on Truth Social that he wanted to stop extremist or seditious groups from conspiring with the Cuban regime.",
+    "The act has rarely been used in the past 70 years, and courts have repeatedly limited it. In 1961 the Supreme Court ruled that official members of New York's Communist Party could still qualify for state unemployment benefits. In 1973, Communist Party members in Arizona successfully challenged the act in federal court after being denied a place on the ballot.",
+    "Free-speech advocates were blunt. Nico Perrino, of the group Fire, said the act is unconstitutional on its face and that punishing people for praising Cuba's government would be unconstitutional. These are the views of critics and legal experts, not rulings. The directive asks for a determination, not an immediate prosecution."
+   ],
+   "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
+   "section": "world",
+   "scope": "world",
+   "source": "The Guardian",
+   "sourceGroup": "guardian",
+   "publishedAt": "2027-01-01T01:02:27+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Guardian",
+     "group": "guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law"
+    }
+   ]
+  },
+  {
+   "id": "2cc1f1ec2eca3d28de9e",
+   "title": "Howard government considered forcing Queensland to introduce daylight saving, cabinet papers show",
+   "deck": "Newly released 2006 cabinet papers show ministers weighed federal law to standardise daylight saving, but they chose negotiation instead.",
+   "summary": [
+    "Newly released cabinet papers show that the Howard government considered using federal law to force holdout states, including Queensland, to adopt daylight saving time. The documents were released by the National Archives of Australia. Queensland, Western Australia and the Northern Territory do not observe daylight saving, and ministers were concerned about the inconsistent way it was applied across the country.",
+    "Lawyers advised that the Commonwealth had the constitutional power to impose daylight saving nationally, but recommended cooperative negotiations with premiers instead. Ministers also looked at a more radical option: standardising time zones across the eastern and central states, with South Australia moving forward by an hour and Tasmania, Victoria and New South Wales by half an hour during summer.",
+    "The papers show that Senate president Paul Calvert had written to John Howard calling inconsistent time zones a significant handicap for economic development. Up to five different time zones were possible, depending on how daylight saving was applied, and the start dates were spread across October.",
+    "The government did not take the federal route. States keep their own daylight-saving arrangements, which now begin on the first Sunday of October and end on the first Sunday of April. The papers also record concerns about families, including children's sleep and their safety when travelling to school in the dark. Queensland's then premier, Peter Beattie, had pledged not to change the rules."
+   ],
+   "url": "https://www.theguardian.com/australia-news/2027/jan/01/howard-government-considered-forcing-queensland-to-introduce-daylight-saving-cabinet-papers-show",
+   "section": "world",
+   "scope": "world",
+   "source": "The Guardian",
+   "sourceGroup": "guardian",
+   "publishedAt": "2026-12-31T13:05:50+00:00",
+   "timestampType": "published",
+   "older": false,
+   "updated": false,
+   "kind": "news",
+   "summaryType": "ai-article",
+   "coverage": [
+    {
+     "source": "The Guardian",
+     "group": "guardian",
+     "url": "https://www.theguardian.com/australia-news/2027/jan/01/howard-government-considered-forcing-queensland-to-introduce-daylight-saving-cabinet-papers-show"
+    }
+   ]
+  },
+  {
+   "id": "b7a8ebb1a76e555ee074",
+   "title": "What made California storms bad enough to postpone the Rose Parade",
+   "deck": "A record-breaking El Niño and warm coastal waters are feeding storms that have forced organisers to postpone the Pasadena parade.",
+   "summary": [
+    "Officials have postponed the Rose Parade in Pasadena, which has taken place almost every 1 January since 1890, as a series of storms batters California through New Year's Day. Parade organisers decided on Wednesday that holding the parade on the day was not a safe or viable option.",
+    "The National Weather Service has warned of extreme rainfall that could bring life-threatening flash flooding to coastal southern California. According to The Verge, the system has been intensified by a record-breaking El Niño, which, together with climate change, has raised sea levels and warmed the waters off the California coast.",
+    "Warmer ocean water can produce heavier rain. The conditions have also allowed a river of water vapour in the atmosphere to draw more moisture from the Pacific. As successive storms saturate the ground, the risk of flash floods and landslides rises, particularly in areas scarred by wildfires, where burn scars repel water rather than absorbing it.",
+    "The National Weather Service has also warned that the system could produce tornadoes. The storms are expected to continue through New Year's Day, according to The Verge."
+   ],
+   "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
+   "section": "world",
+   "scope": "world",
    "source": "The Verge",
    "sourceGroup": "the-verge",
-   "publishedAt": "2026-12-30T18:25:25+00:00",
+   "publishedAt": "2026-12-31T19:24:54+00:00",
    "timestampType": "published",
    "older": false,
    "updated": false,
@@ -136,402 +388,26 @@
     {
      "source": "The Verge",
      "group": "the-verge",
-     "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law"
+     "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year"
     }
    ]
   },
   {
-   "id": "9103a0e01db3ed0c6b8f",
-   "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
-   "deck": "Australia's largest supermarket chain says a cyber-attack that shut its online operations cost it about A$1bn in December, and online shopping is not expected back until January.",
+   "id": "933ce25ee6df6ff84e70",
+   "title": "Perez warns Cadillac cannot trade immediate progress for long-term plans",
+   "deck": "Sergio Perez, who has committed to Cadillac until the end of 2029, says the team must improve now rather than wait for its new factory.",
    "summary": [
-    "Woolworths, Australia's largest supermarket chain, says a cyber-attack cost it about A$1bn ($647m) in losses in December. The company announced in early December that a database holding information on 14 million customers had been breached. Days later it said it had detected possible further unauthorised activity, and it shut the Woolworths and Big W websites as well as its Milkrun delivery service.",
-    "Woolworths said the worst of the losses fell between 8 and 30 December, especially in the week before Christmas, when demand peaked and stock was hardest to get. Around A$860m of the total related to food sales in Australia. The Big W department store chain lost A$80m, and the New Zealand food business took a NZ$90m hit. Online shopping is expected to return by the end of January, and some Milkrun deliveries have resumed.",
-    "Physical stores have stayed open, but disruption to the distribution network has left some shelves empty, particularly in regional areas. The ABC has reported that data belonging to 10 million customers has been offered for sale on the dark web. The BBC attributes the figure to that report.",
-    "Woolworths is one of several Australian organisations to report attacks recently. Other firms, including Bunnings and the rival supermarket Coles, have also reported incidents. Home Affairs Minister Tony Burke warned in December that attacks once requiring years of preparation could now take just 31 minutes, because hackers have access to tools that were previously unheard of."
+    "Sergio Perez has warned that Cadillac cannot sacrifice immediate progress for its long-term ambitions in Formula 1. The US-owned team, a partnership between TWG Motorsports and General Motors, is building a large factory in Fishers, near Indianapolis, and is preparing to design and build its own power units in Charlotte, North Carolina. For now most of the car design work is done at Silverstone in the UK, and the powertrain is bought in from Ferrari.",
+    "Perez, who recently signed a contract that he says will be his last, told Autosport that the team had thought too much about the long term. He said long-term plans do not guarantee that a team will get there. He believes the team culture now understands this, but that change must start immediately.",
+    "Cadillac got two cars onto the grid for the season, a remarkable feat given its entry was approved only in March 2025. However, it suffered persistent reliability problems, especially with the brakes, and struggled to add performance through development. Last summer it replaced team boss Graeme Lowdon with former Alpine executive Marcin Budkowski, a move Autosport reads as a push for faster progress.",
+    "Perez insisted that money is not the problem. The project, he said, has all the funding it needs, and the challenge is to build the right culture and put the right people in the right roles. He said the coming year is crucial to the team's prospects."
    ],
-   "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o",
-   "section": "technology",
-   "scope": "technology",
-   "source": "BBC News",
-   "sourceGroup": "bbc",
-   "publishedAt": "2026-12-31T01:52:39+00:00",
-   "timestampType": "published",
-   "older": false,
-   "updated": false,
-   "kind": "news",
-   "summaryType": "ai-article",
-   "coverage": [
-    {
-     "source": "BBC News",
-     "group": "bbc",
-     "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o"
-    },
-    {
-     "source": "BBC News",
-     "group": "bbc",
-     "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
-    }
-   ]
-  },
-  {
-   "id": "d5eab029114f04671890",
-   "title": "RBI asks banks to simulate cyberattacks as AI-powered threats mount: Report",
-   "deck": "India's central bank has reportedly asked lenders to simulate more than two dozen cyberattack and fraud scenarios, with results due within 10 days of testing.",
-   "summary": [
-    "India's central bank has asked banks to test their defences against more than two dozen cyberattack and fraud scenarios, according to a report carried by The Economic Times, which cited three people familiar with the matter. The Reserve Bank of India's written advisory, issued last week, requires banks to send the results to the central bank within 10 days of finishing the tests. The RBI did not respond to a request for comment.",
-    "The scenarios reportedly cover breaches of customer banking credentials and one-time password systems that authorise transactions. They also include the Immediate Payment Service for instant transfers and the Real Time Gross Settlement system for high-value payments. Banks are urged to deploy automated detection and consider decoy systems known as honeypots. One source said the scenarios were developed with CERT-In, India's cybersecurity agency, and finance ministry officials.",
-    "According to the report, the directive is a shift from voluntary red-team exercises to mandatory stress tests with reporting requirements. The RBI is said to believe that many banks, especially smaller ones, do not fully comply with its existing cyber guidelines.",
-    "The move comes amid a run of incidents. The report says five Indian banks reported attacks in December alone, including one case in which more than Rs 90 crore was stolen from a small lender. The government told Parliament on Tuesday that RBI-regulated entities reported 384 cyber incidents this year, more than double last year's total, with losses of Rs 419 crore."
-   ],
-   "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/rbi-asks-banks-to-simulate-cyberattacks-as-ai-powered-threats-mount-report/articleshow/137161262.cms",
-   "section": "business",
-   "scope": "business",
-   "source": "Economic Times",
-   "sourceGroup": "times-group",
-   "publishedAt": "2026-12-30T06:51:07+00:00",
-   "timestampType": "published",
-   "older": false,
-   "updated": false,
-   "kind": "news",
-   "summaryType": "ai-article",
-   "coverage": [
-    {
-     "source": "Economic Times",
-     "group": "times-group",
-     "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/rbi-asks-banks-to-simulate-cyberattacks-as-ai-powered-threats-mount-report/articleshow/137161262.cms"
-    }
-   ]
-  },
-  {
-   "id": "422a98f00e28abf0e3e6",
-   "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
-   "deck": "A BBC feature on a June grid scare in Britain raises questions about grid security, whistleblower claims and the rising cost of keeping supply and demand in balance.",
-   "summary": [
-    "On Tuesday 23 June, Britain's grid came under strain. As temperatures soared in France, French power prices spiked and traders sold British electricity across the undersea cables. Within hours, the grid had lost power equivalent to almost a sixth of national demand. By about 7pm grid frequency had dropped below normal operating limits, and engineers spent most of the next hour restoring the balance.",
-    "An internal report seen by the BBC concluded that system constraints were breached and that system security was compromised. The grid operator, NESO, calls its account preliminary and says frequency stayed within statutory limits. The incident was followed by whistleblower allegations and an independent investigation by the law firm Eversheds Sutherland. It did not substantiate deliberate suppression of records or direct interference, but found potential for indirect pressure on engineers. NESO's chief executive, Fintan Slye, resigned in early December; the BBC reports the incident contributed.",
-    "NESO says the cost has risen from about £1.2bn in 2018/19 to £3.1bn last financial year, equal to 4.3% of a typical price-capped bill. It warned it may need more government funding or earlier charge rises.",
-    "People involved disagree about the risk. One experienced engineer told the BBC the risk of a nationwide blackout is rising. A source with knowledge of NESO's operations says risks have risen slightly but remain acceptable. The government disputes that the risk has grown. A source calls this the 'messy middle' of the shift away from fossil fuels."
-   ],
-   "url": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
-   "section": "business",
-   "scope": "business",
-   "source": "BBC News",
-   "sourceGroup": "bbc",
-   "publishedAt": "2026-12-31T00:07:05+00:00",
-   "timestampType": "published",
-   "older": false,
-   "updated": false,
-   "kind": "news",
-   "summaryType": "ai-article",
-   "coverage": [
-    {
-     "source": "BBC News",
-     "group": "bbc",
-     "url": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss"
-    }
-   ]
-  },
-  {
-   "id": "ca9e1e37bb67db1151c4",
-   "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
-   "deck": "Minutes from the Federal Reserve's December meeting show almost all officials expect further interest-rate rises in 2027, as inflation stays stubbornly high.",
-   "summary": [
-    "Almost all US Federal Reserve officials who met on 8 and 9 December expect further interest-rate increases to be appropriate in 2027, according to minutes released on Wednesday. At its last meeting of the year the central bank raised its policy rate by a quarter point, to a range of 4 to 4.25 per cent, in a unanimous vote.",
-    "The minutes say progress towards the Fed's 2 per cent inflation goal has stalled. Price pressures had become more widespread across sectors. Officials said inflation was increasingly driven by the strength of the economy, particularly heavy business investment in artificial intelligence, rather than by oil or tariff shocks alone. The core personal consumption expenditures index, which excludes food and energy, was rising at a 3.4 per cent annual rate as of November.",
-    "A couple of participants said they would support larger increases than a quarter point if inflation did not show convincing progress. Investors read the meeting as hawkish. They expect another increase at the 26 to 27 January meeting and possibly another in March or April. US stocks fell almost 1 per cent after the minutes were published, and the 10-year Treasury yield stood at about 5.06 per cent.",
-    "The labour market is a counterweight. Firms shed 6,000 jobs in November, but unemployment has stayed at about 4 per cent, partly because fewer people are looking for work. Officials have focused on inflation as the bigger risk."
-   ],
-   "url": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
-   "section": "business",
-   "scope": "world",
-   "source": "The Guardian",
-   "sourceGroup": "guardian",
-   "publishedAt": "2026-12-30T21:20:02+00:00",
-   "timestampType": "published",
-   "older": false,
-   "updated": false,
-   "kind": "news",
-   "summaryType": "ai-article",
-   "coverage": [
-    {
-     "source": "The Guardian",
-     "group": "guardian",
-     "url": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation"
-    }
-   ]
-  },
-  {
-   "id": "03fa132d29b5ec224819",
-   "title": "SpiceJet extends flight suspension until at least January 20",
-   "deck": "SpiceJet has extended the suspension of its flights to 21 January, having not run scheduled services since 5 December as it seeks funds to restart.",
-   "summary": [
-    "SpiceJet has extended the suspension of its flight services to 21 January, according to a source quoted by The Economic Times on Tuesday. The Gurugram-based airline has not operated scheduled flights since 5 December, the report says, citing a severe cash crunch, mounting unpaid dues, a depleted fleet and regulatory pressure. The suspension has been extended several times: first from 10 December to 17 December, then to 31 December, and now to 21 January.",
-    "At a virtual town hall on Monday, chairman and managing director Ajay Singh told staff that the airline would not be shut down and that it was in talks with several investors. He asked for faster government approval for ECLGS funds. He did not give a timeline for restarting flights or a date for salary payments. Staff have reportedly been unpaid for more than six months, and provident fund contributions are also delayed.",
-    "More than 100 employees protested at the company's Gurugram headquarters in the days before the town hall. Singh said he hoped to hold another staff meeting within 15 days to give an update. The company still has to raise the money needed to restart operations, so passengers may have to wait longer before the airline returns to the skies."
-   ],
-   "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/spicejet-extends-flight-suspension-until-at-least-january-20/articleshow/137142461.cms",
-   "section": "business",
-   "scope": "business",
-   "source": "Economic Times",
-   "sourceGroup": "times-group",
-   "publishedAt": "2026-12-29T13:41:22+00:00",
-   "timestampType": "published",
-   "older": true,
-   "updated": false,
-   "kind": "news",
-   "summaryType": "ai-article",
-   "coverage": [
-    {
-     "source": "Economic Times",
-     "group": "times-group",
-     "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/spicejet-extends-flight-suspension-until-at-least-january-20/articleshow/137142461.cms"
-    }
-   ]
-  },
-  {
-   "id": "0ef2db576631daf789aa",
-   "title": "Air Ayodhya eyes March 2027 launch, plans 50-aircraft fleet in 10 years; targets Ramayana, Buddhist circuits",
-   "deck": "The new regional airline Air Ayodhya is targeting operations by March 2027, starting with seven small aircraft and aiming for 50 planes within a decade.",
-   "summary": [
-    "Air Ayodhya, a regional airline venture, is aiming to start flying around March 2027, its chairman and managing director, Rajesh Singh of the Megamax Group, told the news agency ANI in an interview published by The Economic Times on Wednesday.",
-    "The initial fleet will be seven aircraft: two Cessna Grand Caravans and five Cessna SkyCouriers. The first phase uses nine-seat aircraft to build routes and demand. A second phase brings in 19-seaters, and a third adds larger 50 to 70-seat types such as ATR or Embraer aircraft. The first aircraft is expected in India on 31 December and will then be parked in Meerut while regulatory clearances are completed. The company expects its Air Operator Certificate process to take about two months.",
-    "The proposed routes include Ayodhya, Chitrakoot, Varanasi, Prayagraj, Gaya and Shravasti, but the government has not yet approved them. He has also said the company does not expect to make a profit at first, and that it will rely on the government's UDAN scheme and its viability gap funding.",
-    "These are the company's own plans and have not been independently verified. Singh said the venture is bootstrapped, with an initial investment of Rs 50 crore and Rs 500 crore planned over five years. Other states, including Odisha and the north-eastern states, have shown interest, and talks on code-sharing with larger airlines have not yet begun."
-   ],
-   "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/air-ayodhya-eyes-march-2027-launch-plans-50-aircraft-fleet-in-10-years-targets-ramayana-buddhist-circuits/articleshow/137165611.cms",
-   "section": "business",
-   "scope": "business",
-   "source": "Economic Times",
-   "sourceGroup": "times-group",
-   "publishedAt": "2026-12-30T09:39:27+00:00",
-   "timestampType": "published",
-   "older": false,
-   "updated": false,
-   "kind": "news",
-   "summaryType": "ai-article",
-   "coverage": [
-    {
-     "source": "Economic Times",
-     "group": "times-group",
-     "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/air-ayodhya-eyes-march-2027-launch-plans-50-aircraft-fleet-in-10-years-targets-ramayana-buddhist-circuits/articleshow/137165611.cms"
-    }
-   ]
-  },
-  {
-   "id": "026c67cd33c7def43ce0",
-   "title": "Government forms Delimitation Commission: Retired Supreme Court judge to head, CEC Gyanesh Kumar member",
-   "deck": "The government has constituted the Delimitation Commission, chaired by retired Supreme Court judge Satish Chandra Sharma, to redraw constituencies for the 2029 Lok Sabha elections.",
-   "summary": [
-    "The government has formally constituted the Delimitation Commission, which will redraw the boundaries of Lok Sabha and state assembly constituencies. A gazette notification issued by the Ministry of Law and Justice on Wednesday night names retired Supreme Court judge Satish Chandra Sharma as chairperson. Chief Election Commissioner Gyanesh Kumar and the state election commissioners will serve as ex officio members. The Indian Express, The Hindu, NDTV and The Times of India all report the notification.",
-    "The commission's term is two years from the date of publication. Under the Delimitation Act 2026, the commission must raise each state's existing strength by 50 per cent and reserve 33 per cent of seats for women. The new constituencies are expected to be in place for the 2029 Lok Sabha elections.",
-    "The step follows the legislative package that Parliament cleared last month. The Lok Sabha and Rajya Sabha passed the Bills on 1 and 3 December, and half of the states ratified the constitutional amendment by 10 December. President Droupadi Murmu gave assent on 12 December. Because the appointments come through an official gazette notification, the reporting here rests on an official document.",
-    "Justice Sharma retired from the Supreme Court on 29 November after a three-year tenure, and had earlier served as chief justice of the Delhi and Telangana high courts. Gyanesh Kumar became Chief Election Commissioner in February 2025 and is due to retire in January 2029."
-   ],
-   "url": "https://indianexpress.com/article/india/delimitation-commission-panel-satish-chandra-sharma-head-gyanesh-kumar-member-women-reservation-11027569/",
-   "section": "world",
-   "scope": "india",
-   "source": "Indian Express",
-   "sourceGroup": "indian-express",
-   "publishedAt": "2026-12-30T23:50:07+00:00",
-   "timestampType": "published",
-   "older": false,
-   "updated": false,
-   "kind": "news",
-   "summaryType": "ai-article",
-   "coverage": [
-    {
-     "source": "Indian Express",
-     "group": "indian-express",
-     "url": "https://indianexpress.com/article/india/delimitation-commission-panel-satish-chandra-sharma-head-gyanesh-kumar-member-women-reservation-11027569/"
-    },
-    {
-     "source": "Times of India",
-     "group": "times-group",
-     "url": "https://timesofindia.indiatimes.com/india/centre-constitutes-delimitation-commission-cec-gyanesh-kumar-to-serve-as-ex-officio-member/articleshow/137180023.cms"
-    },
-    {
-     "source": "NDTV",
-     "group": "ndtv",
-     "url": "https://www.ndtv.com/india-news/delimitation-commission-formed-poll-body-chief-gyanesh-kumar-ex-top-court-judge-part-of-commission-formed-to-redraw-constituencies-12532440"
-    },
-    {
-     "source": "The Hindu",
-     "group": "the-hindu",
-     "url": "https://www.thehindu.com/news/national/centre-forms-delimitation-commission-former-sc-judge-satish-chandra-sharma-to-chair-cec-gyanesh-is-kumar-ex-officio-member/article71874093.ece"
-    }
-   ]
-  },
-  {
-   "id": "497a3af6b2a6e870ac2d",
-   "title": "Parliament adjourns after one of its shortest winter sessions",
-   "deck": "Parliament adjourned sine die on 30 December, closing one of its shortest winter sessions, with seven Bills passed in the Lok Sabha and eight in the Rajya Sabha.",
-   "summary": [
-    "Parliament adjourned sine die on Wednesday, 30 December, ending one of the shortest winter sessions in recent years. The Lok Sabha passed seven Bills and the Rajya Sabha eight. Among the laws cleared were the Railways (Amendment) Bill 2026, the National Anti-Doping (Amendment) Bill 2026 and three Bills amending GST law. A Bill amending the Geographical Indications law passed the Rajya Sabha but remains pending in the Lok Sabha.",
-    "The Hindu reports that the Lok Sabha recorded 141 per cent productivity and the Rajya Sabha 119 per cent, with both Houses sitting beyond their scheduled hours. The Speaker, Om Birla, noted a record 154 private member's Bills introduced on 24 December. The Opposition's demand for a debate on the Asansol coal mine tragedy was not accepted, and a minister made a suo motu statement instead.",
-    "The session ended with sharp exchanges. Parliamentary Affairs Minister Kiren Rijiju accused Congress of disrespecting parliamentary democracy and said the party had taken the 'route of anarchy'. Congress deputy leader Gaurav Gogoi replied that the government had ignored genuine tribal concerns and was focused on defending the Adani group. Congress members also stayed away from the Speaker's customary tea. These are partisan claims, reported here as the positions of each side.",
-    "The Hindu cites PRS Legislative Research, which notes that only six other sessions since 1952 had seven or fewer sittings, excluding the first and last sessions of a Lok Sabha."
-   ],
-   "url": "https://www.thehindu.com/news/national/lok-sabha-winter-session-parliament-adjourned-sine-die-productivity/article71871729.ece",
-   "section": "world",
-   "scope": "india",
-   "source": "The Hindu",
-   "sourceGroup": "the-hindu",
-   "publishedAt": "2026-12-30T17:04:14+00:00",
-   "timestampType": "published",
-   "older": false,
-   "updated": false,
-   "kind": "news",
-   "summaryType": "ai-article",
-   "coverage": [
-    {
-     "source": "The Hindu",
-     "group": "the-hindu",
-     "url": "https://www.thehindu.com/news/national/lok-sabha-winter-session-parliament-adjourned-sine-die-productivity/article71871729.ece"
-    }
-   ]
-  },
-  {
-   "id": "7e8444c72329957e8da1",
-   "title": "Centre plans patient attendant facilities across all AIIMS, institutes of national importance",
-   "deck": "Health minister J P Nadda says the Centre plans accommodation and meals for patients' families at every AIIMS and institute of national importance, but has not set a timeline.",
-   "summary": [
-    "The Centre plans to build dedicated accommodation and dining facilities for the families of patients at all All India Institutes of Medical Sciences (AIIMS) and institutes of national importance, Union Health Minister J P Nadda announced on Wednesday. He made the announcement in Varanasi at the dedication of Heeraba Bhavan, a new facility at the trauma centre of the Institute of Medical Sciences at Banaras Hindu University.",
-    "Heeraba Bhavan has 24 rooms, some air-conditioned and some not, able to accommodate 63 attendants. Its dining hall can seat 200 people at a time. Nadda said healthcare support must go beyond treatment, because families often travel long distances and stay with patients during hospital care.",
-    "At BHU, Nadda also announced a Rs 16-crore health management information system and a Rs 50-crore critical care block for the institute. A linear accelerator and a mammography facility have been sanctioned. A foundation stone was laid for a proposed 1,000-bed Vishram Grah at Sir Sunderlal Hospital to house attendants from the Purvanchal region and neighbouring states.",
-    "The Times of India reports that the government has not yet specified a timeline, funding or implementation model for extending similar facilities across the AIIMS network. The announcement therefore describes an intention, not a funded programme."
-   ],
-   "url": "https://timesofindia.indiatimes.com/india/centre-plans-patient-attendant-facilities-across-all-aiims-institutes-of-national-importance/articleshow/137178636.cms",
-   "section": "world",
-   "scope": "india",
-   "source": "Times of India",
-   "sourceGroup": "times-group",
-   "publishedAt": "2026-12-30T17:33:19+00:00",
-   "timestampType": "published",
-   "older": false,
-   "updated": false,
-   "kind": "news",
-   "summaryType": "ai-article",
-   "coverage": [
-    {
-     "source": "Times of India",
-     "group": "times-group",
-     "url": "https://timesofindia.indiatimes.com/india/centre-plans-patient-attendant-facilities-across-all-aiims-institutes-of-national-importance/articleshow/137178636.cms"
-    }
-   ]
-  },
-  {
-   "id": "b6806b4f3c772bb296c8",
-   "title": "What reasons are US leaders giving for Cuba strikes?",
-   "deck": "Update: Trump says Secretary of State Marco Rubio is holding 'extremely good talks' with Cuban officials, while Democrats in Congress prepare a war powers resolution.",
-   "summary": [
-    "The United States carried out a 'precision strike' on a military facility and naval shipyard in Havana on Monday, 28 December, according to President Donald Trump, who said it destroyed offensive drone and missile systems. US officials say the operation was launched from outside Cuban airspace, and Trump has said that 32 bombs hit their intended targets. Cuban President Miguel Díaz-Canel called the strikes 'completely unjustified'.",
-    "Washington's justification is disputed. Trump says Cuba secretly built drones, missiles and underwater attack systems, and he has suggested, without evidence, that Iran may have supplied some of the weapons. US officials have shared images of what they say are the destroyed weapons, but the BBC has not independently verified the claims. Secretary of State Marco Rubio says the operation is not about domination.",
-    "UN Secretary-General António Guterres said the strikes violated international law, and French President Emmanuel Macron said the same. China's foreign ministry condemned the attack, and at an emergency UN Security Council meeting Russia called it unlawful. Cuba's foreign minister announced that Havana was severing diplomatic relations with the United States.",
-    "The picture has moved since then. Trump has said that Rubio is holding talks with Cuban officials on a daily, even hourly, basis, but warned that US patience is 'not unlimited'. In Congress, Senate Democratic leader Chuck Schumer said no one had shown a direct or imminent threat, and House Democrats plan a war powers resolution."
-   ],
-   "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
-   "section": "world",
-   "scope": "world",
-   "source": "BBC News",
-   "sourceGroup": "bbc",
-   "publishedAt": "2026-12-30T11:43:44+00:00",
-   "timestampType": "published",
-   "older": false,
-   "updated": true,
-   "kind": "news",
-   "summaryType": "ai-article",
-   "coverage": [
-    {
-     "source": "BBC News",
-     "group": "bbc",
-     "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo"
-    },
-    {
-     "source": "The Guardian",
-     "group": "guardian",
-     "url": "https://www.theguardian.com/us-news/2026/dec/30/trump-cuba-rubio-talks"
-    }
-   ]
-  },
-  {
-   "id": "8d4cb6eb53c99c892452",
-   "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-   "deck": "A second 48-hour truce between Ukraine and Russia has taken effect after days of deadly strikes, with a prisoner exchange under way and a third pause planned for early January.",
-   "summary": [
-    "A second 48-hour ceasefire between Ukraine and Russia took effect on Wednesday night and is due to last until the evening of 1 January. It followed deadly strikes from both sides. Ukrainian President Volodymyr Zelensky said Russia had launched more than 50 missiles and about 350 drones at energy, heating and water infrastructure before the truce.",
-    "Ukraine's strikes also caused deaths. A Ukrainian drone attack on the Kursk region of Russia killed 18 people and injured at least 40, according to the regional governor, Alexander Khinshtein. In Kyiv, rolling power cuts have left some households without electricity for up to 21 hours a day, according to the Guardian.",
-    "The truce is the second of three US-brokered ceasefires over the holidays. The first, on 24 and 25 December, largely held, but many Ukrainians question whether short pauses bring real relief when they are bracketed by heavy attacks.",
-    "Trump says he came away from a call with Vladimir Putin with a 'strong feeling' that the Russian leader wants to end the war, a reading Zelensky rejected. The Kremlin said Moscow is interested in a comprehensive settlement rather than short-term ceasefires. A prisoner swap of 700 men from each side was due on Thursday, with another 500 prisoners to be exchanged in early January. The US envoys Steve Witkoff and Jared Kushner are expected to organise talks in Abu Dhabi, possibly in January."
-   ],
-   "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
-   "section": "world",
-   "scope": "world",
-   "source": "BBC News",
-   "sourceGroup": "bbc",
-   "publishedAt": "2026-12-30T21:03:27+00:00",
-   "timestampType": "published",
-   "older": false,
-   "updated": false,
-   "kind": "news",
-   "summaryType": "ai-article",
-   "coverage": [
-    {
-     "source": "BBC News",
-     "group": "bbc",
-     "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo"
-    },
-    {
-     "source": "The Guardian",
-     "group": "guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire"
-    }
-   ]
-  },
-  {
-   "id": "8cba79047037a0f2a39e",
-   "title": "Australia’s arts sector sounds alarm on AI copyright plans after invite-only government briefing",
-   "deck": "Australia's creative sector is warning against copyright changes being prepared as part of an AI reform package, after an invitation-only government briefing.",
-   "summary": [
-    "Australia's creative sector has raised the alarm over planned changes to copyright law, which the federal government is preparing as part of its push on artificial intelligence. Attorney General Michelle Rowland held an invitation-only virtual briefing for creatives in mid-December, setting out what she called an approach of 'AI the Australian way'.",
-    "According to the Guardian's account of the presentation, the plan would make enforcement easier for rights holders and stop AI companies from training on pirated material. It would also create a government regulator that runs a permit system. The regulator could impose penalties worth tens of millions of dollars or a share of revenue, including for training on content that has been registered as 'do not train'.",
-    "Creative groups have pushed back. The Australian Guild of Screen Composers has written to Rowland urging the government not to rush, arguing that opt-out measures place the burden on creators rather than on the companies taking the work. Film composer Antony Partos said an opt-out system would be impractical for creators whose work appears across many websites and platforms.",
-    "Technology companies argue that licensing deals are too difficult under current rules and that they need legal certainty before training AI models in Australia. The government says creators' work 'is being used without their consent or payment' and that it is consulting creators, media organisations and AI companies. An AI legislative package covering data centres, online safety and copyright is expected in early 2027."
-   ],
-   "url": "https://www.theguardian.com/australia-news/2026/dec/31/australias-arts-sector-sounds-alarm-on-ai-copyright-plans-after-invite-only-government-briefing",
-   "section": "world",
-   "scope": "world",
-   "source": "The Guardian",
-   "sourceGroup": "guardian",
-   "publishedAt": "2026-12-30T14:00:25+00:00",
-   "timestampType": "published",
-   "older": false,
-   "updated": false,
-   "kind": "news",
-   "summaryType": "ai-article",
-   "coverage": [
-    {
-     "source": "The Guardian",
-     "group": "guardian",
-     "url": "https://www.theguardian.com/australia-news/2026/dec/31/australias-arts-sector-sounds-alarm-on-ai-copyright-plans-after-invite-only-government-briefing"
-    }
-   ]
-  },
-  {
-   "id": "6181f2d8e231c3221ed1",
-   "title": "Red Bull details what caused Verstappen's mysterious issue in 2026",
-   "deck": "Red Bull's technical director says the car-degradation issue that troubled Max Verstappen in 2026 is 'not gone', and that rival teams face similar problems.",
-   "summary": [
-    "Red Bull has explained the car-degradation problem that Max Verstappen raised repeatedly during 2026, and its technical director, Pierre Wache, says it has not been solved. In an end-of-season interview with Autosport, Wache said the issue had become less visible towards the end of the year, but 'it's not gone'. Verstappen described the RB22 losing performance during sessions and races, mainly at the rear of the car.",
-    "Wache said he believed other teams were struggling with similar problems under the current regulations, which leave very small margins for finding downforce. He said the team is trying to solve the problem and that it is on the agenda for 2027. He also said the team's efforts to cut weight had been its biggest challenge of 2026. The RB22 started the season around 15kg overweight. Wache argued that cutting weight is not automatically a gain if it makes components less stiff and costs aerodynamic performance.",
-    "Wache credited weight reduction and a new rear wing with being major gains for the team. Poor starts were another weakness. Isack Hadjar suggested a clutch redesign may be needed for 2027, but team principal Laurent Mekies said the problem was more complicated. It involves the interaction between the engine and drivetrain, and how the driver operates the car. Wache said the team is working on it."
-   ],
-   "url": "https://www.autosport.com/f1/news/red-bull-details-what-caused-verstappens-mysterious-issue-in-2026/10885547/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "url": "https://www.autosport.com/f1/news/we-are-against-time-why-cadillac-had-to-stop-thinking-long-term/10885764/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
    "section": "formula-one",
    "scope": "formula-one",
    "source": "Autosport",
    "sourceGroup": "motorsport-network",
-   "publishedAt": "2026-12-30T09:13:33+00:00",
+   "publishedAt": "2026-12-31T16:30:04+00:00",
    "timestampType": "published",
    "older": false,
    "updated": false,
@@ -541,27 +417,28 @@
     {
      "source": "Autosport",
      "group": "motorsport-network",
-     "url": "https://www.autosport.com/f1/news/red-bull-details-what-caused-verstappens-mysterious-issue-in-2026/10885547/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
+     "url": "https://www.autosport.com/f1/news/we-are-against-time-why-cadillac-had-to-stop-thinking-long-term/10885764/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
     }
    ]
   },
   {
-   "id": "e22393f69e1e4ecbdd97",
-   "title": "Red Bull ties down two more key F1 figures after Verstappen and Mekies",
-   "deck": "Red Bull has reportedly extended the contracts of technical director Pierre Wache and engine chief Ben Hodgkinson, following similar moves for Max Verstappen and Laurent Mekies.",
+   "id": "96752eaf7657db3d0298",
+   "title": "How Red Bull Ford made big engine gains without ADUO upgrades",
+   "deck": "Ford's racing chief says the new partnership's engine progressed quickly, helped by a surprise ranking after the first ADUO period in Monaco.",
    "summary": [
-    "Red Bull has extended the contracts of two more senior figures: technical director Pierre Wache and Ben Hodgkinson, who leads Red Bull Ford Powertrains. Autosport reports that the deals run until at least the start of the new decade, though the team has not officially announced contract lengths. The report draws on Motorsport.com's understanding.",
-    "Wache has been technical director at Milton Keynes since 2018 and has effectively led the technical department since Adrian Newey left in 2024. Autosport notes that under his leadership Red Bull has mounted two comebacks, one last year and one this season. Hodgkinson joined from Mercedes High Performance Powertrains in 2022 to lead Red Bull's own engine project. Autosport reports that, by FIA measurements, his engine was the most powerful combustion engine.",
-    "Verstappen has extended his deal until the end of 2030, and team principal Laurent Mekies is under contract until the end of 2031, having signed in October. Mekies said Wache and Hodgkinson are fundamental to what the team is building, and that the aim is a third period of success, after the title runs of Sebastian Vettel and Verstappen."
+    "When the results of the first ADUO period surfaced in Monaco, they surprised the Formula 1 paddock. ADUO stands for Additional Development and Upgrade Opportunities. Red Bull, not Mercedes, had been ranked highest by the FIA, partly because only the internal combustion engine was assessed rather than the whole power unit. Toto Wolff later acknowledged that Mercedes still had the best overall power unit.",
+    "Autosport reports that FIA single-seater director Nikolas Tombazis said the ADUO system must be viewed alongside the engine freeze, which takes effect midway through 2028. Meanwhile, Red Bull Ford Powertrains has impressed rivals as a newcomer. The project is led by Ben Hodgkinson, and Wolff had once said Red Bull faced a climb as steep as Mount Everest with its own engine.",
+    "Ford Racing's global director, Mark Rushbrook, told Autosport that the challenge was massive and that the aim had been to be competitive from the start of the season. He said the partners had tried to find every bit of performance available in the car and the power unit, and that the approach had worked.",
+    "Isack Hadjar recalled that, on his first laps in Barcelona with Red Bull's power unit, he thought it would be a very long year. Rushbrook said that, after more than four years of development, the true picture only emerges on track, which is exactly what Barcelona showed."
    ],
-   "url": "https://www.autosport.com/f1/news/red-bull-ties-down-two-more-key-f1-figures-after-max-verstappen-and-laurent-mekies/10885384/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "url": "https://www.autosport.com/f1/news/how-red-bull-made-major-strides-with-its-f1-engine-without-aduo-upgrades/10885705/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
    "section": "formula-one",
    "scope": "formula-one",
    "source": "Autosport",
    "sourceGroup": "motorsport-network",
-   "publishedAt": "2026-12-29T08:56:45+00:00",
+   "publishedAt": "2026-12-31T12:00:03+00:00",
    "timestampType": "published",
-   "older": true,
+   "older": false,
    "updated": false,
    "kind": "news",
    "summaryType": "ai-article",
@@ -569,25 +446,26 @@
     {
      "source": "Autosport",
      "group": "motorsport-network",
-     "url": "https://www.autosport.com/f1/news/red-bull-ties-down-two-more-key-f1-figures-after-max-verstappen-and-laurent-mekies/10885384/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
+     "url": "https://www.autosport.com/f1/news/how-red-bull-made-major-strides-with-its-f1-engine-without-aduo-upgrades/10885705/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
     }
    ]
   },
   {
-   "id": "ae728b631a19a3908f11",
-   "title": "Javokhir Sindarov: ‘Gukesh is truly classy… Magnus often looked down on lot of people’",
-   "deck": "Javokhir Sindarov, the new world chess champion, says he came to respect his predecessor D Gukesh after seeing his grace in defeat, and contrasts that with Magnus Carlsen's approach.",
+   "id": "3d698d1ef277d846ec90",
+   "title": "Agarkar on how Shubman Gill became India’s ODI captain",
+   "deck": "Former chief selector Ajit Agarkar says Gill's ODI numbers, including his form since taking over the captaincy, made the case for the job.",
    "summary": [
-    "Javokhir Sindarov, who recently became world chess champion by beating D Gukesh in Geneva, has praised his predecessor. Speaking to an Uzbek podcast, Lolazor, nearly a month after the result, Sindarov said he had been put off by Gukesh's fist-pump after beating him in a rapid game in Warsaw earlier this year. He said he went into the match with negative feelings about him.",
-    "That view changed during the match. Sindarov described Gukesh as 'truly classy' and always respectful, and said his composure after losing was an education. He recalled that Gukesh came over to congratulate him in the players' lounge after the title changed hands. In chess, players are often taught not to congratulate an opponent who has beaten them, Sindarov said, but Gukesh did so anyway.",
-    "Sindarov contrasted this with Magnus Carlsen, his childhood idol, saying Carlsen had often looked down on people and mocked them in his interviews during his era. He described the 2026 championship as friendly and full of mutual respect, which he said is how the game should be. He said he and Gukesh could become friends and perhaps work together in future."
+    "Shubman Gill finished 2026 with an average of 96.50 in 16 ODI innings in the calendar year, according to the Indian Express. He scored four centuries and six half-centuries. One of those hundreds became a double century, which made him only the second male cricketer after Rohit Sharma to have more than one double century in ODI cricket.",
+    "Ajit Agarkar, who was chairman of selectors when Gill was made ODI captain, told JioStar that Gill's prolific form in the format went a long way towards his appointment. \"His numbers tell you the story,\" Agarkar said, adding that Gill stands above several of the best batters in the world in the one-day format.",
+    "As ODI captain, Gill averages just over 80 in 19 innings. Since becoming Test captain he averages just over 70 in 20 innings. He took over from Rohit Sharma in both formats, and Rohit remains his opening partner in ODIs.",
+    "Agarkar said selectors valued the fact that Gill picks himself first as a player, and that his form had held up despite the extra responsibility, at a time when India's one-day results have been indifferent. He said he was not surprised to see Gill at No. 1."
    ],
-   "url": "https://indianexpress.com/article/sports/chess/javokhir-sindarov-gukesh-truly-classy-magnus-looked-down-people-11027427/",
+   "url": "https://indianexpress.com/article/sports/cricket/shubman-gill-india-odi-captain-ajit-agarkar-numbers-runs-11028418/",
    "section": "sport",
    "scope": "sport",
    "source": "Indian Express",
    "sourceGroup": "indian-express",
-   "publishedAt": "2026-12-30T16:05:43+00:00",
+   "publishedAt": "2026-12-31T14:26:34+00:00",
    "timestampType": "published",
    "older": false,
    "updated": false,
@@ -597,36 +475,7 @@
     {
      "source": "Indian Express",
      "group": "indian-express",
-     "url": "https://indianexpress.com/article/sports/chess/javokhir-sindarov-gukesh-truly-classy-magnus-looked-down-people-11027427/"
-    }
-   ]
-  },
-  {
-   "id": "860f30ded87eb8ae641b",
-   "title": "Musetti beats Djokovic for £5.65m Six Kings win",
-   "deck": "Lorenzo Musetti beat Novak Djokovic in three sets to win £5.65m at the Six Kings Slam exhibition in Riyadh, a tournament postponed from October.",
-   "summary": [
-    "Italy's Lorenzo Musetti beat Novak Djokovic 6-2, 5-7, 7-6 (7-4) to win the Six Kings Slam exhibition in Riyadh, taking home £5.65m and a golden racket worth an extra £500,000. The 24-year-old was in the field only because other players had withdrawn through injury. He had already beaten Daniil Medvedev and Carlos Alcaraz on the way to the final.",
-    "Musetti took the first set and broke again at the start of the second, before serving for the match at 5-3. Djokovic came back to level and the match went to a tie-break, where Musetti raised his level. Djokovic had won all but one of their previous 11 meetings. The BBC reports that Djokovic said the match felt like a grand slam final.",
-    "The event was originally due in October but was postponed after deadly attacks in the host city of Riyadh. As an exhibition, the results do not count towards ATP rankings or official head-to-head records. Musetti is a former semi-finalist at the French Open and Wimbledon and won his third Davis Cup earlier this year.",
-    "Musetti said he had come in as an underdog and had played the best tennis of his life in the first two sets. He called Djokovic an inspiration for next season."
-   ],
-   "url": "https://www.bbc.co.uk/sport/tennis/articles/cqevvdxd3719o?at_medium=RSS&at_campaign=rss",
-   "section": "sport",
-   "scope": "sport",
-   "source": "BBC Sport",
-   "sourceGroup": "bbc",
-   "publishedAt": "2026-12-30T22:49:42+00:00",
-   "timestampType": "published",
-   "older": false,
-   "updated": false,
-   "kind": "news",
-   "summaryType": "ai-article",
-   "coverage": [
-    {
-     "source": "BBC Sport",
-     "group": "bbc",
-     "url": "https://www.bbc.co.uk/sport/tennis/articles/cqevvdxd3719o?at_medium=RSS&at_campaign=rss"
+     "url": "https://indianexpress.com/article/sports/cricket/shubman-gill-india-odi-captain-ajit-agarkar-numbers-runs-11028418/"
     }
    ]
   }
@@ -636,13 +485,13 @@
    "name": "Indian Express",
    "section": "world",
    "status": "ok",
-   "count": 56
+   "count": 60
   },
   {
    "name": "NDTV",
    "section": "world",
    "status": "ok",
-   "count": 20
+   "count": 19
   },
   {
    "name": "The Hindu",
@@ -660,19 +509,19 @@
    "name": "BBC News",
    "section": "world",
    "status": "ok",
-   "count": 27
+   "count": 37
   },
   {
    "name": "The Guardian",
    "section": "world",
    "status": "ok",
-   "count": 31
+   "count": 39
   },
   {
    "name": "TechCrunch",
    "section": "technology",
    "status": "ok",
-   "count": 14
+   "count": 11
   },
   {
    "name": "The Verge",
@@ -696,13 +545,13 @@
    "name": "BBC News",
    "section": "business",
    "status": "ok",
-   "count": 11
+   "count": 15
   },
   {
    "name": "Economic Times",
    "section": "business",
    "status": "ok",
-   "count": 15
+   "count": 17
   },
   {
    "name": "BBC Sport",
@@ -714,31 +563,31 @@
    "name": "Autosport",
    "section": "formula-one",
    "status": "ok",
-   "count": 4
+   "count": 3
   },
   {
    "name": "BBC Sport",
    "section": "sport",
    "status": "ok",
-   "count": 46
+   "count": 43
   },
   {
    "name": "Indian Express",
    "section": "sport",
    "status": "ok",
-   "count": 35
+   "count": 25
   },
   {
    "name": "Gadgets 360",
    "section": "deals",
    "status": "ok",
-   "count": 1
+   "count": 0
   },
   {
    "name": "Indian Express",
    "section": "local",
    "status": "ok",
-   "count": 1
+   "count": 0
   }
  ]
 }
